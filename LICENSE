@@ -1,0 +1,18 @@
+CARTAVIA SOURCE-AVAILABLE & PROPRIETARY ASSETS LICENSE
+
+Copyright (c) 2026 Hoàng Ngọc Tân (CARTAVIA). All Rights Reserved.
+
+This repository is made publicly available for educational, portfolio review, and personal study purposes only. By accessing, cloning, or viewing this repository, you agree to the following terms:
+
+1. SOURCE CODE (Non-Commercial Viewing & Personal Study)
+Permission is granted to view, clone, and study the Kotlin/Jetpack Compose source code solely for personal learning and technical evaluation. You may NOT:
+- Publish, distribute, or monetize compiled binaries (APK/AAB) or derivative applications based on this codebase on Google Play, App Store, or any other distribution platform.
+- Remove or alter any copyright, brand governance, or legal disclaimer notices.
+
+2. PROPRIETARY ARTWORK, DATASET & BRAND IDENTITY (All Rights Reserved)
+All visual assets, including the "Cartavia Renaissance Tarot" 78-card deck illustrations, vector logos, card frame designs, brand guidelines, and the Vietnamese Tarot interpretation dataset (`tarot_cards_vi.json`), are strictly proprietary intellectual property of the author. You may NOT:
+- Copy, extract, redistribute, sell, or reuse any artwork, SVG symbols, or JSON interpretation texts in any personal or commercial project.
+- Use any visual or textual assets in this repository to train, fine-tune, or evaluate machine learning or generative AI models.
+
+3. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS REPOSITORY.

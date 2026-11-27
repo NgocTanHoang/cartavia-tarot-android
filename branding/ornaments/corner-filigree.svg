@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <title>CARTAVIA Corner Filigree</title>
+  <path d="M4 44 V12 C4 7.5 7.5 4 12 4 H44" stroke="#B8934A" stroke-width="1.5" />
+  <path d="M10 38 V16 C10 12.7 12.7 10 16 10 H38" stroke="#D8C7A4" stroke-width="1" />
+  <circle cx="10" cy="10" r="2" fill="#B8934A" />
+</svg>

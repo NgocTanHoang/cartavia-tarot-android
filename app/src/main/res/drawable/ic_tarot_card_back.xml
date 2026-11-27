@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="210dp"
+    android:height="360dp"
+    android:viewportWidth="210"
+    android:viewportHeight="360">
+    <!-- Nero outer card body -->
+    <path
+        android:fillColor="#252522"
+        android:pathData="M12,2 H198 A10,10 0 0,1 208,12 V348 A10,10 0 0,1 198,358 H12 A10,10 0 0,1 2,348 V12 A10,10 0 0,1 12,2 Z" />
+    <!-- NeroSoft inner editorial panel -->
+    <path
+        android:fillColor="#302F2A"
+        android:strokeWidth="1"
+        android:strokeColor="#45433D"
+        android:pathData="M18,14 H192 A4,4 0 0,1 196,18 V342 A4,4 0 0,1 192,346 H18 A4,4 0 0,1 14,342 V18 A4,4 0 0,1 18,14 Z" />
+    <!-- Subtle inner hairline rule -->
+    <path
+        android:pathData="M24,24 H186 V336 H24 Z"
+        android:strokeWidth="0.8"
+        android:strokeColor="#45433D" />
+    <!-- Top & Bottom axial ticks -->
+    <path
+        android:pathData="M105,24 V56 M105,304 V336"
+        android:strokeWidth="0.8"
+        android:strokeColor="#B18A4A" />
+    <!-- Centered CARTAVIA mathematical diamond (max 5% gold visual ratio) -->
+    <path
+        android:pathData="M105,118 L145,180 L105,242 L65,180 Z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#B18A4A"
+        android:strokeLineJoin="miter" />
+    <path
+        android:pathData="M105,118 V242"
+        android:strokeWidth="1.0"
+        android:strokeColor="#B18A4A" />
+    <path
+        android:pathData="M65,180 H145"
+        android:strokeWidth="1.0"
+        android:strokeColor="#B18A4A" />
+    <path
+        android:pathData="M105,118 L145,180 L105,180"
+        android:strokeWidth="0.8"
+        android:strokeColor="#D0B77D" />
+    <path
+        android:fillColor="#D0B77D"
+        android:pathData="M105,177.2 A2.8,2.8 0 1,1 104.99,177.2 Z" />
+</vector>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" fill="none">
+  <title>CARTAVIA Mathematical Symbol</title>
+  <!-- Outer diamond -->
+  <path d="M100 18 L164 100 L100 182 L36 100 Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="miter" />
+  <!-- Vertical axis -->
+  <path d="M100 18 V182" stroke="currentColor" stroke-width="1.5" />
+  <!-- Horizontal axis -->
+  <path d="M36 100 H164" stroke="currentColor" stroke-width="1.5" />
+  <!-- Inner prism facet -->
+  <path d="M100 18 L164 100 L100 100" stroke="currentColor" stroke-width="1" />
+  <!-- Central focal point -->
+  <circle cx="100" cy="100" r="4.5" fill="currentColor" />
+</svg>

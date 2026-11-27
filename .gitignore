@@ -1,0 +1,22 @@
+# Gradle & Android Studio
+*.iml
+.gradle/
+/local.properties
+local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Secrets & Machine-Specific Config
+.env
+*.jks
+*.keystore
+google-services.json
+
+# High-Resolution & Draft Tarot Artwork (Keep private; commit compressed WebP assets only)
+branding/tarot-deck/drafts/
+branding/tarot-deck/approved/

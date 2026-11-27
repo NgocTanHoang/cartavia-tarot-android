@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Outer diamond -->
+    <path
+        android:pathData="M100,18 L164,100 L100,182 L36,100 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#D0B77D"
+        android:strokeLineJoin="miter" />
+    <!-- Vertical axis -->
+    <path
+        android:pathData="M100,18 V182"
+        android:strokeWidth="1.5"
+        android:strokeColor="#D0B77D" />
+    <!-- Horizontal axis -->
+    <path
+        android:pathData="M36,100 H164"
+        android:strokeWidth="1.5"
+        android:strokeColor="#D0B77D" />
+    <!-- Inner prism facet -->
+    <path
+        android:pathData="M100,18 L164,100 L100,100"
+        android:strokeWidth="1"
+        android:strokeColor="#D0B77D" />
+    <!-- Central focal point -->
+    <path
+        android:fillColor="#D0B77D"
+        android:pathData="M100,95.5 A4.5,4.5 0 1,1 99.99,95.5 Z" />
+</vector>

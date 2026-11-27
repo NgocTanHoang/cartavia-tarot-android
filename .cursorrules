@@ -1,0 +1,38 @@
+# CARTAVIA — Cursor / Coding Agent Rules (STRICT)
+
+READ AND OBEY ALL FOUR SKILLS BEFORE WRITING CODE:
+- .agents/skills/cartavia-brand-governance/SKILL.md
+- .agents/skills/cartavia-offline-engine/SKILL.md
+- .agents/skills/cartavia-compose-ui/SKILL.md
+- .agents/skills/cartavia-safety-ethics/SKILL.md
+
+## 1. Gated Scope (G0–G3)
+- Offline-first & privacy-first only.
+- NEVER add Retrofit, OkHttp, Ktor, Google Sign-In, Firebase Auth, Google Play Billing, or on-device LLM/embedding models in G0–G3.
+
+## 2. Canonical Color Tokens
+- Nero: #252522 (default dark background / light-mode ink)
+- NeroSoft: #302F2A (elevated dark surface)
+- Pergamena: #E9DFC9 (parchment light surface)
+- Ivory: #F5F0E6 (primary light text / clean light background)
+- Bordeaux: #702F3B & BordeauxDeep: #4B202A (brand accent / selected states)
+- AntiqueGold: #B18A4A & GoldLight: #D0B77D (max 5% visual ratio)
+- Olive: #747B65 (secondary botanical/historical accent)
+- MutedStone: #8C887E, DividerLight: #D6CCB9, DividerDark: #45433D
+
+## 3. Forbidden Patterns
+- NO purple neon, NO heavy glassmorphism/blur (4GB RAM target).
+- NO crystal balls, NO generic zodiac cliparts.
+- NO superstitious fortune-telling copy ("vũ trụ đã an bài", "chắc chắn xảy ra").
+
+## 4. Typography & Language
+- Display/Titles/Card Names: Cormorant Garamond
+- Vietnamese Body/UI/Interpretations: Be Vietnam Pro (verify full Vietnamese diacritics)
+- UI copy: Vietnamese-first.
+- Core product labels (English-first): Daily Draw, The Collection, Card Anatomy, The Reading, The Journal, My Readings, Deep Reading, Reading Credits, Choose Your Spread.
+
+## 5. Engine & Performance Rules
+- Shuffle MUST use java.security.SecureRandom + Fisher-Yates; orientation (Upright/Reversed) MUST be computed independently before animation starts.
+- Offline synthesis MUST combine General/Love/Career/Advice + Spread Position + Card Synergy (suit dominance, reversal ratios, energy trajectory).
+- NEVER load all 78 WebP images into memory simultaneously; use Coil thumbnail caching & downsampling.
+- CartaviaTheme overrides Material 3 with Dark mode (Nero) as default, Light mode (Ivory/Pergamena) supported, respecting reduced-motion settings.

@@ -1,0 +1,48 @@
+{
+  "brand": "CARTAVIA",
+  "tagline": "A Journey Through the Cards",
+  "direction": "Italian Renaissance x Modern Editorial",
+  "defaultMode": "dark",
+  "palette": {
+    "nero": "#252522",
+    "neroSoft": "#302F2A",
+    "pergamena": "#E9DFC9",
+    "ivory": "#F5F0E6",
+    "bordeaux": "#702F3B",
+    "bordeauxDeep": "#4B202A",
+    "antiqueGold": "#B18A4A",
+    "goldLight": "#D0B77D",
+    "olive": "#747B65",
+    "mutedStone": "#8C887E",
+    "dividerLight": "#D6CCB9",
+    "dividerDark": "#45433D"
+  },
+  "dark": {
+    "background": "#252522",
+    "surface": "#302F2A",
+    "surfaceContainer": "#302F2A",
+    "onBackground": "#F5F0E6",
+    "onSurface": "#F5F0E6",
+    "onSurfaceVariant": "#8C887E",
+    "primary": "#702F3B",
+    "primaryContainer": "#4B202A",
+    "onPrimary": "#F5F0E6",
+    "secondary": "#747B65",
+    "goldHighlight": "#D0B77D",
+    "outline": "#45433D"
+  },
+  "light": {
+    "background": "#F5F0E6",
+    "surface": "#E9DFC9",
+    "surfaceContainer": "#E9DFC9",
+    "onBackground": "#252522",
+    "onSurface": "#252522",
+    "onSurfaceVariant": "#8C887E",
+    "primary": "#702F3B",
+    "primaryContainer": "#4B202A",
+    "onPrimary": "#F5F0E6",
+    "secondary": "#747B65",
+    "goldHighlight": "#B18A4A",
+    "outline": "#D6CCB9"
+  }
+}

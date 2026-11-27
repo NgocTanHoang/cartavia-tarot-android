@@ -1,0 +1,3439 @@
+{
+  "schema_version": "1.1.0",
+  "deck_id": "cartavia_renaissance_editorial_v1",
+  "language": "vi",
+  "cards": [
+    {
+      "id": "major_00",
+      "card_number": 0,
+      "roman_numeral": "0",
+      "name_en": "The Fool",
+      "name_vi": "Kẻ Khờ",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "AIR",
+      "image_path": "tarot/full/major_00.webp",
+      "thumbnail_path": "tarot/thumbnails/major_00.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.4
+      },
+      "keywords": {
+        "upright": [
+          "Khởi đầu mới",
+          "Tự do",
+          "Tin tưởng",
+          "Trải nghiệm"
+        ],
+        "reversed": [
+          "Do dự",
+          "Thiếu chuẩn bị",
+          "Bốc đồng"
+        ]
+      },
+      "symbolism": "Nhân vật trẻ tuổi đứng bên rìa vách đá với hành trang gọn nhẹ, ánh mắt hướng lên bầu trời và đóa hoa hồng trắng trên tay biểu trưng cho sự thuần khiết trong ý định.",
+      "upright": {
+        "general": "Kẻ Khờ phản ánh một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm theo từng bước thực tế.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Điều gì ở lá Kẻ Khờ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Kẻ Khờ cho thấy sự chênh vênh giữa nỗi sợ bước ra vùng an toàn và sự vội vã thiếu quan sát thực tế, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ sự chênh vênh giữa nỗi sợ bước ra vùng an toàn và sự vội vã thiếu quan sát thực tế.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện sự chênh vênh giữa nỗi sợ bước ra vùng an toàn và sự vội vã thiếu quan sát thực tế.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Kẻ Khờ chiều ngược?"
+      }
+    },
+    {
+      "id": "major_01",
+      "card_number": 1,
+      "roman_numeral": "I",
+      "name_en": "The Magician",
+      "name_vi": "Nhà Ảo Thuật",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "AIR",
+      "image_path": "tarot/full/major_01.webp",
+      "thumbnail_path": "tarot/thumbnails/major_01.webp",
+      "valence": {
+        "upright": 0.9,
+        "reversed": -0.5
+      },
+      "keywords": {
+        "upright": [
+          "Chủ động",
+          "Năng lực",
+          "Tập trung",
+          "Hiện thực hóa"
+        ],
+        "reversed": [
+          "Phân tán",
+          "Hoài nghi",
+          "Lãng phí tiềm năng"
+        ]
+      },
+      "symbolism": "Nhà Ảo Thuật đứng bên bàn đá hội tụ đủ bốn biểu tượng nguyên tố, một tay hướng lên trời và một tay chỉ xuống đất như cầu nối giữa ý tưởng và hành động.",
+      "upright": {
+        "general": "Nhà Ảo Thuật phản ánh quyền tự quyết và khả năng biến suy nghĩ thành hành động cụ thể bằng nguồn lực sẵn có, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và quyền tự quyết và khả năng biến suy nghĩ thành hành động cụ thể bằng nguồn lực sẵn có giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy quyền tự quyết và khả năng biến suy nghĩ thành hành động cụ thể bằng nguồn lực sẵn có theo từng bước thực tế.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Điều gì ở lá Nhà Ảo Thuật đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Nhà Ảo Thuật cho thấy năng lượng bị phân tán hoặc sự tự nghi ngờ khiến các công cụ sẵn có chưa phát huy hết, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ năng lượng bị phân tán hoặc sự tự nghi ngờ khiến các công cụ sẵn có chưa phát huy hết.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện năng lượng bị phân tán hoặc sự tự nghi ngờ khiến các công cụ sẵn có chưa phát huy hết.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Nhà Ảo Thuật chiều ngược?"
+      }
+    },
+    {
+      "id": "major_02",
+      "card_number": 2,
+      "roman_numeral": "II",
+      "name_en": "The High Priestess",
+      "name_vi": "Nữ Tu Tối Cao",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "WATER",
+      "image_path": "tarot/full/major_02.webp",
+      "thumbnail_path": "tarot/thumbnails/major_02.webp",
+      "valence": {
+        "upright": 0.4,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Trực giác",
+          "Tĩnh lặng",
+          "Nội tâm",
+          "Quan sát"
+        ],
+        "reversed": [
+          "Bỏ qua trực giác",
+          "Ồn ào bên ngoài",
+          "Bất an"
+        ]
+      },
+      "symbolism": "Nữ Tu ngồi điềm tĩnh giữa hai cột trụ sáng tối, tay giữ cuộn giấy kín trước tấm màn che tri thức thầm lặng.",
+      "upright": {
+        "general": "Nữ Tu Tối Cao phản ánh khoảng lặng cần thiết để lắng nghe trực giác và quan sát tinh tế trước khi vội kết luận, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảng lặng cần thiết để lắng nghe trực giác và quan sát tinh tế trước khi vội kết luận giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng lặng cần thiết để lắng nghe trực giác và quan sát tinh tế trước khi vội kết luận theo từng bước thực tế.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Điều gì ở lá Nữ Tu Tối Cao đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Nữ Tu Tối Cao cho thấy sự xao nhãng bởi tiếng ồn bên ngoài khiến bạn tạm mất kết nối với cảm nhận bên trong, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ sự xao nhãng bởi tiếng ồn bên ngoài khiến bạn tạm mất kết nối với cảm nhận bên trong.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện sự xao nhãng bởi tiếng ồn bên ngoài khiến bạn tạm mất kết nối với cảm nhận bên trong.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Nữ Tu Tối Cao chiều ngược?"
+      }
+    },
+    {
+      "id": "major_03",
+      "card_number": 3,
+      "roman_numeral": "III",
+      "name_en": "The Empress",
+      "name_vi": "Nữ Hoàng",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "EARTH",
+      "image_path": "tarot/full/major_03.webp",
+      "thumbnail_path": "tarot/thumbnails/major_03.webp",
+      "valence": {
+        "upright": 0.9,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Nuôi dưỡng",
+          "Sáng tạo",
+          "Dịu dàng",
+          "Trù phú"
+        ],
+        "reversed": [
+          "Kiệt sức",
+          "Quên chăm sóc mình",
+          "Trì trệ"
+        ]
+      },
+      "symbolism": "Nữ Hoàng ngồi giữa khu vườn xanh mát với vương miện mười hai ngôi sao, biểu trưng cho sự sinh sôi, chăm sóc và vẻ đẹp hài hòa.",
+      "upright": {
+        "general": "Nữ Hoàng phản ánh nhịp sống ấm áp, khả năng nuôi dưỡng bản thân, mối quan hệ và các dự án sáng tạo, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nhịp sống ấm áp, khả năng nuôi dưỡng bản thân, mối quan hệ và các dự án sáng tạo giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy nhịp sống ấm áp, khả năng nuôi dưỡng bản thân, mối quan hệ và các dự án sáng tạo theo từng bước thực tế.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Điều gì ở lá Nữ Hoàng đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Nữ Hoàng cho thấy cảm giác cạn kiệt khi bạn chăm lo cho xung quanh quá nhiều mà quên giữ lại sự dịu dàng cho mình, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ cảm giác cạn kiệt khi bạn chăm lo cho xung quanh quá nhiều mà quên giữ lại sự dịu dàng cho mình.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện cảm giác cạn kiệt khi bạn chăm lo cho xung quanh quá nhiều mà quên giữ lại sự dịu dàng cho mình.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Nữ Hoàng chiều ngược?"
+      }
+    },
+    {
+      "id": "major_04",
+      "card_number": 4,
+      "roman_numeral": "IV",
+      "name_en": "The Emperor",
+      "name_vi": "Hoàng Đế",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "FIRE",
+      "image_path": "tarot/full/major_04.webp",
+      "thumbnail_path": "tarot/thumbnails/major_04.webp",
+      "valence": {
+        "upright": 0.7,
+        "reversed": -0.4
+      },
+      "keywords": {
+        "upright": [
+          "Cấu trúc",
+          "Kỷ luật",
+          "Vững vàng",
+          "Trách nhiệm"
+        ],
+        "reversed": [
+          "Cứng nhắc",
+          "Kiểm soát quá mức",
+          "Áp lực"
+        ]
+      },
+      "symbolism": "Hoàng Đế ngồi trên ngai đá vững chãi, tay cầm quyền trượng tượng trưng cho trật tự, ranh giới rõ ràng và sự bảo hộ đáng tin cậy.",
+      "upright": {
+        "general": "Hoàng Đế phản ánh nền tảng kỷ luật, tư duy hệ thống và khả năng thiết lập ranh giới lành mạnh, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nền tảng kỷ luật, tư duy hệ thống và khả năng thiết lập ranh giới lành mạnh giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy nền tảng kỷ luật, tư duy hệ thống và khả năng thiết lập ranh giới lành mạnh theo từng bước thực tế.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Điều gì ở lá Hoàng Đế đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Hoàng Đế cho thấy sự cứng nhắc hoặc nhu cầu kiểm soát mọi chi tiết đang tạo ra căng thẳng không cần thiết, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ sự cứng nhắc hoặc nhu cầu kiểm soát mọi chi tiết đang tạo ra căng thẳng không cần thiết.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện sự cứng nhắc hoặc nhu cầu kiểm soát mọi chi tiết đang tạo ra căng thẳng không cần thiết.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Hoàng Đế chiều ngược?"
+      }
+    },
+    {
+      "id": "major_05",
+      "card_number": 5,
+      "roman_numeral": "V",
+      "name_en": "The Hierophant",
+      "name_vi": "Giáo Hoàng",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "EARTH",
+      "image_path": "tarot/full/major_05.webp",
+      "thumbnail_path": "tarot/thumbnails/major_05.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Truyền thống",
+          "Học hỏi",
+          "Giá trị cốt lõi",
+          "Định hướng"
+        ],
+        "reversed": [
+          "Khuôn sáo",
+          "Gò bó",
+          "Tự tìm lối riêng"
+        ]
+      },
+      "symbolism": "Vị Giáo Hoàng truyền đạt tri thức giữa hai cột trụ cổ điển, gợi nhắc về sự kế thừa kinh nghiệm và những giá trị bền vững.",
+      "upright": {
+        "general": "Giáo Hoàng phản ánh sự tìm về những nguyên tắc nền tảng, tinh thần học hỏi từ người đi trước hoặc cộng đồng tin cậy, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và sự tìm về những nguyên tắc nền tảng, tinh thần học hỏi từ người đi trước hoặc cộng đồng tin cậy giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự tìm về những nguyên tắc nền tảng, tinh thần học hỏi từ người đi trước hoặc cộng đồng tin cậy theo từng bước thực tế.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Điều gì ở lá Giáo Hoàng đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Giáo Hoàng cho thấy cảm giác bị gò bó bởi kỳ vọng truyền thống, thôi thúc bạn rà soát lại điều gì thực sự phù hợp với mình, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ cảm giác bị gò bó bởi kỳ vọng truyền thống, thôi thúc bạn rà soát lại điều gì thực sự phù hợp với mình.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện cảm giác bị gò bó bởi kỳ vọng truyền thống, thôi thúc bạn rà soát lại điều gì thực sự phù hợp với mình.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Giáo Hoàng chiều ngược?"
+      }
+    },
+    {
+      "id": "major_06",
+      "card_number": 6,
+      "roman_numeral": "VI",
+      "name_en": "The Lovers",
+      "name_vi": "Đôi Lứa",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "AIR",
+      "image_path": "tarot/full/major_06.webp",
+      "thumbnail_path": "tarot/thumbnails/major_06.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.4
+      },
+      "keywords": {
+        "upright": [
+          "Hòa hợp",
+          "Lựa chọn chân thành",
+          "Kết nối",
+          "Đồng điệu"
+        ],
+        "reversed": [
+          "Mâu thuẫn giá trị",
+          "Lưỡng lự",
+          "Lệch nhịp"
+        ]
+      },
+      "symbolism": "Hai nhân vật đứng dưới ánh mặt trời ấm áp, biểu trưng cho sự gặp gỡ của hai tâm hồn và lựa chọn xuất phát từ giá trị chân thật.",
+      "upright": {
+        "general": "Đôi Lứa phản ánh sự đồng điệu sâu sắc và những quyết định được đưa ra từ sự trung thực với trái tim, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và sự đồng điệu sâu sắc và những quyết định được đưa ra từ sự trung thực với trái tim giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự đồng điệu sâu sắc và những quyết định được đưa ra từ sự trung thực với trái tim theo từng bước thực tế.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Điều gì ở lá Đôi Lứa đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Đôi Lứa cho thấy sự phân vân giữa hai hướng đi hoặc cảm giác lệch nhịp trong giao tiếp và giá trị chung, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ sự phân vân giữa hai hướng đi hoặc cảm giác lệch nhịp trong giao tiếp và giá trị chung.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện sự phân vân giữa hai hướng đi hoặc cảm giác lệch nhịp trong giao tiếp và giá trị chung.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Đôi Lứa chiều ngược?"
+      }
+    },
+    {
+      "id": "major_07",
+      "card_number": 7,
+      "roman_numeral": "VII",
+      "name_en": "The Chariot",
+      "name_vi": "Cỗ Xe",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "WATER",
+      "image_path": "tarot/full/major_07.webp",
+      "thumbnail_path": "tarot/thumbnails/major_07.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.4
+      },
+      "keywords": {
+        "upright": [
+          "Ý chí",
+          "Tiến bước",
+          "Kiểm soát hướng đi",
+          "Quyết tâm"
+        ],
+        "reversed": [
+          "Mất lái",
+          "Nóng vội",
+          "Phân cực"
+        ]
+      },
+      "symbolism": "Người đánh xe giữ vững dây cương điều phối hai nhân sư đen trắng, tượng trưng cho nghệ thuật cân bằng các lực đối lập để tiến về phía trước.",
+      "upright": {
+        "general": "Cỗ Xe phản ánh đà tiến triển mạnh mẽ nhờ sự tập trung ý chí và khả năng điều hòa những cảm xúc trái chiều, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và đà tiến triển mạnh mẽ nhờ sự tập trung ý chí và khả năng điều hòa những cảm xúc trái chiều giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy đà tiến triển mạnh mẽ nhờ sự tập trung ý chí và khả năng điều hòa những cảm xúc trái chiều theo từng bước thực tế.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Điều gì ở lá Cỗ Xe đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Cỗ Xe cho thấy cảm giác mất phương hướng tạm thời khi bạn cố gắng đẩy nhanh tiến độ mà thiếu điểm tựa, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ cảm giác mất phương hướng tạm thời khi bạn cố gắng đẩy nhanh tiến độ mà thiếu điểm tựa.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện cảm giác mất phương hướng tạm thời khi bạn cố gắng đẩy nhanh tiến độ mà thiếu điểm tựa.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Cỗ Xe chiều ngược?"
+      }
+    },
+    {
+      "id": "major_08",
+      "card_number": 8,
+      "roman_numeral": "VIII",
+      "name_en": "Strength",
+      "name_vi": "Sức Mạnh",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "FIRE",
+      "image_path": "tarot/full/major_08.webp",
+      "thumbnail_path": "tarot/thumbnails/major_08.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Kiên nhẫn",
+          "Dịu dàng",
+          "Nội lực",
+          "Bao dung"
+        ],
+        "reversed": [
+          "Tự ti",
+          "Nóng nảy",
+          "Mệt mỏi nội tâm"
+        ]
+      },
+      "symbolism": "Nhân vật nhẹ nhàng vuốt ve sư tử bằng sự điềm tĩnh, khẳng định sức mạnh bền bỉ nhất đến từ lòng trắc ẩn và sự tự chủ.",
+      "upright": {
+        "general": "Sức Mạnh phản ánh nội lực êm dịu giúp bạn đối diện với cảm xúc mạnh hoặc thử thách khó khăn bằng sự bao dung, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nội lực êm dịu giúp bạn đối diện với cảm xúc mạnh hoặc thử thách khó khăn bằng sự bao dung giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy nội lực êm dịu giúp bạn đối diện với cảm xúc mạnh hoặc thử thách khó khăn bằng sự bao dung theo từng bước thực tế.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Điều gì ở lá Sức Mạnh đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Sức Mạnh cho thấy trạng thái dễ tự trách mình hoặc phản ứng vội vàng khi nguồn năng lượng bình tĩnh đang xuống thấp, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ trạng thái dễ tự trách mình hoặc phản ứng vội vàng khi nguồn năng lượng bình tĩnh đang xuống thấp.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện trạng thái dễ tự trách mình hoặc phản ứng vội vàng khi nguồn năng lượng bình tĩnh đang xuống thấp.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Sức Mạnh chiều ngược?"
+      }
+    },
+    {
+      "id": "major_09",
+      "card_number": 9,
+      "roman_numeral": "IX",
+      "name_en": "The Hermit",
+      "name_vi": "Ẩn Sĩ",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "EARTH",
+      "image_path": "tarot/full/major_09.webp",
+      "thumbnail_path": "tarot/thumbnails/major_09.webp",
+      "valence": {
+        "upright": 0.4,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Chiêm nghiệm",
+          "Tĩnh tại",
+          "Tự vấn",
+          "Ánh sáng nội tâm"
+        ],
+        "reversed": [
+          "Cô lập",
+          "Thu mình quá mức",
+          "Né tránh"
+        ]
+      },
+      "symbolism": "Ẩn Sĩ đứng trên đỉnh núi tĩnh lặng, tay nâng chiếc đèn lồng chứa ngôi sao sáu cánh soi sáng từng bước chân phía trước.",
+      "upright": {
+        "general": "Ẩn Sĩ phản ánh khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong theo từng bước thực tế.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Điều gì ở lá Ẩn Sĩ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Ẩn Sĩ cho thấy ranh giới mong manh giữa sự tĩnh lặng lành mạnh và cảm giác thu mình né tránh kết nối, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ ranh giới mong manh giữa sự tĩnh lặng lành mạnh và cảm giác thu mình né tránh kết nối.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện ranh giới mong manh giữa sự tĩnh lặng lành mạnh và cảm giác thu mình né tránh kết nối.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Ẩn Sĩ chiều ngược?"
+      }
+    },
+    {
+      "id": "major_10",
+      "card_number": 10,
+      "roman_numeral": "X",
+      "name_en": "Wheel of Fortune",
+      "name_vi": "Bánh Xe Vận Mệnh",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "FIRE",
+      "image_path": "tarot/full/major_10.webp",
+      "thumbnail_path": "tarot/thumbnails/major_10.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.4
+      },
+      "keywords": {
+        "upright": [
+          "Chu kỳ",
+          "Chuyển biến",
+          "Thích nghi",
+          "Nhịp điệu mới"
+        ],
+        "reversed": [
+          "Kháng cự thay đổi",
+          "Bất ổn",
+          "Lặp lại vòng cũ"
+        ]
+      },
+      "symbolism": "Bánh xe chuyển động không ngừng giữa bốn góc biểu tượng, nhắc rằng mọi giai đoạn đều mang tính chu kỳ và luôn vận động.",
+      "upright": {
+        "general": "Bánh Xe Vận Mệnh phản ánh sự chuyển giao tự nhiên của hoàn cảnh, mở ra góc nhìn linh hoạt trước những điều không cố định, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và sự chuyển giao tự nhiên của hoàn cảnh, mở ra góc nhìn linh hoạt trước những điều không cố định giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự chuyển giao tự nhiên của hoàn cảnh, mở ra góc nhìn linh hoạt trước những điều không cố định theo từng bước thực tế.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Điều gì ở lá Bánh Xe Vận Mệnh đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Bánh Xe Vận Mệnh cho thấy cảm giác hụt hẫng khi mọi thứ đổi chiều ngoài dự tính hoặc tâm lý bám víu vào trạng thái cũ, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ cảm giác hụt hẫng khi mọi thứ đổi chiều ngoài dự tính hoặc tâm lý bám víu vào trạng thái cũ.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện cảm giác hụt hẫng khi mọi thứ đổi chiều ngoài dự tính hoặc tâm lý bám víu vào trạng thái cũ.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Bánh Xe Vận Mệnh chiều ngược?"
+      }
+    },
+    {
+      "id": "major_11",
+      "card_number": 11,
+      "roman_numeral": "XI",
+      "name_en": "Justice",
+      "name_vi": "Công Lý",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "AIR",
+      "image_path": "tarot/full/major_11.webp",
+      "thumbnail_path": "tarot/thumbnails/major_11.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.4
+      },
+      "keywords": {
+        "upright": [
+          "Công bằng",
+          "Minh bạch",
+          "Cân bằng",
+          "Trách nhiệm"
+        ],
+        "reversed": [
+          "Thiên vị",
+          "Thiếu rõ ràng",
+          "Tự phán xét"
+        ]
+      },
+      "symbolism": "Nhân vật cầm cán cân và thanh kiếm thẳng đứng, biểu trưng cho sự sáng suốt, khách quan và tinh thần chịu trách nhiệm với lựa chọn.",
+      "upright": {
+        "general": "Công Lý phản ánh sự rõ ràng trong tư duy, giúp bạn cân đo các yếu tố một cách công tâm và trung thực, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và sự rõ ràng trong tư duy, giúp bạn cân đo các yếu tố một cách công tâm và trung thực giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự rõ ràng trong tư duy, giúp bạn cân đo các yếu tố một cách công tâm và trung thực theo từng bước thực tế.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Điều gì ở lá Công Lý đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Công Lý cho thấy xu hướng tự phán xét quá khắt khe hoặc bỏ qua góc nhìn khách quan khi đánh giá tình huống, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ xu hướng tự phán xét quá khắt khe hoặc bỏ qua góc nhìn khách quan khi đánh giá tình huống.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện xu hướng tự phán xét quá khắt khe hoặc bỏ qua góc nhìn khách quan khi đánh giá tình huống.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Công Lý chiều ngược?"
+      }
+    },
+    {
+      "id": "major_12",
+      "card_number": 12,
+      "roman_numeral": "XII",
+      "name_en": "The Hanged Man",
+      "name_vi": "Người Treo Ngược",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "WATER",
+      "image_path": "tarot/full/major_12.webp",
+      "thumbnail_path": "tarot/thumbnails/major_12.webp",
+      "valence": {
+        "upright": 0.2,
+        "reversed": -0.4
+      },
+      "keywords": {
+        "upright": [
+          "Đổi góc nhìn",
+          "Tạm dừng",
+          "Buông nhẹ",
+          "Chờ chín muồi"
+        ],
+        "reversed": [
+          "Bế tắc",
+          "Trì hoãn vô ích",
+          "Cố chấp"
+        ]
+      },
+      "symbolism": "Nhân vật treo ngược bình thản với vầng sáng quanh đầu, biểu trưng cho sự chấp nhận tạm dừng để nhìn thế giới từ chiều kích khác.",
+      "upright": {
+        "general": "Người Treo Ngược phản ánh một khoảng dừng có ý thức giúp bạn buông bớt áp lực kiểm soát và khám phá góc nhìn mới mẻ, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và một khoảng dừng có ý thức giúp bạn buông bớt áp lực kiểm soát và khám phá góc nhìn mới mẻ giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy một khoảng dừng có ý thức giúp bạn buông bớt áp lực kiểm soát và khám phá góc nhìn mới mẻ theo từng bước thực tế.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Điều gì ở lá Người Treo Ngược đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Người Treo Ngược cho thấy cảm giác bị mắc kẹt trong sự chờ đợi hoặc do dự không muốn buông một thói quen đã cũ, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ cảm giác bị mắc kẹt trong sự chờ đợi hoặc do dự không muốn buông một thói quen đã cũ.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện cảm giác bị mắc kẹt trong sự chờ đợi hoặc do dự không muốn buông một thói quen đã cũ.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Người Treo Ngược chiều ngược?"
+      }
+    },
+    {
+      "id": "major_13",
+      "card_number": 13,
+      "roman_numeral": "XIII",
+      "name_en": "Death",
+      "name_vi": "Sự Chuyển Hóa",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "WATER",
+      "image_path": "tarot/full/major_13.webp",
+      "thumbnail_path": "tarot/thumbnails/major_13.webp",
+      "valence": {
+        "upright": 0.3,
+        "reversed": -0.5
+      },
+      "keywords": {
+        "upright": [
+          "Khép lại",
+          "Chuyển hóa",
+          "Buông bỏ",
+          "Tái sinh"
+        ],
+        "reversed": [
+          "Sợ kết thúc",
+          "Bám víu",
+          "Trì trệ"
+        ]
+      },
+      "symbolism": "Bình minh ló rạng nơi chân trời phía xa khi một chu kỳ cũ khép lại, nhường chỗ cho mảnh đất mới sẵn sàng nảy mầm.",
+      "upright": {
+        "general": "Sự Chuyển Hóa phản ánh quá trình khép lại tự nhiên một giai đoạn đã hoàn thành vai trò để mở không gian cho sự đổi mới, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và quá trình khép lại tự nhiên một giai đoạn đã hoàn thành vai trò để mở không gian cho sự đổi mới giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy quá trình khép lại tự nhiên một giai đoạn đã hoàn thành vai trò để mở không gian cho sự đổi mới theo từng bước thực tế.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Điều gì ở lá Sự Chuyển Hóa đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Sự Chuyển Hóa cho thấy nỗi lưu luyến khiến bạn giữ lại những điều không còn phù hợp, làm chậm quá trình hồi phục, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ nỗi lưu luyến khiến bạn giữ lại những điều không còn phù hợp, làm chậm quá trình hồi phục.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện nỗi lưu luyến khiến bạn giữ lại những điều không còn phù hợp, làm chậm quá trình hồi phục.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Sự Chuyển Hóa chiều ngược?"
+      }
+    },
+    {
+      "id": "major_14",
+      "card_number": 14,
+      "roman_numeral": "XIV",
+      "name_en": "Temperance",
+      "name_vi": "Điều Độ",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "FIRE",
+      "image_path": "tarot/full/major_14.webp",
+      "thumbnail_path": "tarot/thumbnails/major_14.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Hài hòa",
+          "Kiên nhẫn",
+          "Chữa lành",
+          "Trung dung"
+        ],
+        "reversed": [
+          "Mất cân bằng",
+          "Vội vã",
+          "Cực đoan"
+        ]
+      },
+      "symbolism": "Thiên sứ rót dòng nước qua lại giữa hai chiếc cốc, biểu trưng cho sự pha trộn nhịp nhàng và nghệ thuật giữ thăng bằng.",
+      "upright": {
+        "general": "Điều Độ phản ánh nhịp điệu bình ổn, kết hợp hài hòa giữa lý trí và cảm xúc để nuôi dưỡng sự chữa lành, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nhịp điệu bình ổn, kết hợp hài hòa giữa lý trí và cảm xúc để nuôi dưỡng sự chữa lành giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy nhịp điệu bình ổn, kết hợp hài hòa giữa lý trí và cảm xúc để nuôi dưỡng sự chữa lành theo từng bước thực tế.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Điều gì ở lá Điều Độ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Điều Độ cho thấy trạng thái nghiêng lệch về một thái cực hoặc mong muốn đốt cháy giai đoạn trong quá trình hồi phục, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ trạng thái nghiêng lệch về một thái cực hoặc mong muốn đốt cháy giai đoạn trong quá trình hồi phục.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện trạng thái nghiêng lệch về một thái cực hoặc mong muốn đốt cháy giai đoạn trong quá trình hồi phục.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Điều Độ chiều ngược?"
+      }
+    },
+    {
+      "id": "major_15",
+      "card_number": 15,
+      "roman_numeral": "XV",
+      "name_en": "The Devil",
+      "name_vi": "Ám Ảnh",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "EARTH",
+      "image_path": "tarot/full/major_15.webp",
+      "thumbnail_path": "tarot/thumbnails/major_15.webp",
+      "valence": {
+        "upright": -0.5,
+        "reversed": 0.2
+      },
+      "keywords": {
+        "upright": [
+          "Nhận diện ràng buộc",
+          "Thói quen cũ",
+          "Ham muốn",
+          "Tỉnh thức"
+        ],
+        "reversed": [
+          "Giải thoát",
+          "Cắt đứt vòng lặp",
+          "Lấy lại tự chủ"
+        ]
+      },
+      "symbolism": "Hai nhân vật đứng bên sợi xích lỏng lẻo, nhắc nhở rằng nhiều giới hạn thực chất đến từ thói quen và nỗi sợ bên trong.",
+      "upright": {
+        "general": "Ám Ảnh phản ánh lời mời quan sát trung thực những thói quen, kỳ vọng hoặc mối bận tâm đang chiếm giữ tâm trí bạn, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và lời mời quan sát trung thực những thói quen, kỳ vọng hoặc mối bận tâm đang chiếm giữ tâm trí bạn giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy lời mời quan sát trung thực những thói quen, kỳ vọng hoặc mối bận tâm đang chiếm giữ tâm trí bạn theo từng bước thực tế.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Điều gì ở lá Ám Ảnh đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Ám Ảnh cho thấy dấu hiệu của sự thức tỉnh, khi bạn nhận ra mình hoàn toàn có thể từng bước nới lỏng các ràng buộc cũ, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ dấu hiệu của sự thức tỉnh, khi bạn nhận ra mình hoàn toàn có thể từng bước nới lỏng các ràng buộc cũ.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện dấu hiệu của sự thức tỉnh, khi bạn nhận ra mình hoàn toàn có thể từng bước nới lỏng các ràng buộc cũ.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Ám Ảnh chiều ngược?"
+      }
+    },
+    {
+      "id": "major_16",
+      "card_number": 16,
+      "roman_numeral": "XVI",
+      "name_en": "The Tower",
+      "name_vi": "Tòa Tháp",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "FIRE",
+      "image_path": "tarot/full/major_16.webp",
+      "thumbnail_path": "tarot/thumbnails/major_16.webp",
+      "valence": {
+        "upright": -0.6,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Thức tỉnh đột ngột",
+          "Phá bỏ ảo tưởng",
+          "Chân thật",
+          "Tái thiết"
+        ],
+        "reversed": [
+          "Né tránh sự thật",
+          "Sợ biến động",
+          "Giảm chấn"
+        ]
+      },
+      "symbolism": "Tòa tháp đá gặp tia chớp bất ngờ, biểu trưng cho khoảnh khắc những cấu trúc mong manh sụp đổ để lộ nền móng thật.",
+      "upright": {
+        "general": "Tòa Tháp phản ánh một sự thay đổi bất ngờ giúp phá bỏ lớp vỏ không còn vững chắc để bạn xây dựng lại trên sự thật, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và một sự thay đổi bất ngờ giúp phá bỏ lớp vỏ không còn vững chắc để bạn xây dựng lại trên sự thật giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy một sự thay đổi bất ngờ giúp phá bỏ lớp vỏ không còn vững chắc để bạn xây dựng lại trên sự thật theo từng bước thực tế.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Điều gì ở lá Tòa Tháp đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Tòa Tháp cho thấy nỗ lực giữ nguyên hiện trạng dù bên trong đã có những rạn nứt cần được nhìn nhận thẳng thắn, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ nỗ lực giữ nguyên hiện trạng dù bên trong đã có những rạn nứt cần được nhìn nhận thẳng thắn.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện nỗ lực giữ nguyên hiện trạng dù bên trong đã có những rạn nứt cần được nhìn nhận thẳng thắn.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Tòa Tháp chiều ngược?"
+      }
+    },
+    {
+      "id": "major_17",
+      "card_number": 17,
+      "roman_numeral": "XVII",
+      "name_en": "The Star",
+      "name_vi": "Ngôi Sao",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "AIR",
+      "image_path": "tarot/full/major_17.webp",
+      "thumbnail_path": "tarot/thumbnails/major_17.webp",
+      "valence": {
+        "upright": 0.9,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Hy vọng",
+          "Phục hồi",
+          "Bình yên",
+          "Cảm hứng"
+        ],
+        "reversed": [
+          "Mệt mỏi tinh thần",
+          "Hoài nghi",
+          "Thiếu động lực"
+        ]
+      },
+      "symbolism": "Dưới bầu trời đêm quang đãng với ánh sao tám cánh, nhân vật nhẹ nhàng rót nước xuống mặt hồ và mảnh đất khô cằn.",
+      "upright": {
+        "general": "Ngôi Sao phản ánh khoảng thở dịu dàng mang lại cảm giác phục hồi, niềm tin lặng lẽ và nguồn cảm hứng mới, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảng thở dịu dàng mang lại cảm giác phục hồi, niềm tin lặng lẽ và nguồn cảm hứng mới giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thở dịu dàng mang lại cảm giác phục hồi, niềm tin lặng lẽ và nguồn cảm hứng mới theo từng bước thực tế.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Điều gì ở lá Ngôi Sao đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Ngôi Sao cho thấy trạng thái mệt mỏi sau thời gian dài nỗ lực khiến bạn tạm quên đi sự nâng đỡ quanh mình, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ trạng thái mệt mỏi sau thời gian dài nỗ lực khiến bạn tạm quên đi sự nâng đỡ quanh mình.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện trạng thái mệt mỏi sau thời gian dài nỗ lực khiến bạn tạm quên đi sự nâng đỡ quanh mình.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Ngôi Sao chiều ngược?"
+      }
+    },
+    {
+      "id": "major_18",
+      "card_number": 18,
+      "roman_numeral": "XVIII",
+      "name_en": "The Moon",
+      "name_vi": "Mặt Trăng",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "WATER",
+      "image_path": "tarot/full/major_18.webp",
+      "thumbnail_path": "tarot/thumbnails/major_18.webp",
+      "valence": {
+        "upright": -0.2,
+        "reversed": 0.2
+      },
+      "keywords": {
+        "upright": [
+          "Tiềm thức",
+          "Mơ hồ",
+          "Cảm xúc sâu",
+          "Trực giác"
+        ],
+        "reversed": [
+          "Sáng tỏ dần",
+          "Tan sương mù",
+          "Đối diện nỗi sợ"
+        ]
+      },
+      "symbolism": "Ánh trăng dịu chiếu xuống con đường uốn lượn giữa hai ngọn tháp, gợi nhắc về những vùng cảm xúc chưa hoàn toàn rõ nét.",
+      "upright": {
+        "general": "Mặt Trăng phản ánh giai đoạn mọi thứ còn phủ màn sương, mời bạn điềm tĩnh quan sát cảm xúc thay vì vội tin vào phỏng đoán, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và giai đoạn mọi thứ còn phủ màn sương, mời bạn điềm tĩnh quan sát cảm xúc thay vì vội tin vào phỏng đoán giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy giai đoạn mọi thứ còn phủ màn sương, mời bạn điềm tĩnh quan sát cảm xúc thay vì vội tin vào phỏng đoán theo từng bước thực tế.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Điều gì ở lá Mặt Trăng đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Mặt Trăng cho thấy lớp sương mù lo âu bắt đầu tan bớt, giúp bạn phân biệt rõ hơn giữa tưởng tượng và thực tế, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ lớp sương mù lo âu bắt đầu tan bớt, giúp bạn phân biệt rõ hơn giữa tưởng tượng và thực tế.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện lớp sương mù lo âu bắt đầu tan bớt, giúp bạn phân biệt rõ hơn giữa tưởng tượng và thực tế.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Mặt Trăng chiều ngược?"
+      }
+    },
+    {
+      "id": "major_19",
+      "card_number": 19,
+      "roman_numeral": "XIX",
+      "name_en": "The Sun",
+      "name_vi": "Mặt Trời",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "FIRE",
+      "image_path": "tarot/full/major_19.webp",
+      "thumbnail_path": "tarot/thumbnails/major_19.webp",
+      "valence": {
+        "upright": 1.0,
+        "reversed": 0.3
+      },
+      "keywords": {
+        "upright": [
+          "Rạng rỡ",
+          "Rõ ràng",
+          "Ấm áp",
+          "Niềm vui giản dị"
+        ],
+        "reversed": [
+          "Áp lực tỏa sáng",
+          "Che mờ tạm thời",
+          "Kỳ vọng cao"
+        ]
+      },
+      "symbolism": "Mặt trời tỏa nắng ấm trên bức tường đá và những đóa hướng dương, biểu trưng cho sự minh bạch, sức sống và niềm vui chân thành.",
+      "upright": {
+        "general": "Mặt Trời phản ánh nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh theo từng bước thực tế.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Điều gì ở lá Mặt Trời đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Mặt Trời cho thấy niềm vui vẫn hiện diện nhưng tạm bị che khuất bởi sự mệt mỏi hoặc kỳ vọng quá khắt khe, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ niềm vui vẫn hiện diện nhưng tạm bị che khuất bởi sự mệt mỏi hoặc kỳ vọng quá khắt khe.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện niềm vui vẫn hiện diện nhưng tạm bị che khuất bởi sự mệt mỏi hoặc kỳ vọng quá khắt khe.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Mặt Trời chiều ngược?"
+      }
+    },
+    {
+      "id": "major_20",
+      "card_number": 20,
+      "roman_numeral": "XX",
+      "name_en": "Judgement",
+      "name_vi": "Phán Xét",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "FIRE",
+      "image_path": "tarot/full/major_20.webp",
+      "thumbnail_path": "tarot/thumbnails/major_20.webp",
+      "valence": {
+        "upright": 0.7,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Thức tỉnh",
+          "Tha thứ",
+          "Tổng kết",
+          "Bước ngoặt"
+        ],
+        "reversed": [
+          "Tự phê bình",
+          "Do dự",
+          "Chưa buông quá khứ"
+        ]
+      },
+      "symbolism": "Âm vang đánh thức những giá trị ngủ quên, mời gọi sự nhìn lại chặng đường đã qua với lòng bao dung và sự sẵn sàng đổi mới.",
+      "upright": {
+        "general": "Phán Xét phản ánh khoảnh khắc tổng kết sâu sắc, giúp bạn tha thứ cho sai sót cũ và lắng nghe tiếng gọi giá trị mới, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảnh khắc tổng kết sâu sắc, giúp bạn tha thứ cho sai sót cũ và lắng nghe tiếng gọi giá trị mới giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảnh khắc tổng kết sâu sắc, giúp bạn tha thứ cho sai sót cũ và lắng nghe tiếng gọi giá trị mới theo từng bước thực tế.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Điều gì ở lá Phán Xét đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Phán Xét cho thấy sự tự phán xét khắt khe khiến bạn ngần ngại bước sang một trang mới nhẹ nhàng hơn, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ sự tự phán xét khắt khe khiến bạn ngần ngại bước sang một trang mới nhẹ nhàng hơn.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện sự tự phán xét khắt khe khiến bạn ngần ngại bước sang một trang mới nhẹ nhàng hơn.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Phán Xét chiều ngược?"
+      }
+    },
+    {
+      "id": "major_21",
+      "card_number": 21,
+      "roman_numeral": "XXI",
+      "name_en": "The World",
+      "name_vi": "Thế Giới",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "element": "EARTH",
+      "image_path": "tarot/full/major_21.webp",
+      "thumbnail_path": "tarot/thumbnails/major_21.webp",
+      "valence": {
+        "upright": 1.0,
+        "reversed": 0.2
+      },
+      "keywords": {
+        "upright": [
+          "Trọn vẹn",
+          "Hoàn thành",
+          "Hài hòa",
+          "Chu kỳ mới"
+        ],
+        "reversed": [
+          "Dang dở",
+          "Thiếu mảnh ghép cuối",
+          "Chậm khép lại"
+        ]
+      },
+      "symbolism": "Vòng nguyệt quế khép kín bao quanh nhân vật đang chuyển động nhịp nhàng, biểu trưng cho sự hoàn tất một hành trình trọn vẹn.",
+      "upright": {
+        "general": "Thế Giới phản ánh cảm giác đủ đầy, ghi nhận thành quả sau chặng đường dài trước khi mở ra chu kỳ tiếp theo, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và cảm giác đủ đầy, ghi nhận thành quả sau chặng đường dài trước khi mở ra chu kỳ tiếp theo giữa hai người.",
+        "career": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy cảm giác đủ đầy, ghi nhận thành quả sau chặng đường dài trước khi mở ra chu kỳ tiếp theo theo từng bước thực tế.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Điều gì ở lá Thế Giới đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+      },
+      "reversed": {
+        "general": "Khi đảo ngược, Thế Giới cho thấy cảm giác còn một phần nhỏ chưa khép lại trọn vẹn, nhắc bạn ghi nhận những gì đã đi qua, nhắc bạn lùi lại một nhịp để quan sát.",
+        "love": "Trong mối quan hệ, chiều ngược gợi ý sự kiên nhẫn lắng nghe để tháo gỡ cảm giác còn một phần nhỏ chưa khép lại trọn vẹn, nhắc bạn ghi nhận những gì đã đi qua.",
+        "career": "Trong công việc, lá bài nhắc về việc rà soát lại nhịp độ khi xuất hiện cảm giác còn một phần nhỏ chưa khép lại trọn vẹn, nhắc bạn ghi nhận những gì đã đi qua.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Thế Giới chiều ngược?"
+      }
+    },
+    {
+      "id": "wands_01",
+      "card_number": 1,
+      "roman_numeral": "1",
+      "name_en": "Ace of Wands",
+      "name_vi": "Át Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_01.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_01.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Hạt giống khởi nguyên",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục hạt giống khởi nguyên, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Át Gậy khắc họa sự khơi mở tinh khôi của động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự khơi mở tinh khôi của sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự khơi mở tinh khôi của nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Át Gậy phản ánh cảm giác ngập ngừng trước hạt giống mới của động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về cảm giác ngập ngừng trước hạt giống mới của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra cảm giác ngập ngừng trước hạt giống mới của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_02",
+      "card_number": 2,
+      "roman_numeral": "2",
+      "name_en": "Two of Wands",
+      "name_vi": "Hai Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_02.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_02.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Điểm cân bằng hai chiều",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục điểm cân bằng hai chiều, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Hai Gậy khắc họa sự lựa chọn và đối thoại nhịp nhàng trong động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự lựa chọn và đối thoại nhịp nhàng trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự lựa chọn và đối thoại nhịp nhàng trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hai Gậy phản ánh sự phân vân kéo dài giữa hai phương án về động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự phân vân kéo dài giữa hai phương án về sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự phân vân kéo dài giữa hai phương án về cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_03",
+      "card_number": 3,
+      "roman_numeral": "3",
+      "name_en": "Three of Wands",
+      "name_vi": "Ba Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_03.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_03.webp",
+      "valence": {
+        "upright": 0.7,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Sự mở rộng hợp tác",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục sự mở rộng hợp tác, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Ba Gậy khắc họa những bước phát triển đầu tiên và sự cộng hưởng trong động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở những bước phát triển đầu tiên và sự cộng hưởng trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh những bước phát triển đầu tiên và sự cộng hưởng trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Ba Gậy phản ánh nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_04",
+      "card_number": 4,
+      "roman_numeral": "4",
+      "name_en": "Four of Wands",
+      "name_vi": "Bốn Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_04.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_04.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Nền tảng ổn định",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục nền tảng ổn định, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Bốn Gậy khắc họa khoảng nghỉ vững vàng giúp củng cố động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở khoảng nghỉ vững vàng giúp củng cố sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh khoảng nghỉ vững vàng giúp củng cố nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Bốn Gậy phản ánh sự trì trệ hoặc bám giữ vùng an toàn quanh động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự trì trệ hoặc bám giữ vùng an toàn quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự trì trệ hoặc bám giữ vùng an toàn quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_05",
+      "card_number": 5,
+      "roman_numeral": "5",
+      "name_en": "Five of Wands",
+      "name_vi": "Năm Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_05.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_05.webp",
+      "valence": {
+        "upright": -0.4,
+        "reversed": 0.1
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Những va chạm thử thách",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục những va chạm thử thách, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Năm Gậy khắc họa trạng thái cọ xát hoặc mất cân bằng tạm thời ở động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở trạng thái cọ xát hoặc mất cân bằng tạm thời ở sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh trạng thái cọ xát hoặc mất cân bằng tạm thời ở nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Năm Gậy phản ánh dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_06",
+      "card_number": 6,
+      "roman_numeral": "6",
+      "name_en": "Six of Wands",
+      "name_vi": "Sáu Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_06.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_06.webp",
+      "valence": {
+        "upright": 0.7,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Sự trao nhận hài hòa",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục sự trao nhận hài hòa, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Sáu Gậy khắc họa dòng chảy thuận lợi, ghi nhận và sẻ chia trong động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở dòng chảy thuận lợi, ghi nhận và sẻ chia trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh dòng chảy thuận lợi, ghi nhận và sẻ chia trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Sáu Gậy phản ánh kỳ vọng chưa cân xứng khi trao và nhận trong động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về kỳ vọng chưa cân xứng khi trao và nhận trong sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra kỳ vọng chưa cân xứng khi trao và nhận trong cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_07",
+      "card_number": 7,
+      "roman_numeral": "7",
+      "name_en": "Seven of Wands",
+      "name_vi": "Bảy Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_07.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_07.webp",
+      "valence": {
+        "upright": 0.3,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Thử thách kiên định",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục thử thách kiên định, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Bảy Gậy khắc họa nỗ lực giữ vững lập trường và đánh giá lại động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở nỗ lực giữ vững lập trường và đánh giá lại sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh nỗ lực giữ vững lập trường và đánh giá lại nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Bảy Gậy phản ánh cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_08",
+      "card_number": 8,
+      "roman_numeral": "8",
+      "name_en": "Eight of Wands",
+      "name_vi": "Tám Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_08.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_08.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Chuyển động tập trung",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục chuyển động tập trung, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Tám Gậy khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Tám Gậy phản ánh sự vội vã hoặc cảm giác lặp lại đơn điệu quanh động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự vội vã hoặc cảm giác lặp lại đơn điệu quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự vội vã hoặc cảm giác lặp lại đơn điệu quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_09",
+      "card_number": 9,
+      "roman_numeral": "9",
+      "name_en": "Nine of Wands",
+      "name_vi": "Chín Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_09.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_09.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Sự chín muồi cận kề",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục sự chín muồi cận kề, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Chín Gậy khắc họa thành quả gần kề nhờ sự bền bỉ nuôi dưỡng động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở thành quả gần kề nhờ sự bền bỉ nuôi dưỡng sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh thành quả gần kề nhờ sự bền bỉ nuôi dưỡng nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Chín Gậy phản ánh nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_10",
+      "card_number": 10,
+      "roman_numeral": "10",
+      "name_en": "Ten of Wands",
+      "name_vi": "Mười Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_10.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_10.webp",
+      "valence": {
+        "upright": 0.4,
+        "reversed": -0.4
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Điểm hoàn tất chu kỳ",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục điểm hoàn tất chu kỳ, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Mười Gậy khắc họa sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Mười Gậy phản ánh dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_11",
+      "card_number": 11,
+      "roman_numeral": "11",
+      "name_en": "Page of Wands",
+      "name_vi": "Tiểu Đồng Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_11.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_11.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Tinh thần học hỏi tò mò",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục tinh thần học hỏi tò mò, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Tiểu Đồng Gậy khắc họa một tín hiệu mới mẻ và tâm thế ham học hỏi về động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở một tín hiệu mới mẻ và tâm thế ham học hỏi về sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh một tín hiệu mới mẻ và tâm thế ham học hỏi về nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Tiểu Đồng Gậy phản ánh sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_12",
+      "card_number": 12,
+      "roman_numeral": "12",
+      "name_en": "Knight of Wands",
+      "name_vi": "Hiệp Sĩ Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_12.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_12.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Năng lượng tiến bước",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục năng lượng tiến bước, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Hiệp Sĩ Gậy khắc họa sự dấn thân nhiệt thành theo đuổi động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự dấn thân nhiệt thành theo đuổi sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự dấn thân nhiệt thành theo đuổi nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hiệp Sĩ Gậy phản ánh nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_13",
+      "card_number": 13,
+      "roman_numeral": "13",
+      "name_en": "Queen of Wands",
+      "name_vi": "Hoàng Hậu Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_13.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_13.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Sự trưởng thành thấu cảm",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục sự trưởng thành thấu cảm, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Hoàng Hậu Gậy khắc họa sự vững vàng từ bên trong và khả năng nuôi dưỡng động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự vững vàng từ bên trong và khả năng nuôi dưỡng sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự vững vàng từ bên trong và khả năng nuôi dưỡng nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hoàng Hậu Gậy phản ánh sự nhạy cảm quá mức hoặc khép lòng tạm thời với động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự nhạy cảm quá mức hoặc khép lòng tạm thời với sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự nhạy cảm quá mức hoặc khép lòng tạm thời với cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "wands_14",
+      "card_number": 14,
+      "roman_numeral": "14",
+      "name_en": "King of Wands",
+      "name_vi": "Quốc Vương Gậy",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "element": "FIRE",
+      "image_path": "tarot/full/wands_14.webp",
+      "thumbnail_path": "tarot/thumbnails/wands_14.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Gậy",
+          "Tầm nhìn làm chủ điềm tĩnh",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng cành gậy ô-liu và ngọn lửa sáng kiến đặt trong bố cục tầm nhìn làm chủ điềm tĩnh, gợi nhắc về động lực, sáng kiến và nhiệt huyết hành động.",
+      "upright": {
+        "general": "Quốc Vương Gậy khắc họa sự chín chắn, trách nhiệm và bản lĩnh điều phối động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chín chắn, trách nhiệm và bản lĩnh điều phối sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự chín chắn, trách nhiệm và bản lĩnh điều phối nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Quốc Vương Gậy phản ánh xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh động lực, sáng kiến và nhiệt huyết hành động mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_01",
+      "card_number": 1,
+      "roman_numeral": "1",
+      "name_en": "Ace of Cups",
+      "name_vi": "Át Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_01.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_01.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Hạt giống khởi nguyên",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục hạt giống khởi nguyên, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Át Cốc khắc họa sự khơi mở tinh khôi của cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự khơi mở tinh khôi của sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự khơi mở tinh khôi của nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Át Cốc phản ánh cảm giác ngập ngừng trước hạt giống mới của cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về cảm giác ngập ngừng trước hạt giống mới của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra cảm giác ngập ngừng trước hạt giống mới của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_02",
+      "card_number": 2,
+      "roman_numeral": "2",
+      "name_en": "Two of Cups",
+      "name_vi": "Hai Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_02.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_02.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Điểm cân bằng hai chiều",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục điểm cân bằng hai chiều, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Hai Cốc khắc họa sự lựa chọn và đối thoại nhịp nhàng trong cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự lựa chọn và đối thoại nhịp nhàng trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự lựa chọn và đối thoại nhịp nhàng trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hai Cốc phản ánh sự phân vân kéo dài giữa hai phương án về cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự phân vân kéo dài giữa hai phương án về sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự phân vân kéo dài giữa hai phương án về cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_03",
+      "card_number": 3,
+      "roman_numeral": "3",
+      "name_en": "Three of Cups",
+      "name_vi": "Ba Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_03.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_03.webp",
+      "valence": {
+        "upright": 0.7,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Sự mở rộng hợp tác",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục sự mở rộng hợp tác, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Ba Cốc khắc họa những bước phát triển đầu tiên và sự cộng hưởng trong cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở những bước phát triển đầu tiên và sự cộng hưởng trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh những bước phát triển đầu tiên và sự cộng hưởng trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Ba Cốc phản ánh nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_04",
+      "card_number": 4,
+      "roman_numeral": "4",
+      "name_en": "Four of Cups",
+      "name_vi": "Bốn Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_04.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_04.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Nền tảng ổn định",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục nền tảng ổn định, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Bốn Cốc khắc họa khoảng nghỉ vững vàng giúp củng cố cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở khoảng nghỉ vững vàng giúp củng cố sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh khoảng nghỉ vững vàng giúp củng cố nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Bốn Cốc phản ánh sự trì trệ hoặc bám giữ vùng an toàn quanh cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự trì trệ hoặc bám giữ vùng an toàn quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự trì trệ hoặc bám giữ vùng an toàn quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_05",
+      "card_number": 5,
+      "roman_numeral": "5",
+      "name_en": "Five of Cups",
+      "name_vi": "Năm Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_05.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_05.webp",
+      "valence": {
+        "upright": -0.4,
+        "reversed": 0.1
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Những va chạm thử thách",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục những va chạm thử thách, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Năm Cốc khắc họa trạng thái cọ xát hoặc mất cân bằng tạm thời ở cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở trạng thái cọ xát hoặc mất cân bằng tạm thời ở sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh trạng thái cọ xát hoặc mất cân bằng tạm thời ở nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Năm Cốc phản ánh dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_06",
+      "card_number": 6,
+      "roman_numeral": "6",
+      "name_en": "Six of Cups",
+      "name_vi": "Sáu Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_06.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_06.webp",
+      "valence": {
+        "upright": 0.7,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Sự trao nhận hài hòa",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục sự trao nhận hài hòa, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Sáu Cốc khắc họa dòng chảy thuận lợi, ghi nhận và sẻ chia trong cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở dòng chảy thuận lợi, ghi nhận và sẻ chia trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh dòng chảy thuận lợi, ghi nhận và sẻ chia trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Sáu Cốc phản ánh kỳ vọng chưa cân xứng khi trao và nhận trong cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về kỳ vọng chưa cân xứng khi trao và nhận trong sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra kỳ vọng chưa cân xứng khi trao và nhận trong cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_07",
+      "card_number": 7,
+      "roman_numeral": "7",
+      "name_en": "Seven of Cups",
+      "name_vi": "Bảy Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_07.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_07.webp",
+      "valence": {
+        "upright": 0.3,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Thử thách kiên định",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục thử thách kiên định, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Bảy Cốc khắc họa nỗ lực giữ vững lập trường và đánh giá lại cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở nỗ lực giữ vững lập trường và đánh giá lại sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh nỗ lực giữ vững lập trường và đánh giá lại nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Bảy Cốc phản ánh cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_08",
+      "card_number": 8,
+      "roman_numeral": "8",
+      "name_en": "Eight of Cups",
+      "name_vi": "Tám Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_08.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_08.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Chuyển động tập trung",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục chuyển động tập trung, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Tám Cốc khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Tám Cốc phản ánh sự vội vã hoặc cảm giác lặp lại đơn điệu quanh cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự vội vã hoặc cảm giác lặp lại đơn điệu quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự vội vã hoặc cảm giác lặp lại đơn điệu quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_09",
+      "card_number": 9,
+      "roman_numeral": "9",
+      "name_en": "Nine of Cups",
+      "name_vi": "Chín Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_09.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_09.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Sự chín muồi cận kề",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục sự chín muồi cận kề, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Chín Cốc khắc họa thành quả gần kề nhờ sự bền bỉ nuôi dưỡng cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở thành quả gần kề nhờ sự bền bỉ nuôi dưỡng sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh thành quả gần kề nhờ sự bền bỉ nuôi dưỡng nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Chín Cốc phản ánh nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_10",
+      "card_number": 10,
+      "roman_numeral": "10",
+      "name_en": "Ten of Cups",
+      "name_vi": "Mười Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_10.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_10.webp",
+      "valence": {
+        "upright": 0.4,
+        "reversed": -0.4
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Điểm hoàn tất chu kỳ",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục điểm hoàn tất chu kỳ, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Mười Cốc khắc họa sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Mười Cốc phản ánh dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_11",
+      "card_number": 11,
+      "roman_numeral": "11",
+      "name_en": "Page of Cups",
+      "name_vi": "Tiểu Đồng Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_11.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_11.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Tinh thần học hỏi tò mò",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục tinh thần học hỏi tò mò, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Tiểu Đồng Cốc khắc họa một tín hiệu mới mẻ và tâm thế ham học hỏi về cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở một tín hiệu mới mẻ và tâm thế ham học hỏi về sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh một tín hiệu mới mẻ và tâm thế ham học hỏi về nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Tiểu Đồng Cốc phản ánh sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_12",
+      "card_number": 12,
+      "roman_numeral": "12",
+      "name_en": "Knight of Cups",
+      "name_vi": "Hiệp Sĩ Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_12.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_12.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Năng lượng tiến bước",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục năng lượng tiến bước, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Hiệp Sĩ Cốc khắc họa sự dấn thân nhiệt thành theo đuổi cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự dấn thân nhiệt thành theo đuổi sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự dấn thân nhiệt thành theo đuổi nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hiệp Sĩ Cốc phản ánh nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_13",
+      "card_number": 13,
+      "roman_numeral": "13",
+      "name_en": "Queen of Cups",
+      "name_vi": "Hoàng Hậu Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_13.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_13.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Sự trưởng thành thấu cảm",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục sự trưởng thành thấu cảm, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Hoàng Hậu Cốc khắc họa sự vững vàng từ bên trong và khả năng nuôi dưỡng cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự vững vàng từ bên trong và khả năng nuôi dưỡng sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự vững vàng từ bên trong và khả năng nuôi dưỡng nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hoàng Hậu Cốc phản ánh sự nhạy cảm quá mức hoặc khép lòng tạm thời với cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự nhạy cảm quá mức hoặc khép lòng tạm thời với sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự nhạy cảm quá mức hoặc khép lòng tạm thời với cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "cups_14",
+      "card_number": 14,
+      "roman_numeral": "14",
+      "name_en": "King of Cups",
+      "name_vi": "Quốc Vương Cốc",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "element": "WATER",
+      "image_path": "tarot/full/cups_14.webp",
+      "thumbnail_path": "tarot/thumbnails/cups_14.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Cốc",
+          "Tầm nhìn làm chủ điềm tĩnh",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng chiếc cốc Phục Hưng và dòng nước cảm xúc đặt trong bố cục tầm nhìn làm chủ điềm tĩnh, gợi nhắc về cảm xúc, sự thấu cảm và kết nối nội tâm.",
+      "upright": {
+        "general": "Quốc Vương Cốc khắc họa sự chín chắn, trách nhiệm và bản lĩnh điều phối cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chín chắn, trách nhiệm và bản lĩnh điều phối sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự chín chắn, trách nhiệm và bản lĩnh điều phối nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh cảm xúc, sự thấu cảm và kết nối nội tâm, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Quốc Vương Cốc phản ánh xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh cảm xúc, sự thấu cảm và kết nối nội tâm mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_01",
+      "card_number": 1,
+      "roman_numeral": "1",
+      "name_en": "Ace of Swords",
+      "name_vi": "Át Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_01.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_01.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Hạt giống khởi nguyên",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục hạt giống khởi nguyên, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Át Kiếm khắc họa sự khơi mở tinh khôi của tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự khơi mở tinh khôi của sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự khơi mở tinh khôi của nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Át Kiếm phản ánh cảm giác ngập ngừng trước hạt giống mới của tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về cảm giác ngập ngừng trước hạt giống mới của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra cảm giác ngập ngừng trước hạt giống mới của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_02",
+      "card_number": 2,
+      "roman_numeral": "2",
+      "name_en": "Two of Swords",
+      "name_vi": "Hai Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_02.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_02.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Điểm cân bằng hai chiều",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục điểm cân bằng hai chiều, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Hai Kiếm khắc họa sự lựa chọn và đối thoại nhịp nhàng trong tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự lựa chọn và đối thoại nhịp nhàng trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự lựa chọn và đối thoại nhịp nhàng trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hai Kiếm phản ánh sự phân vân kéo dài giữa hai phương án về tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự phân vân kéo dài giữa hai phương án về sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự phân vân kéo dài giữa hai phương án về cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_03",
+      "card_number": 3,
+      "roman_numeral": "3",
+      "name_en": "Three of Swords",
+      "name_vi": "Ba Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_03.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_03.webp",
+      "valence": {
+        "upright": 0.7,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Sự mở rộng hợp tác",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục sự mở rộng hợp tác, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Ba Kiếm khắc họa những bước phát triển đầu tiên và sự cộng hưởng trong tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở những bước phát triển đầu tiên và sự cộng hưởng trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh những bước phát triển đầu tiên và sự cộng hưởng trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Ba Kiếm phản ánh nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_04",
+      "card_number": 4,
+      "roman_numeral": "4",
+      "name_en": "Four of Swords",
+      "name_vi": "Bốn Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_04.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_04.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Nền tảng ổn định",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục nền tảng ổn định, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Bốn Kiếm khắc họa khoảng nghỉ vững vàng giúp củng cố tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở khoảng nghỉ vững vàng giúp củng cố sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh khoảng nghỉ vững vàng giúp củng cố nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Bốn Kiếm phản ánh sự trì trệ hoặc bám giữ vùng an toàn quanh tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự trì trệ hoặc bám giữ vùng an toàn quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự trì trệ hoặc bám giữ vùng an toàn quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_05",
+      "card_number": 5,
+      "roman_numeral": "5",
+      "name_en": "Five of Swords",
+      "name_vi": "Năm Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_05.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_05.webp",
+      "valence": {
+        "upright": -0.4,
+        "reversed": 0.1
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Những va chạm thử thách",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục những va chạm thử thách, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Năm Kiếm khắc họa trạng thái cọ xát hoặc mất cân bằng tạm thời ở tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở trạng thái cọ xát hoặc mất cân bằng tạm thời ở sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh trạng thái cọ xát hoặc mất cân bằng tạm thời ở nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Năm Kiếm phản ánh dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_06",
+      "card_number": 6,
+      "roman_numeral": "6",
+      "name_en": "Six of Swords",
+      "name_vi": "Sáu Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_06.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_06.webp",
+      "valence": {
+        "upright": 0.7,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Sự trao nhận hài hòa",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục sự trao nhận hài hòa, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Sáu Kiếm khắc họa dòng chảy thuận lợi, ghi nhận và sẻ chia trong tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở dòng chảy thuận lợi, ghi nhận và sẻ chia trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh dòng chảy thuận lợi, ghi nhận và sẻ chia trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Sáu Kiếm phản ánh kỳ vọng chưa cân xứng khi trao và nhận trong tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về kỳ vọng chưa cân xứng khi trao và nhận trong sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra kỳ vọng chưa cân xứng khi trao và nhận trong cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_07",
+      "card_number": 7,
+      "roman_numeral": "7",
+      "name_en": "Seven of Swords",
+      "name_vi": "Bảy Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_07.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_07.webp",
+      "valence": {
+        "upright": 0.3,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Thử thách kiên định",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục thử thách kiên định, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Bảy Kiếm khắc họa nỗ lực giữ vững lập trường và đánh giá lại tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở nỗ lực giữ vững lập trường và đánh giá lại sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh nỗ lực giữ vững lập trường và đánh giá lại nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Bảy Kiếm phản ánh cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_08",
+      "card_number": 8,
+      "roman_numeral": "8",
+      "name_en": "Eight of Swords",
+      "name_vi": "Tám Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_08.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_08.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Chuyển động tập trung",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục chuyển động tập trung, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Tám Kiếm khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Tám Kiếm phản ánh sự vội vã hoặc cảm giác lặp lại đơn điệu quanh tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự vội vã hoặc cảm giác lặp lại đơn điệu quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự vội vã hoặc cảm giác lặp lại đơn điệu quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_09",
+      "card_number": 9,
+      "roman_numeral": "9",
+      "name_en": "Nine of Swords",
+      "name_vi": "Chín Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_09.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_09.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Sự chín muồi cận kề",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục sự chín muồi cận kề, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Chín Kiếm khắc họa thành quả gần kề nhờ sự bền bỉ nuôi dưỡng tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở thành quả gần kề nhờ sự bền bỉ nuôi dưỡng sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh thành quả gần kề nhờ sự bền bỉ nuôi dưỡng nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Chín Kiếm phản ánh nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_10",
+      "card_number": 10,
+      "roman_numeral": "10",
+      "name_en": "Ten of Swords",
+      "name_vi": "Mười Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_10.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_10.webp",
+      "valence": {
+        "upright": 0.4,
+        "reversed": -0.4
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Điểm hoàn tất chu kỳ",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục điểm hoàn tất chu kỳ, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Mười Kiếm khắc họa sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Mười Kiếm phản ánh dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_11",
+      "card_number": 11,
+      "roman_numeral": "11",
+      "name_en": "Page of Swords",
+      "name_vi": "Tiểu Đồng Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_11.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_11.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Tinh thần học hỏi tò mò",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục tinh thần học hỏi tò mò, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Tiểu Đồng Kiếm khắc họa một tín hiệu mới mẻ và tâm thế ham học hỏi về tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở một tín hiệu mới mẻ và tâm thế ham học hỏi về sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh một tín hiệu mới mẻ và tâm thế ham học hỏi về nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Tiểu Đồng Kiếm phản ánh sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_12",
+      "card_number": 12,
+      "roman_numeral": "12",
+      "name_en": "Knight of Swords",
+      "name_vi": "Hiệp Sĩ Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_12.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_12.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Năng lượng tiến bước",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục năng lượng tiến bước, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Hiệp Sĩ Kiếm khắc họa sự dấn thân nhiệt thành theo đuổi tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự dấn thân nhiệt thành theo đuổi sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự dấn thân nhiệt thành theo đuổi nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hiệp Sĩ Kiếm phản ánh nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_13",
+      "card_number": 13,
+      "roman_numeral": "13",
+      "name_en": "Queen of Swords",
+      "name_vi": "Hoàng Hậu Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_13.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_13.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Sự trưởng thành thấu cảm",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục sự trưởng thành thấu cảm, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Hoàng Hậu Kiếm khắc họa sự vững vàng từ bên trong và khả năng nuôi dưỡng tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự vững vàng từ bên trong và khả năng nuôi dưỡng sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự vững vàng từ bên trong và khả năng nuôi dưỡng nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hoàng Hậu Kiếm phản ánh sự nhạy cảm quá mức hoặc khép lòng tạm thời với tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự nhạy cảm quá mức hoặc khép lòng tạm thời với sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự nhạy cảm quá mức hoặc khép lòng tạm thời với cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "swords_14",
+      "card_number": 14,
+      "roman_numeral": "14",
+      "name_en": "King of Swords",
+      "name_vi": "Quốc Vương Kiếm",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "element": "AIR",
+      "image_path": "tarot/full/swords_14.webp",
+      "thumbnail_path": "tarot/thumbnails/swords_14.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Kiếm",
+          "Tầm nhìn làm chủ điềm tĩnh",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng lưỡi kiếm thanh mảnh và làn gió tư duy đặt trong bố cục tầm nhìn làm chủ điềm tĩnh, gợi nhắc về tư duy minh bạch, ranh giới và sự thật.",
+      "upright": {
+        "general": "Quốc Vương Kiếm khắc họa sự chín chắn, trách nhiệm và bản lĩnh điều phối tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chín chắn, trách nhiệm và bản lĩnh điều phối sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự chín chắn, trách nhiệm và bản lĩnh điều phối nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh tư duy minh bạch, ranh giới và sự thật, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Quốc Vương Kiếm phản ánh xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh tư duy minh bạch, ranh giới và sự thật mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_01",
+      "card_number": 1,
+      "roman_numeral": "1",
+      "name_en": "Ace of Pentacles",
+      "name_vi": "Át Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_01.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_01.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Hạt giống khởi nguyên",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục hạt giống khởi nguyên, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Át Tiền khắc họa sự khơi mở tinh khôi của nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự khơi mở tinh khôi của sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự khơi mở tinh khôi của nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Át Tiền phản ánh cảm giác ngập ngừng trước hạt giống mới của nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về cảm giác ngập ngừng trước hạt giống mới của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra cảm giác ngập ngừng trước hạt giống mới của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_02",
+      "card_number": 2,
+      "roman_numeral": "2",
+      "name_en": "Two of Pentacles",
+      "name_vi": "Hai Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_02.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_02.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Điểm cân bằng hai chiều",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục điểm cân bằng hai chiều, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Hai Tiền khắc họa sự lựa chọn và đối thoại nhịp nhàng trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự lựa chọn và đối thoại nhịp nhàng trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự lựa chọn và đối thoại nhịp nhàng trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hai Tiền phản ánh sự phân vân kéo dài giữa hai phương án về nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự phân vân kéo dài giữa hai phương án về sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự phân vân kéo dài giữa hai phương án về cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_03",
+      "card_number": 3,
+      "roman_numeral": "3",
+      "name_en": "Three of Pentacles",
+      "name_vi": "Ba Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_03.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_03.webp",
+      "valence": {
+        "upright": 0.7,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Sự mở rộng hợp tác",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục sự mở rộng hợp tác, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Ba Tiền khắc họa những bước phát triển đầu tiên và sự cộng hưởng trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở những bước phát triển đầu tiên và sự cộng hưởng trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh những bước phát triển đầu tiên và sự cộng hưởng trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Ba Tiền phản ánh nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_04",
+      "card_number": 4,
+      "roman_numeral": "4",
+      "name_en": "Four of Pentacles",
+      "name_vi": "Bốn Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_04.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_04.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Nền tảng ổn định",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục nền tảng ổn định, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Bốn Tiền khắc họa khoảng nghỉ vững vàng giúp củng cố nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở khoảng nghỉ vững vàng giúp củng cố sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh khoảng nghỉ vững vàng giúp củng cố nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Bốn Tiền phản ánh sự trì trệ hoặc bám giữ vùng an toàn quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự trì trệ hoặc bám giữ vùng an toàn quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự trì trệ hoặc bám giữ vùng an toàn quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_05",
+      "card_number": 5,
+      "roman_numeral": "5",
+      "name_en": "Five of Pentacles",
+      "name_vi": "Năm Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_05.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_05.webp",
+      "valence": {
+        "upright": -0.4,
+        "reversed": 0.1
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Những va chạm thử thách",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục những va chạm thử thách, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Năm Tiền khắc họa trạng thái cọ xát hoặc mất cân bằng tạm thời ở nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở trạng thái cọ xát hoặc mất cân bằng tạm thời ở sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh trạng thái cọ xát hoặc mất cân bằng tạm thời ở nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Năm Tiền phản ánh dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_06",
+      "card_number": 6,
+      "roman_numeral": "6",
+      "name_en": "Six of Pentacles",
+      "name_vi": "Sáu Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_06.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_06.webp",
+      "valence": {
+        "upright": 0.7,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Sự trao nhận hài hòa",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục sự trao nhận hài hòa, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Sáu Tiền khắc họa dòng chảy thuận lợi, ghi nhận và sẻ chia trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở dòng chảy thuận lợi, ghi nhận và sẻ chia trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh dòng chảy thuận lợi, ghi nhận và sẻ chia trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Sáu Tiền phản ánh kỳ vọng chưa cân xứng khi trao và nhận trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về kỳ vọng chưa cân xứng khi trao và nhận trong sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra kỳ vọng chưa cân xứng khi trao và nhận trong cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_07",
+      "card_number": 7,
+      "roman_numeral": "7",
+      "name_en": "Seven of Pentacles",
+      "name_vi": "Bảy Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_07.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_07.webp",
+      "valence": {
+        "upright": 0.3,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Thử thách kiên định",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục thử thách kiên định, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Bảy Tiền khắc họa nỗ lực giữ vững lập trường và đánh giá lại nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở nỗ lực giữ vững lập trường và đánh giá lại sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh nỗ lực giữ vững lập trường và đánh giá lại nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Bảy Tiền phản ánh cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_08",
+      "card_number": 8,
+      "roman_numeral": "8",
+      "name_en": "Eight of Pentacles",
+      "name_vi": "Tám Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_08.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_08.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Chuyển động tập trung",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục chuyển động tập trung, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Tám Tiền khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Tám Tiền phản ánh sự vội vã hoặc cảm giác lặp lại đơn điệu quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự vội vã hoặc cảm giác lặp lại đơn điệu quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự vội vã hoặc cảm giác lặp lại đơn điệu quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_09",
+      "card_number": 9,
+      "roman_numeral": "9",
+      "name_en": "Nine of Pentacles",
+      "name_vi": "Chín Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_09.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_09.webp",
+      "valence": {
+        "upright": 0.5,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Sự chín muồi cận kề",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục sự chín muồi cận kề, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Chín Tiền khắc họa thành quả gần kề nhờ sự bền bỉ nuôi dưỡng nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở thành quả gần kề nhờ sự bền bỉ nuôi dưỡng sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh thành quả gần kề nhờ sự bền bỉ nuôi dưỡng nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Chín Tiền phản ánh nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_10",
+      "card_number": 10,
+      "roman_numeral": "10",
+      "name_en": "Ten of Pentacles",
+      "name_vi": "Mười Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_10.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_10.webp",
+      "valence": {
+        "upright": 0.4,
+        "reversed": -0.4
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Điểm hoàn tất chu kỳ",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục điểm hoàn tất chu kỳ, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Mười Tiền khắc họa sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Mười Tiền phản ánh dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_11",
+      "card_number": 11,
+      "roman_numeral": "11",
+      "name_en": "Page of Pentacles",
+      "name_vi": "Tiểu Đồng Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_11.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_11.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Tinh thần học hỏi tò mò",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục tinh thần học hỏi tò mò, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Tiểu Đồng Tiền khắc họa một tín hiệu mới mẻ và tâm thế ham học hỏi về nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở một tín hiệu mới mẻ và tâm thế ham học hỏi về sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh một tín hiệu mới mẻ và tâm thế ham học hỏi về nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Tiểu Đồng Tiền phản ánh sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi năng lượng đang có dấu hiệu chùng xuống, việc tập trung vào giấc ngủ và chăm sóc nhịp thở hôm nay sẽ giúp bạn dần lấy lại cân bằng.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_12",
+      "card_number": 12,
+      "roman_numeral": "12",
+      "name_en": "Knight of Pentacles",
+      "name_vi": "Hiệp Sĩ Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_12.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_12.webp",
+      "valence": {
+        "upright": 0.6,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Năng lượng tiến bước",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục năng lượng tiến bước, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Hiệp Sĩ Tiền khắc họa sự dấn thân nhiệt thành theo đuổi nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự dấn thân nhiệt thành theo đuổi sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự dấn thân nhiệt thành theo đuổi nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hiệp Sĩ Tiền phản ánh nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Nếu đang thấy chần chừ hoặc nặng lòng trước tình huống hiện tại, hãy dành cho mình một khoảng lặng để nghỉ ngơi trước khi đưa ra lựa chọn.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_13",
+      "card_number": 13,
+      "roman_numeral": "13",
+      "name_en": "Queen of Pentacles",
+      "name_vi": "Hoàng Hậu Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_13.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_13.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.2
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Sự trưởng thành thấu cảm",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục sự trưởng thành thấu cảm, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Hoàng Hậu Tiền khắc họa sự vững vàng từ bên trong và khả năng nuôi dưỡng nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự vững vàng từ bên trong và khả năng nuôi dưỡng sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự vững vàng từ bên trong và khả năng nuôi dưỡng nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Hoàng Hậu Tiền phản ánh sự nhạy cảm quá mức hoặc khép lòng tạm thời với nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về sự nhạy cảm quá mức hoặc khép lòng tạm thời với sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra sự nhạy cảm quá mức hoặc khép lòng tạm thời với cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    },
+    {
+      "id": "pentacles_14",
+      "card_number": 14,
+      "roman_numeral": "14",
+      "name_en": "King of Pentacles",
+      "name_vi": "Quốc Vương Tiền",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "element": "EARTH",
+      "image_path": "tarot/full/pentacles_14.webp",
+      "thumbnail_path": "tarot/thumbnails/pentacles_14.webp",
+      "valence": {
+        "upright": 0.8,
+        "reversed": -0.3
+      },
+      "keywords": {
+        "upright": [
+          "Tiền",
+          "Tầm nhìn làm chủ điềm tĩnh",
+          "Cân bằng",
+          "Hiện diện"
+        ],
+        "reversed": [
+          "Quá tải",
+          "Chững nhịp",
+          "Cần lắng nghe"
+        ]
+      },
+      "symbolism": "Hình tượng đồng tiền chạm khắc và vòng lá thực tế đặt trong bố cục tầm nhìn làm chủ điềm tĩnh, gợi nhắc về nền tảng thực tế, sức khỏe và nhịp độ bền vững.",
+      "upright": {
+        "general": "Quốc Vương Tiền khắc họa sự chín chắn, trách nhiệm và bản lĩnh điều phối nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "love": "Trong kết nối tình cảm, lá bài gợi mở sự chín chắn, trách nhiệm và bản lĩnh điều phối sự lắng nghe và tôn trọng lẫn nhau.",
+        "career": "Ở khía cạnh công việc, lá bài phản ánh sự chín chắn, trách nhiệm và bản lĩnh điều phối nhịp độ phối hợp và tính bền bỉ.",
+        "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+        "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?"
+      },
+      "reversed": {
+        "general": "Ở chiều ngược, Quốc Vương Tiền phản ánh xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "love": "Trong cảm xúc và giao tiếp, chiều ngược gợi nhắc về xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt sự thấu hiểu đôi bên.",
+        "career": "Trong công việc, lá bài chỉ ra xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt cách phân bổ thời gian và sức lực.",
+        "suggested_action": "Giữa cảm giác quá tải hoặc mất nhịp, một bước nhỏ phù hợp lúc này là thu gọn kỳ vọng trong ngày và hoàn thành một việc đơn giản nhất.",
+        "reflection_prompt": "Áp lực nào quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững mà bạn có thể tạm nới lỏng trong hôm nay?"
+      }
+    }
+  ]
+}

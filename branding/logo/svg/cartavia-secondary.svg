@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64" fill="none">
+  <title>CARTAVIA Secondary Lockup</title>
+  <g transform="translate(8, 8) scale(0.24)">
+    <path d="M100 18 L164 100 L100 182 L36 100 Z" stroke="#B18A4A" stroke-width="3" stroke-linejoin="miter" />
+    <path d="M100 18 V182" stroke="#B18A4A" stroke-width="1.8" />
+    <path d="M36 100 H164" stroke="#B18A4A" stroke-width="1.8" />
+    <circle cx="100" cy="100" r="5" fill="#B18A4A" />
+  </g>
+  <text x="68" y="39" font-family="'Cormorant Garamond', Georgia, serif" font-size="22" letter-spacing="6" fill="#252522">CARTAVIA</text>
+</svg>

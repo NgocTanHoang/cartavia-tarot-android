@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480" fill="none">
+  <title>CARTAVIA 7:12 Card Frame Template</title>
+  <rect x="2" y="2" width="276" height="476" rx="12" fill="#FBF8F1" stroke="#D8C7A4" stroke-width="1.5" />
+  <rect x="14" y="14" width="252" height="452" rx="6" stroke="#B8934A" stroke-width="1" />
+  <!-- Arch Plate Area -->
+  <path d="M30 370 V120 C30 68 78 32 140 32 C202 32 250 68 250 120 V370 Z" stroke="#D8C7A4" stroke-width="1" />
+  <!-- Footer Divider -->
+  <line x1="36" y1="396" x2="244" y2="396" stroke="#D8C7A4" stroke-width="1" />
+  <circle cx="140" cy="396" r="2.5" fill="#B8934A" />
+</svg>

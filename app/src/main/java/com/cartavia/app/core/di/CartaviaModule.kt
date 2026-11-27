@@ -1,0 +1,110 @@
+package com.cartavia.app.core.di
+
+import android.content.Context
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.preferencesDataStoreFile
+import androidx.room.Room
+import com.cartavia.app.core.database.CartaviaDatabase
+import com.cartavia.app.core.database.JournalDao
+import com.cartavia.app.core.database.LegalConsentDao
+import com.cartavia.app.data.repository.OfflineLegalConsentRepository
+import com.cartavia.app.data.repository.OfflineTarotRepository
+import com.cartavia.app.domain.engine.DefaultOfflineInterpretationEngine
+import com.cartavia.app.domain.engine.DefaultShuffleEngine
+import com.cartavia.app.domain.engine.DefaultSpreadEngine
+import com.cartavia.app.domain.engine.OfflineInterpretationEngine
+import com.cartavia.app.domain.engine.ShuffleEngine
+import com.cartavia.app.domain.engine.SpreadEngine
+import com.cartavia.app.domain.repository.LegalConsentRepository
+import com.cartavia.app.domain.repository.TarotRepository
+import com.cartavia.app.domain.safety.CrisisInterceptionEngine
+import com.cartavia.app.domain.safety.DefaultCrisisInterceptionEngine
+import dagger.Binds
+import dagger.Module
+import dagger.Provides
+import dagger.hilt.InstallIn
+import dagger.hilt.android.qualifiers.ApplicationContext
+import dagger.hilt.components.SingletonComponent
+import kotlinx.serialization.json.Json
+import java.security.SecureRandom
+import javax.inject.Singleton
+
+@Module
+@InstallIn(SingletonComponent::class)
+abstract class CartaviaBindingsModule {
+
+    @Binds
+    @Singleton
+    abstract fun bindTarotRepository(impl: OfflineTarotRepository): TarotRepository
+
+    @Binds
+    @Singleton
+    abstract fun bindLegalConsentRepository(
+        impl: OfflineLegalConsentRepository
+    ): LegalConsentRepository
+
+    @Binds
+    @Singleton
+    abstract fun bindSpreadEngine(impl: DefaultSpreadEngine): SpreadEngine
+
+    @Binds
+    @Singleton
+    abstract fun bindInterpretationEngine(
+        impl: DefaultOfflineInterpretationEngine
+    ): OfflineInterpretationEngine
+
+    @Binds
+    @Singleton
+    abstract fun bindCrisisInterceptionEngine(
+        impl: DefaultCrisisInterceptionEngine
+    ): CrisisInterceptionEngine
+}
+
+@Module
+@InstallIn(SingletonComponent::class)
+object CartaviaProvidersModule {
+
+    @Provides
+    @Singleton
+    fun provideJson(): Json = Json {
+        ignoreUnknownKeys = true
+        isLenient = false
+    }
+
+    @Provides
+    @Singleton
+    fun provideSecureRandom(): SecureRandom = SecureRandom()
+
+    @Provides
+    @Singleton
+    fun provideShuffleEngine(secureRandom: SecureRandom): ShuffleEngine =
+        DefaultShuffleEngine(secureRandom)
+
+    @Provides
+    @Singleton
+    fun provideCartaviaDatabase(
+        @ApplicationContext context: Context
+    ): CartaviaDatabase = Room.databaseBuilder(
+        context,
+        CartaviaDatabase::class.java,
+        "cartavia_offline.db"
+    ).fallbackToDestructiveMigration().build()
+
+    @Provides
+    fun provideJournalDao(database: CartaviaDatabase): JournalDao =
+        database.journalDao()
+
+    @Provides
+    fun provideLegalConsentDao(database: CartaviaDatabase): LegalConsentDao =
+        database.legalConsentDao()
+
+    @Provides
+    @Singleton
+    fun provideLegalConsentDataStore(
+        @ApplicationContext context: Context
+    ): DataStore<Preferences> = PreferenceDataStoreFactory.create(
+        produceFile = { context.preferencesDataStoreFile("cartavia_legal_consent") }
+    )
+}

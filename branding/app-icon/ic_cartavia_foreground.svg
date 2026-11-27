@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" fill="none">
+  <title>CARTAVIA App Icon Foreground</title>
+  <path d="M32 80 V45 C32 32 41 24 54 24 C67 24 76 32 76 45 V80 Z" stroke="#D4B475" stroke-width="2" />
+  <rect x="38" y="34" width="32" height="40" rx="2" stroke="#D4B475" stroke-width="1.4" />
+  <path d="M54 41 L56.5 51.5 L67 54 L56.5 56.5 L54 67 L51.5 56.5 L41 54 L51.5 51.5 Z" stroke="#D4B475" stroke-width="1.4" stroke-linejoin="round" />
+  <circle cx="54" cy="54" r="2" fill="#D4B475" />
+</svg>
