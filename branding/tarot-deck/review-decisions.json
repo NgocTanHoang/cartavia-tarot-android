@@ -1,0 +1,154 @@
+{
+  "schema_version": "2.0.0",
+  "reviewer_attribution": "AI visual QA reviewer (multimodal inspection at high resolution + side-by-side comparison gallery), explicitly authorized by project owner for Gate G4.10.2.",
+  "rubric_weights": {
+    "visual_consistency": 25,
+    "symbolic_accuracy": 20,
+    "illustration_quality": 20,
+    "composition": 15,
+    "technical_quality": 10,
+    "thumbnail_readability": 10
+  },
+  "decisions": {
+    "wands_01": {
+      "decision": "APPROVED",
+      "candidate_path": "branding/tarot-deck/drafts/wands_01.png",
+      "artwork_sha256": "8d03dc741537101c6b5b8b5bf7b7ccbf021d88e63e3822e0ab3f1d8dd8442235",
+      "reviewer_type": "AI",
+      "reviewer_id": "antigravity-ai-visual-qa-g4102",
+      "source_attribution": "CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved)",
+      "rubric": {"visual_consistency": 24, "symbolic_accuracy": 19, "illustration_quality": 19, "composition": 14, "technical_quality": 10, "thumbnail_readability": 9},
+      "score": 95,
+      "critical_defects": [],
+      "gold_ratio_est_pct": 1.52,
+      "notes": "Fine Florentine ink crosshatching matching Major Arcana; single olive-wood staff with 5 leaf sprouts, coherent 5-digit grip, cloister backdrop, zero text/border, clean parchment edge fade.",
+      "updated_at": "2026-12-24T20:20:00Z"
+    },
+    "cups_01": {
+      "decision": "APPROVED",
+      "candidate_path": "branding/tarot-deck/drafts/cups_01.png",
+      "artwork_sha256": "ae4d924fd6bfacbe081a97a465c89b5153fd190d73913ebcbd3d497f5f457548",
+      "reviewer_type": "AI",
+      "reviewer_id": "antigravity-ai-visual-qa-g4102",
+      "source_attribution": "CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved)",
+      "rubric": {"visual_consistency": 24, "symbolic_accuracy": 19, "illustration_quality": 20, "composition": 14, "technical_quality": 9, "thumbnail_readability": 10},
+      "score": 96,
+      "critical_defects": [],
+      "gold_ratio_est_pct": 0.57,
+      "notes": "Single hammered pewter chalice with restrained bordeaux/gold accents inside Renaissance cloister basin; crisp water ripples and olive branches, zero text/frame, reads clearly at 240x400.",
+      "updated_at": "2026-12-24T20:20:00Z"
+    },
+    "swords_01": {
+      "decision": "APPROVED",
+      "candidate_path": "branding/tarot-deck/drafts/swords_01.png",
+      "artwork_sha256": "75f90fc729de8af9219c729694b6ec42ee1ece69ffcdf44293d5719738040783",
+      "reviewer_type": "AI",
+      "reviewer_id": "antigravity-ai-visual-qa-g4102",
+      "source_attribution": "CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved)",
+      "rubric": {"visual_consistency": 24, "symbolic_accuracy": 20, "illustration_quality": 19, "composition": 14, "technical_quality": 9, "thumbnail_readability": 10},
+      "score": 96,
+      "critical_defects": [],
+      "gold_ratio_est_pct": 0.81,
+      "notes": "Single vertical Florentine swept-hilt rapier piercing laurel/olive wreath with muted gold ribbon; crisp perspective colonnade, wind lines, zero text/border.",
+      "updated_at": "2026-12-24T20:20:00Z"
+    },
+    "pentacles_01": {
+      "decision": "APPROVED",
+      "candidate_path": "branding/tarot-deck/drafts/pentacles_01.png",
+      "artwork_sha256": "438478f54fab5604e34451412d41351b0e5391ae6eb94c9098755390e7e645c2",
+      "reviewer_type": "AI",
+      "reviewer_id": "antigravity-ai-visual-qa-g4102",
+      "source_attribution": "CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved)",
+      "rubric": {"visual_consistency": 24, "symbolic_accuracy": 20, "illustration_quality": 19, "composition": 14, "technical_quality": 9, "thumbnail_readability": 10},
+      "score": 96,
+      "critical_defects": [],
+      "gold_ratio_est_pct": 3.06,
+      "notes": "Single engraved antique gold pentacle coin held gracefully above a Tuscan walled garden matching major_00's hills and cypresses; 749x1248 exact 3:5, gold <= 5%, zero text/frame.",
+      "updated_at": "2026-12-24T20:20:00Z"
+    },
+    "wands_13": {
+      "decision": "APPROVED",
+      "candidate_path": "branding/tarot-deck/drafts/wands_13.png",
+      "artwork_sha256": "ef4753902bc19a9b6dbf864bb08bf69e1b510825a2a70148479758ac81373522",
+      "reviewer_type": "HUMAN_AND_AI",
+      "reviewer_id": "project-owner-review-studio + antigravity-ai-visual-qa-g4102",
+      "source_attribution": "CARTAVIA AI Art Draft (Owner + G4.10.2 AI Visual QA Approved)",
+      "rubric": {"visual_consistency": 25, "symbolic_accuracy": 19, "illustration_quality": 19, "composition": 14, "technical_quality": 10, "thumbnail_readability": 9},
+      "score": 96,
+      "critical_defects": [],
+      "gold_ratio_est_pct": 2.42,
+      "notes": "Prior owner approval in review-decisions.json confirmed by AI visual inspection: remarkable cohesion with major_03 The Empress, natural 5-digit hands, single olive-wood staff, zero text/border.",
+      "updated_at": "2026-12-24T20:20:00Z"
+    },
+    "cups_13": {
+      "decision": "APPROVED",
+      "candidate_path": "branding/tarot-deck/drafts/cups_13.png",
+      "artwork_sha256": "52e110ae874870ff42edf8ea90a74276f28104a1434a6a75bb8b2100447ffeae",
+      "reviewer_type": "AI",
+      "reviewer_id": "antigravity-ai-visual-qa-g4102",
+      "source_attribution": "CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved)",
+      "rubric": {"visual_consistency": 24, "symbolic_accuracy": 20, "illustration_quality": 19, "composition": 14, "technical_quality": 9, "thumbnail_readability": 9},
+      "score": 95,
+      "critical_defects": [],
+      "gold_ratio_est_pct": 1.34,
+      "notes": "Serene Renaissance matriarch contemplating single silver chalice beside calm stone basin; cohesive cloister vaulting matching major_02/cups_01, clean hands, soft parchment fade.",
+      "updated_at": "2026-12-24T20:20:00Z"
+    },
+    "swords_13": {
+      "decision": "NEEDS_REVISION",
+      "candidate_path": "branding/tarot-deck/drafts/swords_13.png",
+      "artwork_sha256": "f61686a82894f70fd5fbf22129f546be95b07857931c387adafb2dab1a9d0633",
+      "reviewer_type": "AI",
+      "reviewer_id": "antigravity-ai-visual-qa-g4102",
+      "rubric": {"visual_consistency": 22, "symbolic_accuracy": 20, "illustration_quality": 19, "composition": 12, "technical_quality": 7, "thumbnail_readability": 9},
+      "score": 89,
+      "critical_defects": [],
+      "gold_ratio_est_pct": 0.98,
+      "notes": "Illustration quality, face, hands, and single upright sword are strong; held below 90 threshold (89/100) due to visible sharp rectangular tonal cutout margin/border surrounding the illustration box on both Obsidian and Vellum previews. Recommend light inner crop (preserving 3:5) or edge feathering before promotion.",
+      "updated_at": "2026-12-24T20:20:00Z"
+    },
+    "pentacles_13": {
+      "decision": "APPROVED",
+      "candidate_path": "branding/tarot-deck/drafts/pentacles_13.png",
+      "artwork_sha256": "2112c264cee934f4a3e372d5265820c64c367e7bf343320669ccd87bc4199e55",
+      "reviewer_type": "AI",
+      "reviewer_id": "antigravity-ai-visual-qa-g4102",
+      "source_attribution": "CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved)",
+      "rubric": {"visual_consistency": 24, "symbolic_accuracy": 20, "illustration_quality": 19, "composition": 14, "technical_quality": 10, "thumbnail_readability": 9},
+      "score": 96,
+      "critical_defects": [],
+      "gold_ratio_est_pct": 1.14,
+      "notes": "Dignified Florentine matriarch cradling single engraved gold pentacle coin beneath olive branches; historically faithful veil, anatomically sound hands, seamless parchment fade, gold <= 5%.",
+      "updated_at": "2026-12-24T20:20:00Z"
+    }
+  },
+  "procedural_poc_decisions": {
+    "poc_wands_01": {
+      "decision": "REJECTED",
+      "candidate_path": "branding/tarot-deck/procedural-poc/wands_01_hires.png",
+      "reviewer_type": "AI",
+      "reviewer_id": "antigravity-ai-visual-qa-g4102",
+      "score": 42,
+      "critical_defects": ["Fails 15th-century Florentine engraving aesthetic (flat schematic cylinder/lines)"],
+      "notes": "Do not promote or scale procedural SVG rendering for main Tarot deck."
+    },
+    "poc_swords_03": {
+      "decision": "REJECTED",
+      "candidate_path": "branding/tarot-deck/procedural-poc/swords_03_hires.png",
+      "reviewer_type": "AI",
+      "reviewer_id": "antigravity-ai-visual-qa-g4102",
+      "score": 38,
+      "critical_defects": ["Symbolic/visual identity mismatch: 3 upward swords on flat shield-like shape rather than engraved Renaissance motif", "Flat unshaded wireframe pedestal"],
+      "notes": "Do not promote."
+    },
+    "poc_pentacles_08": {
+      "decision": "REJECTED",
+      "candidate_path": "branding/tarot-deck/procedural-poc/pentacles_08_hires.png",
+      "reviewer_type": "AI",
+      "reviewer_id": "antigravity-ai-visual-qa-g4102",
+      "score": 40,
+      "critical_defects": ["Gold ratio heuristic 5.28% exceeds 5% budget", "Primitive geometric chevron and flat coin circles fail engraving standard"],
+      "notes": "Do not promote."
+    }
+  }
+}
