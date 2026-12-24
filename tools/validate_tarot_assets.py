@@ -51,6 +51,7 @@ def main() -> int:
     parser.add_argument("--provenance-csv", type=Path, default=Path("branding/tarot-deck/asset-provenance.csv"))
     parser.add_argument("--manifest-json", type=Path, default=Path("branding/tarot-deck/artwork-manifest.json"))
     parser.add_argument("--contact-sheet", type=Path, default=None)
+    parser.add_argument("--per-suit-sheets", type=Path, default=None, help="Output directory for per-suit contact sheets")
     args = parser.parse_args()
 
     cards_data = json.loads(args.cards_json.read_text(encoding="utf-8"))["cards"]
@@ -111,6 +112,22 @@ def main() -> int:
 
     if args.contact_sheet:
         generate_contact_sheet(present_full, args.contact_sheet)
+
+    if args.per_suit_sheets:
+        drafts_dir = Path("branding/tarot-deck/drafts")
+        for suit_prefix in ("major", "wands", "cups", "swords", "pentacles"):
+            suit_imgs: list[Path] = []
+            for cid in card_ids:
+                if not cid.startswith(f"{suit_prefix}_"):
+                    continue
+                prod_fp = full_dir / f"{cid}.webp"
+                draft_fp = drafts_dir / f"{cid}.png"
+                if prod_fp.exists():
+                    suit_imgs.append(prod_fp)
+                elif draft_fp.exists():
+                    suit_imgs.append(draft_fp)
+            if suit_imgs:
+                generate_contact_sheet(suit_imgs, args.per_suit_sheets / f"sheet_{suit_prefix}.png")
 
     if errors:
         for err in errors:

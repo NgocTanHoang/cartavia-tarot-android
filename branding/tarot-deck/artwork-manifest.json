@@ -3,7 +3,7 @@
   "deck_id": "cartavia_renaissance_editorial_v1",
   "total_cards": 78,
   "approved_count": 22,
-  "prompt_ready_count": 52,
+  "prompt_ready_count": 48,
   "cards": [
     {
       "card_id": "major_00",
@@ -420,11 +420,12 @@
       "arcana": "MINOR",
       "suit": "WANDS",
       "batch": "Batch 2",
-      "status": "PROMPT_READY",
+      "status": "GENERATED_PENDING_REVIEW",
       "prompt_path": "branding/tarot-deck/prompts/wands/wands_13.md",
       "full_asset_path": "app/src/main/assets/tarot/full/wands_13.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/wands_13.webp",
-      "sha256": ""
+      "sha256": "",
+      "draft_path": "branding/tarot-deck/drafts/wands_13.png"
     },
     {
       "card_id": "wands_14",
@@ -589,11 +590,12 @@
       "arcana": "MINOR",
       "suit": "CUPS",
       "batch": "Batch 2",
-      "status": "PROMPT_READY",
+      "status": "GENERATED_PENDING_REVIEW",
       "prompt_path": "branding/tarot-deck/prompts/cups/cups_13.md",
       "full_asset_path": "app/src/main/assets/tarot/full/cups_13.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/cups_13.webp",
-      "sha256": ""
+      "sha256": "",
+      "draft_path": "branding/tarot-deck/drafts/cups_13.png"
     },
     {
       "card_id": "cups_14",
@@ -758,11 +760,12 @@
       "arcana": "MINOR",
       "suit": "SWORDS",
       "batch": "Batch 2",
-      "status": "PROMPT_READY",
+      "status": "GENERATED_PENDING_REVIEW",
       "prompt_path": "branding/tarot-deck/prompts/swords/swords_13.md",
       "full_asset_path": "app/src/main/assets/tarot/full/swords_13.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/swords_13.webp",
-      "sha256": ""
+      "sha256": "",
+      "draft_path": "branding/tarot-deck/drafts/swords_13.png"
     },
     {
       "card_id": "swords_14",
@@ -927,11 +930,12 @@
       "arcana": "MINOR",
       "suit": "PENTACLES",
       "batch": "Batch 2",
-      "status": "PROMPT_READY",
+      "status": "GENERATED_PENDING_REVIEW",
       "prompt_path": "branding/tarot-deck/prompts/pentacles/pentacles_13.md",
       "full_asset_path": "app/src/main/assets/tarot/full/pentacles_13.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/pentacles_13.webp",
-      "sha256": ""
+      "sha256": "",
+      "draft_path": "branding/tarot-deck/drafts/pentacles_13.png"
     },
     {
       "card_id": "pentacles_14",
@@ -946,5 +950,5 @@
       "sha256": ""
     }
   ],
-  "generated_pending_review_count": 4
+  "generated_pending_review_count": 8
 }
