@@ -1,10 +1,10 @@
 # CARTAVIA 4GB RAM Local SLM Benchmark Script (TECNO_CLA5)
 param(
-    [string]$DeviceSerial = "192.168.1.4:41171"
+    [string]$DeviceSerial = $env:CARTAVIA_ADB_DEVICE
 )
 
-$adb = "C:\Users\Ngoc Tan\scoop\shims\adb.exe"
-& $adb connect $DeviceSerial
+$adb = "adb"
+if ($DeviceSerial) { & $adb connect $DeviceSerial }
 
 Write-Host "=== 1. Baseline App PSS Memory (Tier 1) ==="
 & $adb -s $DeviceSerial shell dumpsys meminfo com.cartavia.app | Select-String -Pattern "TOTAL PSS|TOTAL:"

@@ -4,7 +4,7 @@
 Đã kiểm tra mã nguồn và cấu trúc responsive/inset/theme/accessibility của toàn bộ 14 màn hình:
 `LegalDisclaimerScreen`, `HomeScreen`, `LibraryScreen`, `CardDetailScreen`, `SpreadSelectionScreen`, `QuestionInputScreen`, `PauseAndBreatheScreen`, `ShuffleAndDrawScreen`, `CardRevealScreen`, `ReadingResultScreen`, `JournalScreen`, `JournalDetailScreen`, `SettingsScreen`, `CrisisSupportScreen`.
 
-Kiểm thử tự động Robolectric Compose bổ sung tại [UxAuditResponsiveVerificationTest.kt](file:///d:/01_Projects_And_Code/Web_And_App_Projects/Test_appAndroid/Tarot_app/app/src/testDebug/java/com/cartavia/app/ui/UxAuditResponsiveVerificationTest.kt) qua các độ rộng `320dp`, `360dp`, `393dp`, `412dp`, `600dp` và `fontScale` `1.0x`, `1.3x`, `1.5x`, `2.0x` trên cả hai theme (`Warm Obsidian` và `Florentine Vellum`).
+Kiểm thử tự động Robolectric Compose bổ sung tại `app/src/testDebug/java/com/cartavia/app/ui/UxAuditResponsiveVerificationTest.kt` qua các độ rộng `320dp`, `360dp`, `393dp`, `412dp`, `600dp` và `fontScale` `1.0x`, `1.3x`, `1.5x`, `2.0x` trên cả hai theme (`Warm Obsidian` và `Florentine Vellum`).
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "device": "192.168.1.3:37805",
+  "device": "TECNO_CLA5 (wireless ADB)",
   "build_variant": "release-equivalent-r8 (app-release-unsigned.apk signed locally with debug keystore)",
   "cold_start_ms": {
     "samples": [

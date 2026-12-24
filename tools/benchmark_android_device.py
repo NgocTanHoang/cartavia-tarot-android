@@ -31,13 +31,15 @@ def run(cmd: list[str], check: bool = True) -> subprocess.CompletedProcess:
 
 
 def adb(device: str, *args: str, check: bool = True) -> str:
-    res = run(["adb", "-s", device, *args], check=check)
+    cmd = ["adb", "-s", device, *args] if device else ["adb", *args]
+    res = run(cmd, check=check)
     return res.stdout + res.stderr
 
 
 def main() -> int:
-    device = os.environ.get("CARTAVIA_ADB_DEVICE", "192.168.1.3:37805")
-    run(["adb", "connect", device], check=False)
+    device = os.environ.get("CARTAVIA_ADB_DEVICE", "")
+    if device:
+        run(["adb", "connect", device], check=False)
 
     if not RELEASE_UNSIGNED.exists():
         raise FileNotFoundError(f"Missing {RELEASE_UNSIGNED}; run assembleRelease first.")
