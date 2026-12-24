@@ -1,0 +1,2273 @@
+{
+    "status": "PENDING_HUMAN_REVIEW",
+    "cases": [
+        {
+            "case_index": 1,
+            "case_id": "reading_001",
+            "spread_title_en": "One Card",
+            "focus": "CAREER",
+            "question_vi": "Mình vừa tốt nghiệp và đang tìm việc IT, cần chú ý điều gì?",
+            "cards": [
+                {
+                    "card_id": "major_00",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Sự nghiệp hôm nay, The Fool mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Sự nghiệp hôm nay, The Fool mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Điều gì ở lá Kẻ Khờ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Sự nghiệp, The Fool đặt điểm tựa quan sát chính xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Mở đầu ở vị trí Thông điệp trọng tâm, The Fool (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 2,
+            "case_id": "reading_004",
+            "spread_title_en": "One Card",
+            "focus": "PERSONAL_GROWTH",
+            "question_vi": "Mình hơi mệt mỏi và muốn tìm lại sự cân bằng.",
+            "cards": [
+                {
+                    "card_id": "major_09",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Cảm xúc & Phát triển hôm nay, The Hermit mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Điều gì ở lá Ẩn Sĩ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Cảm xúc & Phát triển, hình ảnh từ The Hermit gợi ý trục suy tư.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Ở điểm tựa Thông điệp trọng tâm, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Cảm xúc & Phát triển hôm nay, The Hermit mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 3,
+            "case_id": "reading_007",
+            "spread_title_en": "One Card",
+            "focus": "LOVE",
+            "question_vi": "Mối quan hệ hiện tại có đang đi đúng nhịp lắng nghe không?",
+            "cards": [
+                {
+                    "card_id": "wands_01",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tình cảm hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Nhìn vào vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự khơi mở tinh khôi của sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tình cảm hôm nay, Ace of Wands mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự khơi mở tinh khôi của sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tình cảm hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự khơi mở tinh khôi của sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 4,
+            "case_id": "reading_010",
+            "spread_title_en": "One Card",
+            "focus": "GENERAL",
+            "question_vi": "",
+            "cards": [
+                {
+                    "card_id": "pentacles_08",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tổng quan hôm nay, Eight of Pentacles mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Tám Tiền khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Tổng quan, Eight of Pentacles đặt điểm tựa quan sát chính.",
+                    "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Tám Tiền mở ra góc nhìn sáng rõ về tiền, giúp bạn nhận diện nguồn lực sẵn có trong hiện tại. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tổng quan hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Tám Tiền khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 5,
+            "case_id": "reading_013",
+            "spread_title_en": "One Card",
+            "focus": "FAMILY",
+            "question_vi": "Gia đình có vài bất đồng nhỏ, mình nên giữ thái độ thế nào?",
+            "cards": [
+                {
+                    "card_id": "major_00",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Gia đình hôm nay, The Fool mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Điều gì ở lá Kẻ Khờ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong gia đình, Kẻ Khờ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Gia đình hôm nay, The Fool mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong gia đình, Kẻ Khờ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Gia đình, hình ảnh từ The Fool gợi ý trục suy tư xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Mở đầu ở vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong gia đình, Kẻ Khờ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 6,
+            "case_id": "reading_016",
+            "spread_title_en": "One Card",
+            "focus": "CAREER",
+            "question_vi": "Mình vừa tốt nghiệp và đang tìm việc IT, cần chú ý điều gì?",
+            "cards": [
+                {
+                    "card_id": "major_09",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Sự nghiệp hôm nay, The Hermit mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Ở điểm tựa Thông điệp trọng tâm, The Hermit (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Sự nghiệp hôm nay, The Hermit mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Điều gì ở lá Ẩn Sĩ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Sự nghiệp hôm nay, The Hermit mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 7,
+            "case_id": "reading_019",
+            "spread_title_en": "One Card",
+            "focus": "PERSONAL_GROWTH",
+            "question_vi": "Mình hơi mệt mỏi và muốn tìm lại sự cân bằng.",
+            "cards": [
+                {
+                    "card_id": "wands_01",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Cảm xúc & Phát triển hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trên hành trình nội tâm, Át Gậy mời bạn rèn luyện sự tỉnh táo qua gậy. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Cảm xúc & Phát triển, Ace of Wands đặt điểm tựa quan sát chính.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Nhìn vào vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trên hành trình nội tâm, Át Gậy mời bạn rèn luyện sự tỉnh táo qua gậy. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Cảm xúc & Phát triển hôm nay, Ace of Wands mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trên hành trình nội tâm, Át Gậy mời bạn rèn luyện sự tỉnh táo qua gậy. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 8,
+            "case_id": "reading_022",
+            "spread_title_en": "One Card",
+            "focus": "LOVE",
+            "question_vi": "Mối quan hệ hiện tại có đang đi đúng nhịp lắng nghe không?",
+            "cards": [
+                {
+                    "card_id": "pentacles_08",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tình cảm hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trong kết nối tình cảm, lá bài gợi mở nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Tình cảm, hình ảnh từ Eight of Pentacles gợi ý trục suy tư. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trong kết nối tình cảm, lá bài gợi mở nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tình cảm hôm nay, Eight of Pentacles mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trong kết nối tình cảm, lá bài gợi mở nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 9,
+            "case_id": "reading_025",
+            "spread_title_en": "One Card",
+            "focus": "GENERAL",
+            "question_vi": "",
+            "cards": [
+                {
+                    "card_id": "major_00",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tổng quan hôm nay, The Fool mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Kẻ Khờ phản ánh một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tổng quan hôm nay, The Fool mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Mở đầu ở vị trí Thông điệp trọng tâm, The Fool (Upright) — Kẻ Khờ phản ánh một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tổng quan hôm nay, The Fool mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Điều gì ở lá Kẻ Khờ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Kẻ Khờ phản ánh một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 10,
+            "case_id": "reading_028",
+            "spread_title_en": "One Card",
+            "focus": "FAMILY",
+            "question_vi": "Gia đình có vài bất đồng nhỏ, mình nên giữ thái độ thế nào?",
+            "cards": [
+                {
+                    "card_id": "major_09",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Gia đình hôm nay, The Hermit mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Điều gì ở lá Ẩn Sĩ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Trong gia đình, Ẩn Sĩ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Gia đình hôm nay, The Hermit mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Trong gia đình, Ẩn Sĩ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Gia đình, The Hermit đặt điểm tựa quan sát chính xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Ở điểm tựa Thông điệp trọng tâm, The Hermit (Upright) — Trong gia đình, Ẩn Sĩ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 11,
+            "case_id": "reading_031",
+            "spread_title_en": "One Card",
+            "focus": "CAREER",
+            "question_vi": "Mình vừa tốt nghiệp và đang tìm việc IT, cần chú ý điều gì?",
+            "cards": [
+                {
+                    "card_id": "wands_01",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Sự nghiệp hôm nay, Ace of Wands mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Ở khía cạnh công việc, lá bài phản ánh sự khơi mở tinh khôi của nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Sự nghiệp hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Ở khía cạnh công việc, lá bài phản ánh sự khơi mở tinh khôi của nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Sự nghiệp, hình ảnh từ Ace of Wands gợi ý trục suy tư xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Nhìn vào vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Ở khía cạnh công việc, lá bài phản ánh sự khơi mở tinh khôi của nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 12,
+            "case_id": "reading_034",
+            "spread_title_en": "One Card",
+            "focus": "PERSONAL_GROWTH",
+            "question_vi": "Mình hơi mệt mỏi và muốn tìm lại sự cân bằng.",
+            "cards": [
+                {
+                    "card_id": "pentacles_08",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Cảm xúc & Phát triển hôm nay, Eight of Pentacles mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trên hành trình nội tâm, Tám Tiền mời bạn rèn luyện sự tỉnh táo qua tiền. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Cảm xúc & Phát triển hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trên hành trình nội tâm, Tám Tiền mời bạn rèn luyện sự tỉnh táo qua tiền. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Cảm xúc & Phát triển hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trên hành trình nội tâm, Tám Tiền mời bạn rèn luyện sự tỉnh táo qua tiền. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 13,
+            "case_id": "reading_037",
+            "spread_title_en": "One Card",
+            "focus": "LOVE",
+            "question_vi": "Mối quan hệ hiện tại có đang đi đúng nhịp lắng nghe không?",
+            "cards": [
+                {
+                    "card_id": "major_00",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Tình cảm, The Fool đặt điểm tựa quan sát chính. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Mở đầu ở vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tình cảm hôm nay, The Fool mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Điều gì ở lá Kẻ Khờ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tình cảm hôm nay, The Fool mở ra trọng tâm suy ngẫm. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 14,
+            "case_id": "reading_040",
+            "spread_title_en": "One Card",
+            "focus": "GENERAL",
+            "question_vi": "",
+            "cards": [
+                {
+                    "card_id": "major_09",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Tổng quan, hình ảnh từ The Hermit gợi ý trục suy tư.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Ở điểm tựa Thông điệp trọng tâm, The Hermit (Upright) — Năng lượng thuận của The Hermit khuyến khích sự chủ động điềm tĩnh và tôn trọng nhịp độ tự nhiên của bản thân. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tổng quan hôm nay, The Hermit mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Ẩn Sĩ phản ánh khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tổng quan hôm nay, The Hermit mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Điều gì ở lá Ẩn Sĩ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Ẩn Sĩ phản ánh khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 15,
+            "case_id": "reading_043",
+            "spread_title_en": "One Card",
+            "focus": "FAMILY",
+            "question_vi": "Gia đình có vài bất đồng nhỏ, mình nên giữ thái độ thế nào?",
+            "cards": [
+                {
+                    "card_id": "wands_01",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Gia đình hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+                    "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Nhìn vào vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong gia đình, Át Gậy gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Gia đình hôm nay, Ace of Wands mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong gia đình, Át Gậy gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Gia đình hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+                    "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong gia đình, Át Gậy gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 16,
+            "case_id": "reading_046",
+            "spread_title_en": "One Card",
+            "focus": "CAREER",
+            "question_vi": "Mình vừa tốt nghiệp và đang tìm việc IT, cần chú ý điều gì?",
+            "cards": [
+                {
+                    "card_id": "pentacles_08",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Sự nghiệp, Eight of Pentacles đặt điểm tựa quan sát chính xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+                    "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Ở khía cạnh công việc, lá bài phản ánh nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Sự nghiệp hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+                    "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Ở khía cạnh công việc, lá bài phản ánh nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Sự nghiệp hôm nay, Eight of Pentacles mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Ở khía cạnh công việc, lá bài phản ánh nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 17,
+            "case_id": "reading_049",
+            "spread_title_en": "One Card",
+            "focus": "PERSONAL_GROWTH",
+            "question_vi": "Mình hơi mệt mỏi và muốn tìm lại sự cân bằng.",
+            "cards": [
+                {
+                    "card_id": "major_00",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Cảm xúc & Phát triển hôm nay, The Fool mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Điều gì ở lá Kẻ Khờ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Trên hành trình nội tâm, Kẻ Khờ mời bạn rèn luyện sự tỉnh táo qua khởi đầu mới. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Cảm xúc & Phát triển hôm nay, The Fool mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Trên hành trình nội tâm, Kẻ Khờ mời bạn rèn luyện sự tỉnh táo qua khởi đầu mới. Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Cảm xúc & Phát triển, hình ảnh từ The Fool gợi ý trục suy tư.",
+                    "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Mở đầu ở vị trí Thông điệp trọng tâm, The Fool (Upright) — Trên hành trình nội tâm, Kẻ Khờ mời bạn rèn luyện sự tỉnh táo qua khởi đầu mới. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 18,
+            "case_id": "reading_052",
+            "spread_title_en": "One Card",
+            "focus": "LOVE",
+            "question_vi": "Mối quan hệ hiện tại có đang đi đúng nhịp lắng nghe không?",
+            "cards": [
+                {
+                    "card_id": "major_09",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tình cảm hôm nay, The Hermit mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Điều gì ở lá Ẩn Sĩ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tình cảm hôm nay, The Hermit mở ra trọng tâm suy ngẫm. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Ở điểm tựa Thông điệp trọng tâm, The Hermit (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tình cảm hôm nay, The Hermit mở ra trọng tâm suy ngẫm. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 19,
+            "case_id": "reading_055",
+            "spread_title_en": "One Card",
+            "focus": "GENERAL",
+            "question_vi": "",
+            "cards": [
+                {
+                    "card_id": "wands_01",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tổng quan hôm nay, Ace of Wands mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Át Gậy khắc họa sự khơi mở tinh khôi của động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tổng quan hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Át Gậy khắc họa sự khơi mở tinh khôi của động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Tổng quan, Ace of Wands đặt điểm tựa quan sát chính.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Nhìn vào vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Át Gậy mở ra góc nhìn sáng rõ về gậy, giúp bạn nhận diện nguồn lực sẵn có trong hiện tại. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 20,
+            "case_id": "reading_058",
+            "spread_title_en": "One Card",
+            "focus": "FAMILY",
+            "question_vi": "Gia đình có vài bất đồng nhỏ, mình nên giữ thái độ thế nào?",
+            "cards": [
+                {
+                    "card_id": "pentacles_08",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Gia đình hôm nay, Eight of Pentacles mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trong gia đình, Tám Tiền gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Gia đình hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+                    "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trong gia đình, Tám Tiền gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Gia đình, hình ảnh từ Eight of Pentacles gợi ý trục suy tư xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+                    "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trong gia đình, Tám Tiền gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 21,
+            "case_id": "reading_061",
+            "spread_title_en": "One Card",
+            "focus": "CAREER",
+            "question_vi": "Mình vừa tốt nghiệp và đang tìm việc IT, cần chú ý điều gì?",
+            "cards": [
+                {
+                    "card_id": "major_00",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Sự nghiệp hôm nay, The Fool mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Điều gì ở lá Kẻ Khờ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Sự nghiệp hôm nay, The Fool mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Sự nghiệp hôm nay, The Fool mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Mở đầu ở vị trí Thông điệp trọng tâm, The Fool (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 22,
+            "case_id": "reading_064",
+            "spread_title_en": "One Card",
+            "focus": "PERSONAL_GROWTH",
+            "question_vi": "Mình hơi mệt mỏi và muốn tìm lại sự cân bằng.",
+            "cards": [
+                {
+                    "card_id": "major_09",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Cảm xúc & Phát triển, The Hermit đặt điểm tựa quan sát chính.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Ở điểm tựa Thông điệp trọng tâm, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Cảm xúc & Phát triển hôm nay, The Hermit mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Cảm xúc & Phát triển hôm nay, The Hermit mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Điều gì ở lá Ẩn Sĩ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 23,
+            "case_id": "reading_067",
+            "spread_title_en": "One Card",
+            "focus": "LOVE",
+            "question_vi": "Mối quan hệ hiện tại có đang đi đúng nhịp lắng nghe không?",
+            "cards": [
+                {
+                    "card_id": "wands_01",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Tình cảm, hình ảnh từ Ace of Wands gợi ý trục suy tư. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Nhìn vào vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự khơi mở tinh khôi của sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tình cảm hôm nay, Ace of Wands mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự khơi mở tinh khôi của sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tình cảm hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự khơi mở tinh khôi của sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 24,
+            "case_id": "reading_070",
+            "spread_title_en": "One Card",
+            "focus": "GENERAL",
+            "question_vi": "",
+            "cards": [
+                {
+                    "card_id": "pentacles_08",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tổng quan hôm nay, Eight of Pentacles mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Tám Tiền khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tổng quan hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Tám Tiền khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tổng quan hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Tám Tiền khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 25,
+            "case_id": "reading_073",
+            "spread_title_en": "One Card",
+            "focus": "FAMILY",
+            "question_vi": "Gia đình có vài bất đồng nhỏ, mình nên giữ thái độ thế nào?",
+            "cards": [
+                {
+                    "card_id": "major_00",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Gia đình hôm nay, The Fool mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Điều gì ở lá Kẻ Khờ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong gia đình, Kẻ Khờ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Gia đình hôm nay, The Fool mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong gia đình, Kẻ Khờ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Gia đình, The Fool đặt điểm tựa quan sát chính xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Mở đầu ở vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong gia đình, Kẻ Khờ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 26,
+            "case_id": "reading_076",
+            "spread_title_en": "One Card",
+            "focus": "CAREER",
+            "question_vi": "Mình vừa tốt nghiệp và đang tìm việc IT, cần chú ý điều gì?",
+            "cards": [
+                {
+                    "card_id": "major_09",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Sự nghiệp, hình ảnh từ The Hermit gợi ý trục suy tư xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Ở điểm tựa Thông điệp trọng tâm, The Hermit (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Sự nghiệp hôm nay, The Hermit mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Sự nghiệp hôm nay, The Hermit mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Điều gì ở lá Ẩn Sĩ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong theo từng bước thực tế. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 27,
+            "case_id": "reading_079",
+            "spread_title_en": "One Card",
+            "focus": "PERSONAL_GROWTH",
+            "question_vi": "Mình hơi mệt mỏi và muốn tìm lại sự cân bằng.",
+            "cards": [
+                {
+                    "card_id": "wands_01",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Cảm xúc & Phát triển hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Nhìn vào vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trên hành trình nội tâm, Át Gậy mời bạn rèn luyện sự tỉnh táo qua gậy. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Cảm xúc & Phát triển hôm nay, Ace of Wands mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trên hành trình nội tâm, Át Gậy mời bạn rèn luyện sự tỉnh táo qua gậy. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Cảm xúc & Phát triển hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trên hành trình nội tâm, Át Gậy mời bạn rèn luyện sự tỉnh táo qua gậy. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 28,
+            "case_id": "reading_082",
+            "spread_title_en": "One Card",
+            "focus": "LOVE",
+            "question_vi": "Mối quan hệ hiện tại có đang đi đúng nhịp lắng nghe không?",
+            "cards": [
+                {
+                    "card_id": "pentacles_08",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tình cảm hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trong kết nối tình cảm, lá bài gợi mở nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Tình cảm, Eight of Pentacles đặt điểm tựa quan sát chính. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trong kết nối tình cảm, lá bài gợi mở nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tình cảm hôm nay, Eight of Pentacles mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trong kết nối tình cảm, lá bài gợi mở nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong sự lắng nghe và tôn trọng lẫn nhau. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 29,
+            "case_id": "reading_085",
+            "spread_title_en": "One Card",
+            "focus": "GENERAL",
+            "question_vi": "",
+            "cards": [
+                {
+                    "card_id": "major_00",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tổng quan hôm nay, The Fool mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Điều gì ở lá Kẻ Khờ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Kẻ Khờ phản ánh một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tổng quan hôm nay, The Fool mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Kẻ Khờ phản ánh một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Tổng quan, hình ảnh từ The Fool gợi ý trục suy tư.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Mở đầu ở vị trí Thông điệp trọng tâm, The Fool (Upright) — Năng lượng thuận của The Fool khuyến khích sự chủ động điềm tĩnh và tôn trọng nhịp độ tự nhiên của bản thân. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 30,
+            "case_id": "reading_088",
+            "spread_title_en": "One Card",
+            "focus": "FAMILY",
+            "question_vi": "Gia đình có vài bất đồng nhỏ, mình nên giữ thái độ thế nào?",
+            "cards": [
+                {
+                    "card_id": "major_09",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Gia đình hôm nay, The Hermit mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Ở điểm tựa Thông điệp trọng tâm, The Hermit (Upright) — Trong gia đình, Ẩn Sĩ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Gia đình hôm nay, The Hermit mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Trong gia đình, Ẩn Sĩ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Gia đình hôm nay, The Hermit mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Điều gì ở lá Ẩn Sĩ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Trong gia đình, Ẩn Sĩ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 31,
+            "case_id": "reading_091",
+            "spread_title_en": "One Card",
+            "focus": "CAREER",
+            "question_vi": "Mình vừa tốt nghiệp và đang tìm việc IT, cần chú ý điều gì?",
+            "cards": [
+                {
+                    "card_id": "wands_01",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Sự nghiệp hôm nay, Ace of Wands mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Ở khía cạnh công việc, lá bài phản ánh sự khơi mở tinh khôi của nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Sự nghiệp, Ace of Wands đặt điểm tựa quan sát chính xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Nhìn vào vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Ở khía cạnh công việc, lá bài phản ánh sự khơi mở tinh khôi của nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Sự nghiệp hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Ở khía cạnh công việc, lá bài phản ánh sự khơi mở tinh khôi của nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 32,
+            "case_id": "reading_094",
+            "spread_title_en": "One Card",
+            "focus": "PERSONAL_GROWTH",
+            "question_vi": "Mình hơi mệt mỏi và muốn tìm lại sự cân bằng.",
+            "cards": [
+                {
+                    "card_id": "pentacles_08",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Cảm xúc & Phát triển hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trên hành trình nội tâm, Tám Tiền mời bạn rèn luyện sự tỉnh táo qua tiền. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Cảm xúc & Phát triển, hình ảnh từ Eight of Pentacles gợi ý trục suy tư.",
+                    "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                    "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trên hành trình nội tâm, Tám Tiền mời bạn rèn luyện sự tỉnh táo qua tiền. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Cảm xúc & Phát triển hôm nay, Eight of Pentacles mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Trên hành trình nội tâm, Tám Tiền mời bạn rèn luyện sự tỉnh táo qua tiền. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 33,
+            "case_id": "reading_097",
+            "spread_title_en": "One Card",
+            "focus": "LOVE",
+            "question_vi": "Mối quan hệ hiện tại có đang đi đúng nhịp lắng nghe không?",
+            "cards": [
+                {
+                    "card_id": "major_00",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tình cảm hôm nay, The Fool mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Điều gì ở lá Kẻ Khờ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tình cảm hôm nay, The Fool mở ra trọng tâm suy ngẫm. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Mở đầu ở vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tình cảm hôm nay, The Fool mở ra trọng tâm suy ngẫm. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                    "suggested_action": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_00",
+                            "card_name_en": "The Fool",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Fool (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 34,
+            "case_id": "reading_100",
+            "spread_title_en": "One Card",
+            "focus": "GENERAL",
+            "question_vi": "",
+            "cards": [
+                {
+                    "card_id": "major_09",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Khi đặt toàn bộ trải bài cạnh câu hỏi về Tổng quan, The Hermit đặt điểm tựa quan sát chính.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Ở điểm tựa Thông điệp trọng tâm, The Hermit (Upright) — Ẩn Sĩ mở ra góc nhìn sáng rõ về chiêm nghiệm, giúp bạn nhận diện nguồn lực sẵn có trong hiện tại. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Tổng quan hôm nay, The Hermit mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Điều gì ở lá Ẩn Sĩ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Ẩn Sĩ phản ánh khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Tổng quan hôm nay, The Hermit mở ra trọng tâm suy ngẫm.",
+                    "suggested_action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+                    "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "major_09",
+                            "card_name_en": "The Hermit",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Hermit (Upright) — Ẩn Sĩ phản ánh khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 35,
+            "case_id": "reading_103",
+            "spread_title_en": "One Card",
+            "focus": "FAMILY",
+            "question_vi": "Gia đình có vài bất đồng nhỏ, mình nên giữ thái độ thế nào?",
+            "cards": [
+                {
+                    "card_id": "wands_01",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Gia đình, hình ảnh từ Ace of Wands gợi ý trục suy tư xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+                    "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Nhìn vào vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong gia đình, Át Gậy gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Gia đình hôm nay, Ace of Wands mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
+                    "reflection_prompt": "Ở khía cạnh động lực, sáng kiến và nhiệt huyết hành động, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong gia đình, Át Gậy gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Gia đình hôm nay, Ace of Wands mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về gia đình.",
+                    "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+                    "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "wands_01",
+                            "card_name_en": "Ace of Wands",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Ace of Wands (Upright) — Trong gia đình, Át Gậy gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "case_index": 36,
+            "case_id": "reading_106",
+            "spread_title_en": "One Card",
+            "focus": "CAREER",
+            "question_vi": "Mình vừa tốt nghiệp và đang tìm việc IT, cần chú ý điều gì?",
+            "cards": [
+                {
+                    "card_id": "pentacles_08",
+                    "orientation": "UPRIGHT"
+                }
+            ],
+            "engines": {
+                "Engine A": {
+                    "interpreter_version": "rule-based-1.0",
+                    "overall_synthesis": "Trong không gian chiêm nghiệm về Sự nghiệp hôm nay, Eight of Pentacles mở ra mạch chiêm nghiệm. Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                    "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+                    "reflection_prompt": "Ở khía cạnh nền tảng thực tế, sức khỏe và nhịp độ bền vững, điều gì đang cần sự chú tâm dịu dàng của bạn lúc này?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Ở khía cạnh công việc, lá bài phản ánh nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+                        }
+                    ]
+                },
+                "Engine B": {
+                    "interpreter_version": "enhanced-offline-2.1-compat",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Sự nghiệp hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+                    "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Ở khía cạnh công việc, lá bài phản ánh nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                },
+                "Engine C": {
+                    "interpreter_version": "enhanced-offline-2.2",
+                    "overall_synthesis": "Tổng hòa các lá bài trong phiên chiêm nghiệm về Sự nghiệp hôm nay, Eight of Pentacles mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về it, tốt nghiệp.",
+                    "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+                    "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                    "positions": [
+                        {
+                            "position_en": "Focal Insight",
+                            "position_vi": "Thông điệp trọng tâm",
+                            "card_id": "pentacles_08",
+                            "card_name_en": "Eight of Pentacles",
+                            "orientation": "UPRIGHT",
+                            "meaning_vi": "Tại vị trí Thông điệp trọng tâm, Eight of Pentacles (Upright) — Ở khía cạnh công việc, lá bài phản ánh nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nhịp độ phối hợp và tính bền bỉ. Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}

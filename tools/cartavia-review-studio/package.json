@@ -1,0 +1,10 @@
+{
+  "name": "cartavia-review-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Development-only local Artwork, Editorial & Blind Human Evaluation Review Studio for CARTAVIA.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

@@ -7,6 +7,6 @@
 - **Safety Violations:** RuleBased=0, Enhanced=0
 - **Placeholder Leakage:** RuleBased=0, Enhanced=0
 - **Suggested Action 25–40 Word Compliance (Enhanced):** 120/120 (100.0%)
-- **Enhanced Offline P95 Latency (JVM Unit Test):** 21.70 ms
+- **Enhanced Offline P95 Latency (JVM Unit Test):** 31.29 ms
 
 *Note: Automated metrics only; human 1–5 rubric evaluation remains PENDING_REVIEW.*

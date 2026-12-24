@@ -1,0 +1,167 @@
+:root {
+  --bg: #1c1b19;
+  --surface: #272522;
+  --elevated: #33302b;
+  --text: #f4efe6;
+  --muted: #c4beb2;
+  --gold: #e2c88b;
+  --border: #3e3b35;
+  --bordeaux: #7a3341;
+  --vellum-bg: #f4efe6;
+  --vellum-text: #1e1d1b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  gap: 12px;
+}
+h1 { margin: 0; font-size: 1.2rem; color: var(--gold); font-family: Georgia, serif; }
+.subtitle { margin: 2px 0 0; font-size: 0.82rem; color: var(--muted); }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.tab {
+  background: var(--elevated);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.tab.active { border-color: var(--gold); color: var(--gold); }
+main { padding: 16px 20px; }
+.panel { display: none; }
+.panel.active { display: block; }
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+select, input, textarea {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 7px 10px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+input[type="search"] { min-width: 240px; }
+.badge {
+  font-size: 0.8rem;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+.split-layout {
+  display: grid;
+  grid-template-columns: 1fr 440px;
+  gap: 16px;
+}
+@media (max-width: 980px) {
+  .split-layout { grid-template-columns: 1fr; }
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+  align-content: start;
+}
+.card-tile {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px;
+  cursor: pointer;
+}
+.card-tile.selected { border-color: var(--gold); }
+.card-tile img, .placeholder-art {
+  width: 100%;
+  aspect-ratio: 3 / 5;
+  object-fit: cover;
+  border-radius: 4px;
+  background: var(--elevated);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 8px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.card-meta { margin-top: 6px; font-size: 0.8rem; }
+.card-meta .id { color: var(--gold); font-family: monospace; font-size: 0.72rem; }
+.inspector {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 14px;
+  position: sticky;
+  top: 12px;
+  max-height: calc(100vh - 24px);
+  overflow-y: auto;
+}
+.preview-stage {
+  padding: 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 10px 0;
+}
+.preview-stage.obsidian { background: #1c1b19; color: #f4efe6; }
+.preview-stage.vellum { background: #f4efe6; color: #1e1d1b; }
+.preview-stage img { width: 100%; border-radius: 4px; border: 1px solid var(--border); }
+.preview-stage img.reversed { transform: rotate(180deg); }
+.btn {
+  background: var(--bordeaux);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 7px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+.btn.secondary { background: var(--elevated); }
+.btn.warn { background: #6b4e1e; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.list-stack { display: grid; gap: 12px; }
+.ed-card, .preview-col, .he-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 14px;
+}
+.flag {
+  display: inline-block;
+  background: #4d2229;
+  color: #ffd7dc;
+  border: 1px solid #8a3c48;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 0.74rem;
+  margin-right: 6px;
+}
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+}
+table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.85rem; }
+th, td { border: 1px solid var(--border); padding: 6px 8px; text-align: left; }
+th { background: var(--elevated); color: var(--gold); }
