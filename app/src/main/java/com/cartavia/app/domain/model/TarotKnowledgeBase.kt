@@ -129,14 +129,18 @@ data class CuratedPromptSpec(
     val id: String,
     val concepts: List<String> = emptyList(),
     val focus: List<String> = emptyList(),
-    val textVi: String
+    val textVi: String,
+    val version: String = "1.0.0",
+    val reviewStatus: String = "APPROVED"
 )
 
 data class CuratedActionSpec(
     val id: String,
     val concepts: List<String> = emptyList(),
     val focus: List<String> = emptyList(),
-    val textVi: String
+    val textVi: String,
+    val version: String = "1.0.0",
+    val reviewStatus: String = "APPROVED"
 )
 
 data class TarotKnowledgeBase(

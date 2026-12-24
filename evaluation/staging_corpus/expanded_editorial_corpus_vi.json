@@ -1,0 +1,6351 @@
+{
+  "schema_version": "1.1.0",
+  "note": "STAGING ONLY — GENERATED_PENDING_REVIEW. Do not ship into production assets without human editorial review.",
+  "relationships": [
+    {
+      "source_id": "major_09",
+      "target_id": "major_00",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Khoảng lặng suy tư sâu sắc giúp bước khởi đầu mới trở nên tỉnh táo thay vì bốc đồng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_06",
+      "target_id": "major_11",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự lựa chọn từ trái tim đi cùng tinh thần công bằng, trách nhiệm giúp quyết định bền vững hơn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_13",
+      "target_id": "major_14",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Sau khi khép lại một giai đoạn cũ, sự điều độ giúp tâm thế hồi phục và ổn định dần trở lại.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_18",
+      "target_id": "swords_01",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Khi sương mù cảm xúc còn dày, một nhát cắt tư duy rành mạch giúp tách bạch sự thật và suy diễn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_03",
+      "target_id": "major_04",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự nuôi dưỡng mềm mại kết hợp cùng khung kỷ luật rõ ràng tạo nên môi trường phát triển bền.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_05",
+      "target_id": "major_00",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Một bên đề cao khuôn khổ truyền thống, bên kia thôi thúc thử nghiệm lối đi mới ít ràng buộc.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_08",
+      "target_id": "major_07",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sức bền điềm tĩnh nâng đỡ cho ý chí tiến bước, tránh việc đốt sức quá nhanh ở chặng đầu.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_10",
+      "target_id": "major_14",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Giữa những xoay vần khó đoán, sự điều độ giúp bạn giữ tay lái ổn định thay vì phản ứng cực đoan.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_11",
+      "target_id": "major_05",
+      "type": "REINFORCING",
+      "synthesis_vi": "Hai lá bài cùng nhấn mạnh chuẩn mực đạo đức, sự minh bạch và trách nhiệm với cam kết đã chọn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_15",
+      "target_id": "major_06",
+      "type": "TENSION",
+      "synthesis_vi": "Sự gắn bó dựa trên thói quen hoặc phụ thuộc cần được phân biệt rõ với lựa chọn tự nguyện lành mạnh.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_16",
+      "target_id": "major_13",
+      "type": "REINFORCING",
+      "synthesis_vi": "Cả hai lá đều báo hiệu những cấu trúc lỗi thời đã đến ngưỡng cần được tháo gỡ để làm mới.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_17",
+      "target_id": "major_19",
+      "type": "REINFORCING",
+      "synthesis_vi": "Niềm hy vọng lặng lẽ đang chuyển hóa thành sự ấm áp, rõ ràng và tin tưởng vào bản thân hơn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_20",
+      "target_id": "major_21",
+      "type": "TRANSITION",
+      "synthesis_vi": "Quá trình nhìn lại và tha thứ cho những gì đã qua giúp bạn khép lại chu kỳ một cách trọn vẹn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_01",
+      "target_id": "major_02",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Hành động chủ động bên ngoài cần đi song hành với trực giác lắng nghe tinh tế bên trong.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_08",
+      "target_id": "major_12",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Bản lĩnh không chỉ nằm ở việc tiến lên mà còn ở sự điềm tĩnh khi cần tạm dừng quan sát.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_19",
+      "target_id": "major_21",
+      "type": "REINFORCING",
+      "synthesis_vi": "Sự minh bạch và ghi nhận thành quả tạo nên cảm giác đủ đầy, sẵn sàng cho chặng mới.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "cups_08",
+      "target_id": "wands_02",
+      "type": "TRANSITION",
+      "synthesis_vi": "Khi can đảm rời khỏi điều không còn nuôi dưỡng mình, tầm nhìn cho hướng đi mới dần mở rộng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "wands_01",
+      "target_id": "wands_03",
+      "type": "REINFORCING",
+      "synthesis_vi": "Tia sáng cảm hứng ban đầu đang tìm thấy tầm nhìn cụ thể để mở rộng quy mô.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "wands_02",
+      "target_id": "pentacles_02",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Việc hoạch định tương lai cần đi kèm khả năng xoay xở linh hoạt nguồn lực trong hiện tại.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "wands_05",
+      "target_id": "cups_02",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Những va chạm quan điểm có thể hạ nhiệt nếu các bên quay lại lắng nghe thiện chí ban đầu.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "wands_06",
+      "target_id": "pentacles_06",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự ghi nhận đạt được sẽ bền hơn khi đi cùng tinh thần chia sẻ và trao đổi công bằng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "wands_07",
+      "target_id": "swords_04",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Thế phòng thủ căng thẳng kéo dài cần được thay bằng một khoảng nghỉ để hồi sức.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "wands_09",
+      "target_id": "major_08",
+      "type": "REINFORCING",
+      "synthesis_vi": "Dù đã trải qua nhiều thử thách gây mệt mỏi, sức bền nội tâm vẫn đủ để bạn đứng vững.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "wands_11",
+      "target_id": "wands_12",
+      "type": "REINFORCING",
+      "synthesis_vi": "Sự tò mò học hỏi kết hợp với nhiệt huyết hành động tạo nên động lực thử nghiệm mạnh mẽ.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "wands_13",
+      "target_id": "wands_14",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sức hút tự tin đi cùng tầm nhìn dài hạn giúp bạn dẫn dắt mục tiêu một cách điềm tĩnh.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "cups_01",
+      "target_id": "cups_02",
+      "type": "REINFORCING",
+      "synthesis_vi": "Cảm xúc cởi mở ban đầu dễ dàng tìm thấy sự đồng điệu và tương tác hai chiều.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "cups_03",
+      "target_id": "cups_10",
+      "type": "REINFORCING",
+      "synthesis_vi": "Niềm vui chia sẻ cùng bạn bè, người thân bồi đắp cảm giác thuộc về và gắn kết.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "cups_04",
+      "target_id": "cups_01",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Sự chán nản thu mình có thể khiến bạn vô tình bỏ qua một cơ hội kết nối mới ngay trước mắt.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "cups_07",
+      "target_id": "swords_01",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Giữa nhiều lựa chọn mộng mơ, tư duy phân tích rõ ràng giúp bạn chọn đúng một ưu tiên thực tế.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "cups_09",
+      "target_id": "cups_04",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Trải bài nhắc đối chiếu giữa sự hài lòng thực sự bên trong và cảm giác hờ hững nhất thời.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "cups_11",
+      "target_id": "cups_13",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự nhạy cảm chân thành được nâng đỡ bởi khả năng thấu cảm điềm tĩnh và ranh giới vững.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "cups_12",
+      "target_id": "swords_12",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Một bên đi theo nhịp cảm xúc dịu dàng, bên kia thúc đẩy hành động lý trí và tốc độ.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "cups_14",
+      "target_id": "pentacles_14",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự chín chắn về cảm xúc kết hợp với nền tảng thực tế vững vàng tạo nên chỗ dựa tin cậy.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "swords_01",
+      "target_id": "swords_02",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Thế giằng co lưỡng lự chỉ được tháo gỡ khi bạn gọi tên thẳng thắn điều mình thực sự biết.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "swords_03",
+      "target_id": "major_17",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Nỗi buồn từ một sự thật khó nghe sẽ dịu lại dần khi bạn cho phép mình bước vào nhịp hồi phục.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "swords_04",
+      "target_id": "major_09",
+      "type": "REINFORCING",
+      "synthesis_vi": "Hai lá cùng nhấn mạnh giá trị của việc tách khỏi tiếng ồn bên ngoài để nạp lại sự tỉnh táo.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "swords_05",
+      "target_id": "swords_06",
+      "type": "TRANSITION",
+      "synthesis_vi": "Sau những tranh cãi hơn thua gây mệt mỏi, lựa chọn lùi lại để giữ bình yên là bước đi khôn ngoan.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "swords_07",
+      "target_id": "major_11",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Lối đi vòng né tránh va chạm được đặt cạnh lời nhắc về sự minh bạch và thẳng thắn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "swords_08",
+      "target_id": "swords_01",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Cảm giác tự bó buộc bởi nỗi sợ sẽ nhẹ dần khi bạn kiểm chứng lại từng giả định bằng lý trí.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "swords_10",
+      "target_id": "wands_01",
+      "type": "TRANSITION",
+      "synthesis_vi": "Khi một giai đoạn kiệt sức thực sự khép lại, tia sáng cho một khởi đầu mới có cơ hội xuất hiện.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "swords_11",
+      "target_id": "swords_13",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự tò mò đặt câu hỏi được rèn giũa thành góc nhìn sắc bén, thẳng thắn nhưng vẫn giữ ranh giới.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "swords_14",
+      "target_id": "major_11",
+      "type": "REINFORCING",
+      "synthesis_vi": "Cả hai lá cùng đề cao tính khách quan, kỷ luật tư duy và quyết định công tâm.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "pentacles_01",
+      "target_id": "pentacles_08",
+      "type": "REINFORCING",
+      "synthesis_vi": "Cơ hội thực tế ban đầu cần được nuôi dưỡng bằng sự kiên trì rèn nghề từng ngày.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "pentacles_02",
+      "target_id": "major_14",
+      "type": "REINFORCING",
+      "synthesis_vi": "Khả năng cân đối nhiều đầu việc cùng lúc phản ánh tinh thần điều độ và linh hoạt.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "pentacles_03",
+      "target_id": "cups_03",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Tinh thần hợp tác chuyên môn đi cùng bầu không khí gắn kết giúp nhóm làm việc hiệu quả.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "pentacles_04",
+      "target_id": "pentacles_06",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Tâm thế giữ chặt vì sợ thiếu được cân đối bởi bài học về sự lưu thông và chia sẻ hợp lý.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "pentacles_05",
+      "target_id": "pentacles_06",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Khi cảm thấy hụt hơi về nguồn lực, việc cởi mở đón nhận sự hỗ trợ xung quanh là rất cần thiết.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "pentacles_07",
+      "target_id": "pentacles_09",
+      "type": "TRANSITION",
+      "synthesis_vi": "Quãng thời gian kiên nhẫn đánh giá và điều chỉnh đang dẫn tới sự tự chủ vững vàng hơn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "pentacles_09",
+      "target_id": "pentacles_13",
+      "type": "REINFORCING",
+      "synthesis_vi": "Sự độc lập chín chắn đi cùng khả năng chăm sóc bản thân và không gian sống chu đáo.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "pentacles_11",
+      "target_id": "pentacles_03",
+      "type": "REINFORCING",
+      "synthesis_vi": "Tinh thần ham học từ nền tảng cơ bản rất phù hợp để tham gia môi trường rèn luyện thực tế.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "pentacles_12",
+      "target_id": "wands_08",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Nhịp bước chậm rãi chắc chắn giúp kiềm lại sự nôn nóng muốn thấy kết quả ngay lập tức.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "pentacles_13",
+      "target_id": "cups_13",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự chăm lo thiết thực trong đời sống kết hợp với sự thấu cảm tạo nên sự nâng đỡ trọn vẹn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "pentacles_14",
+      "target_id": "major_04",
+      "type": "REINFORCING",
+      "synthesis_vi": "Hai lá cùng đại diện cho năng lực quản trị nguồn lực ổn định và trách nhiệm dài hạn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_00",
+      "target_id": "wands_11",
+      "type": "REINFORCING",
+      "synthesis_vi": "Tinh thần sẵn sàng thử nghiệm cái mới đang được tiếp thêm sự hào hứng trong sáng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_07",
+      "target_id": "wands_06",
+      "type": "REINFORCING",
+      "synthesis_vi": "Nỗ lực giữ vững tay lái qua thử thách đang tiến gần đến bước được ghi nhận xứng đáng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "source_id": "major_12",
+      "target_id": "swords_04",
+      "type": "REINFORCING",
+      "synthesis_vi": "Chủ động dừng lại trước khi kiệt sức giúp bạn nhìn ra góc khuất mà khi vội vã dễ bỏ sót.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    }
+  ],
+  "fragments": [
+    {
+      "id": "frag_lov_first_date_01",
+      "concepts": [
+        "EXPLORATION",
+        "CURIOSITY",
+        "BEGINNING",
+        "TRUST"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "intent": [
+        "RELATIONSHIP_CLARITY",
+        "TIMING_EXPLORATION"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "WARM_ENCOURAGING",
+      "text_vi": "Trong giai đoạn mới tìm hiểu, sự thoải mái tự nhiên quan trọng hơn việc cố gắng gây ấn tượng; hãy quan sát cách hai người lắng nghe nhau qua từng cuộc trò chuyện nhỏ.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "love_first_date"
+      ]
+    },
+    {
+      "id": "frag_lov_long_dist_01",
+      "concepts": [
+        "PATIENCE",
+        "COMMUNICATION",
+        "COMMITMENT"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "intent": [
+        "RELATIONSHIP_CLARITY",
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "PRESENT",
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "WARM_GENTLE",
+      "text_vi": "Khoảng cách địa lý dễ làm những điều chưa nói thành nỗi lo; duy trì lịch trò chuyện ngắn nhưng đều đặn và rõ ràng kỳ vọng sẽ giúp cả hai an tâm hơn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "love_long_distance"
+      ]
+    },
+    {
+      "id": "frag_lov_breakup_01",
+      "concepts": [
+        "LETTING_GO",
+        "SELF_COMPASSION",
+        "RECOVERY"
+      ],
+      "focus": [
+        "LOVE",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "EMOTIONAL_SUPPORT",
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "PAST",
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "GENTLE_SUPPORTIVE",
+      "text_vi": "Sau khi một mối quan hệ khép lại, việc vừa thấy nhẹ nhõm vừa thấy trống trải là điều bình thường; hãy cho mình thời gian thu hồi sự chú ý về nhịp sống riêng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "love_breakup"
+      ]
+    },
+    {
+      "id": "frag_lov_reconcile_01",
+      "concepts": [
+        "RECONCILIATION",
+        "ACCOUNTABILITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "intent": [
+        "RELATIONSHIP_CLARITY",
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE",
+        "FUTURE"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Nếu cân nhắc nối lại kết nối cũ, điều quyết định không nằm ở cảm xúc nhất thời mà ở việc cả hai có sẵn sàng sửa những thói quen từng gây tổn thương hay không.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "love_reconciliation",
+        "family_reconciliation"
+      ]
+    },
+    {
+      "id": "frag_lov_proposal_01",
+      "concepts": [
+        "COMMITMENT",
+        "INTEGRITY",
+        "MUTUAL_SUPPORT"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "RELATIONSHIP_CLARITY"
+      ],
+      "position": [
+        "PRESENT",
+        "FUTURE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Một cam kết dài hạn đứng vững trên sự đồng thuận về giá trị sống và cảm giác an toàn khi cùng đối mặt với những việc đời thường nhất.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "love_proposal"
+      ]
+    },
+    {
+      "id": "frag_car_interview_01",
+      "concepts": [
+        "COURAGE",
+        "CLARITY",
+        "SELF_TRUST"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "intent": [
+        "CAREER_DIRECTION",
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "WARM_ENCOURAGING",
+      "text_vi": "Trước buổi trao đổi quan trọng, sự chuẩn bị gọn gàng về các ví dụ thực tế bạn từng làm sẽ giúp giảm hồi hộp hơn nhiều so với việc cố đoán câu hỏi.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "career_interview"
+      ]
+    },
+    {
+      "id": "frag_car_promotion_01",
+      "concepts": [
+        "RECOGNITION",
+        "RESPONSIBILITY",
+        "PRIORITIZATION"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "intent": [
+        "CAREER_DIRECTION",
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "PRESENT",
+        "FUTURE"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Cơ hội bước lên vai trò mới đòi hỏi không chỉ năng lực chuyên môn mà còn cách bạn phân bổ thời gian và giữ ranh giới trước các đầu việc phát sinh.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "career_promotion"
+      ]
+    },
+    {
+      "id": "frag_car_colleague_01",
+      "concepts": [
+        "COMMUNICATION",
+        "HEALTHY_BOUNDARIES",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "intent": [
+        "CONFLICT_RESOLUTION",
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Khi bất đồng nơi làm việc xảy ra, việc tách rõ sự khác biệt về cách làm khỏi giá trị cá nhân giúp bạn trao đổi thẳng thắn mà không bị cuốn vào căng thẳng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "career_colleague_conflict"
+      ]
+    },
+    {
+      "id": "frag_car_change_01",
+      "concepts": [
+        "ADAPTABILITY",
+        "RESOURCE_MANAGEMENT",
+        "COURAGE"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "CAREER_DIRECTION"
+      ],
+      "position": [
+        "PRESENT",
+        "CHALLENGE",
+        "FUTURE"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Chuyển hướng nghề nghiệp là quá trình cần vừa sự can đảm thử cái mới vừa kế hoạch dự phòng thực tế cho giai đoạn chuyển tiếp.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "career_change"
+      ]
+    },
+    {
+      "id": "frag_fam_disagree_01",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "EMOTIONAL_AWARENESS",
+        "PATIENCE"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "intent": [
+        "CONFLICT_RESOLUTION",
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Bất đồng trong gia đình thường xuất phát từ cách thể hiện sự quan tâm khác nhau qua từng thế hệ; giữ sự điềm tĩnh giúp bạn bảo vệ quan điểm mà vẫn giữ tôn trọng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "family_disagreement"
+      ]
+    },
+    {
+      "id": "frag_fam_reconcile_01",
+      "concepts": [
+        "RECONCILIATION",
+        "ACCEPTANCE",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "intent": [
+        "CONFLICT_RESOLUTION",
+        "RELATIONSHIP_CLARITY"
+      ],
+      "position": [
+        "ADVICE",
+        "FUTURE"
+      ],
+      "tone": "WARM_GENTLE",
+      "text_vi": "Hòa giải với người thân không đòi hỏi phải quên hết chuyện cũ ngay lập tức, mà bắt đầu từ một cử chỉ lắng nghe nhỏ và thiện chí mở lại đối thoại.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "family_reconciliation"
+      ]
+    },
+    {
+      "id": "frag_fam_celebrate_01",
+      "concepts": [
+        "RECOGNITION",
+        "MUTUAL_SUPPORT",
+        "CONNECTION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "intent": [
+        "SELF_REFLECTION",
+        "RELATIONSHIP_CLARITY"
+      ],
+      "position": [
+        "PRESENT",
+        "FUTURE"
+      ],
+      "tone": "WARM_ENCOURAGING",
+      "text_vi": "Khi chứng kiến bước tiến của người thân, sự ghi nhận chân thành và không so sánh giúp niềm vui chung trở nên nhẹ nhàng và gắn bó hơn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "family_milestone"
+      ]
+    },
+    {
+      "id": "frag_fam_care_01",
+      "concepts": [
+        "REST",
+        "RESOURCE_MANAGEMENT",
+        "SELF_COMPASSION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "intent": [
+        "EMOTIONAL_SUPPORT",
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "PRESENT",
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "GENTLE_SUPPORTIVE",
+      "text_vi": "Chăm lo cho người thân ở xa hay đang cần hỗ trợ rất dễ khiến bạn quên phần sức của mình; chia sẻ trách nhiệm hợp lý giúp bạn đi đường dài bền hơn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "family_caregiving"
+      ]
+    },
+    {
+      "id": "frag_grw_sadness_01",
+      "concepts": [
+        "EMOTIONAL_AWARENESS",
+        "SELF_COMPASSION",
+        "REST"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "intent": [
+        "EMOTIONAL_SUPPORT",
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "GENTLE_SUPPORTIVE",
+      "text_vi": "Khi tâm trạng chùng xuống, việc thừa nhận mình đang mệt mà không tự ép phải lạc quan gượng gạo đã là một bước chăm sóc bản thân tử tế.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "growth_sadness"
+      ]
+    },
+    {
+      "id": "frag_grw_lost_01",
+      "concepts": [
+        "PERSPECTIVE_SHIFT",
+        "PRIORITIZATION",
+        "GROUNDING"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER",
+        "GENERAL"
+      ],
+      "intent": [
+        "SELF_REFLECTION",
+        "TIMING_EXPLORATION"
+      ],
+      "position": [
+        "PRESENT",
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Lúc cảm thấy mất phương hướng, thay vì cố nhìn bản đồ cả năm năm tới, hãy thu gọn tiêu cự về một việc mang lại cảm giác rõ ràng ngay tuần này.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "growth_lost_direction"
+      ]
+    },
+    {
+      "id": "frag_grw_recovery_01",
+      "concepts": [
+        "RECOVERY",
+        "RENEWAL",
+        "COURAGE"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "intent": [
+        "EMOTIONAL_SUPPORT",
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "PAST",
+        "PRESENT",
+        "FUTURE"
+      ],
+      "tone": "WARM_GENTLE",
+      "text_vi": "Đi qua biến cố không có nghĩa là bạn phải quay lại y hệt phiên bản cũ; mỗi vết xước được chăm sóc đúng cách đều đang dạy bạn biết điều gì thực sự quan trọng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "growth_setback_recovery"
+      ]
+    },
+    {
+      "id": "frag_grw_new_beg_01",
+      "concepts": [
+        "BEGINNING",
+        "CREATIVE_SPARK",
+        "PERSONAL_AGENCY"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER",
+        "GENERAL"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "TIMING_EXPLORATION"
+      ],
+      "position": [
+        "PRESENT",
+        "FUTURE",
+        "ADVICE"
+      ],
+      "tone": "WARM_ENCOURAGING",
+      "text_vi": "Một chương mới mở ra rõ nhất khi bạn chọn chủ động đặt viên gạch đầu tiên bằng chính nhịp độ phù hợp với mình.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "scenarios": [
+        "growth_new_beginning"
+      ]
+    },
+    {
+      "id": "frag_pos_past_01",
+      "concepts": [
+        "COMPLETION",
+        "ACCEPTANCE",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "SELF_REFLECTION",
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "PAST"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Những trải nghiệm ở vị trí Quá khứ không nhằm giữ bạn ở lại phía sau, mà để bạn nhận ra thói quen và bài học nào đang theo mình đến hiện tại.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_pos_past_02",
+      "concepts": [
+        "INNER_CONFLICT",
+        "LETTING_GO"
+      ],
+      "focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "SELF_REFLECTION",
+        "CONFLICT_RESOLUTION"
+      ],
+      "position": [
+        "PAST"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Nền tảng trước đây từng có lúc căng thẳng hoặc giằng co, nhưng chính quãng đó đã giúp bạn hiểu rõ hơn giới hạn chịu đựng của bản thân.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_pos_present_01",
+      "concepts": [
+        "GROUNDING",
+        "PERSONAL_AGENCY",
+        "CLARITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "PRESENT"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Ở điểm đứng Hiện tại, yếu tố quan trọng nhất là mức độ tỉnh táo và quyền chủ động bạn đang có trong cách phản hồi với hoàn cảnh.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_pos_challenge_01",
+      "concepts": [
+        "EXPECTATIONS",
+        "INNER_CONFLICT",
+        "UNCERTAINTY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "CONFLICT_RESOLUTION"
+      ],
+      "position": [
+        "CHALLENGE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Thử thách ở vị trí này thường không nằm ở ngoại cảnh hoàn toàn, mà ở sự giằng co giữa kỳ vọng quá cao và nỗi ngại sai.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_pos_challenge_02",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "PRIORITIZATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "FAMILY"
+      ],
+      "intent": [
+        "CONFLICT_RESOLUTION",
+        "CAREER_DIRECTION"
+      ],
+      "position": [
+        "CHALLENGE"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Điểm nghẽn dễ gặp lúc này là ôm đồm quá nhiều yêu cầu cùng lúc khiến sự tập trung bị phân tán.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_pos_advice_01",
+      "concepts": [
+        "CONSISTENCY",
+        "DISCIPLINE",
+        "TIMING"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "TIMING_EXPLORATION"
+      ],
+      "position": [
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lời khuyên thiết thực nhất là chọn một nhịp độ đủ đều để duy trì lâu dài, thay vì dồn hết sức vào một đợt bùng nổ ngắn rồi kiệt lực.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_pos_advice_02",
+      "concepts": [
+        "VULNERABILITY",
+        "COMMUNICATION",
+        "SELF_TRUST"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "RELATIONSHIP_CLARITY",
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "ADVICE"
+      ],
+      "tone": "WARM_GENTLE",
+      "text_vi": "Sự thành thật nhẹ nhàng với cảm xúc của chính mình sẽ mở ra không gian đối thoại an toàn hơn so với việc im lặng chịu đựng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_pos_future_01",
+      "concepts": [
+        "TIMING",
+        "ADAPTABILITY",
+        "RENEWAL"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "TIMING_EXPLORATION",
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "FUTURE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Xu hướng phía trước không phải một kịch bản đóng khung sẵn, mà phản ánh hướng dịch chuyển tự nhiên nếu bạn giữ cách tiếp cận hiện tại.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_pos_future_02",
+      "concepts": [
+        "COMPLETION",
+        "RECOGNITION",
+        "STABILITY"
+      ],
+      "focus": [
+        "CAREER",
+        "FAMILY",
+        "GENERAL"
+      ],
+      "intent": [
+        "CAREER_DIRECTION",
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "FUTURE"
+      ],
+      "tone": "WARM_ENCOURAGING",
+      "text_vi": "Khi những bước chuẩn bị nhỏ được tích lũy đủ lâu, bức tranh phía trước hứa hẹn sự ổn định rõ nét và cảm giác làm chủ tốt hơn.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_int_timing_01",
+      "concepts": [
+        "TIMING",
+        "PATIENCE",
+        "GROUNDING"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "TIMING_EXPLORATION"
+      ],
+      "position": [
+        "PRESENT",
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Thay vì hỏi khi nào mọi thứ tự động thay đổi, câu hỏi hữu ích hơn lúc này là điều gì cần chín muồi thêm trước khi bạn hành động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_int_decision_02",
+      "concepts": [
+        "PRIORITIZATION",
+        "ACCOUNTABILITY",
+        "INTEGRITY"
+      ],
+      "focus": [
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "intent": [
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Khi đứng trước hai phương án đều có mặt được và mất, hãy chọn hướng đi phù hợp nhất với giá trị cốt lõi mà bạn sẵn sàng chịu trách nhiệm.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_int_support_02",
+      "concepts": [
+        "REST",
+        "SELF_COMPASSION",
+        "BALANCE"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "LOVE",
+        "FAMILY",
+        "GENERAL"
+      ],
+      "intent": [
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "GENTLE_SUPPORTIVE",
+      "text_vi": "Cơ thể và tâm trí luôn gửi tín hiệu trước khi bạn thực sự quá tải; hạ bớt một kỳ vọng không cấp bách hôm nay là lựa chọn khôn ngoan.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "frag_int_reflect_02",
+      "concepts": [
+        "SELF_DISCOVERY",
+        "PERSPECTIVE_SHIFT",
+        "INTEGRITY"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "intent": [
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "PAST",
+        "PRESENT",
+        "FUTURE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nhìn lại chính mình qua lăng kính trung thực nhưng không phán xét giúp bạn tách biệt giữa điều mình thật sự muốn và điều đang làm theo thói quen.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_00_up",
+      "applicable_cards": [
+        "major_00"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "HEALTHY_BOUNDARIES",
+        "EXPLORATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Fool ở chiều Upright gợi mở điểm tựa từ khởi đầu mới, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_00_rev",
+      "applicable_cards": [
+        "major_00"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "UNCERTAINTY",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Fool xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát do dự trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_01_up",
+      "applicable_cards": [
+        "major_01"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "RESOURCE_MANAGEMENT",
+        "PRIORITIZATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Magician ở chiều Upright gợi mở điểm tựa từ chủ động, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_01_rev",
+      "applicable_cards": [
+        "major_01"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "ACCEPTANCE",
+        "REST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Magician xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát phân tán trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_02_up",
+      "applicable_cards": [
+        "major_02"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES",
+        "TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The High Priestess ở chiều Upright gợi mở điểm tựa từ trực giác, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_02_rev",
+      "applicable_cards": [
+        "major_02"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CONNECTION",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The High Priestess xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát bỏ qua trực giác trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_03_up",
+      "applicable_cards": [
+        "major_03"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Empress ở chiều Upright gợi mở điểm tựa từ nuôi dưỡng, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_03_rev",
+      "applicable_cards": [
+        "major_03"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "RECOVERY",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Empress xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát kiệt sức trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_04_up",
+      "applicable_cards": [
+        "major_04"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Emperor ở chiều Upright gợi mở điểm tựa từ cấu trúc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_04_rev",
+      "applicable_cards": [
+        "major_04"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CONFLICT",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Emperor xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát cứng nhắc trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_05_up",
+      "applicable_cards": [
+        "major_05"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "STABILITY",
+        "EXPLORATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Hierophant ở chiều Upright gợi mở điểm tựa từ truyền thống, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_05_rev",
+      "applicable_cards": [
+        "major_05"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "EXPECTATIONS",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Hierophant xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát khuôn sáo trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_06_up",
+      "applicable_cards": [
+        "major_06"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES",
+        "TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Lovers ở chiều Upright gợi mở điểm tựa từ hòa hợp, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_06_rev",
+      "applicable_cards": [
+        "major_06"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "CONFLICT",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Lovers xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát mâu thuẫn giá trị trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_07_up",
+      "applicable_cards": [
+        "major_07"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "EMOTIONAL_AWARENESS",
+        "PRIORITIZATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Chariot ở chiều Upright gợi mở điểm tựa từ ý chí, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_07_rev",
+      "applicable_cards": [
+        "major_07"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "ACCEPTANCE",
+        "REST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Chariot xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát mất lái trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_08_up",
+      "applicable_cards": [
+        "major_08"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Strength ở chiều Upright gợi mở điểm tựa từ kiên nhẫn, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_08_rev",
+      "applicable_cards": [
+        "major_08"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "INNER_CONFLICT",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Strength xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát tự ti trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_09_up",
+      "applicable_cards": [
+        "major_09"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES",
+        "SELF_DISCOVERY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Hermit ở chiều Upright gợi mở điểm tựa từ chiêm nghiệm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_09_rev",
+      "applicable_cards": [
+        "major_09"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Hermit xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát cô lập trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_10_up",
+      "applicable_cards": [
+        "major_10"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "HEALTHY_BOUNDARIES",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Wheel of Fortune ở chiều Upright gợi mở điểm tựa từ chu kỳ, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_10_rev",
+      "applicable_cards": [
+        "major_10"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "TRANSFORMATION",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Wheel of Fortune xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát kháng cự thay đổi trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_11_up",
+      "applicable_cards": [
+        "major_11"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "RESPONSIBILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Justice ở chiều Upright gợi mở điểm tựa từ công bằng, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_11_rev",
+      "applicable_cards": [
+        "major_11"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Justice xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát thiên vị trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_12_up",
+      "applicable_cards": [
+        "major_12"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "REST",
+        "HEALTHY_BOUNDARIES",
+        "EXPLORATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Hanged Man ở chiều Upright gợi mở điểm tựa từ đổi góc nhìn, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_12_rev",
+      "applicable_cards": [
+        "major_12"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Hanged Man xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát bế tắc trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_13_up",
+      "applicable_cards": [
+        "major_13"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "TRANSFORMATION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Death ở chiều Upright gợi mở điểm tựa từ khép lại, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_13_rev",
+      "applicable_cards": [
+        "major_13"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "TRANSFORMATION",
+        "RECOVERY",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Death xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát sợ kết thúc trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_14_up",
+      "applicable_cards": [
+        "major_14"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "RECOVERY",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Temperance ở chiều Upright gợi mở điểm tựa từ hài hòa, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_14_rev",
+      "applicable_cards": [
+        "major_14"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "RECOVERY",
+        "BALANCE",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Temperance xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát mất cân bằng trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_15_up",
+      "applicable_cards": [
+        "major_15"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "LETTING_GO",
+        "EXPECTATIONS"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Devil ở chiều Upright gợi mở điểm tựa từ nhận diện ràng buộc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_15_rev",
+      "applicable_cards": [
+        "major_15"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INDEPENDENCE",
+        "LETTING_GO",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Devil xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát giải thoát trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_16_up",
+      "applicable_cards": [
+        "major_16"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "TRANSFORMATION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Tower ở chiều Upright gợi mở điểm tựa từ thức tỉnh đột ngột, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_16_rev",
+      "applicable_cards": [
+        "major_16"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Tower xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát né tránh sự thật trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_17_up",
+      "applicable_cards": [
+        "major_17"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES",
+        "TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Star ở chiều Upright gợi mở điểm tựa từ hy vọng, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_17_rev",
+      "applicable_cards": [
+        "major_17"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "TRUST",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Star xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát mệt mỏi tinh thần trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_18_up",
+      "applicable_cards": [
+        "major_18"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES",
+        "TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Moon ở chiều Upright gợi mở điểm tựa từ tiềm thức, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_18_rev",
+      "applicable_cards": [
+        "major_18"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "STABILITY",
+        "COURAGE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Moon xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát sáng tỏ dần trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_19_up",
+      "applicable_cards": [
+        "major_19"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE",
+        "SELF_DISCOVERY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The Sun ở chiều Upright gợi mở điểm tựa từ rạng rỡ, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_19_rev",
+      "applicable_cards": [
+        "major_19"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "EXPECTATIONS",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The Sun xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát áp lực tỏa sáng trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_20_up",
+      "applicable_cards": [
+        "major_20"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "TRANSFORMATION",
+        "HEALTHY_BOUNDARIES",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Judgement ở chiều Upright gợi mở điểm tựa từ thức tỉnh, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_20_rev",
+      "applicable_cards": [
+        "major_20"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "ACCEPTANCE",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Judgement xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát tự phê bình trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_21_up",
+      "applicable_cards": [
+        "major_21"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "HEALTHY_BOUNDARIES",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá The World ở chiều Upright gợi mở điểm tựa từ trọn vẹn, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_major_21_rev",
+      "applicable_cards": [
+        "major_21"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "COMPLETION",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi The World xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát dang dở trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_01_up",
+      "applicable_cards": [
+        "wands_01"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Ace of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_01_rev",
+      "applicable_cards": [
+        "wands_01"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Ace of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_02_up",
+      "applicable_cards": [
+        "wands_02"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Two of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_02_rev",
+      "applicable_cards": [
+        "wands_02"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Two of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_03_up",
+      "applicable_cards": [
+        "wands_03"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Three of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_03_rev",
+      "applicable_cards": [
+        "wands_03"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Three of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_04_up",
+      "applicable_cards": [
+        "wands_04"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Four of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_04_rev",
+      "applicable_cards": [
+        "wands_04"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Four of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_05_up",
+      "applicable_cards": [
+        "wands_05"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONFLICT",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Five of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_05_rev",
+      "applicable_cards": [
+        "wands_05"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "CONFLICT",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Five of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_06_up",
+      "applicable_cards": [
+        "wands_06"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Six of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_06_rev",
+      "applicable_cards": [
+        "wands_06"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "EXPECTATIONS"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Six of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_07_up",
+      "applicable_cards": [
+        "wands_07"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Seven of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_07_rev",
+      "applicable_cards": [
+        "wands_07"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Seven of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_08_up",
+      "applicable_cards": [
+        "wands_08"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Eight of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_08_rev",
+      "applicable_cards": [
+        "wands_08"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Eight of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_09_up",
+      "applicable_cards": [
+        "wands_09"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Nine of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_09_rev",
+      "applicable_cards": [
+        "wands_09"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Nine of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_10_up",
+      "applicable_cards": [
+        "wands_10"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Ten of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_10_rev",
+      "applicable_cards": [
+        "wands_10"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Ten of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_11_up",
+      "applicable_cards": [
+        "wands_11"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "EXPLORATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Page of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_11_rev",
+      "applicable_cards": [
+        "wands_11"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Page of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_12_up",
+      "applicable_cards": [
+        "wands_12"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Knight of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_12_rev",
+      "applicable_cards": [
+        "wands_12"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Knight of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_13_up",
+      "applicable_cards": [
+        "wands_13"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Queen of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_13_rev",
+      "applicable_cards": [
+        "wands_13"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "EMOTIONAL_AWARENESS",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Queen of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_14_up",
+      "applicable_cards": [
+        "wands_14"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá King of Wands ở chiều Upright gợi mở điểm tựa từ gậy, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_wands_14_rev",
+      "applicable_cards": [
+        "wands_14"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi King of Wands xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_01_up",
+      "applicable_cards": [
+        "cups_01"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "CONNECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Ace of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_01_rev",
+      "applicable_cards": [
+        "cups_01"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Ace of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_02_up",
+      "applicable_cards": [
+        "cups_02"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Two of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_02_rev",
+      "applicable_cards": [
+        "cups_02"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "UNCERTAINTY",
+        "CONNECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Two of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_03_up",
+      "applicable_cards": [
+        "cups_03"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "CONNECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Three of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_03_rev",
+      "applicable_cards": [
+        "cups_03"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Three of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_04_up",
+      "applicable_cards": [
+        "cups_04"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Four of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_04_rev",
+      "applicable_cards": [
+        "cups_04"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Four of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_05_up",
+      "applicable_cards": [
+        "cups_05"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "CONFLICT"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Five of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_05_rev",
+      "applicable_cards": [
+        "cups_05"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Five of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_06_up",
+      "applicable_cards": [
+        "cups_06"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Six of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_06_rev",
+      "applicable_cards": [
+        "cups_06"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Six of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_07_up",
+      "applicable_cards": [
+        "cups_07"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Seven of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_07_rev",
+      "applicable_cards": [
+        "cups_07"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Seven of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_08_up",
+      "applicable_cards": [
+        "cups_08"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Eight of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_08_rev",
+      "applicable_cards": [
+        "cups_08"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Eight of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_09_up",
+      "applicable_cards": [
+        "cups_09"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Nine of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_09_rev",
+      "applicable_cards": [
+        "cups_09"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Nine of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_10_up",
+      "applicable_cards": [
+        "cups_10"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "RESPONSIBILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Ten of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_10_rev",
+      "applicable_cards": [
+        "cups_10"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Ten of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_11_up",
+      "applicable_cards": [
+        "cups_11"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Page of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_11_rev",
+      "applicable_cards": [
+        "cups_11"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "UNCERTAINTY",
+        "CONNECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Page of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_12_up",
+      "applicable_cards": [
+        "cups_12"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Knight of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_12_rev",
+      "applicable_cards": [
+        "cups_12"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Knight of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_13_up",
+      "applicable_cards": [
+        "cups_13"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Queen of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_13_rev",
+      "applicable_cards": [
+        "cups_13"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Queen of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_14_up",
+      "applicable_cards": [
+        "cups_14"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "RESPONSIBILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá King of Cups ở chiều Upright gợi mở điểm tựa từ cốc, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_cups_14_rev",
+      "applicable_cards": [
+        "cups_14"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi King of Cups xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_01_up",
+      "applicable_cards": [
+        "swords_01"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "CLARITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Ace of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_01_rev",
+      "applicable_cards": [
+        "swords_01"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Ace of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_02_up",
+      "applicable_cards": [
+        "swords_02"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Two of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_02_rev",
+      "applicable_cards": [
+        "swords_02"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Two of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_03_up",
+      "applicable_cards": [
+        "swords_03"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "CLARITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Three of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_03_rev",
+      "applicable_cards": [
+        "swords_03"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Three of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_04_up",
+      "applicable_cards": [
+        "swords_04"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Four of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_04_rev",
+      "applicable_cards": [
+        "swords_04"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Four of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_05_up",
+      "applicable_cards": [
+        "swords_05"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Five of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_05_rev",
+      "applicable_cards": [
+        "swords_05"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Five of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_06_up",
+      "applicable_cards": [
+        "swords_06"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Six of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_06_rev",
+      "applicable_cards": [
+        "swords_06"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Six of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_07_up",
+      "applicable_cards": [
+        "swords_07"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Seven of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_07_rev",
+      "applicable_cards": [
+        "swords_07"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Seven of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_08_up",
+      "applicable_cards": [
+        "swords_08"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Eight of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_08_rev",
+      "applicable_cards": [
+        "swords_08"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Eight of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_09_up",
+      "applicable_cards": [
+        "swords_09"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Nine of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_09_rev",
+      "applicable_cards": [
+        "swords_09"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Nine of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_10_up",
+      "applicable_cards": [
+        "swords_10"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Ten of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_10_rev",
+      "applicable_cards": [
+        "swords_10"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Ten of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_11_up",
+      "applicable_cards": [
+        "swords_11"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Page of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_11_rev",
+      "applicable_cards": [
+        "swords_11"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Page of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_12_up",
+      "applicable_cards": [
+        "swords_12"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Knight of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_12_rev",
+      "applicable_cards": [
+        "swords_12"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Knight of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_13_up",
+      "applicable_cards": [
+        "swords_13"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Queen of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_13_rev",
+      "applicable_cards": [
+        "swords_13"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Queen of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_14_up",
+      "applicable_cards": [
+        "swords_14"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá King of Swords ở chiều Upright gợi mở điểm tựa từ kiếm, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_swords_14_rev",
+      "applicable_cards": [
+        "swords_14"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi King of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_01_up",
+      "applicable_cards": [
+        "pentacles_01"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Ace of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_01_rev",
+      "applicable_cards": [
+        "pentacles_01"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Ace of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_02_up",
+      "applicable_cards": [
+        "pentacles_02"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Two of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_02_rev",
+      "applicable_cards": [
+        "pentacles_02"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Two of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_03_up",
+      "applicable_cards": [
+        "pentacles_03"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Three of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_03_rev",
+      "applicable_cards": [
+        "pentacles_03"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Three of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_04_up",
+      "applicable_cards": [
+        "pentacles_04"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Four of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_04_rev",
+      "applicable_cards": [
+        "pentacles_04"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Four of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_05_up",
+      "applicable_cards": [
+        "pentacles_05"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONFLICT",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Five of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_05_rev",
+      "applicable_cards": [
+        "pentacles_05"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "CONFLICT",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Five of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_06_up",
+      "applicable_cards": [
+        "pentacles_06"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Six of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_06_rev",
+      "applicable_cards": [
+        "pentacles_06"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "EXPECTATIONS"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Six of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_07_up",
+      "applicable_cards": [
+        "pentacles_07"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Seven of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_07_rev",
+      "applicable_cards": [
+        "pentacles_07"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Seven of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_08_up",
+      "applicable_cards": [
+        "pentacles_08"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Eight of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_08_rev",
+      "applicable_cards": [
+        "pentacles_08"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Eight of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_09_up",
+      "applicable_cards": [
+        "pentacles_09"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Nine of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_09_rev",
+      "applicable_cards": [
+        "pentacles_09"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Nine of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_10_up",
+      "applicable_cards": [
+        "pentacles_10"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Ten of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_10_rev",
+      "applicable_cards": [
+        "pentacles_10"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Ten of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_11_up",
+      "applicable_cards": [
+        "pentacles_11"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "EXPLORATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Page of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_11_rev",
+      "applicable_cards": [
+        "pentacles_11"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Page of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_12_up",
+      "applicable_cards": [
+        "pentacles_12"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Knight of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_12_rev",
+      "applicable_cards": [
+        "pentacles_12"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Knight of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_13_up",
+      "applicable_cards": [
+        "pentacles_13"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá Queen of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_13_rev",
+      "applicable_cards": [
+        "pentacles_13"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi Queen of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_14_up",
+      "applicable_cards": [
+        "pentacles_14"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lá King of Pentacles ở chiều Upright gợi mở điểm tựa từ tiền, giúp bạn quan sát tình huống với sự tỉnh táo và chủ động.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "stg_frag_pentacles_14_rev",
+      "applicable_cards": [
+        "pentacles_14"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi King of Pentacles xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "prm_car_02",
+      "concepts": [
+        "PRIORITIZATION",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "text_vi": "Trong danh sách việc cần làm tuần này, đâu là một đầu việc mang lại tác động rõ ràng nhất nếu bạn tập trung hoàn thành?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_car_03",
+      "concepts": [
+        "SELF_TRUST",
+        "COURAGE"
+      ],
+      "focus": [
+        "CAREER",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Nếu tạm gác nỗi ngại bị đánh giá sang một bên, bước đi nghề nghiệp nào khiến bạn thấy hứng thú tìm hiểu thêm?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_car_04",
+      "concepts": [
+        "ADAPTABILITY",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "focus": [
+        "CAREER",
+        "GENERAL"
+      ],
+      "text_vi": "Phản hồi hoặc sự chững lại gần đây đang gợi ý bạn cần điều chỉnh kỹ năng hay cách trình bày nào?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_car_05",
+      "concepts": [
+        "ACCOUNTABILITY",
+        "RESPONSIBILITY"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "text_vi": "Phần nào trong kết quả hiện tại thuộc về lựa chọn chủ động của bạn, và phần nào nằm ngoài tầm kiểm soát?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_lov_02",
+      "concepts": [
+        "COMMUNICATION",
+        "VULNERABILITY"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "text_vi": "Có cảm xúc thật nào bạn đang giữ lại vì sợ làm đối phương khó xử, nhưng nếu nói ra dịu dàng sẽ giúp hai người hiểu nhau hơn?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_lov_03",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "SELF_COMPASSION"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "text_vi": "Ranh giới nào bạn cần giữ cho riêng mình để vẫn cảm thấy bình yên ngay cả khi đồng hành cùng người khác?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_lov_04",
+      "concepts": [
+        "EXPECTATIONS",
+        "TRUST"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "text_vi": "Kỳ vọng của bạn lúc này xuất phát từ nhu cầu gắn kết thực sự hay từ nỗi sợ bị bỏ rơi?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_lov_05",
+      "concepts": [
+        "RECONCILIATION",
+        "INTEGRITY"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "text_vi": "Điều kiện tối thiểu nào cần có để cả hai phía cùng cảm thấy được tôn trọng khi bước tiếp?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_fam_02",
+      "concepts": [
+        "PATIENCE",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "text_vi": "Khi đặt mình vào hoàn cảnh của người thân, điều gì khiến họ có phản ứng như vậy?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_fam_03",
+      "concepts": [
+        "MUTUAL_SUPPORT",
+        "BALANCE"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "text_vi": "Bạn có thể chia sẻ gánh nặng hoặc nhờ sự hỗ trợ từ ai trong gia đình để không phải tự gánh một mình?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_fam_04",
+      "concepts": [
+        "RECOGNITION",
+        "CONNECTION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "text_vi": "Một lời ghi nhận hoặc hỏi thăm cụ thể nào bạn muốn gửi tới người thân trong tuần này?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_grw_02",
+      "concepts": [
+        "EMOTIONAL_AWARENESS",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Cảm xúc nào đang lặp lại nhiều nhất trong vài ngày qua, và nó đang cố bảo vệ nhu cầu gì bên trong bạn?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_grw_03",
+      "concepts": [
+        "REST",
+        "GROUNDING"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Hoạt động đời thường nào giúp bạn cảm thấy đầu óc nhẹ nhõm và có mặt ở hiện tại rõ nhất?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_grw_04",
+      "concepts": [
+        "INNER_CONFLICT",
+        "CLARITY"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER",
+        "LOVE"
+      ],
+      "text_vi": "Hai tiếng nói đang giằng co trong bạn thực chất đều đang muốn bảo vệ điều gì?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_grw_05",
+      "concepts": [
+        "COMPLETION",
+        "RECOGNITION"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER"
+      ],
+      "text_vi": "Điều gì bạn đã vượt qua trong sáu tháng gần đây mà bạn chưa từng tự khen mình một câu tử tế?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_grw_06",
+      "concepts": [
+        "RENEWAL",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER"
+      ],
+      "text_vi": "Một thói quen nhỏ nào bạn muốn làm mới trong tuần tới để nhịp sống bớt đơn điệu?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_gen_02",
+      "concepts": [
+        "TIMING",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE"
+      ],
+      "text_vi": "Điều gì sẽ thay đổi nếu bạn cho phép quyết định này có thêm vài ngày lắng lại trước khi chốt?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_gen_03",
+      "concepts": [
+        "PERSONAL_AGENCY",
+        "COURAGE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Nếu coi tuần này là một phép thử nhỏ không cần hoàn hảo, bạn muốn thử hành động nào đầu tiên?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_gen_04",
+      "concepts": [
+        "CONSISTENCY",
+        "DISCIPLINE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER"
+      ],
+      "text_vi": "Thói quen mười lăm phút mỗi ngày nào đủ nhẹ để bạn duy trì đều đặn mà không bị áp lực?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_gen_05",
+      "concepts": [
+        "INTEGRITY",
+        "SELF_DISCOVERY"
+      ],
+      "focus": [
+        "GENERAL",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Lựa chọn nào khiến bạn cảm thấy tôn trọng giá trị sống của chính mình nhất khi nhìn lại sau một năm nữa?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_con_02",
+      "concepts": [
+        "CONFLICT",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY",
+        "CAREER"
+      ],
+      "text_vi": "Trong cuộc đối thoại sắp tới, mục tiêu của bạn là chứng minh mình đúng hay tìm giải pháp cùng đi tiếp?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_con_03",
+      "concepts": [
+        "LETTING_GO",
+        "REST"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "LOVE"
+      ],
+      "text_vi": "Nếu buông bớt việc phải kiểm soát phản ứng của người khác, năng lượng đó bạn sẽ dành lại cho việc gì của mình?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_stb_02",
+      "concepts": [
+        "GROUNDING",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "FAMILY",
+        "CAREER"
+      ],
+      "text_vi": "Nhịp sinh hoạt ăn ngủ hoặc vận động gần đây đang ảnh hưởng thế nào đến sự bình tĩnh của bạn?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "prm_exp_02",
+      "concepts": [
+        "EXPLORATION",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "focus": [
+        "CAREER",
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Nếu một người bạn thân đang ở đúng tình huống của bạn lúc này, bạn sẽ khuyên họ điều gì đầu tiên?",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    }
+  ],
+  "actions": [
+    {
+      "id": "act_career_02",
+      "concepts": [
+        "COURAGE",
+        "SELF_TRUST",
+        "CLARITY"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "text_vi": "Hôm nay bạn có thể chọn một vị trí hoặc kỹ năng mình quan tâm, tóm tắt ba điểm mạnh thực tế của bản thân ra giấy để chuẩn bị tự tin hơn cho lần trao đổi tới.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_career_03",
+      "concepts": [
+        "PRIORITIZATION",
+        "DISCIPLINE"
+      ],
+      "focus": [
+        "CAREER",
+        "GENERAL"
+      ],
+      "text_vi": "Bạn có thể thử khoanh tròn đúng hai việc quan trọng nhất cho buổi sáng ngày mai và tạm gác những đầu việc phụ sang khung giờ cố định vào cuối ngày.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_career_04",
+      "concepts": [
+        "ADAPTABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "text_vi": "Nếu đang vướng ở một đầu việc chuyên môn, bạn có thể chủ động gửi một tin nhắn ngắn gọn nhờ đồng nghiệp hoặc người có kinh nghiệm góp ý thêm góc nhìn thực tế.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_career_05",
+      "concepts": [
+        "RESOURCE_MANAGEMENT",
+        "CONSISTENCY"
+      ],
+      "focus": [
+        "CAREER",
+        "GENERAL"
+      ],
+      "text_vi": "Bạn có thể dành mười lăm phút cập nhật lại danh sách những kỹ năng đã học được trong tháng qua, chọn một phần nhỏ còn yếu để ôn tập đều đặn mỗi tuần.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_love_02",
+      "concepts": [
+        "EXPLORATION",
+        "CURIOSITY",
+        "TRUST"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "text_vi": "Trong cuộc trò chuyện sắp tới với người bạn đang tìm hiểu, bạn có thể đặt một câu hỏi mở về sở thích đời thường để lắng nghe tự nhiên hơn thay vì suy đoán.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_love_03",
+      "concepts": [
+        "COMMUNICATION",
+        "MUTUAL_SUPPORT"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "text_vi": "Nếu đang ở xa nhau, hai bạn có thể thống nhất một khung giờ gọi ngắn mười lăm phút vào cuối tuần để chia sẻ nhịp sống thường ngày một cách nhẹ nhàng và rõ ràng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_love_04",
+      "concepts": [
+        "CONFLICT",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "text_vi": "Khi cuộc trao đổi có dấu hiệu căng thẳng, bạn có thể đề nghị tạm dừng hai mươi phút để uống nước và hít thở đều trước khi quay lại nói tiếp câu chuyện.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_love_05",
+      "concepts": [
+        "SELF_COMPASSION",
+        "LETTING_GO"
+      ],
+      "focus": [
+        "LOVE",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Hôm nay bạn có thể dọn gọn lại không gian cá nhân hoặc cất bớt những vật gợi nhắc chuyện cũ, rồi tự thưởng cho mình một bữa ăn ấm áp và giấc ngủ sớm.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_love_06",
+      "concepts": [
+        "RECONCILIATION",
+        "ACCOUNTABILITY"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "text_vi": "Trước khi mở lời hàn gắn, bạn có thể ghi nhanh ra giấy ba điều bản thân sẵn sàng điều chỉnh và ba ranh giới cần được tôn trọng để trao đổi minh bạch.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_fam_01",
+      "concepts": [
+        "PATIENCE",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "text_vi": "Hôm nay bạn có thể gọi điện hoặc nhắn một lời hỏi thăm ngắn gọn cho người thân, lắng nghe trọn vẹn câu chuyện của họ mà chưa cần vội tranh luận đúng sai ngay.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_fam_02",
+      "concepts": [
+        "RECOGNITION",
+        "CONNECTION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "text_vi": "Bạn có thể gửi một lời chúc mừng chân thành hoặc dành thời gian cùng người thân chuẩn bị một bữa cơm nhỏ để chia sẻ niềm vui giản dị bên nhau.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_fam_03",
+      "concepts": [
+        "REST",
+        "MUTUAL_SUPPORT"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "text_vi": "Nếu đang thấy mỏi mệt vì lo toan chuyện gia đình, bạn có thể chủ động nhờ một người thân khác chia sẻ bớt một việc nhỏ trong tuần để giữ sức bền.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_fam_04",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "BALANCE"
+      ],
+      "focus": [
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Bạn có thể dành riêng ba mươi phút yên tĩnh trong ngày cho sở thích cá nhân, giữ một khoảng không gian riêng lành mạnh giúp tinh thần cân bằng hơn khi ở cạnh gia đình.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_grw_01",
+      "concepts": [
+        "EMOTIONAL_AWARENESS",
+        "REST"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Khi cảm thấy nặng lòng, bạn có thể đi bộ chậm mười lăm phút ở nơi thoáng đãng và gọi tên đúng cảm xúc hiện tại trên một trang giấy mà không cần tự đánh giá.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_grw_02",
+      "concepts": [
+        "PERSPECTIVE_SHIFT",
+        "GROUNDING"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER"
+      ],
+      "text_vi": "Bạn có thể thử viết ra một câu chuyện khó xử gần đây dưới góc nhìn của người quan sát khách quan, từ đó chọn một bước điều chỉnh nhỏ có thể làm ngay.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_grw_03",
+      "concepts": [
+        "RENEWAL",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Cuối tuần này bạn có thể thử một hoạt động nhẹ nhàng chưa từng làm gần đây, như đọc một chương sách mới hoặc sắp xếp lại góc bàn học để đổi gió.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_grw_04",
+      "concepts": [
+        "COMPLETION",
+        "RECOGNITION"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER"
+      ],
+      "text_vi": "Hôm nay bạn có thể liệt kê ba việc nhỏ mình đã hoàn thành tốt trong tuần vừa qua vào sổ tay, nhắc bản thân ghi nhận nỗ lực thực tế thay vì chỉ nhìn thiếu sót.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_grw_05",
+      "concepts": [
+        "INNER_CONFLICT",
+        "CLARITY"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Khi thấy đầu óc phân tán bởi nhiều suy nghĩ trái chiều, bạn có thể hẹn giờ mười phút ghi tự do hết ra giấy rồi khoanh lại đúng một điều cần giải quyết hôm nay.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_gen_01",
+      "concepts": [
+        "TIMING",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE"
+      ],
+      "text_vi": "Nếu một quyết định chưa thực sự gấp rút, bạn có thể cho mình thêm hai mươi bốn giờ quan sát thêm thông tin rồi mới chốt phương án sau một giấc ngủ đủ.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_gen_02",
+      "concepts": [
+        "PERSONAL_AGENCY",
+        "COURAGE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Bạn có thể chọn một việc nhỏ mình vẫn hay trì hoãn suốt tuần qua và dành đúng mười phút bắt đầu phần dễ nhất để tạo lại đà chủ động cho bản thân.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_gen_03",
+      "concepts": [
+        "INTEGRITY",
+        "SELF_TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Hôm nay bạn có thể rà lại một lời hứa nhỏ với chính mình như ngủ đúng giờ hoặc uống đủ nước, và thực hiện trọn vẹn điều đó như cách giữ niềm tin.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_gen_04",
+      "concepts": [
+        "GROUNDING",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "FAMILY",
+        "CAREER"
+      ],
+      "text_vi": "Giữa nhịp làm việc bận rộn, bạn có thể đặt một lời nhắc đứng dậy vươn vai năm phút sau mỗi hai giờ và uống một cốc nước ấm để giữ sự tỉnh táo.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_gen_05",
+      "concepts": [
+        "VULNERABILITY",
+        "TRUST"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Bạn có thể chia sẻ một điều băn khoăn vừa phải với một người bạn đáng tin cậy, chỉ cần nói rõ mình muốn được lắng nghe chứ chưa cần tìm lời khuyên ngay.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    },
+    {
+      "id": "act_gen_06",
+      "concepts": [
+        "EXPECTATIONS",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE"
+      ],
+      "text_vi": "Tối nay bạn có thể thử hạ bớt một kỳ vọng cầu toàn không cần thiết cho ngày mai, thay bằng một mục tiêu vừa sức giúp bạn kết thúc ngày làm việc nhẹ nhàng.",
+      "version": "1.1.0-draft",
+      "review_status": "GENERATED_PENDING_REVIEW"
+    }
+  ],
+  "transitions": {
+    "slot_connectors_vi": [
+      {
+        "text_vi": "Nhìn sang lá bài kế tiếp,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Từ điểm tựa vừa hình thành,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Đi sâu hơn vào lát cắt tiếp theo,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Khi dịch chuyển ánh nhìn sang vị trí này,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Cùng với nhịp cảm nhận vừa rồi,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Ở phần tiếp theo của trải bài,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Đặt bên cạnh bối cảnh trước đó,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Mở rộng ra lớp nghĩa kế cận,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Chuyển tiếp sang điểm nhấn tiếp theo,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Khi ghép thêm mảnh ghép này vào bức tranh chung,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Tiếp mạch quan sát từ lá trước,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Ở góc độ thực tế hơn của trải bài,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      }
+    ],
+    "contrast_connectors_vi": [
+      {
+        "text_vi": "Tuy nhiên, hai lá bài đang kéo sự chú ý về hai hướng khác nhau:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Ở chiều ngược lại, một tín hiệu chững lại nhắc bạn chậm nhịp quan sát:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Giữa mong muốn bước nhanh và nhu cầu cẩn trọng đang có độ vênh nhẹ:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Điểm đáng suy ngẫm nằm ở sự tương phản giữa hai thái cực:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Bên cạnh phần chủ động, trải bài vẫn giữ một lời nhắc về giới hạn:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Sự cọ xát giữa hai góc nhìn này mời bạn tìm điểm dung hòa:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Không đi theo một đường thẳng, hai lá bài cho thấy hai nhu cầu song hành:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Một bên mở ra động lực, bên kia đặt câu hỏi về sự chuẩn bị:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Đặt hai lá cạnh nhau, sự khác biệt về nhịp độ hiện lên khá rõ:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Thay vì chọn một bỏ một, điểm giằng co này cần được nhìn thẳng:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      }
+    ],
+    "reinforce_connectors_vi": [
+      {
+        "text_vi": "Hai vị trí đang cùng nhấn mạnh một chủ đề lặp lại khá rõ:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Nhịp điệu giữa các lá bài cho thấy sự thống nhất đáng chú ý:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Thông điệp trước đó tiếp tục được nối dài qua lá bài này:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Sự gặp gỡ giữa hai lá bài làm rõ thêm trọng tâm của câu hỏi:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Cùng hướng về một trục ý nghĩa, hai lá bài bồi đắp cho nhau:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Không chỉ dừng ở một tín hiệu đơn lẻ, chủ đề này còn lặp lại ở đây:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Mạch liên kết giữa các lá cho thấy sự nhất quán trong tâm thế hiện tại:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Điểm chung nổi bật của hai vị trí là lời mời giữ vững định hướng:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Hai lớp nghĩa đang xếp chồng lên nhau theo cách rất rõ ràng:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Sự đồng thuận nhẹ nhàng giữa các lá giúp thông điệp trở nên mạch lạc hơn:",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      }
+    ],
+    "synthesis_openings_vi": [
+      {
+        "text_vi": "Gom lại những mảnh ghép chính xoay quanh {topic_vi},",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Đặt bức tranh chung của trải bài vào bối cảnh {topic_vi},",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Sau khi đi qua từng vị trí trong chủ đề {topic_vi},",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Tóm lược lại mạch suy tư về {topic_vi} ở thời điểm này,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Nhìn từ tổng thể các lá bài dành cho {topic_vi},",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Khi kết nối các tín hiệu rời rạc thành một mạch rõ ràng về {topic_vi},",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Từ những điểm chạm nổi bật nhất trong chủ đề {topic_vi},",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Khép lại phần đọc từng lá để nhìn toàn cảnh {topic_vi},",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Điểm hội tụ rõ nhất của trải bài về {topic_vi} lúc này cho thấy",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Xâu chuỗi lại những gì vừa hiện ra quanh {topic_vi},",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Đứng lùi lại một bước để quan sát toàn bộ trải bài {topic_vi},",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Điều đọng lại rõ rệt nhất qua các lá bài về {topic_vi} là",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Nếu tóm gọn tinh thần của trải bài {topic_vi} trong một mạch ý,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      }
+    ],
+    "closing_bridges_vi": [
+      {
+        "text_vi": "Để đưa những suy tư này vào thực tế một cách nhẹ nhàng,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Từ góc nhìn quan sát đó, bước nhỏ tiếp theo có thể bắt đầu bằng việc",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Thay vì cố giải quyết mọi thứ cùng lúc, bạn có thể thử",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Khi giữ nhịp bình tĩnh với chính mình, điều thiết thực lúc này là",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Để thông điệp không chỉ dừng ở suy nghĩ, gợi ý gần nhất cho bạn là",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Nếu muốn chuyển hóa nhận thức hôm nay thành hành động vừa sức,",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Một cách tiếp cận an toàn và rõ ràng cho giai đoạn này là",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      },
+      {
+        "text_vi": "Giữ tâm thế cởi mở nhưng thực tế, bạn có thể cân nhắc",
+        "review_status": "GENERATED_PENDING_REVIEW"
+      }
+    ]
+  }
+}

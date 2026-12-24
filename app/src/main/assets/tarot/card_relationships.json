@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "card_concepts": [
     {
       "card_id": "major_00",
       "upright_concepts": [
         "BEGINNING",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "EXPLORATION"
       ],
       "reversed_concepts": [
@@ -18,13 +18,14 @@
     {
       "card_id": "major_01",
       "upright_concepts": [
-        "BOUNDARIES",
-        "SELF_DISCOVERY",
-        "TRANSFORMATION"
+        "HEALTHY_BOUNDARIES",
+        "RESOURCE_MANAGEMENT",
+        "PRIORITIZATION"
       ],
       "reversed_concepts": [
         "INTROSPECTION",
-        "ACCEPTANCE"
+        "ACCEPTANCE",
+        "REST"
       ],
       "element": "AIR"
     },
@@ -32,7 +33,7 @@
       "card_id": "major_02",
       "upright_concepts": [
         "INTROSPECTION",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "TRUST"
       ],
       "reversed_concepts": [
@@ -46,7 +47,7 @@
       "card_id": "major_03",
       "upright_concepts": [
         "RECOVERY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "reversed_concepts": [
@@ -59,7 +60,7 @@
     {
       "card_id": "major_04",
       "upright_concepts": [
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "RESPONSIBILITY",
         "STABILITY"
       ],
@@ -73,11 +74,12 @@
     {
       "card_id": "major_05",
       "upright_concepts": [
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "STABILITY",
         "EXPLORATION"
       ],
       "reversed_concepts": [
+        "EXPECTATIONS",
         "INTROSPECTION",
         "ACCEPTANCE"
       ],
@@ -87,26 +89,27 @@
       "card_id": "major_06",
       "upright_concepts": [
         "CONNECTION",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "TRUST"
       ],
       "reversed_concepts": [
         "UNCERTAINTY",
         "CONFLICT",
-        "INTROSPECTION"
+        "COMMUNICATION"
       ],
       "element": "AIR"
     },
     {
       "card_id": "major_07",
       "upright_concepts": [
-        "BOUNDARIES",
-        "SELF_DISCOVERY",
-        "TRANSFORMATION"
+        "HEALTHY_BOUNDARIES",
+        "EMOTIONAL_AWARENESS",
+        "PRIORITIZATION"
       ],
       "reversed_concepts": [
         "INTROSPECTION",
-        "ACCEPTANCE"
+        "ACCEPTANCE",
+        "REST"
       ],
       "element": "WATER"
     },
@@ -114,11 +117,12 @@
       "card_id": "major_08",
       "upright_concepts": [
         "RECOVERY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "reversed_concepts": [
         "INTROSPECTION",
+        "INNER_CONFLICT",
         "ACCEPTANCE"
       ],
       "element": "FIRE"
@@ -127,13 +131,13 @@
       "card_id": "major_09",
       "upright_concepts": [
         "INTROSPECTION",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "SELF_DISCOVERY"
       ],
       "reversed_concepts": [
         "INTROSPECTION",
         "CONNECTION",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "element": "EARTH"
     },
@@ -141,8 +145,8 @@
       "card_id": "major_10",
       "upright_concepts": [
         "BEGINNING",
-        "BOUNDARIES",
-        "SELF_DISCOVERY"
+        "HEALTHY_BOUNDARIES",
+        "PERSPECTIVE_SHIFT"
       ],
       "reversed_concepts": [
         "TRANSFORMATION",
@@ -155,7 +159,7 @@
       "card_id": "major_11",
       "upright_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "RESPONSIBILITY"
       ],
       "reversed_concepts": [
@@ -168,14 +172,14 @@
     {
       "card_id": "major_12",
       "upright_concepts": [
-        "BOUNDARIES",
-        "EXPLORATION",
-        "ACCEPTANCE"
+        "REST",
+        "HEALTHY_BOUNDARIES",
+        "EXPLORATION"
       ],
       "reversed_concepts": [
         "UNCERTAINTY",
         "PATIENCE",
-        "ACCEPTANCE"
+        "INTROSPECTION"
       ],
       "element": "WATER"
     },
@@ -184,7 +188,7 @@
       "upright_concepts": [
         "BEGINNING",
         "TRANSFORMATION",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "TRANSFORMATION",
@@ -198,7 +202,7 @@
       "upright_concepts": [
         "RECOVERY",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "RECOVERY",
@@ -210,9 +214,9 @@
     {
       "card_id": "major_15",
       "upright_concepts": [
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "LETTING_GO",
-        "SELF_DISCOVERY"
+        "EXPECTATIONS"
       ],
       "reversed_concepts": [
         "INDEPENDENCE",
@@ -226,7 +230,7 @@
       "upright_concepts": [
         "TRANSFORMATION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "CLARITY",
@@ -239,7 +243,7 @@
       "card_id": "major_17",
       "upright_concepts": [
         "RECOVERY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "TRUST"
       ],
       "reversed_concepts": [
@@ -253,24 +257,25 @@
       "card_id": "major_18",
       "upright_concepts": [
         "INTROSPECTION",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "TRUST"
       ],
       "reversed_concepts": [
         "CLARITY",
         "STABILITY",
-        "INTROSPECTION"
+        "COURAGE"
       ],
       "element": "WATER"
     },
     {
       "card_id": "major_19",
       "upright_concepts": [
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE",
         "SELF_DISCOVERY"
       ],
       "reversed_concepts": [
+        "EXPECTATIONS",
         "INTROSPECTION",
         "ACCEPTANCE"
       ],
@@ -280,7 +285,7 @@
       "card_id": "major_20",
       "upright_concepts": [
         "TRANSFORMATION",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "ACCEPTANCE"
       ],
       "reversed_concepts": [
@@ -294,13 +299,13 @@
       "card_id": "major_21",
       "upright_concepts": [
         "BEGINNING",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "BALANCE"
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "INTROSPECTION",
-        "ACCEPTANCE"
+        "COMPLETION",
+        "INTROSPECTION"
       ],
       "element": "EARTH"
     },
@@ -313,7 +318,8 @@
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "BALANCE"
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
       ],
       "element": "FIRE"
     },
@@ -327,7 +333,7 @@
       "reversed_concepts": [
         "UNCERTAINTY",
         "PATIENCE",
-        "BALANCE"
+        "CREATIVE_SPARK"
       ],
       "element": "FIRE"
     },
@@ -340,7 +346,8 @@
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "BALANCE"
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
       ],
       "element": "FIRE"
     },
@@ -354,7 +361,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "BALANCE"
+        "CREATIVE_SPARK"
       ],
       "element": "FIRE"
     },
@@ -368,7 +375,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "CONFLICT",
-        "BALANCE"
+        "CREATIVE_SPARK"
       ],
       "element": "FIRE"
     },
@@ -381,7 +388,8 @@
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "BALANCE"
+        "CREATIVE_SPARK",
+        "EXPECTATIONS"
       ],
       "element": "FIRE"
     },
@@ -393,9 +401,9 @@
         "BALANCE"
       ],
       "reversed_concepts": [
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE",
-        "BALANCE"
+        "CREATIVE_SPARK"
       ],
       "element": "FIRE"
     },
@@ -408,7 +416,8 @@
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "BALANCE"
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
       ],
       "element": "FIRE"
     },
@@ -421,7 +430,8 @@
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "BALANCE"
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
       ],
       "element": "FIRE"
     },
@@ -434,7 +444,8 @@
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "BALANCE"
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
       ],
       "element": "FIRE"
     },
@@ -462,7 +473,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "BALANCE"
+        "CREATIVE_SPARK"
       ],
       "element": "FIRE"
     },
@@ -475,7 +486,8 @@
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "BALANCE"
+        "EMOTIONAL_AWARENESS",
+        "CREATIVE_SPARK"
       ],
       "element": "FIRE"
     },
@@ -488,7 +500,8 @@
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "BALANCE"
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
       ],
       "element": "FIRE"
     },
@@ -586,7 +599,7 @@
       "reversed_concepts": [
         "INTROSPECTION",
         "CONNECTION",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "element": "WATER"
     },
@@ -697,7 +710,7 @@
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -707,12 +720,12 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "UNCERTAINTY",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "element": "AIR"
     },
@@ -725,7 +738,7 @@
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -735,11 +748,11 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -749,11 +762,11 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -763,11 +776,11 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -777,11 +790,11 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -791,11 +804,11 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -805,11 +818,11 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -819,11 +832,11 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -833,12 +846,12 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "UNCERTAINTY",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "element": "AIR"
     },
@@ -847,11 +860,11 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -861,11 +874,11 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -875,11 +888,11 @@
       "upright_concepts": [
         "INTROSPECTION",
         "CLARITY",
-        "BOUNDARIES"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
         "CLARITY",
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -894,7 +907,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "ACCEPTANCE"
+        "COMMUNICATION"
       ],
       "element": "EARTH"
     },
@@ -922,7 +935,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "ACCEPTANCE"
+        "COMMUNICATION"
       ],
       "element": "EARTH"
     },
@@ -936,7 +949,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "ACCEPTANCE"
+        "COMMUNICATION"
       ],
       "element": "EARTH"
     },
@@ -964,7 +977,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "ACCEPTANCE"
+        "EXPECTATIONS"
       ],
       "element": "EARTH"
     },
@@ -976,7 +989,7 @@
         "BALANCE"
       ],
       "reversed_concepts": [
-        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES",
         "PATIENCE",
         "STABILITY"
       ],
@@ -992,7 +1005,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "ACCEPTANCE"
+        "COMMUNICATION"
       ],
       "element": "EARTH"
     },
@@ -1006,7 +1019,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "ACCEPTANCE"
+        "COMMUNICATION"
       ],
       "element": "EARTH"
     },
@@ -1020,7 +1033,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "ACCEPTANCE"
+        "COMMUNICATION"
       ],
       "element": "EARTH"
     },
@@ -1048,7 +1061,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "ACCEPTANCE"
+        "COMMUNICATION"
       ],
       "element": "EARTH"
     },
@@ -1062,7 +1075,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "ACCEPTANCE"
+        "EMOTIONAL_AWARENESS"
       ],
       "element": "EARTH"
     },
@@ -1076,7 +1089,7 @@
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "ACCEPTANCE"
+        "COMMUNICATION"
       ],
       "element": "EARTH"
     }

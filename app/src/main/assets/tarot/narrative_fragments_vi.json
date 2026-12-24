@@ -21,8 +21,12 @@
       ],
       "tone": "WARM_ENCOURAGING",
       "text_vi": "Giai đoạn khởi đầu hiếm khi có sẵn mọi câu trả lời hoàn chỉnh; điều quan trọng lúc này là giữ sự tò mò tỉnh táo và thử nghiệm từng bước nhỏ vừa sức.",
-      "version": "1.0.0",
-      "review_status": "APPROVED"
+      "version": "1.1.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "career_job_search",
+        "career_change"
+      ]
     },
     {
       "id": "frag_unc_career_01",
@@ -44,14 +48,19 @@
       ],
       "tone": "CALM_GROUNDED",
       "text_vi": "Khi phản hồi từ bên ngoài chưa đến kịp kỳ vọng, cảm giác chênh vênh là phản ứng tự nhiên; khoảng lặng này cho phép bạn rà soát lại hướng tiếp cận thay vì tự phủ nhận năng lực.",
-      "version": "1.0.0",
-      "review_status": "APPROVED"
+      "version": "1.1.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "career_job_search",
+        "career_interview"
+      ]
     },
     {
       "id": "frag_cla_decision_01",
       "concepts": [
         "CLARITY",
-        "BOUNDARIES"
+        "BOUNDARIES",
+        "HEALTHY_BOUNDARIES"
       ],
       "focus": [
         "CAREER",
@@ -68,14 +77,19 @@
       ],
       "tone": "CLEAR_EDITORIAL",
       "text_vi": "Sự sáng tỏ đến từ việc tách bạch giữa dữ kiện thực tế và nỗi lo suy diễn, giúp bạn đặt ranh giới rõ ràng cho bước lựa chọn tiếp theo.",
-      "version": "1.0.0",
-      "review_status": "APPROVED"
+      "version": "1.1.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "career_change",
+        "love_conflict"
+      ]
     },
     {
       "id": "frag_con_love_01",
       "concepts": [
         "CONNECTION",
-        "TRUST"
+        "TRUST",
+        "MUTUAL_SUPPORT"
       ],
       "focus": [
         "LOVE",
@@ -90,14 +104,19 @@
       ],
       "tone": "WARM_GENTLE",
       "text_vi": "Kết nối bền vững được nuôi dưỡng từ sự lắng nghe chân thành và tôn trọng nhịp độ riêng của cả hai phía, thay vì vội vàng đi tìm câu trả lời tuyệt đối.",
-      "version": "1.0.0",
-      "review_status": "APPROVED"
+      "version": "1.1.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "love_first_date",
+        "love_long_distance"
+      ]
     },
     {
       "id": "frag_con_conflict_01",
       "concepts": [
         "CONFLICT",
-        "BOUNDARIES"
+        "BOUNDARIES",
+        "COMMUNICATION"
       ],
       "focus": [
         "LOVE",
@@ -113,14 +132,20 @@
       ],
       "tone": "CALM_GROUNDED",
       "text_vi": "Những điểm cọ xát hiện tại phản ánh nhu cầu chưa được gọi tên rõ ràng; giữ tông giọng điềm tĩnh sẽ giúp cuộc đối thoại quay về trọng tâm giải quyết vấn đề.",
-      "version": "1.0.0",
-      "review_status": "APPROVED"
+      "version": "1.1.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "love_conflict",
+        "family_disagreement",
+        "career_colleague_conflict"
+      ]
     },
     {
       "id": "frag_rec_support_01",
       "concepts": [
         "RECOVERY",
-        "ACCEPTANCE"
+        "ACCEPTANCE",
+        "REST"
       ],
       "focus": [
         "PERSONAL_GROWTH",
@@ -135,9 +160,14 @@
         "PRESENT"
       ],
       "tone": "GENTLE_SUPPORTIVE",
-      "text_vi": "Năng lượng của trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ.",
-      "version": "1.0.0",
-      "review_status": "APPROVED"
+      "text_vi": "Trải bài ưu tiên sự hồi phục nhịp nhàng; bạn không cần phải giải quyết mọi nút thắt trong một ngày mà có quyền cho mình khoảng nghỉ.",
+      "version": "1.1.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "growth_setback_recovery",
+        "growth_sadness",
+        "love_breakup"
+      ]
     },
     {
       "id": "frag_trn_growth_01",
@@ -162,8 +192,12 @@
       ],
       "tone": "REFLECTIVE",
       "text_vi": "Bước chuyển tiếp hiện tại mời bạn nhìn nhận thẳng thắn điều gì đã hoàn thành vai trò của nó, để dành chỗ cho một cách làm mới phù hợp hơn.",
-      "version": "1.0.0",
-      "review_status": "APPROVED"
+      "version": "1.1.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "career_change",
+        "growth_new_beginning"
+      ]
     },
     {
       "id": "frag_stb_earth_01",
@@ -188,14 +222,19 @@
       ],
       "tone": "CALM_GROUNDED",
       "text_vi": "Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày.",
-      "version": "1.0.0",
-      "review_status": "APPROVED"
+      "version": "1.1.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "career_promotion",
+        "career_job_search"
+      ]
     },
     {
       "id": "frag_int_self_01",
       "concepts": [
         "INTROSPECTION",
-        "SELF_DISCOVERY"
+        "SELF_DISCOVERY",
+        "EMOTIONAL_AWARENESS"
       ],
       "focus": [
         "PERSONAL_GROWTH",
@@ -211,14 +250,19 @@
       ],
       "tone": "REFLECTIVE",
       "text_vi": "Khoảng lặng hướng nội giúp bạn nghe rõ tiếng nói ưu tiên của bản thân bên dưới những kỳ vọng ồn ào từ xung quanh.",
-      "version": "1.0.0",
-      "review_status": "APPROVED"
+      "version": "1.1.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "growth_lost_direction",
+        "growth_sadness"
+      ]
     },
     {
       "id": "frag_bal_all_01",
       "concepts": [
         "BALANCE",
-        "INDEPENDENCE"
+        "INDEPENDENCE",
+        "GROUNDING"
       ],
       "focus": [
         "GENERAL",
@@ -237,7 +281,7 @@
       ],
       "tone": "CLEAR_EDITORIAL",
       "text_vi": "Giữ sự cân bằng giữa chủ động hành động và lắng nghe giới hạn cá nhân sẽ giúp bạn duy trì sự vững vàng trước những biến động nhỏ.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "review_status": "APPROVED"
     }
   ]

@@ -11,7 +11,9 @@
         "CAREER",
         "GENERAL"
       ],
-      "text_vi": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?"
+      "text_vi": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     },
     {
       "id": "prm_unc_01",
@@ -24,7 +26,9 @@
         "DECISION_MAKING",
         "GENERAL"
       ],
-      "text_vi": "Điều gì trong tình huống này là dữ kiện có thể kiểm chứng, và điều gì chỉ là nỗi lo tự suy đoán?"
+      "text_vi": "Điều gì trong tình huống này là dữ kiện có thể kiểm chứng, và điều gì chỉ là nỗi lo tự suy đoán?",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     },
     {
       "id": "prm_con_01",
@@ -36,7 +40,9 @@
         "LOVE",
         "FAMILY"
       ],
-      "text_vi": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?"
+      "text_vi": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     },
     {
       "id": "prm_rec_01",
@@ -48,7 +54,9 @@
         "PERSONAL_GROWTH",
         "GENERAL"
       ],
-      "text_vi": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?"
+      "text_vi": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     },
     {
       "id": "prm_stb_01",
@@ -60,7 +68,9 @@
         "CAREER",
         "FAMILY"
       ],
-      "text_vi": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?"
+      "text_vi": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     },
     {
       "id": "prm_trn_01",
@@ -73,7 +83,9 @@
         "CAREER",
         "LOVE"
       ],
-      "text_vi": "Kỳ vọng cũ nào đã đến lúc được đặt xuống nhẹ nhàng để bạn bước tiếp thanh thản hơn?"
+      "text_vi": "Kỳ vọng cũ nào đã đến lúc được đặt xuống nhẹ nhàng để bạn bước tiếp thanh thản hơn?",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     }
   ]
 }

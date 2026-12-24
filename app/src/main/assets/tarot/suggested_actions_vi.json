@@ -12,7 +12,9 @@
         "CAREER",
         "GENERAL"
       ],
-      "text_vi": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng."
+      "text_vi": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     },
     {
       "id": "act_unc_01",
@@ -25,7 +27,9 @@
         "PERSONAL_GROWTH",
         "GENERAL"
       ],
-      "text_vi": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên."
+      "text_vi": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     },
     {
       "id": "act_love_01",
@@ -38,7 +42,9 @@
         "LOVE",
         "FAMILY"
       ],
-      "text_vi": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận."
+      "text_vi": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận.",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     },
     {
       "id": "act_rec_01",
@@ -51,7 +57,9 @@
         "PERSONAL_GROWTH",
         "GENERAL"
       ],
-      "text_vi": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay."
+      "text_vi": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     },
     {
       "id": "act_stb_01",
@@ -64,7 +72,9 @@
         "FAMILY",
         "GENERAL"
       ],
-      "text_vi": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới."
+      "text_vi": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     },
     {
       "id": "act_trn_01",
@@ -77,7 +87,9 @@
         "CAREER",
         "LOVE"
       ],
-      "text_vi": "Hãy dành vài phút yên tĩnh ghi xuống một thói quen hoặc nỗi bận tâm không còn phù hợp, rồi chọn một hoạt động nhẹ nhàng giúp bạn làm mới nhịp sống tuần này."
+      "text_vi": "Hãy dành vài phút yên tĩnh ghi xuống một thói quen hoặc nỗi bận tâm không còn phù hợp, rồi chọn một hoạt động nhẹ nhàng giúp bạn làm mới nhịp sống tuần này.",
+      "version": "1.0.0",
+      "review_status": "APPROVED"
     }
   ]
 }

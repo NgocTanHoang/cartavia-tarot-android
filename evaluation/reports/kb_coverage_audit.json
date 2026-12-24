@@ -1,0 +1,133 @@
+{
+  "cards": {
+    "total_cards": 78,
+    "unique_card_ids": 78,
+    "cards_with_upright_variants": 78,
+    "cards_with_reversed_variants": 78,
+    "cards_missing_domains": [],
+    "cards_missing_position_nuances": []
+  },
+  "knowledge_graph": {
+    "controlled_concepts_count": 48,
+    "kg_upright_cards_covered": 78,
+    "kg_reversed_cards_covered": 78,
+    "explicit_card_relationships_count": 16,
+    "invalid_references_count": 0,
+    "invalid_references": []
+  },
+  "corpus_counts": {
+    "spreads": 4,
+    "scenarios": 19,
+    "intents": 7,
+    "emotions": 8,
+    "narrative_fragments": 10,
+    "reflection_prompts": 6,
+    "suggested_actions": 6,
+    "transitions_total": 11,
+    "combination_rules": 4
+  },
+  "coverage": {
+    "by_focus": {
+      "GENERAL": {
+        "fragments": 8,
+        "prompts": 3,
+        "actions": 4
+      },
+      "LOVE": {
+        "fragments": 5,
+        "prompts": 2,
+        "actions": 2
+      },
+      "CAREER": {
+        "fragments": 7,
+        "prompts": 4,
+        "actions": 4
+      },
+      "FAMILY": {
+        "fragments": 4,
+        "prompts": 2,
+        "actions": 2
+      },
+      "PERSONAL_GROWTH": {
+        "fragments": 4,
+        "prompts": 2,
+        "actions": 3
+      }
+    },
+    "by_spread_position_fragments": {
+      "ADVICE": 7,
+      "CHALLENGE": 2,
+      "FUTURE": 4,
+      "PAST": 2,
+      "PRESENT": 7
+    },
+    "by_intent_fragments": {
+      "DECISION_MAKING": 5,
+      "CAREER_DIRECTION": 3,
+      "RELATIONSHIP_CLARITY": 1,
+      "EMOTIONAL_SUPPORT": 1,
+      "CONFLICT_RESOLUTION": 2,
+      "TIMING_EXPLORATION": 2,
+      "SELF_REFLECTION": 3
+    },
+    "by_scenario_fragments": {
+      "family_celebration": 0,
+      "growth_overcoming": 0,
+      "growth_lost_direction": 1,
+      "career_colleague_conflict": 1,
+      "love_first_date": 1,
+      "love_reconciliation": 0,
+      "career_promotion": 1,
+      "love_breakup": 1,
+      "career_pivot": 0,
+      "love_proposal": 0,
+      "career_job_search": 3,
+      "love_long_distance": 1,
+      "growth_sadness": 2,
+      "career_interview": 1,
+      "family_reconciliation": 0,
+      "family_disagreement": 1,
+      "love_conflict": 2,
+      "growth_new_beginning": 1,
+      "family_care_distance": 0
+    },
+    "by_emotion_fragments": {
+      "UNCERTAINTY": 0,
+      "ANXIETY": 0,
+      "FATIGUE": 0,
+      "FRUSTRATION": 0,
+      "GRIEF": 0,
+      "HOPE": 0,
+      "CURIOSITY": 0,
+      "CALM": 0
+    }
+  },
+  "quality_checks": {
+    "lexical_duplicates": {
+      "fragments": [],
+      "prompts": [],
+      "actions": []
+    },
+    "semantic_near_duplicates": {
+      "fragments": [],
+      "prompts": [],
+      "actions": []
+    },
+    "missing_metadata_count": 0,
+    "missing_metadata": [],
+    "review_status_breakdown": {
+      "fragment:APPROVED": 10,
+      "prompt:APPROVED": 6,
+      "action:APPROVED": 6
+    },
+    "unapproved_in_production_count": 0
+  },
+  "staging_corpus": {
+    "fragments": 186,
+    "prompts": 24,
+    "actions": 24,
+    "review_statuses": {
+      "GENERATED_PENDING_REVIEW": 234
+    }
+  }
+}

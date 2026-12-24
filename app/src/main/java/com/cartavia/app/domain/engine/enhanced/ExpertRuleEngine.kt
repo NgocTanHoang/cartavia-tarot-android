@@ -35,6 +35,7 @@ class ExpertRuleEngine @Inject constructor() {
             .filter { frag ->
                 // Hard constraints BEFORE scoring
                 frag.textVi.isNotBlank() &&
+                    frag.reviewStatus.equals("APPROVED", ignoreCase = true) &&
                     frag.id !in alreadyUsedFragmentIds &&
                     frag.textVi !in excludedActions &&
                     (frag.applicableCards.isEmpty() || drawn.card.id in frag.applicableCards) &&

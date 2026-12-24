@@ -41,7 +41,7 @@ class OfflineContentRetriever @Inject constructor(
         val recentActions = packet.personalizationContext?.recentActionTexts.orEmpty().toSet()
         val focusName = packet.focus.name
         val candidates = packet.knowledgeBase.curatedActions
-            .filter { it.textVi !in recentActions }
+            .filter { it.reviewStatus.equals("APPROVED", ignoreCase = true) && it.textVi !in recentActions }
             .sortedWith(
                 compareByDescending<CuratedActionSpec> { act ->
                     val focusHit = if (focusName in act.focus) 2 else 0
@@ -61,7 +61,7 @@ class OfflineContentRetriever @Inject constructor(
         val recentPrompts = packet.personalizationContext?.recentPromptTexts.orEmpty().toSet()
         val focusName = packet.focus.name
         val candidates = packet.knowledgeBase.curatedPrompts
-            .filter { it.textVi !in recentPrompts }
+            .filter { it.reviewStatus.equals("APPROVED", ignoreCase = true) && it.textVi !in recentPrompts }
             .sortedWith(
                 compareByDescending<CuratedPromptSpec> { prm ->
                     val focusHit = if (focusName in prm.focus) 2 else 0
