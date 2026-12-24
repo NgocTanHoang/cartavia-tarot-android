@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "key": "context",
+      "title_vi": "Bối cảnh",
+      "purpose_vi": "Thừa nhận tâm thế, chủ đề, bối cảnh cụ thể và gợi mở cảm xúc của người dùng.",
+      "opening_variants_vi": [
+        "Trong không gian chiêm nghiệm về {topic_vi} hôm nay,",
+        "Khi hướng sự chú ý vào khía cạnh {topic_vi} lúc này,",
+        "Giữa nhịp chảy hiện tại của chủ đề {topic_vi},"
+      ]
+    },
+    {
+      "key": "card_meaning",
+      "title_vi": "Ý nghĩa lá bài",
+      "purpose_vi": "Diễn giải ý nghĩa cốt lõi của lá bài theo chiều Upright hoặc Reversed.",
+      "opening_variants_vi": [
+        "{card_name_en} ({orientation}) phản ánh",
+        "Sự hiện diện của {card_name_en} ({orientation}) gợi lên",
+        "Qua lăng kính của {card_name_en} ({orientation}), ta thấy"
+      ]
+    },
+    {
+      "key": "spread_position",
+      "title_vi": "Vị trí trải bài",
+      "purpose_vi": "Gắn ý nghĩa lá bài vào đúng vai trò của khe trải bài.",
+      "opening_variants_vi": [
+        "Ở vị trí {slot_label_vi}, lá bài đóng vai trò như",
+        "Tại điểm neo {slot_label_vi}, thông điệp này soi sáng",
+        "Khi đặt vào vai trò {slot_label_vi}, điều cần chú ý là"
+      ]
+    },
+    {
+      "key": "card_connections",
+      "title_vi": "Liên kết các lá",
+      "purpose_vi": "Tổng hợp tương tác nguyên tố, độ dốc valence, tỷ lệ Upright/Reversed và cặp lá đặc biệt.",
+      "opening_variants_vi": [
+        "Nhìn tổng thể toàn bộ trải bài,",
+        "Khi đặt các lá bài cạnh nhau trong cùng một mạch chảy,",
+        "Sự kết nối giữa các biểu tượng cho thấy"
+      ]
+    },
+    {
+      "key": "perspective_and_care",
+      "title_vi": "Góc nhìn & Lưu tâm",
+      "purpose_vi": "Đưa ra gợi ý bước nhỏ thực tế (25–40 từ), cân bằng điểm mạnh và lưu tâm.",
+      "opening_variants_vi": [
+        "Một bước nhỏ nhẹ nhàng bạn có thể thử ngay lúc này là",
+        "Để giữ sự cân bằng trong thực tế, bạn có thể",
+        "Thay vì vội vã thay đổi tất cả, hãy bắt đầu bằng việc"
+      ]
+    },
+    {
+      "key": "reflection_question",
+      "title_vi": "Câu hỏi tự vấn",
+      "purpose_vi": "Khép lại bằng một câu hỏi mở giúp người dùng tự đối thoại trung thực.",
+      "opening_variants_vi": [
+        "Câu hỏi gợi mở dành cho bạn:",
+        "Khoảng lặng để tự vấn:",
+        "Bạn có thể tự hỏi mình một cách nhẹ nhàng:"
+      ]
+    }
+  ]
+}

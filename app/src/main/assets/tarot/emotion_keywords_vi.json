@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "emotion_keywords": {
+    "UNCERTAINTY": ["chưa biết", "băn khoăn", "phân vân", "lưỡng lự", "mông lung", "nghi ngờ", "chưa rõ", "có nên", "bất định"],
+    "ANXIETY": ["lo lắng", "lo âu", "bồn chồn", "sợ", "bất an", "căng thẳng", "áp lực", "hồi hộp"],
+    "FATIGUE": ["mệt mỏi", "kiệt sức", "đuối", "chùng xuống", "nản", "chưa được gọi", "chờ đợi mãi"],
+    "FRUSTRATION": ["bực", "khó chịu", "cãi vã", "mâu thuẫn", "bế tắc", "tức"],
+    "GRIEF": ["buồn", "thất vọng", "mất mát", "cô đơn", "tổn thương", "chia tay"],
+    "HOPE": ["hy vọng", "mong chờ", "tin tưởng", "hào hứng", "sẵn sàng", "khởi đầu mới"],
+    "CURIOSITY": ["tò mò", "muốn hiểu", "khám phá", "tìm hiểu", "quan sát"],
+    "CALM": ["bình tĩnh", "nhẹ nhàng", "tĩnh lặng", "thư thái", "ổn định"]
+  }
+}

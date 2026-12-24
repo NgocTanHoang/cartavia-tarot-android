@@ -3,6 +3,7 @@ package com.cartavia.app.data.repository
 import com.cartavia.app.core.util.ResultState
 import com.cartavia.app.data.local.TarotAssetDataSource
 import com.cartavia.app.domain.model.TarotCard
+import com.cartavia.app.domain.model.TarotKnowledgeBase
 import com.cartavia.app.domain.repository.TarotRepository
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
@@ -18,6 +19,7 @@ class OfflineTarotRepository @Inject constructor(
 
     private val cacheMutex = Mutex()
     private var cachedCards: List<TarotCard>? = null
+    private var cachedKnowledgeBase: TarotKnowledgeBase? = null
 
     override fun observeDeck(): Flow<ResultState<List<TarotCard>>> = flow {
         emit(ResultState.Loading)
@@ -37,4 +39,9 @@ class OfflineTarotRepository @Inject constructor(
 
     override suspend fun getCardById(id: String): TarotCard? =
         getDeck().firstOrNull { it.id == id }
+
+    override suspend fun getKnowledgeBase(): TarotKnowledgeBase = cacheMutex.withLock {
+        cachedKnowledgeBase ?: assetDataSource.loadKnowledgeBase()
+            .also { cachedKnowledgeBase = it }
+    }
 }

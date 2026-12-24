@@ -33,7 +33,29 @@ data class CardMeaningSet(
     val love: String,
     val career: String,
     val suggestedAction: String,
-    val reflectionPrompt: String
+    val reflectionPrompt: String,
+    val keywordsVi: List<String> = emptyList(),
+    val coreMeaningVariants: List<String> = emptyList(),
+    val emotionalState: String = "",
+    val strengths: List<String> = emptyList(),
+    val challenges: List<String> = emptyList(),
+    val doNotApplyWhen: List<String> = emptyList()
+)
+
+data class CardPositionNuances(
+    val past: String = "",
+    val present: String = "",
+    val future: String = "",
+    val advice: String = "",
+    val challenge: String = ""
+)
+
+data class CardDomains(
+    val love: String = "",
+    val career: String = "",
+    val family: String = "",
+    val personalGrowth: String = "",
+    val wellbeing: String = ""
 )
 
 data class TarotCard(
@@ -51,7 +73,11 @@ data class TarotCard(
     val keywords: CardKeywords,
     val symbolism: String,
     val upright: CardMeaningSet,
-    val reversed: CardMeaningSet
+    val reversed: CardMeaningSet,
+    val symbolismList: List<String> = emptyList(),
+    val positionNuances: CardPositionNuances = CardPositionNuances(),
+    val domains: CardDomains = CardDomains(),
+    val reflectionQuestions: List<String> = emptyList()
 )
 
 data class DrawnCard(

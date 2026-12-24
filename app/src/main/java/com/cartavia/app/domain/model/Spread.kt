@@ -1,5 +1,10 @@
 package com.cartavia.app.domain.model
 
+enum class DeckScope(val labelVi: String) {
+    MAJOR_ARCANA_ONLY("Bộ Ẩn Chính (22 lá)"),
+    FULL_DECK("Toàn bộ (78 lá)")
+}
+
 enum class SpreadType(
     val titleEn: String,
     val titleVi: String,
@@ -9,7 +14,7 @@ enum class SpreadType(
     DAILY_REFLECTION(
         titleEn = "One Card",
         titleVi = "Thông điệp một lá",
-        subtitleVi = "Góc nhìn nhanh và trọng tâm cho hiện tại",
+        subtitleVi = "Góc nhìn trọng tâm và điểm tựa cho hiện tại",
         cardCount = 1
     ),
     THREE_CARD_FLOW(
@@ -23,6 +28,12 @@ enum class SpreadType(
         titleVi = "Tình huống – Thử thách – Gợi mở",
         subtitleVi = "Bối cảnh, nút thắt và hướng tiếp cận nhẹ nhàng",
         cardCount = 3
+    ),
+    FIVE_CARD_CROSS(
+        titleEn = "Five-Card Cross",
+        titleVi = "Chữ thập năm lá",
+        subtitleVi = "Phân tích toàn diện năm chiều cạnh nội tâm",
+        cardCount = 5
     )
 }
 
@@ -30,7 +41,9 @@ data class SpreadPosition(
     val index: Int,
     val labelEn: String,
     val labelVi: String,
-    val promptVi: String
+    val promptVi: String,
+    val normalizedX: Float = 0.5f,
+    val normalizedY: Float = 0.5f
 )
 
 data class SpreadDefinition(

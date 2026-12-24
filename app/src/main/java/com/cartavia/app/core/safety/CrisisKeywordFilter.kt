@@ -34,6 +34,8 @@ class CrisisKeywordFilter @Inject constructor() {
             Regex("\\btram cam nang\\b"),
             Regex("\\btuyet vong cung cuc\\b"),
             Regex("\\bbe tac cuc doan\\b"),
+            Regex("\\bbien mat vinh vien\\b"),
+            Regex("\\blam hai nguoi khac\\b"),
             Regex("\\bsuicide\\b"),
             Regex("\\bkill myself\\b"),
             Regex("\\bend my life\\b"),

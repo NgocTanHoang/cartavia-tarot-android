@@ -6,17 +6,28 @@ import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.preferencesDataStoreFile
 import androidx.room.Room
+import com.cartavia.app.BuildConfig
 import com.cartavia.app.core.database.CartaviaDatabase
 import com.cartavia.app.core.database.JournalDao
 import com.cartavia.app.core.database.LegalConsentDao
+import com.cartavia.app.data.local.slm.LocalSlmRuntime
+import com.cartavia.app.data.local.slm.SlmRuntimeGateway
+import com.cartavia.app.data.remote.CartaviaAiBackendClient
+import com.cartavia.app.data.remote.CartaviaBackendGateway
+import com.cartavia.app.data.remote.DefaultNetworkConnectivityChecker
+import com.cartavia.app.data.remote.GeminiApiClient
+import com.cartavia.app.data.remote.GeminiGateway
+import com.cartavia.app.data.remote.NetworkConnectivityChecker
+import com.cartavia.app.data.repository.OfflineJournalRepository
 import com.cartavia.app.data.repository.OfflineLegalConsentRepository
 import com.cartavia.app.data.repository.OfflineTarotRepository
-import com.cartavia.app.domain.engine.DefaultOfflineInterpretationEngine
+import com.cartavia.app.domain.engine.AiProviderRouter
 import com.cartavia.app.domain.engine.DefaultShuffleEngine
 import com.cartavia.app.domain.engine.DefaultSpreadEngine
-import com.cartavia.app.domain.engine.OfflineInterpretationEngine
+import com.cartavia.app.domain.engine.ReadingInterpreter
 import com.cartavia.app.domain.engine.ShuffleEngine
 import com.cartavia.app.domain.engine.SpreadEngine
+import com.cartavia.app.domain.repository.JournalRepository
 import com.cartavia.app.domain.repository.LegalConsentRepository
 import com.cartavia.app.domain.repository.TarotRepository
 import com.cartavia.app.domain.safety.CrisisInterceptionEngine
@@ -28,7 +39,10 @@ import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
 import kotlinx.serialization.json.Json
+import okhttp3.OkHttpClient
 import java.security.SecureRandom
+import java.util.concurrent.TimeUnit
+import javax.inject.Named
 import javax.inject.Singleton
 
 @Module
@@ -47,13 +61,43 @@ abstract class CartaviaBindingsModule {
 
     @Binds
     @Singleton
+    abstract fun bindJournalRepository(
+        impl: OfflineJournalRepository
+    ): JournalRepository
+
+    @Binds
+    @Singleton
     abstract fun bindSpreadEngine(impl: DefaultSpreadEngine): SpreadEngine
 
     @Binds
     @Singleton
-    abstract fun bindInterpretationEngine(
-        impl: DefaultOfflineInterpretationEngine
-    ): OfflineInterpretationEngine
+    abstract fun bindReadingInterpreter(
+        impl: AiProviderRouter
+    ): ReadingInterpreter
+
+    @Binds
+    @Singleton
+    abstract fun bindCartaviaBackendGateway(
+        impl: CartaviaAiBackendClient
+    ): CartaviaBackendGateway
+
+    @Binds
+    @Singleton
+    abstract fun bindNetworkConnectivityChecker(
+        impl: DefaultNetworkConnectivityChecker
+    ): NetworkConnectivityChecker
+
+    @Binds
+    @Singleton
+    abstract fun bindGeminiGateway(
+        impl: GeminiApiClient
+    ): GeminiGateway
+
+    @Binds
+    @Singleton
+    abstract fun bindSlmRuntimeGateway(
+        impl: LocalSlmRuntime
+    ): SlmRuntimeGateway
 
     @Binds
     @Singleton
@@ -90,7 +134,7 @@ object CartaviaProvidersModule {
         context,
         CartaviaDatabase::class.java,
         "cartavia_offline.db"
-    ).fallbackToDestructiveMigration().build()
+    ).build()
 
     @Provides
     fun provideJournalDao(database: CartaviaDatabase): JournalDao =
@@ -99,6 +143,24 @@ object CartaviaProvidersModule {
     @Provides
     fun provideLegalConsentDao(database: CartaviaDatabase): LegalConsentDao =
         database.legalConsentDao()
+
+    @Provides
+    @Singleton
+    fun provideOkHttpClient(): OkHttpClient = OkHttpClient.Builder()
+        .connectTimeout(12, TimeUnit.SECONDS)
+        .readTimeout(12, TimeUnit.SECONDS)
+        .writeTimeout(12, TimeUnit.SECONDS)
+        .callTimeout(12, TimeUnit.SECONDS)
+        .build()
+
+    @Provides
+    @Named("defaultGeminiApiKey")
+    fun provideDefaultGeminiApiKey(): String =
+        if (BuildConfig.DEBUG) BuildConfig.GEMINI_API_KEY else ""
+
+    @Provides
+    @Named("backendBaseUrl")
+    fun provideBackendBaseUrl(): String = BuildConfig.CARTAVIA_BACKEND_URL
 
     @Provides
     @Singleton

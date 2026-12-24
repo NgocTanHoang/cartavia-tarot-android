@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "scenarios": [
+    {
+      "id": "love_first_date",
+      "category": "LOVE",
+      "label_vi": "Tìm hiểu / Buổi hẹn đầu",
+      "framing_vi": "Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng."
+    },
+    {
+      "id": "love_long_distance",
+      "category": "LOVE",
+      "label_vi": "Yêu xa",
+      "framing_vi": "Soi chiếu cách duy trì nhịp kết nối chân thành, niềm tin và sự chủ động giao tiếp qua khoảng cách."
+    },
+    {
+      "id": "love_conflict",
+      "category": "LOVE",
+      "label_vi": "Mâu thuẫn / Cãi vã",
+      "framing_vi": "Ưu tiên lắng nghe nhu cầu ẩn sau căng thẳng và hạ nhiệt cảm xúc trước khi đối thoại."
+    },
+    {
+      "id": "love_breakup",
+      "category": "LOVE",
+      "label_vi": "Chia tay / Buông bỏ",
+      "framing_vi": "Nâng đỡ quá trình chấp nhận cảm xúc mất mát và từng bước thu hồi năng lượng về lại chính mình."
+    },
+    {
+      "id": "love_reconciliation",
+      "category": "LOVE",
+      "label_vi": "Hàn gắn",
+      "framing_vi": "Đánh giá thực tế sự thay đổi từ cả hai phía và ranh giới lành mạnh để tránh lặp lại tổn thương cũ."
+    },
+    {
+      "id": "love_proposal",
+      "category": "LOVE",
+      "label_vi": "Cam kết / Cầu hôn",
+      "framing_vi": "Quan sát sự đồng thuận về giá trị sống dài hạn và cảm giác bình yên khi đồng hành."
+    },
+    {
+      "id": "career_job_search",
+      "category": "CAREER",
+      "label_vi": "Thất nghiệp / Tìm việc",
+      "framing_vi": "Giữ vững lòng tự tin, chia nhỏ lộ trình tìm kiếm và chăm sóc nhịp sinh hoạt hằng ngày."
+    },
+    {
+      "id": "career_interview",
+      "category": "CAREER",
+      "label_vi": "Phỏng vấn",
+      "framing_vi": "Chuẩn bị tâm thế bình tĩnh, thể hiện năng lực thực tế và sự phù hợp hai chiều."
+    },
+    {
+      "id": "career_promotion",
+      "category": "CAREER",
+      "label_vi": "Thăng chức / Tăng trách nhiệm",
+      "framing_vi": "Cân nhắc năng lực dẫn dắt, phân bổ thời gian và giữ cân bằng trước vai trò mới."
+    },
+    {
+      "id": "career_colleague_conflict",
+      "category": "CAREER",
+      "label_vi": "Mâu thuẫn đồng nghiệp",
+      "framing_vi": "Tách bạch vấn đề công việc khỏi cảm xúc cá nhân và thiết lập giao tiếp chuyên nghiệp, rõ ràng."
+    },
+    {
+      "id": "career_pivot",
+      "category": "CAREER",
+      "label_vi": "Đổi nghề / Chuyển hướng",
+      "framing_vi": "Kiểm tra lại động lực cốt lõi, kỹ năng chuyển đổi được và bước thử nghiệm an toàn."
+    },
+    {
+      "id": "family_disagreement",
+      "category": "FAMILY",
+      "label_vi": "Bất đồng quan điểm",
+      "framing_vi": "Tôn trọng sự khác biệt thế hệ, giữ sự điềm tĩnh và bảo vệ ranh giới cảm xúc cá nhân."
+    },
+    {
+      "id": "family_reconciliation",
+      "category": "FAMILY",
+      "label_vi": "Hòa giải",
+      "framing_vi": "Mở ra không gian lắng nghe không phán xét với những bước kết nối nhỏ, vừa sức."
+    },
+    {
+      "id": "family_celebration",
+      "category": "FAMILY",
+      "label_vi": "Người thân thành công",
+      "framing_vi": "Chia sẻ niềm vui chân thành đồng thời giữ sự tự tại trên hành trình riêng của bản thân."
+    },
+    {
+      "id": "family_care_distance",
+      "category": "FAMILY",
+      "label_vi": "Chăm sóc / Xa cách",
+      "framing_vi": "Cân bằng giữa trách nhiệm quan tâm gia đình và việc không để bản thân kiệt sức."
+    },
+    {
+      "id": "growth_sadness",
+      "category": "PERSONAL_GROWTH",
+      "label_vi": "Buồn bã / Thất vọng",
+      "framing_vi": "Thừa nhận cảm xúc chùng xuống một cách dịu dàng mà không tự trách bản thân."
+    },
+    {
+      "id": "growth_lost_direction",
+      "category": "PERSONAL_GROWTH",
+      "label_vi": "Mất phương hướng",
+      "framing_vi": "Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại."
+    },
+    {
+      "id": "growth_overcoming",
+      "category": "PERSONAL_GROWTH",
+      "label_vi": "Vượt biến cố",
+      "framing_vi": "Ghi nhận sức bền nội tâm đã giúp bạn đi qua giai đoạn khó khăn và từng bước tái lập ổn định."
+    },
+    {
+      "id": "growth_new_beginning",
+      "category": "PERSONAL_GROWTH",
+      "label_vi": "Khởi đầu mới",
+      "framing_vi": "Nuôi dưỡng sự tò mò tỉnh táo và đặt nền móng bằng những thói quen nhỏ bền vững."
+    }
+  ]
+}

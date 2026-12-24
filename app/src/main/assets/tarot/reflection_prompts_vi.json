@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0.0",
+  "prompts": [
+    {
+      "id": "prm_beg_01",
+      "concepts": [
+        "BEGINNING",
+        "EXPLORATION"
+      ],
+      "focus": [
+        "CAREER",
+        "GENERAL"
+      ],
+      "text_vi": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?"
+    },
+    {
+      "id": "prm_unc_01",
+      "concepts": [
+        "UNCERTAINTY",
+        "CLARITY"
+      ],
+      "focus": [
+        "CAREER",
+        "DECISION_MAKING",
+        "GENERAL"
+      ],
+      "text_vi": "Điều gì trong tình huống này là dữ kiện có thể kiểm chứng, và điều gì chỉ là nỗi lo tự suy đoán?"
+    },
+    {
+      "id": "prm_con_01",
+      "concepts": [
+        "CONNECTION",
+        "BOUNDARIES"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "text_vi": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?"
+    },
+    {
+      "id": "prm_rec_01",
+      "concepts": [
+        "RECOVERY",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?"
+    },
+    {
+      "id": "prm_stb_01",
+      "concepts": [
+        "STABILITY",
+        "PATIENCE"
+      ],
+      "focus": [
+        "CAREER",
+        "FAMILY"
+      ],
+      "text_vi": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?"
+    },
+    {
+      "id": "prm_trn_01",
+      "concepts": [
+        "TRANSFORMATION",
+        "LETTING_GO"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER",
+        "LOVE"
+      ],
+      "text_vi": "Kỳ vọng cũ nào đã đến lúc được đặt xuống nhẹ nhàng để bạn bước tiếp thanh thản hơn?"
+    }
+  ]
+}

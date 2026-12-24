@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "actions": [
+    {
+      "id": "act_career_01",
+      "concepts": [
+        "BEGINNING",
+        "CLARITY",
+        "PATIENCE"
+      ],
+      "focus": [
+        "CAREER",
+        "GENERAL"
+      ],
+      "text_vi": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng."
+    },
+    {
+      "id": "act_unc_01",
+      "concepts": [
+        "UNCERTAINTY",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "CAREER",
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên."
+    },
+    {
+      "id": "act_love_01",
+      "concepts": [
+        "CONNECTION",
+        "BOUNDARIES",
+        "TRUST"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "text_vi": "Khi trò chuyện với người ấy hôm nay, bạn có thể thử bắt đầu bằng việc chia sẻ cảm nhận của riêng mình một cách điềm tĩnh thay vì đoán ý hay vội kết luận."
+    },
+    {
+      "id": "act_rec_01",
+      "concepts": [
+        "RECOVERY",
+        "ACCEPTANCE",
+        "BALANCE"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay."
+    },
+    {
+      "id": "act_stb_01",
+      "concepts": [
+        "STABILITY",
+        "RESPONSIBILITY"
+      ],
+      "focus": [
+        "CAREER",
+        "FAMILY",
+        "GENERAL"
+      ],
+      "text_vi": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới."
+    },
+    {
+      "id": "act_trn_01",
+      "concepts": [
+        "TRANSFORMATION",
+        "LETTING_GO"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER",
+        "LOVE"
+      ],
+      "text_vi": "Hãy dành vài phút yên tĩnh ghi xuống một thói quen hoặc nỗi bận tâm không còn phù hợp, rồi chọn một hoạt động nhẹ nhàng giúp bạn làm mới nhịp sống tuần này."
+    }
+  ]
+}

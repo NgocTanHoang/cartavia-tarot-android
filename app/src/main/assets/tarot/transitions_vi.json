@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "slot_connectors_vi": [
+    "Tiếp nối mạch suy tư ấy,",
+    "Khi đặt cạnh vị trí trước đó,",
+    "Chuyển sang lớp nghĩa tiếp theo,",
+    "Ở một góc nhìn bổ trợ hơn,"
+  ],
+  "contrast_connectors_vi": [
+    "Dù vậy, điểm cần lưu tâm là sự đối lập nhẹ giữa hai nhịp năng lượng:",
+    "Song song với đà tiến đó, trải bài cũng đặt ra một điểm cân đối:"
+  ],
+  "reinforce_connectors_vi": [
+    "Cộng hưởng cùng mạch năng lượng vừa rồi,",
+    "Điều này càng được củng cố khi nhìn vào sự đồng điệu giữa các lá:"
+  ],
+  "synthesis_openings_vi": [
+    "Tổng hòa các lá bài trong phiên chiêm nghiệm về {topic_vi} hôm nay,",
+    "Khi đặt toàn bộ trải bài cạnh câu hỏi về {topic_vi},",
+    "Nhìn xuyên suốt các vị trí đã rút cho chủ đề {topic_vi},"
+  ]
+}

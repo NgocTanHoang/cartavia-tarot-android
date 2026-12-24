@@ -1,6 +1,8 @@
 package com.cartavia.app.domain.engine
 
+import com.cartavia.app.domain.model.Arcana
 import com.cartavia.app.domain.model.CardOrientation
+import com.cartavia.app.domain.model.DeckScope
 import com.cartavia.app.domain.model.DrawnCard
 import com.cartavia.app.domain.model.TarotCard
 import java.security.SecureRandom
@@ -11,7 +13,8 @@ interface ShuffleEngine {
         deck: List<TarotCard>,
         count: Int,
         allowReversed: Boolean = true,
-        reversedProbability: Float = DEFAULT_REVERSED_PROBABILITY
+        reversedProbability: Float = DEFAULT_REVERSED_PROBABILITY,
+        deckScope: DeckScope = DeckScope.FULL_DECK
     ): List<DrawnCard>
 
     companion object {
@@ -31,11 +34,16 @@ class DefaultShuffleEngine @Inject constructor(
         deck: List<TarotCard>,
         count: Int,
         allowReversed: Boolean,
-        reversedProbability: Float
+        reversedProbability: Float,
+        deckScope: DeckScope
     ): List<DrawnCard> {
-        if (deck.isEmpty() || count <= 0) return emptyList()
+        val scopedDeck = when (deckScope) {
+            DeckScope.MAJOR_ARCANA_ONLY -> deck.filter { it.arcana == Arcana.MAJOR }
+            DeckScope.FULL_DECK -> deck
+        }
+        if (scopedDeck.isEmpty() || count <= 0) return emptyList()
 
-        val mutableDeck = deck.toMutableList()
+        val mutableDeck = scopedDeck.toMutableList()
         for (i in mutableDeck.lastIndex downTo 1) {
             val j = secureRandom.nextInt(i + 1)
             val temp = mutableDeck[i]

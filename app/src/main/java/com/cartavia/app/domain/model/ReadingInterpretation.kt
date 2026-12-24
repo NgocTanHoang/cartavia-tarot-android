@@ -24,6 +24,19 @@ data class ReadingInterpretation(
     val energyTrajectory: EnergyTrajectory,
     val averageValence: Float,
     val valenceDelta: Float,
-    val synthesisVi: String,
-    val journalPromptsVi: List<String>
-)
+    val overallSynthesis: String,
+    val closingSuggestedActionVi: String,
+    val closingReflectionPromptVi: String,
+    val journalPromptsVi: List<String>,
+    val engineSourceLabel: String = OFFLINE_SOURCE_LABEL,
+    val interpreterVersion: String = "rule-based-1.0",
+    val knowledgeBaseVersion: String = "2.1.0"
+) {
+    /** Backward-compatible alias for overallSynthesis. */
+    val synthesisVi: String
+        get() = overallSynthesis
+
+    companion object {
+        const val OFFLINE_SOURCE_LABEL = "Bản chuẩn Offline"
+    }
+}

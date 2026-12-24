@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "elemental_rules": [
+    {
+      "condition": "dominant_fire",
+      "elements": ["FIRE"],
+      "synthesis_vi": "Năng lượng Lửa chiếm ưu thế, cho thấy động lực hành động mạnh mẽ nhưng cần đi kèm khoảng nghỉ để tránh vội vã."
+    },
+    {
+      "condition": "dominant_water",
+      "elements": ["WATER"],
+      "synthesis_vi": "Năng lượng Nước nổi bật, phản ánh đời sống cảm xúc nhạy bén và nhu cầu được lắng nghe chân thành."
+    },
+    {
+      "condition": "dominant_air",
+      "elements": ["AIR"],
+      "synthesis_vi": "Năng lượng Khí dẫn dắt tư duy phân tích sắc bén, đồng thời nhắc bạn không để suy nghĩ xoay vòng quá mức."
+    },
+    {
+      "condition": "dominant_earth",
+      "elements": ["EARTH"],
+      "synthesis_vi": "Năng lượng Đất mang lại sự thực tế, kiên nhẫn và điểm tựa vững vàng cho các kế hoạch dài hơi."
+    },
+    {
+      "condition": "missing_earth_in_multi_card",
+      "elements": ["FIRE", "WATER", "AIR"],
+      "synthesis_vi": "Khi yếu tố Đất vắng mặt trong trải bài nhiều lá, việc neo lại bằng một hành động nhỏ cụ thể hôm nay sẽ rất hữu ích."
+    }
+  ],
+  "valence_trajectory_rules": [
+    {
+      "trajectory": "ASCENDING_RECOVERY",
+      "min_delta": 0.45,
+      "framing_vi": "Mạch năng lượng đang chuyển dịch tích cực từ giai đoạn thử thách sang trạng thái phục hồi và sáng rõ hơn."
+    },
+    {
+      "trajectory": "SUSTAINED_MOMENTUM",
+      "min_average": 0.35,
+      "framing_vi": "Dòng chảy ổn định và thuận lợi để bạn tiếp tục triển khai điều mình đã chuẩn bị với nhịp độ điềm tĩnh."
+    },
+    {
+      "trajectory": "DESCENDING_CAUTION",
+      "max_delta": -0.45,
+      "framing_vi": "Nhịp năng lượng có dấu hiệu chậm lại để nhắc bạn rà soát lại kỳ vọng và chăm sóc sức bền cá nhân."
+    },
+    {
+      "trajectory": "INTERNAL_CONTEMPLATION",
+      "max_average": -0.25,
+      "framing_vi": "Trọng tâm hiện tại nghiêng về quan sát nội tâm và tháo gỡ những nút thắt cảm xúc bên trong."
+    }
+  ],
+  "orientation_ratio_rules": [
+    {
+      "id": "mostly_upright",
+      "min_upright_ratio": 0.67,
+      "framing_vi": "Đa số lá bài ở chiều Upright cho thấy năng lượng hướng ngoại rõ ràng, thuận lợi cho giao tiếp và triển khai thực tế."
+    },
+    {
+      "id": "balanced_mix",
+      "min_upright_ratio": 0.34,
+      "framing_vi": "Sự đan xen giữa Upright và Reversed gợi ý việc kết hợp nhịp nhàng giữa hành động bên ngoài và tự quan sát bên trong."
+    },
+    {
+      "id": "mostly_reversed",
+      "min_upright_ratio": 0.0,
+      "framing_vi": "Tỷ lệ Reversed chiếm ưu thế mời bạn chậm lại một nhịp, ưu tiên lắng nghe và chăm sóc nội tâm trước khi quyết định."
+    }
+  ],
+  "archetypal_pairings": [
+    {
+      "card_ids": ["major_16", "major_17"],
+      "pair_title": "The Tower + The Star",
+      "synthesis_vi": "Sau những xáo trộn làm lung lay cấu trúc cũ, ánh sáng hồi phục và niềm tin điềm tĩnh đang dần mở ra."
+    },
+    {
+      "card_ids": ["major_13", "major_00"],
+      "pair_title": "Death + The Fool",
+      "synthesis_vi": "Sự khép lại tự nhiên của một chương cũ đang dọn đường cho một khởi đầu nhẹ nhõm và cởi mở hơn."
+    },
+    {
+      "card_ids": ["major_09", "major_02"],
+      "pair_title": "The Hermit + The High Priestess",
+      "synthesis_vi": "Không gian tĩnh lặng và trực giác sâu sắc đang là người bạn đồng hành đáng tin cậy nhất của bạn lúc này."
+    },
+    {
+      "card_ids": ["major_01", "major_07"],
+      "pair_title": "The Magician + The Chariot",
+      "synthesis_vi": "Khi ý định rõ ràng kết hợp cùng kỷ luật bản thân, bạn hoàn toàn có thể từng bước hiện thực hóa mục tiêu."
+    }
+  ]
+}

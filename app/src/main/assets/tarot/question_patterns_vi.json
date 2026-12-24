@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "question_patterns": [
+    {
+      "type": "YES_NO_DECISION",
+      "patterns": ["có nên", "nên hay không", "tiếp tục hay", "dừng lại hay", "được không"]
+    },
+    {
+      "type": "COMPARISON",
+      "patterns": ["hay là", "giữa .* và", "chọn .* hay"]
+    },
+    {
+      "type": "WHY_REFLECTION",
+      "patterns": ["tại sao", "vì sao", "nguyên nhân", "điều gì khiến"]
+    },
+    {
+      "type": "OPEN_GUIDANCE",
+      "patterns": ["như thế nào", "ra sao", "cần làm gì", "nên chú ý", "góc nhìn", "lời khuyên"]
+    }
+  ],
+  "entity_patterns": [
+    "cv",
+    "phỏng vấn",
+    "it",
+    "công việc",
+    "ngành",
+    "tốt nghiệp",
+    "tình cảm",
+    "gia đình",
+    "dự án",
+    "học tập",
+    "tài chính",
+    "sức khỏe"
+  ]
+}
