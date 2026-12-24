@@ -30,3 +30,17 @@
   - Kiểm tra SLM trong RAM: `NO_SLM_LOADED`.
   - `gfxinfo`: không thu được khung hình khi process chuyển trạng thái (`Failure while dumping the app`).
 - **Thiết bị mục tiêu 4 GB RAM:** `BLOCKED_DEVICE_UNAVAILABLE` (không kết nối thiết bị 4 GB vật lý trong phiên này; không dùng số liệu `TECNO_CLA5` để suy diễn đạt chuẩn 4 GB).
+
+
+---
+
+## Cập nhật Gate G4.9.7 — Release-Equivalent Benchmark (`TECNO_CLA5`)
+- **Script tái lập:** `tools/benchmark_android_device.py` (`zipalign` + `apksigner` v2/v3 trên `app-release-unsigned.apk`, không commit APK ký tạm).
+- **Artifact Release:** `app-release-unsigned.apk` = `5,536,336` bytes (`0` `liblitertlm_jni.so`, `0` model files, `0` `AIzaSy` trong DEX); `app-release.aab` = `8,244,820` bytes.
+- **Số liệu đo trực tiếp trên `TECNO_CLA5` (R8 Release-Equivalent):**
+  - Cold start (10 lần): `267, 339, 277, 273, 274, 274, 277, 351, 284, 276` ms -> trung bình **`289.2 ms`**.
+  - Warm start (10 lần): trung bình **`84.5 ms`**.
+  - Startup PSS: **`35,408 KB` (`34.58 MB`)**; Post-interaction PSS: **`62,088 KB` (`60.63 MB`)**.
+  - Foreground `gfxinfo`: **`932` frames rendered, `1` janky frame (`0.11%`), P95 `22 ms`**.
+  - SLM trong bộ nhớ: **`false`** (`slm_loaded_in_memory = false`).
+- **Thiết bị mục tiêu `4 GB RAM`:** `BLOCKED_DEVICE_UNAVAILABLE`.
