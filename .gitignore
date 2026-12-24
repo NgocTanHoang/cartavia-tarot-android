@@ -1,6 +1,7 @@
 # Gradle & Android Studio
 *.iml
 .gradle/
+.kotlin/
 /local.properties
 local.properties
 /.idea/
@@ -20,3 +21,10 @@ google-services.json
 # High-Resolution & Draft Tarot Artwork (Keep private; commit compressed WebP assets only)
 branding/tarot-deck/drafts/
 branding/tarot-deck/approved/
+
+# On-device SLM model binaries & cache
+*.litertlm
+*.gguf
+*.safetensors
+*.onnx
+models_cache/

@@ -28,8 +28,8 @@ READ AND OBEY ALL FOUR SKILLS BEFORE WRITING CODE:
 ## 4. Typography & Language
 - Display/Titles/Card Names: Cormorant Garamond
 - Vietnamese Body/UI/Interpretations: Be Vietnam Pro (verify full Vietnamese diacritics)
-- UI copy: Vietnamese-first.
-- Core product labels (English-first): Daily Draw, The Collection, Card Anatomy, The Reading, The Journal, My Readings, Deep Reading, Reading Credits, Choose Your Spread.
+- Interpretations, prompts, suggested_action, ritual guidance, and legal copy: refined Vietnamese (Be Vietnam Pro).
+- English-only card titles (name_en), arcana/suits (Major Arcana, Wands, Cups, Swords, Pentacles), orientation tags (Upright, Reversed), spread titles, and core product labels (Daily Draw, The Collection, Card Anatomy, The Reading, The Journal, My Readings, Deep Reading, Reading Credits, Choose Your Spread). Keep name_vi strictly as hidden search metadata.
 
 ## 5. Engine & Performance Rules
 - Shuffle MUST use java.security.SecureRandom + Fisher-Yates; orientation (Upright/Reversed) MUST be computed independently before animation starts.
