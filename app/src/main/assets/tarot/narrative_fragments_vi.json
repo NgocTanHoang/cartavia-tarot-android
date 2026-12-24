@@ -283,6 +283,5187 @@
       "text_vi": "Giữ sự cân bằng giữa chủ động hành động và lắng nghe giới hạn cá nhân sẽ giúp bạn duy trì sự vững vàng trước những biến động nhỏ.",
       "version": "1.1.0",
       "review_status": "APPROVED"
+    },
+    {
+      "id": "frag_lov_first_date_01",
+      "concepts": [
+        "EXPLORATION",
+        "BEGINNING",
+        "TRUST"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "intent": [
+        "RELATIONSHIP_CLARITY",
+        "TIMING_EXPLORATION"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "WARM_ENCOURAGING",
+      "text_vi": "Trong giai đoạn mới tìm hiểu, sự thoải mái tự nhiên quan trọng hơn việc cố gắng gây ấn tượng; hãy quan sát cách hai người lắng nghe nhau qua từng cuộc trò chuyện nhỏ.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "love_first_date"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_lov_long_dist_01",
+      "concepts": [
+        "PATIENCE",
+        "COMMUNICATION",
+        "COMMITMENT"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "intent": [
+        "RELATIONSHIP_CLARITY",
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "PRESENT",
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "WARM_GENTLE",
+      "text_vi": "Khoảng cách địa lý dễ làm những điều chưa nói thành nỗi lo; duy trì lịch trò chuyện ngắn, đều đặn và nói rõ kỳ vọng có thể giúp cả hai an tâm hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "love_long_distance"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_lov_breakup_01",
+      "concepts": [
+        "LETTING_GO",
+        "SELF_COMPASSION",
+        "RECOVERY"
+      ],
+      "focus": [
+        "LOVE",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "EMOTIONAL_SUPPORT",
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "PAST",
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "GENTLE_SUPPORTIVE",
+      "text_vi": "Sau khi một mối quan hệ khép lại, việc vừa thấy nhẹ nhõm vừa thấy trống trải là điều bình thường; bạn có thể cho mình thời gian đưa sự chú ý quay về nhịp sống riêng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "love_breakup"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_lov_reconcile_01",
+      "concepts": [
+        "RECONCILIATION",
+        "ACCOUNTABILITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "intent": [
+        "RELATIONSHIP_CLARITY",
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE",
+        "FUTURE"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Nếu cân nhắc hàn gắn mối quan hệ cũ, yếu tố then chốt không chỉ là cảm xúc nhất thời mà còn ở việc cả hai có sẵn sàng điều chỉnh thói quen từng gây tổn thương hay không.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "love_reconciliation",
+        "family_reconciliation"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_lov_proposal_01",
+      "concepts": [
+        "COMMITMENT",
+        "INTEGRITY",
+        "MUTUAL_SUPPORT"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "RELATIONSHIP_CLARITY"
+      ],
+      "position": [
+        "PRESENT",
+        "FUTURE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Một cam kết dài hạn đứng vững trên sự đồng thuận về giá trị sống và cảm giác an toàn khi cùng đối mặt với những việc đời thường nhất.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "love_proposal"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_car_interview_01",
+      "concepts": [
+        "COURAGE",
+        "CLARITY",
+        "SELF_TRUST"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "intent": [
+        "CAREER_DIRECTION",
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "WARM_ENCOURAGING",
+      "text_vi": "Trước buổi trao đổi quan trọng, chuẩn bị gọn gàng vài trải nghiệm thực tế từng thực hiện có thể giúp bạn bớt hồi hộp hơn so với việc cố đoán câu hỏi.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "career_interview"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_car_promotion_01",
+      "concepts": [
+        "RECOGNITION",
+        "RESPONSIBILITY",
+        "PRIORITIZATION"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "intent": [
+        "CAREER_DIRECTION",
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "PRESENT",
+        "FUTURE"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Cơ hội bước lên vai trò mới đòi hỏi không chỉ năng lực chuyên môn mà còn cách bạn phân bổ thời gian và giữ ranh giới trước các đầu việc phát sinh.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "career_promotion"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_car_colleague_01",
+      "concepts": [
+        "COMMUNICATION",
+        "HEALTHY_BOUNDARIES",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "intent": [
+        "CONFLICT_RESOLUTION",
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Khi bất đồng nơi làm việc xảy ra, việc tách rõ sự khác biệt về cách làm khỏi giá trị cá nhân giúp bạn trao đổi thẳng thắn mà không bị cuốn vào căng thẳng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "career_colleague_conflict"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_car_change_01",
+      "concepts": [
+        "ADAPTABILITY",
+        "RESOURCE_MANAGEMENT",
+        "COURAGE"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "CAREER_DIRECTION"
+      ],
+      "position": [
+        "PRESENT",
+        "CHALLENGE",
+        "FUTURE"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Chuyển hướng nghề nghiệp là quá trình cần vừa sự can đảm thử cái mới vừa kế hoạch dự phòng thực tế cho giai đoạn chuyển tiếp.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "career_change"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_fam_disagree_01",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "EMOTIONAL_AWARENESS",
+        "PATIENCE"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "intent": [
+        "CONFLICT_RESOLUTION",
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Bất đồng trong gia đình nhiều khi xuất phát từ khác biệt về góc nhìn hoặc cách thể hiện; sự điềm tĩnh giúp bạn bảo vệ quan điểm mà vẫn tôn trọng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "family_disagreement"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_fam_reconcile_01",
+      "concepts": [
+        "RECONCILIATION",
+        "ACCEPTANCE",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "intent": [
+        "CONFLICT_RESOLUTION",
+        "RELATIONSHIP_CLARITY"
+      ],
+      "position": [
+        "ADVICE",
+        "FUTURE"
+      ],
+      "tone": "WARM_GENTLE",
+      "text_vi": "Hòa giải với người thân không đòi hỏi quên hết chuyện cũ ngay lập tức; nếu cả hai sẵn lòng, việc này có thể bắt đầu từ một cử chỉ lắng nghe nhỏ.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "family_reconciliation"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_fam_celebrate_01",
+      "concepts": [
+        "RECOGNITION",
+        "MUTUAL_SUPPORT",
+        "CONNECTION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "intent": [
+        "SELF_REFLECTION",
+        "RELATIONSHIP_CLARITY"
+      ],
+      "position": [
+        "PRESENT",
+        "FUTURE"
+      ],
+      "tone": "WARM_ENCOURAGING",
+      "text_vi": "Khi chứng kiến bước tiến của người thân, sự ghi nhận chân thành và không so sánh giúp niềm vui chung trở nên nhẹ nhàng và gắn bó hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "family_milestone"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_fam_care_01",
+      "concepts": [
+        "REST",
+        "RESOURCE_MANAGEMENT",
+        "SELF_COMPASSION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "intent": [
+        "EMOTIONAL_SUPPORT",
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "PRESENT",
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "GENTLE_SUPPORTIVE",
+      "text_vi": "Khi chăm lo cho người thân cần hỗ trợ, bạn rất dễ quên phần sức của mình; chia sẻ trách nhiệm hợp lý giúp bạn đi đường dài vững hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "family_caregiving"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_grw_sadness_01",
+      "concepts": [
+        "EMOTIONAL_AWARENESS",
+        "SELF_COMPASSION",
+        "REST"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "intent": [
+        "EMOTIONAL_SUPPORT",
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "GENTLE_SUPPORTIVE",
+      "text_vi": "Khi tâm trạng chùng xuống, việc thừa nhận mình đang mệt mà không tự ép phải lạc quan gượng gạo đã là một bước chăm sóc bản thân tử tế.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "growth_sadness"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_grw_lost_01",
+      "concepts": [
+        "PERSPECTIVE_SHIFT",
+        "PRIORITIZATION",
+        "GROUNDING"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER",
+        "GENERAL"
+      ],
+      "intent": [
+        "SELF_REFLECTION",
+        "TIMING_EXPLORATION"
+      ],
+      "position": [
+        "PRESENT",
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Lúc cảm thấy mất phương hướng, thay vì cố nhìn bản đồ cả năm năm tới, hãy thu gọn tiêu cự về một việc mang lại cảm giác rõ ràng ngay tuần này.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "growth_lost_direction"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_grw_recovery_01",
+      "concepts": [
+        "RECOVERY",
+        "RENEWAL",
+        "COURAGE"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "intent": [
+        "EMOTIONAL_SUPPORT",
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "PAST",
+        "PRESENT",
+        "FUTURE"
+      ],
+      "tone": "WARM_GENTLE",
+      "text_vi": "Đi qua biến cố không đòi hỏi bạn quay lại y hệt phiên bản cũ; mỗi vết xước được chăm sóc đúng cách đều gợi cho bạn thấy điều gì thực sự quan trọng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "growth_setback_recovery"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_grw_new_beg_01",
+      "concepts": [
+        "BEGINNING",
+        "CREATIVE_SPARK",
+        "PERSONAL_AGENCY"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER",
+        "GENERAL"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "TIMING_EXPLORATION"
+      ],
+      "position": [
+        "PRESENT",
+        "FUTURE",
+        "ADVICE"
+      ],
+      "tone": "WARM_ENCOURAGING",
+      "text_vi": "Một chặng mới mở ra rõ nhất khi bạn chủ động đặt viên gạch đầu tiên theo nhịp độ phù hợp với mình.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "scenarios": [
+        "growth_new_beginning"
+      ],
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_pos_past_01",
+      "concepts": [
+        "COMPLETION",
+        "ACCEPTANCE",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "SELF_REFLECTION",
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "PAST"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Những trải nghiệm ở vị trí Quá khứ không nhằm giữ bạn ở lại phía sau, mà để bạn nhận ra thói quen và bài học nào đang theo mình đến hiện tại.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_pos_past_02",
+      "concepts": [
+        "INNER_CONFLICT",
+        "LETTING_GO"
+      ],
+      "focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "SELF_REFLECTION",
+        "CONFLICT_RESOLUTION"
+      ],
+      "position": [
+        "PAST"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Nền tảng trước đây từng có lúc căng thẳng hoặc giằng co, nhưng chính quãng đó đã giúp bạn hiểu rõ hơn giới hạn chịu đựng của bản thân.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_pos_present_01",
+      "concepts": [
+        "GROUNDING",
+        "PERSONAL_AGENCY",
+        "CLARITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "PRESENT"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Ở vị trí Hiện tại, yếu tố đáng chú ý nhất là mức độ tỉnh táo và quyền chủ động bạn đang có trong cách phản hồi với hoàn cảnh.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_pos_challenge_01",
+      "concepts": [
+        "EXPECTATIONS",
+        "INNER_CONFLICT",
+        "UNCERTAINTY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "CONFLICT_RESOLUTION"
+      ],
+      "position": [
+        "CHALLENGE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Thử thách ở vị trí này đôi khi không chỉ nằm ở hoàn cảnh bên ngoài, mà còn ở sự giằng co giữa kỳ vọng cao và nỗi ngại sai.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_pos_challenge_02",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "PRIORITIZATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "FAMILY"
+      ],
+      "intent": [
+        "CONFLICT_RESOLUTION",
+        "CAREER_DIRECTION"
+      ],
+      "position": [
+        "CHALLENGE"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Điểm nghẽn dễ gặp lúc này là ôm đồm quá nhiều yêu cầu cùng lúc khiến sự tập trung bị phân tán.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_pos_advice_01",
+      "concepts": [
+        "CONSISTENCY",
+        "DISCIPLINE",
+        "TIMING"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "DECISION_MAKING",
+        "TIMING_EXPLORATION"
+      ],
+      "position": [
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lời khuyên thiết thực nhất là chọn một nhịp độ đủ đều để duy trì lâu dài, thay vì dồn hết sức vào một đợt bùng nổ ngắn rồi kiệt lực.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_pos_advice_02",
+      "concepts": [
+        "VULNERABILITY",
+        "COMMUNICATION",
+        "SELF_TRUST"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "RELATIONSHIP_CLARITY",
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "ADVICE"
+      ],
+      "tone": "WARM_GENTLE",
+      "text_vi": "Sự thành thật nhẹ nhàng với cảm xúc của chính mình có thể tạo tiền đề cho đối thoại an toàn hơn so với việc im lặng chịu đựng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_pos_future_01",
+      "concepts": [
+        "TIMING",
+        "ADAPTABILITY",
+        "RENEWAL"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "TIMING_EXPLORATION",
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "FUTURE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Xu hướng phía trước không phải một kịch bản đóng khung sẵn, mà phản ánh hướng dịch chuyển tự nhiên nếu bạn giữ cách tiếp cận hiện tại.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_pos_future_02",
+      "concepts": [
+        "COMPLETION",
+        "RECOGNITION",
+        "STABILITY"
+      ],
+      "focus": [
+        "CAREER",
+        "FAMILY",
+        "GENERAL"
+      ],
+      "intent": [
+        "CAREER_DIRECTION",
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "FUTURE"
+      ],
+      "tone": "WARM_ENCOURAGING",
+      "text_vi": "Khi những bước chuẩn bị nhỏ được tích lũy đủ lâu, hướng chuyển tiếp phía trước gợi mở sự ổn định rõ nét và cảm giác làm chủ tốt hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_int_timing_01",
+      "concepts": [
+        "TIMING",
+        "PATIENCE",
+        "GROUNDING"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "PERSONAL_GROWTH"
+      ],
+      "intent": [
+        "TIMING_EXPLORATION"
+      ],
+      "position": [
+        "PRESENT",
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Bên cạnh việc chờ xem thời điểm nào thích hợp hơn, câu hỏi hữu ích lúc này là điều gì cần chín muồi thêm trước khi bạn hành động.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_int_decision_02",
+      "concepts": [
+        "PRIORITIZATION",
+        "ACCOUNTABILITY",
+        "INTEGRITY"
+      ],
+      "focus": [
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "intent": [
+        "DECISION_MAKING"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CLEAR_EDITORIAL",
+      "text_vi": "Khi đứng trước các phương án đều có mặt được và mất, hãy cân nhắc hướng đi phù hợp nhất với giá trị cốt lõi mà bạn sẵn sàng chịu trách nhiệm.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_int_support_02",
+      "concepts": [
+        "REST",
+        "SELF_COMPASSION",
+        "BALANCE"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "LOVE",
+        "FAMILY",
+        "GENERAL"
+      ],
+      "intent": [
+        "EMOTIONAL_SUPPORT"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "GENTLE_SUPPORTIVE",
+      "text_vi": "Cơ thể và tâm trí thường gửi tín hiệu trước khi bạn thực sự quá tải; hạ bớt một kỳ vọng không cấp bách hôm nay là lựa chọn khôn ngoan.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "frag_int_reflect_02",
+      "concepts": [
+        "SELF_DISCOVERY",
+        "PERSPECTIVE_SHIFT",
+        "INTEGRITY"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "intent": [
+        "SELF_REFLECTION"
+      ],
+      "position": [
+        "PAST",
+        "PRESENT",
+        "FUTURE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nhìn lại chính mình trung thực nhưng không phán xét giúp bạn phân biệt giữa điều mình thật sự muốn và điều đang làm theo thói quen.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_00_up",
+      "applicable_cards": [
+        "major_00"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "HEALTHY_BOUNDARIES",
+        "EXPLORATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sẵn sàng bước vào điều chưa biết không đòi hỏi bạn biết trước toàn bộ đường đi; chỉ cần một bước đầu nhẹ nhàng kèm sự tò mò tỉnh táo.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_00_rev",
+      "applicable_cards": [
+        "major_00"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "INTROSPECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nếu cảm thấy chần chừ trước ngã rẽ, hãy thử kiểm tra xem điều còn thiếu là thông tin thực tế hay sự e ngại phạm sai lầm ngay từ đầu.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_01_up",
+      "applicable_cards": [
+        "major_01"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "RESOURCE_MANAGEMENT",
+        "PRIORITIZATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Những công cụ, kỹ năng và nguồn lực sẵn có trong tay bạn lúc này đã đủ để bắt tay thử nghiệm một việc nhỏ rõ ràng thay vì chờ điều kiện hoàn hảo.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_01_rev",
+      "applicable_cards": [
+        "major_01"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PRIORITIZATION",
+        "INTROSPECTION",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi sự chú ý bị kéo về nhiều phía cùng lúc, khả năng dễ phân tán thành những nỗ lực dang dở; gom lại một trọng tâm duy nhất sẽ giúp bạn thấy lại đà làm việc.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_02_up",
+      "applicable_cards": [
+        "major_02"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "TRUST",
+        "CLARITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Không phải câu hỏi nào cũng cần lời đáp vội vàng; khoảng lặng để lắng nghe những chi tiết ẩn sau bề mặt thường mang lại sự sáng tỏ hơn mọi tranh luận ồn ào.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_02_rev",
+      "applicable_cards": [
+        "major_02"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "REST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Tiếng ồn từ kỳ vọng bên ngoài đôi khi át mất cảm nhận chân thật của chính bạn; dành một khoảng lặng yên tĩnh sẽ giúp lấy lại sự tỉnh táo.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_03_up",
+      "applicable_cards": [
+        "major_03"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "RECOVERY",
+        "PATIENCE",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sự phát triển bền vững giống khu vườn cần thời gian chăm bón hơn là thúc ép; chăm sóc nhịp ăn ngủ và sự sáng tạo đời thường sẽ nuôi lớn điều bạn đang ấp ủ.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_03_rev",
+      "applicable_cards": [
+        "major_03"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "RECOVERY",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Cho đi quá mức mà quên phần hồi phục của bản thân dễ dẫn tới cạn kiệt lặng lẽ; điều chỉnh lại tỷ lệ giữa chăm lo người khác và giữ sức cho mình là việc thiết thực.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_04_up",
+      "applicable_cards": [
+        "major_04"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Ranh giới rõ ràng và lịch trình có cấu trúc không làm cuộc sống gò bó đi, mà tạo ra nền đất vững để bạn đưa ra quyết định nhất quán và ít dao động.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_04_rev",
+      "applicable_cards": [
+        "major_04"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CONFLICT",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi mong muốn kiểm soát siết quá chặt, mọi biến động nhỏ đều hóa thành căng thẳng; nới nhẹ một vài nguyên tắc phụ sẽ giúp bạn ứng biến linh hoạt hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_05_up",
+      "applicable_cards": [
+        "major_05"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "STABILITY",
+        "TRUST",
+        "INTEGRITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Kinh nghiệm được đúc kết từ người đi trước hay những giá trị bạn tin tưởng lâu nay vẫn có thể đóng vai trò điểm tựa vững chắc giữa lúc nhiều lựa chọn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_05_rev",
+      "applicable_cards": [
+        "major_05"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "EXPECTATIONS",
+        "SELF_DISCOVERY",
+        "PERSONAL_AGENCY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Một khuôn mẫu từng đúng với người khác chưa chắc vừa vặn với giai đoạn hiện tại của bạn; mạnh dạn gạn lọc lại điều nào thực sự còn ý nghĩa để giữ lại.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_06_up",
+      "applicable_cards": [
+        "major_06"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES",
+        "TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Kết nối sâu sắc bắt đầu từ sự đồng thuận chân thành giữa những giá trị bạn coi trọng hoặc giữa hai người cùng chọn đồng hành một cách tự nguyện.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_06_rev",
+      "applicable_cards": [
+        "major_06"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "CONFLICT",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi các bên nói cùng ngôn ngữ nhưng lệch nhịp mong đợi, một cuộc trò chuyện rõ ràng về điều mỗi người ưu tiên có thể giúp giảm hiểu lầm kéo dài.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_07_up",
+      "applicable_cards": [
+        "major_07"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "EMOTIONAL_AWARENESS",
+        "PRIORITIZATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Ý chí vững vàng giúp gom những mong muốn trái chiều về chung một hướng đi, miễn là bạn giữ tốc độ ổn định thay vì lao về phía trước bằng sự nóng vội.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_07_rev",
+      "applicable_cards": [
+        "major_07"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "ACCEPTANCE",
+        "REST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nếu cảm thấy càng cố gắng càng chênh vênh, có thể hai mục tiêu bên trong đang kéo ngược nhau; tạm dừng để xác định ưu tiên thật sự sẽ đỡ hao sức hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_08_up",
+      "applicable_cards": [
+        "major_08"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Nội lực thực sự hiếm khi nằm ở giọng nói lớn hay phản ứng gắt gao, mà hiện ra qua sự dịu dàng kiên định khi bạn đối diện nỗi lo của chính mình.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_08_rev",
+      "applicable_cards": [
+        "major_08"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "INNER_CONFLICT",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Mệt mỏi kéo dài đôi khi khiến lòng tự tin chùng xuống và sự nóng nảy xuất hiện sớm hơn thường lệ; hạ bớt kỳ vọng khắt khe sẽ giúp bạn lấy lại bình tâm.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_09_up",
+      "applicable_cards": [
+        "major_09"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES",
+        "SELF_DISCOVERY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Thu mình lại một quãng vừa đủ để tự đối chiếu giống việc cầm ngọn đèn nhỏ soi từng bước chân; sự rõ ràng nảy nở khi bạn không còn vội chạy theo nhịp đám đông.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_09_rev",
+      "applicable_cards": [
+        "major_09"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Im lặng giúp hồi sức, nhưng nếu khép cửa quá lâu thì góc nhìn dễ trở nên đơn điệu; mở lời chia sẻ với một người tin cậy có thể mang lại ánh sáng mới.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_10_up",
+      "applicable_cards": [
+        "major_10"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "HEALTHY_BOUNDARIES",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Mọi hoàn cảnh đều vận động theo chu kỳ lên xuống; đón nhận sự xoay chuyển với tâm thế thích nghi giúp bạn tận dụng được cơ hội ngay trong những đổi thay bất ngờ.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_10_rev",
+      "applicable_cards": [
+        "major_10"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "TRANSFORMATION",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Gượng chống lại điều đang xoay chuyển chỉ làm bạn kiệt sức hơn; nhận diện mô thức cũ đang lặp lại là bước đầu để thoát khỏi vòng quay quen thuộc.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_11_up",
+      "applicable_cards": [
+        "major_11"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "RESPONSIBILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sự công bằng bắt đầu từ cách nhìn trung thực vào cả phần đóng góp lẫn thiếu sót của chính mình, để mọi lựa chọn đứng vững trên lý lẽ minh bạch.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_11_rev",
+      "applicable_cards": [
+        "major_11"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Tự trách nặng nề hay thiên lệch góc nhìn đều làm mờ phán đoán; đặt dữ kiện thực tế lên giấy sẽ giúp bạn tách bạch cảm xúc nhất thời khỏi sự thật.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_12_up",
+      "applicable_cards": [
+        "major_12"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "REST",
+        "PERSPECTIVE_SHIFT",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Chủ động tạm dừng không đồng nghĩa với tụt lại phía sau; đôi khi đổi ngược góc nhìn quen thuộc lại mở ra lối đi vốn ở ngay bên cạnh.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_12_rev",
+      "applicable_cards": [
+        "major_12"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nếu việc chờ đợi đã trở thành cách trì hoãn quyết định khó khăn, hãy thử xác định một giới hạn thời gian rõ ràng để quay lại hành động từng bước nhỏ.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_13_up",
+      "applicable_cards": [
+        "major_13"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "TRANSFORMATION",
+        "LETTING_GO"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Khép lại một giai đoạn không còn phù hợp hay một thói quen cũ có thể gợi chút lưu luyến, nhưng khoảng trống ấy cũng mở chỗ cho những điều mới dần hình thành.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_13_rev",
+      "applicable_cards": [
+        "major_13"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "TRANSFORMATION",
+        "RECOVERY",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Níu giữ những gì đã không còn phù hợp vì ngại mất mát thường kéo dài cảm giác mệt mỏi; buông từng chi tiết nhỏ sẽ giúp quá trình chuyển giao bớt nặng nề.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_14_up",
+      "applicable_cards": [
+        "major_14"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "RECOVERY",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Cân bằng bền vững không phải trạng thái bất động mà là nghệ thuật pha trộn khéo léo giữa lý trí và cảm xúc, giữa tốc độ công việc và thời gian nghỉ ngơi.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_14_rev",
+      "applicable_cards": [
+        "major_14"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "RECOVERY",
+        "BALANCE",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi phản ứng nghiêng hẳn về một thái cực, dù làm quá sức hay buông xuôi, cách khởi đầu đơn giản là điều chỉnh lại hai nhịp cơ bản nhất: ăn ngủ và nghỉ ngơi.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_15_up",
+      "applicable_cards": [
+        "major_15"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "LETTING_GO",
+        "EXPECTATIONS"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Nhìn thẳng vào thói quen hay sự ràng buộc đang giữ chân mình chính là lúc bạn lấy lại quyền lựa chọn; gọi đúng tên nó làm giảm đi phần lớn sức ảnh hưởng âm thầm.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_15_rev",
+      "applicable_cards": [
+        "major_15"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INDEPENDENCE",
+        "LETTING_GO",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Dấu hiệu của sự tự chủ xuất hiện khi bạn nhận ra mình không còn muốn chiều theo vòng lặp cũ; từng ranh giới nhỏ được giữ vững sẽ củng cố lại cảm giác tự do.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_16_up",
+      "applicable_cards": [
+        "major_16"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "TRANSFORMATION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Khi những giả định cũ không còn đứng vững trước thực tế, sự xáo trộn đột ngột dù gây chao đảo lại mở ra cơ hội xây lại nền móng chân thật hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_16_rev",
+      "applicable_cards": [
+        "major_16"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Lảng tránh những vết nứt nhỏ dễ khiến áp lực âm ỉ dồn nén lâu ngày; chủ động đối thoại và điều chỉnh sớm sẽ giúp giảm nhẹ va chạm về sau.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_17_up",
+      "applicable_cards": [
+        "major_17"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES",
+        "TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sau chuỗi ngày căng thẳng, hy vọng không đòi hỏi lạc quan quá mức mà chỉ cần niềm tin giản dị rằng sự hồi phục có thể dần diễn ra từng ngày.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_17_rev",
+      "applicable_cards": [
+        "major_17"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "TRUST",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Động lực có thể tạm lắng xuống sau nhiều lần thất vọng; thay vì ép mình phấn chấn ngay, chỉ cần duy trì những bước chăm sóc cơ bản đều đặn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_18_up",
+      "applicable_cards": [
+        "major_18"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES",
+        "TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Giữa những thông tin chưa rõ ràng, trí tưởng tượng dễ thổi phồng nỗi lo; giữ một khoảng cách điềm tĩnh để phân biệt linh cảm có cơ sở với suy diễn cảm tính.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_18_rev",
+      "applicable_cards": [
+        "major_18"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "STABILITY",
+        "COURAGE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Màn sương mơ hồ đang dần loãng đi khi bạn hỏi thẳng những điều còn chưa rõ; nhìn nhận sự thật dù không hoàn hảo vẫn nhẹ lòng hơn đoán mò.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_19_up",
+      "applicable_cards": [
+        "major_19"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "CLARITY",
+        "SELF_DISCOVERY",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sự ấm áp, minh bạch và niềm vui giản dị thường hiện diện gần hơn bạn nghĩ; cho phép mình đón nhận trọn vẹn khoảnh khắc hiện tại thay vì lo xa quá sớm.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_19_rev",
+      "applicable_cards": [
+        "major_19"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "EXPECTATIONS",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Áp lực lúc nào cũng phải rạng rỡ và tích cực đôi khi khiến niềm vui trở nên gượng gạo; tạm cho phép mình nghỉ ngơi thực sự sẽ giúp sự hứng khởi quay lại tự nhiên.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_20_up",
+      "applicable_cards": [
+        "major_20"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "TRANSFORMATION",
+        "HEALTHY_BOUNDARIES",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Nhìn lại chặng đường đã đi qua với lòng bao dung giúp bạn rút ra điều cần giữ lại và bước vào giai đoạn mới bằng nhận thức trưởng thành hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_20_rev",
+      "applicable_cards": [
+        "major_20"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "ACCEPTANCE",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Tự phán xét dai dẳng dễ giữ bạn đứng nguyên ở quá khứ; thử đối xử với phiên bản cũ của mình như cách bạn lắng nghe một người bạn từng vấp ngã.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_21_up",
+      "applicable_cards": [
+        "major_21"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "COMPLETION",
+        "BALANCE",
+        "RECOGNITION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Một chu kỳ trọn vẹn đang khép lại; dừng lại một nhịp để ghi nhận công sức đã bỏ ra trước khi mở trang kế tiếp.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_major_21_rev",
+      "applicable_cards": [
+        "major_21"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "COMPLETION",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Cảm giác còn dang dở có thể xuất phát từ vài chi tiết nhỏ chưa được dọn gọn; hoàn tất nốt phần việc còn sót sẽ giúp bạn nhẹ nhõm để bước sang chặng mới.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_01_up",
+      "applicable_cards": [
+        "wands_01"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "CREATIVE_SPARK",
+        "PERSONAL_AGENCY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Một ý tưởng vừa lóe sáng mang theo sức bật mới mẻ; ghi chú lại phác thảo đầu tiên và thử ngay một bước nhỏ sẽ giữ được ngọn lửa hứng khởi.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_01_rev",
+      "applicable_cards": [
+        "wands_01"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "PRIORITIZATION",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Hứng thú có dấu hiệu chững lại thường nhắc bạn kiểm tra xem kế hoạch có đang quá ôm đồm hay thiếu điểm xuất phát cụ thể nào không.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_02_up",
+      "applicable_cards": [
+        "wands_02"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Từ điểm đứng an toàn hiện tại, ánh nhìn bắt đầu hướng ra phương án rộng hơn; phác thảo song song lợi ích và rủi ro giúp bạn cân nhắc mà không vội rời bến.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_02_rev",
+      "applicable_cards": [
+        "wands_02"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nỗi ngại thay đổi dễ giữ bạn mãi ở khâu lên danh sách mà không bước ra thực tế; chọn một thử nghiệm nhỏ ít rủi ro để kiểm chứng hướng đi mới.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_03_up",
+      "applicable_cards": [
+        "wands_03"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "EXPLORATION",
+        "RESOURCE_MANAGEMENT",
+        "MUTUAL_SUPPORT"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Những kế hoạch đã khởi động đang mở rộng sang tầm nhìn dài hạn hơn; đây là lúc phù hợp để rà soát lại đối tác và nguồn lực cần đồng hành.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_03_rev",
+      "applicable_cards": [
+        "wands_03"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "ADAPTABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi kết quả đến chậm hơn dự kiến, sự bồn chồn ít giải quyết được gì; dùng quãng chờ này để tinh chỉnh lại cách phối hợp sẽ thực tế hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_04_up",
+      "applicable_cards": [
+        "wands_04"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Một cột mốc ổn định rất đáng được ghi nhận cùng những người đã kề vai; khoảng nghỉ ăn mừng ngắn gọn giúp bồi đắp sự gắn bó lâu dài.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_04_rev",
+      "applicable_cards": [
+        "wands_04"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "COMMUNICATION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Sự ổn định bề ngoài đôi lúc che lấp cảm giác thiếu kết nối thực sự; trò chuyện thẳng thắn về điều mỗi người cần trong không gian chung sẽ giúp mọi thứ rõ hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_05_up",
+      "applicable_cards": [
+        "wands_05"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONFLICT",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Nhiều góc nhìn va chạm có thể tạo ra sự ồn ào mệt mỏi, nhưng nếu giữ tinh thần xây dựng thì chính cọ xát đó lại làm lộ ra phương án sắc nét hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_05_rev",
+      "applicable_cards": [
+        "wands_05"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CONFLICT",
+        "HEALTHY_BOUNDARIES",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Né tránh bất đồng chỉ khiến căng thẳng chảy ngầm dưới mặt nước; đặt ra luật chơi rõ ràng và mục tiêu chung giúp giảm bớt tranh cãi vô ích.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_06_up",
+      "applicable_cards": [
+        "wands_06"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Những nỗ lực bền bỉ xứng đáng nhận lại sự ghi nhận công khai; đón lấy lời khen với thái độ khiêm tốn và minh bạch giúp uy tín đứng vững lâu hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_06_rev",
+      "applicable_cards": [
+        "wands_06"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "EXPECTATIONS",
+        "SELF_TRUST",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Đặt hết giá trị bản thân vào ánh nhìn tán thưởng bên ngoài dễ khiến bạn hụt hẫng; tự đánh giá tiến bộ so với chính mình hôm qua bền vững hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_07_up",
+      "applicable_cards": [
+        "wands_07"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Bảo vệ lập trường khi đối diện nhiều sức ép đòi hỏi sự kiên định điềm tĩnh; giữ vững lý lẽ cốt lõi sẽ tiết kiệm sức lực hơn là phản ứng với mọi lời bàn tán.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_07_rev",
+      "applicable_cards": [
+        "wands_07"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "REST",
+        "PRIORITIZATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Gồng mình phòng thủ liên tục có thể khiến bạn mỏi mệt quá mức; thử chọn lọc lại điều nào thực sự đáng giữ và điều nào có thể linh hoạt nhượng bộ.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_08_up",
+      "applicable_cards": [
+        "wands_08"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "TIMING",
+        "PRIORITIZATION",
+        "ADAPTABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Nhịp chuyển động đang tăng tốc và thông tin dồn về khá nhanh; giữ danh sách ưu tiên gọn gàng giúp bạn phản hồi kịp thời mà không bị cuốn theo sự gấp gáp.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_08_rev",
+      "applicable_cards": [
+        "wands_08"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Sự chậm trễ hoặc hiểu nhầm trong trao đổi nhắc bạn rà soát lại các chi tiết căn bản trước khi gửi thông điệp hay đưa ra quyết định quan trọng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_09_up",
+      "applicable_cards": [
+        "wands_09"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sau nhiều đợt thử thách, sự mệt mỏi là thật nhưng sức bền của bạn vẫn còn đó; giữ phòng vệ vừa đủ để không khép chặt lòng mình trước sự hỗ trợ tử tế.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_09_rev",
+      "applicable_cards": [
+        "wands_09"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "REST",
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Căng thẳng tích tụ dễ khiến bạn luôn ở thế phòng bị ngay cả khi áp lực cấp bách đã lắng bớt; thả lỏng vai và ngủ một giấc đủ sẽ giúp nhìn nhận tình hình nhẹ hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_10_up",
+      "applicable_cards": [
+        "wands_10"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Ôm quá nhiều trách nhiệm về phía mình khiến bước chân dần nặng nề; phân loại lại việc nào có thể ủy quyền hoặc tạm dừng sẽ trả lại khoảng thở cần thiết.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_10_rev",
+      "applicable_cards": [
+        "wands_10"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "RESPONSIBILITY",
+        "MUTUAL_SUPPORT",
+        "REST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Cảm giác quá tải nhắc bạn xem điều gì có thể san sẻ ngay thay vì cố giữ hết vì ngại nhờ vả; đôi khi đặt bớt một phần việc cũng là bước đầu lấy lại nhẹ nhõm.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_11_up",
+      "applicable_cards": [
+        "wands_11"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "EXPLORATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sự tò mò tươi mới và tinh thần sẵn sàng thử sai biến mỗi trải nghiệm nhỏ thành bài học sống động; giữ lòng cởi mở để khám phá điều chưa quen.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_11_rev",
+      "applicable_cards": [
+        "wands_11"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Hào hứng bùng nhanh nhưng thiếu kế hoạch dễ tắt giữa chừng; thử gắn ý tưởng mới với một lịch trình mười lăm phút mỗi ngày để kiểm tra sức bền.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_12_up",
+      "applicable_cards": [
+        "wands_12"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "COURAGE",
+        "PERSONAL_AGENCY",
+        "PRIORITIZATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Nhiệt huyết hành động mạnh mẽ là lợi thế lớn khi được dẫn đường bởi mục tiêu rõ ràng; xem lại bản đồ trước khi tăng tốc sẽ giúp tránh đi lệch hướng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_12_rev",
+      "applicable_cards": [
+        "wands_12"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Sốt ruột muốn thấy kết quả ngay dễ dẫn tới quyết định bốc đồng; kìm lại nhịp bước và hoàn tất phần việc đang dở sẽ giúp bạn đi vững chắc hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_13_up",
+      "applicable_cards": [
+        "wands_13"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sự tự tin ấm áp đến từ việc biết rõ thế mạnh của mình và không cần ganh đua để tỏa sáng; phong thái điềm tĩnh tự nhiên tạo cảm giác tin cậy.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_13_rev",
+      "applicable_cards": [
+        "wands_13"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "EMOTIONAL_AWARENESS",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Cố tỏ ra mạnh mẽ mọi lúc có thể che mất cảm giác bất an bên trong; dành chút thời gian riêng tư để lắng nghe nhu cầu thật giúp bạn cân bằng trở lại.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_14_up",
+      "applicable_cards": [
+        "wands_14"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Tầm nhìn dài hạn kết hợp với sự quyết đoán chín chắn giúp bạn dẫn dắt mục tiêu lớn mà vẫn giữ được sự tỉnh táo và tôn trọng nhịp độ tập thể.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_wands_14_rev",
+      "applicable_cards": [
+        "wands_14"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Áp đặt góc nhìn của mình quá nhanh dễ khiến người xung quanh e ngại đóng góp; thử lắng nghe thêm một ý kiến trái chiều trước khi chốt phương án.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_01_up",
+      "applicable_cards": [
+        "cups_01"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "CONNECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Một rung động cảm xúc chân thành hay thiện chí mới đang khơi mở; giữ lòng đủ mềm mại để đón nhận mà không vội đặt quá nhiều kỳ vọng ràng buộc.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_01_rev",
+      "applicable_cards": [
+        "cups_01"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi cảm xúc còn bị nén lại hoặc còn dè dặt, chăm sóc sự an toàn nội tâm trước khi mở lòng rộng hơn là lựa chọn hoàn toàn hợp lý.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_02_up",
+      "applicable_cards": [
+        "cups_02"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sự lắng nghe tương hỗ và tôn trọng ngang hàng là nền tảng vững nhất cho mọi mối liên kết lành mạnh, dù trong tình cảm hay cộng tác đời thường.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_02_rev",
+      "applicable_cards": [
+        "cups_02"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "UNCERTAINTY",
+        "CONNECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nếu cảm thấy mình đang cho đi nhiều hơn phần nhận lại, một cuộc đối thoại nhẹ nhàng về mong đợi của hai phía sẽ giúp mối quan hệ cân bằng hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_03_up",
+      "applicable_cards": [
+        "cups_03"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "CONNECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Gặp gỡ bạn bè hay những người hiểu mình mang lại nguồn vui giản dị và giúp bạn thấy không phải gánh vác mọi cảm xúc một mình.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_03_rev",
+      "applicable_cards": [
+        "cups_03"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Lịch giao tiếp dày đặc đôi khi khiến bạn mỏi mệt hơn là thư giãn; lựa chọn những buổi gặp chất lượng ít người nhưng sâu sắc sẽ dễ chịu hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_04_up",
+      "applicable_cards": [
+        "cups_04"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Cảm giác hờ hững lặp lại nhắc bạn nhìn kỹ xem mình đang thực sự chán bối cảnh hiện tại hay chỉ đang mệt mỏi nên khép mắt trước cơ hội mới.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_04_rev",
+      "applicable_cards": [
+        "cups_04"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi sẵn sàng ngẩng đầu khỏi nỗi chán nản quen thuộc, bạn có thể bắt đầu nhận thấy những thiện chí nhỏ vốn vẫn ở xung quanh mình.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_05_up",
+      "applicable_cards": [
+        "cups_05"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS",
+        "SELF_COMPASSION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Tiếc nuối điều đã mất là phản ứng tự nhiên của con người; khi cơn buồn dịu dần, bạn có thể hướng ánh nhìn sang những điều quý giá vẫn còn nguyên vẹn ở phía sau.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_05_rev",
+      "applicable_cards": [
+        "cups_05"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Chấp nhận chuyện cũ không thể đảo ngược là cánh cửa giúp bạn đưa sự chú ý về hiện tại và từng bước rời khỏi nỗi buồn kéo dài.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_06_up",
+      "applicable_cards": [
+        "cups_06"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Ký ức ấm áp hay lòng tử tế vô tư gợi nhớ về những giá trị giản dị bạn từng yêu mến; giữ phần đẹp đẽ đó làm điểm tựa dịu dàng cho hôm nay.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_06_rev",
+      "applicable_cards": [
+        "cups_06"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Hoài niệm quá lâu về những ngày đã qua dễ khiến bạn so sánh khắt khe với hiện tại; quay về trân trọng một điều nhỏ đang hiện diện lúc này sẽ nhẹ nhàng hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_07_up",
+      "applicable_cards": [
+        "cups_07"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "UNCERTAINTY",
+        "EXPECTATIONS",
+        "PRIORITIZATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Nhiều viễn cảnh hấp dẫn xuất hiện cùng lúc rất dễ làm mờ khả năng chọn lọc; đặt từng lựa chọn lên bàn cân thực tế giúp tránh chạy theo ảo ảnh.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_07_rev",
+      "applicable_cards": [
+        "cups_07"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Rút bớt danh sách mơ mộng về còn một hai hướng khả thi nhất sẽ giải phóng bạn khỏi cảm giác bị kẹt lại vì quá nhiều ngã rẽ.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_08_up",
+      "applicable_cards": [
+        "cups_08"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "LETTING_GO",
+        "COURAGE",
+        "TRANSITION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Rời bước khỏi một môi trường không còn nuôi dưỡng mình dù bên ngoài trông vẫn đủ đầy đòi hỏi sự can đảm lặng lẽ và lòng trung thực với bản thân.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_08_rev",
+      "applicable_cards": [
+        "cups_08"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Lưỡng lự giữa đi và ở thường phản ánh nỗi ngại trống vắng khi đổi thói quen; cho mình thêm thời gian làm rõ điều mình thực sự tìm kiếm.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_09_up",
+      "applicable_cards": [
+        "cups_09"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sự hài lòng vững chắc không nằm ở việc có được mọi thứ, mà ở khả năng ngồi yên mỉm cười trước những điều tốt đẹp mình đã tự tay gây dựng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_09_rev",
+      "applicable_cards": [
+        "cups_09"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nếu thành tựu bề ngoài vẫn để lại cảm giác thiếu hụt, hãy thử hỏi lại xem mục tiêu đó có xuất phát từ mong muốn thật của chính bạn hay không.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_10_up",
+      "applicable_cards": [
+        "cups_10"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "RESPONSIBILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Bầu không khí êm ấm giữa những người thân yêu tạo ra cảm giác thuộc về hiếm có; trân trọng khoảnh khắc hòa hợp hiện tại như món quà đời thường.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_10_rev",
+      "applicable_cards": [
+        "cups_10"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Hình ảnh gia đình hay mối quan hệ lý tưởng trên lý thuyết không cần hoàn hảo tuyệt đối; lắng nghe nhu cầu thật giúp giảm áp lực đóng vai.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_11_up",
+      "applicable_cards": [
+        "cups_11"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Những cảm xúc mới mẻ hay ý tưởng sáng tạo còn non trẻ cần sự nâng niu tò mò hơn là vội vàng đánh giá đúng sai.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_11_rev",
+      "applicable_cards": [
+        "cups_11"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "UNCERTAINTY",
+        "CONNECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Dễ bị cuốn theo phản ứng nhỏ của người xung quanh thường kéo tâm trạng chao đảo; tập tách rõ cảm xúc của mình và phần thuộc về người khác.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_12_up",
+      "applicable_cards": [
+        "cups_12"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sự chân thành và lãng mạn trong lời nói sẽ trở nên đáng tin hơn khi đi cùng hành động nhất quán và sự quan tâm thực tế mỗi ngày.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_12_rev",
+      "applicable_cards": [
+        "cups_12"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Hứa hẹn theo cảm xúc nhất thời dễ tạo cảm giác hụt hẫng về sau; giữ nhịp cam kết vừa sức giúp bạn xây dựng niềm tin bền vững.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_13_up",
+      "applicable_cards": [
+        "cups_13"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "CONNECTION",
+        "EMOTIONAL_AWARENESS",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Thấu cảm sâu sắc đi cùng ranh giới lành mạnh cho phép bạn lắng nghe người khác bằng sự dịu dàng mà vẫn không đánh mất sự bình yên của riêng mình.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_13_rev",
+      "applicable_cards": [
+        "cups_13"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "EMOTIONAL_AWARENESS",
+        "HEALTHY_BOUNDARIES",
+        "REST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nếu cảm giác buồn vui của người khác đang tràn sang lấn át cả ngày của bạn, tạm lùi một nhịp để tự vỗ về cảm xúc cá nhân là cần thiết.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_14_up",
+      "applicable_cards": [
+        "cups_14"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "RESPONSIBILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Làm chủ cảm xúc không phải kìm nén cho khô cứng, mà là giữ được sự điềm tĩnh ấm áp ngay cả khi dòng nước tâm trạng xung quanh đang xao động.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_cups_14_rev",
+      "applicable_cards": [
+        "cups_14"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi căng thẳng dồn nén lâu ngày, sự điềm tĩnh dễ bị thay bằng phản ứng phòng vệ kín đáo; chia sẻ chân thật một phần nhỏ nỗi lo sẽ giúp nhẹ lòng hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_01_up",
+      "applicable_cards": [
+        "swords_01"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "CLARITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Một góc nhìn thẳng thắn và sắc gọn giúp cắt xuyên qua mớ suy diễn rối ren, trả lại cho bạn nền tảng dữ kiện rõ ràng để cân nhắc.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_01_rev",
+      "applicable_cards": [
+        "swords_01"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nếu lời nói hay suy nghĩ đang trở nên mơ hồ, dành ít phút viết xuống giấy một ý chính cốt lõi sẽ giúp làm sáng lại điều bạn muốn truyền đạt.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_02_up",
+      "applicable_cards": [
+        "swords_02"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Giữ thế trung lập quá lâu bằng cách tránh né lựa chọn chỉ khiến đầu óc thêm căng; chấp nhận nhìn vào thông tin đang có sẽ mở ra bước đi đầu tiên.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_02_rev",
+      "applicable_cards": [
+        "swords_02"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Áp lực buộc mình phải chốt nhanh dễ khiến bạn thấy choáng ngợp; bóc tách từng phương án theo tiêu chí rõ ràng sẽ giúp bạn bớt lưỡng lự.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_03_up",
+      "applicable_cards": [
+        "swords_03"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "CLARITY",
+        "EMOTIONAL_AWARENESS",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Một sự thật khó nghe có thể gây chạnh lòng trước mắt, nhưng gọi đúng tên nỗi buồn lại là bước đầu trung thực để vết thương bắt đầu dịu xuống.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_03_rev",
+      "applicable_cards": [
+        "swords_03"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "RECOVERY",
+        "ACCEPTANCE",
+        "CLARITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nếu nỗi đau cũ đã dịu bớt phần nào nhưng thói quen cảnh giác vẫn còn, thử nhẹ nhàng kiểm tra xem bối cảnh hôm nay có còn nguy hiểm như trước không.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_04_up",
+      "applicable_cards": [
+        "swords_04"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "REST",
+        "INTROSPECTION",
+        "RECOVERY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Tạm dừng để đầu óc lắng yên giống việc đặt thanh kiếm xuống bàn sau giờ trực; nghỉ ngơi đúng lúc bảo vệ sự minh mẫn tốt hơn mọi nỗ lực gồng gánh.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_04_rev",
+      "applicable_cards": [
+        "swords_04"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi khó thật sự yên lòng dù đang nghỉ ngơi, hoặc bồn chồn muốn quay lại nhịp cũ quá sớm, thử hít thở chậm và chỉ chọn một việc thật nhỏ nếu bạn thấy đã đủ sức.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_05_up",
+      "applicable_cards": [
+        "swords_05"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "CONFLICT",
+        "HEALTHY_BOUNDARIES",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Giành phần thắng trong một cuộc tranh luận gay gắt chưa chắc mang lại bình yên; cân nhắc xem chi phí cảm xúc bỏ ra có xứng đáng với điều đạt được không.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_05_rev",
+      "applicable_cards": [
+        "swords_05"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Buông bớt nhu cầu chứng minh mình đúng mở ra cơ hội hạ nhiệt căng thẳng và giữ lại sự tôn trọng tối thiểu giữa các bên.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_06_up",
+      "applicable_cards": [
+        "swords_06"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "TRANSITION",
+        "RECOVERY",
+        "CLARITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Rời khỏi vùng nước động để tìm khoảng lặng ổn định hơn là chuyển biến cần thiết, dù trong lòng vẫn còn vài dư âm chưa kịp nguôi ngoai.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_06_rev",
+      "applicable_cards": [
+        "swords_06"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Chuyển chỗ mà chưa tháo gỡ thói quen nghĩ cũ dễ làm cảm giác nặng nề đi theo mình; khép lại dứt điểm một chuyện nhỏ trước khi đi tiếp sẽ thanh thản hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_07_up",
+      "applicable_cards": [
+        "swords_07"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Chiến lược khéo léo cần đứng trên sự minh bạch và lương thiện; tự hỏi mình đang hành xử linh hoạt hay đang né tránh cuộc đối thoại cần thiết.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_07_rev",
+      "applicable_cards": [
+        "swords_07"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Sự bất an khi phải né tránh hoặc giữ kín điều gì đó dễ làm hao mòn lòng tin; thẳng thắn nhìn nhận và điều chỉnh sớm thường giúp nhẹ gánh hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_08_up",
+      "applicable_cards": [
+        "swords_08"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Cảm giác bế tắc nhiều khi được dựng nên từ những giả định bi quan hơn là hàng rào thực tế; thử tháo lỏng một ràng buộc nhỏ nhất bạn tự đặt ra cho mình.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_08_rev",
+      "applicable_cards": [
+        "swords_08"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nhận ra mình có nhiều lựa chọn hơn từng nghĩ đánh dấu bước thoát khỏi tâm thế thụ động; từng hành động nhỏ sẽ dần nới rộng vùng tự chủ.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_09_up",
+      "applicable_cards": [
+        "swords_09"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Lo lắng thường phóng đại gấp nhiều lần khi màn đêm buông xuống và thiếu dữ kiện kiểm chứng; ghi hết nỗi sợ ra giấy rồi rà lại vào sáng hôm sau.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_09_rev",
+      "applicable_cards": [
+        "swords_09"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Áp lực âm ỉ bắt đầu hạ nhiệt khi bạn dám chia sẻ sự bất an với ai đó đáng tin thay vì giữ chặt trong đầu suốt nhiều ngày.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_10_up",
+      "applicable_cards": [
+        "swords_10"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "COMPLETION",
+        "RECOVERY",
+        "REST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Chạm tới đáy của sự mệt mỏi đôi khi là tín hiệu trung thực cho biết cách làm cũ khó tiếp diễn; cho phép mình dừng lại và nghỉ ngơi trọn vẹn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_10_rev",
+      "applicable_cards": [
+        "swords_10"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "RECOVERY",
+        "PATIENCE",
+        "RENEWAL"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khả năng gượng dậy trở lại đang nhen nhóm chậm rãi sau biến cố; không cần vội xóa hết dấu vết cũ, chỉ cần đi từng bước thật chắc.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_11_up",
+      "applicable_cards": [
+        "swords_11"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Óc quan sát sắc sảo và tinh thần thích đặt câu hỏi mở ra nhiều góc nhìn mới; giữ thái độ lắng nghe đi kèm sự tôn trọng để tránh vội vàng phán xét.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_11_rev",
+      "applicable_cards": [
+        "swords_11"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nói nhanh trước khi kiểm chứng đủ dễ gây hiểu lầm không đáng có; dừng lại ba giây để chọn từ ngữ chừng mực sẽ giữ cuộc trò chuyện êm hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_12_up",
+      "applicable_cards": [
+        "swords_12"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Tốc độ suy nghĩ và sự quyết liệt giúp bạn giải quyết nhanh nút thắt, miễn là vẫn dừng một nhịp để bảo đảm lời nói sắc bén không làm tổn thương người đối diện.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_12_rev",
+      "applicable_cards": [
+        "swords_12"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Hấp tấp lao vào tranh luận dễ làm lệch mục tiêu ban đầu; hạ tốc độ và gom lại sự thật cốt lõi trước khi phản hồi.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_13_up",
+      "applicable_cards": [
+        "swords_13"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sự rõ ràng kết hợp với công tâm cho phép bạn giữ ranh giới vững chắc mà không cần lạnh lùng gay gắt; nói thẳng điều cần nói bằng giọng điềm đạm.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_13_rev",
+      "applicable_cards": [
+        "swords_13"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Tự vệ quá sắc bén sau những va chạm cũ dễ tạo khoảng cách với người thực sự thiện chí; chừa một khe cửa nhỏ cho sự tin tưởng có cơ hội quay lại.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_14_up",
+      "applicable_cards": [
+        "swords_14"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Tư duy logic, kỷ luật và khả năng tách bạch sự kiện khỏi cảm xúc giúp bạn xử lý quyết định phức tạp một cách khách quan và đáng tin cậy.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_swords_14_rev",
+      "applicable_cards": [
+        "swords_14"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Khi lý trí trở nên cứng nhắc quá mức, góc nhìn con người dễ bị bỏ sót; thử cân nhắc thêm tác động cảm xúc trước khi chốt nguyên tắc cuối cùng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_01_up",
+      "applicable_cards": [
+        "pentacles_01"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Một cơ hội thực tế đang đặt ngay trước mắt như hạt mầm khỏe mạnh; chăm chút bằng lịch trình đều đặn sẽ giúp nó bám rễ vững vàng hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_01_rev",
+      "applicable_cards": [
+        "pentacles_01"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nền móng chưa sẵn sàng hoặc bỏ lỡ một bước chuẩn bị cơ bản dễ làm kế hoạch trắc trở; rà lại nguồn lực cụ thể trước khi đổ thêm công sức.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_02_up",
+      "applicable_cards": [
+        "pentacles_02"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Xoay xở nhịp nhàng giữa nhiều đầu việc cần sự linh hoạt vui vẻ chứ không phải căng cứng; đặt rõ ưu tiên theo từng khung giờ giúp giảm cảm giác rối rắm.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_02_rev",
+      "applicable_cards": [
+        "pentacles_02"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Đang cố giữ quá nhiều quả bóng trên không cùng lúc dễ làm rơi việc quan trọng nhất; mạnh dạn đặt tạm một việc phụ xuống mặt đất.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_03_up",
+      "applicable_cards": [
+        "pentacles_03"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Thành quả vững chắc thường được bồi đắp từ sự phối hợp nghiêm túc giữa những người biết trân trọng tay nghề và đóng góp riêng của nhau.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_03_rev",
+      "applicable_cards": [
+        "pentacles_03"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Phân công mập mờ hoặc thiếu trao đổi kỳ vọng dễ làm công sức cả nhóm lệch pha; chốt lại rõ vai trò từng người trước khi đi tiếp.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_04_up",
+      "applicable_cards": [
+        "pentacles_04"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Giữ gìn an toàn và tiết kiệm là thói quen khôn ngoan, song cũng đáng xem lại mình đang giữ chặt vì kế hoạch rõ ràng hay vì lo sợ thiếu hụt.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_04_rev",
+      "applicable_cards": [
+        "pentacles_04"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "LETTING_GO",
+        "ADAPTABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Nới nhẹ kiểm soát về thời gian, vật chất hay nếp sống quen thuộc giúp đời sống thường ngày thông thoáng và ít ngột ngạt hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_05_up",
+      "applicable_cards": [
+        "pentacles_05"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "VULNERABILITY",
+        "MUTUAL_SUPPORT",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Giai đoạn hụt hơi về nguồn lực hay cảm giác lẻ loi rất dễ làm bạn thu mình; nhìn kỹ xung quanh xem có cánh cửa hỗ trợ nào đang mở sẵn hay không.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_05_rev",
+      "applicable_cards": [
+        "pentacles_05"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "RECOVERY",
+        "MUTUAL_SUPPORT",
+        "TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Dấu hiệu hồi phục bắt đầu xuất hiện khi bạn sẵn lòng đón nhận sự giúp đỡ thực tế thay vì tiếp tục xoay xở trong im lặng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_06_up",
+      "applicable_cards": [
+        "pentacles_06"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sự hào phóng bền vững đi cùng tính công bằng rõ ràng; cho đi trong khả năng của mình và đón nhận hỗ trợ không mặc cảm tạo nên mối quan hệ cân bằng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_06_rev",
+      "applicable_cards": [
+        "pentacles_06"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "EXPECTATIONS",
+        "INTEGRITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Cần lưu ý những trao đổi ngầm mang cảm giác mắc nợ hoặc thiếu sòng phẳng; làm rõ ranh giới ngay từ đầu giúp tránh rạn nứt về sau.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_07_up",
+      "applicable_cards": [
+        "pentacles_07"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Đứng lại ngắm luống cây đã gieo giúp bạn đánh giá trung thực phương pháp nào đang sinh trưởng tốt và phần nào nên điều chỉnh trước mùa thu hoạch.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_07_rev",
+      "applicable_cards": [
+        "pentacles_07"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Sốt ruột đào hạt lên xem mỗi ngày không làm cây lớn nhanh hơn; tin vào nhịp tích lũy thực tế hoặc thẳng thắn chuyển hướng nếu cách cũ không hiệu quả.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_08_up",
+      "applicable_cards": [
+        "pentacles_08"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Sự tiến bộ bền bỉ đến từ lặp lại có chủ đích những kỹ năng cốt lõi mỗi ngày, giữ thái độ kiên nhẫn của người thợ chăm chút từng chi tiết nhỏ.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_08_rev",
+      "applicable_cards": [
+        "pentacles_08"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "REST",
+        "ADAPTABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Cầu toàn quá mức dễ biến công việc quen tay thành mệt mỏi nhàm chán; tạm đổi cách thực hành hoặc nghỉ ngơi để lấy lại hứng thú với việc mình làm.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_09_up",
+      "applicable_cards": [
+        "pentacles_09"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Những nỗ lực tự lập thời gian qua đang kết thành sự đủ đầy và thoải mái cho riêng bạn; cho phép bản thân tận hưởng khu vườn mình tự tay vun trồng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_09_rev",
+      "applicable_cards": [
+        "pentacles_09"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "MUTUAL_SUPPORT",
+        "VULNERABILITY",
+        "INDEPENDENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Tự chủ rất đáng quý, song khi cần một lời sẻ chia hay trợ lực thiết thực, cho phép mình dựa vào người khác một chút cũng không làm giảm giá trị đó.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_10_up",
+      "applicable_cards": [
+        "pentacles_10"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Xây dựng nền tảng lâu dài cho bản thân và gia đình đòi hỏi tầm nhìn vượt khỏi lợi ích trước mắt, vun đắp từng giá trị bền vững theo thời gian.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_10_rev",
+      "applicable_cards": [
+        "pentacles_10"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Những khác biệt về cách quản lý tài chính hoặc định hướng gia đình nên sớm được bàn bạc nhẹ nhàng để tránh dồn nén thành xung đột lớn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_11_up",
+      "applicable_cards": [
+        "pentacles_11"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "EXPLORATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Tinh thần học việc chăm chỉ và thái độ thực tế giúp bạn tiếp thu nhanh những nền tảng thiết yếu; bắt đầu từ bài học căn bản nhất luôn là bước đi vững vàng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_11_rev",
+      "applicable_cards": [
+        "pentacles_11"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Học nhiều nhưng chưa áp dụng dễ khiến bạn thấy giậm chân tại chỗ; thử chọn một kiến thức nhỏ nhất để thực hành ngay trong tuần này.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_12_up",
+      "applicable_cards": [
+        "pentacles_12"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Bước đi đều đặn, đáng tin cậy và không bỏ ngang giữa chừng thường đưa bạn đi xa hơn những đợt bứt tốc ngắn hạn đầy hào hứng rồi nhanh tắt.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_12_rev",
+      "applicable_cards": [
+        "pentacles_12"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "ADAPTABILITY",
+        "PERSPECTIVE_SHIFT",
+        "CONSISTENCY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Trung thành với kế hoạch cũ là tốt, song lặp đi lặp lại máy móc dễ bỏ lỡ cơ hội cải tiến; rà soát lại cách làm hiện tại xem có chỗ nào cần tinh gọn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_13_up",
+      "applicable_cards": [
+        "pentacles_13"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Chăm sóc không gian sống, sức khỏe và nhịp chi tiêu bằng sự chu đáo ấm áp giúp bạn tạo ra điểm tựa an lành cho cả chính mình lẫn người thân.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_13_rev",
+      "applicable_cards": [
+        "pentacles_13"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Quá mải lo toan việc nhà hay việc người khác dễ khiến bạn bỏ quên nhu cầu nghỉ ngơi của bản thân; sắp xếp lại thứ tự chăm sóc để giữ sức đường dài.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_14_up",
+      "applicable_cards": [
+        "pentacles_14"
+      ],
+      "orientation": "UPRIGHT",
+      "concepts": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "PRESENT",
+        "ADVICE"
+      ],
+      "tone": "CALM_GROUNDED",
+      "text_vi": "Bản lĩnh vững chãi thể hiện ở cách quản lý nguồn lực điềm tĩnh, giữ chữ tín và xây dựng sự an toàn thiết thực thay vì chạy theo phô trương ngắn hạn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "stg_frag_pentacles_14_rev",
+      "applicable_cards": [
+        "pentacles_14"
+      ],
+      "orientation": "REVERSED",
+      "concepts": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "position": [
+        "CHALLENGE",
+        "ADVICE"
+      ],
+      "tone": "REFLECTIVE",
+      "text_vi": "Quá đặt nặng kết quả vật chất hay vị thế ổn định đôi khi khiến bạn bỏ quên những niềm vui tinh thần giản dị ngay quanh mình.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
     }
-  ]
+  ],
+  "knowledge_base_version": "2.2.0"
 }

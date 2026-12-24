@@ -1,22 +1,67 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "slot_connectors_vi": [
     "Tiếp nối mạch suy tư ấy,",
     "Khi đặt cạnh vị trí trước đó,",
     "Chuyển sang lớp nghĩa tiếp theo,",
-    "Ở một góc nhìn bổ trợ hơn,"
+    "Ở một góc nhìn bổ trợ hơn,",
+    "Nhìn sang lá bài kế tiếp,",
+    "Từ điểm tựa vừa hình thành,",
+    "Đi sâu hơn vào lát cắt tiếp theo,",
+    "Khi dịch chuyển ánh nhìn sang lá tiếp theo,",
+    "Cùng với nhịp cảm nhận vừa rồi,",
+    "Bước sang phần tiếp theo của trải bài,",
+    "Đặt bên cạnh bối cảnh trước đó,",
+    "Mở rộng ra lớp nghĩa kế cận,",
+    "Chuyển tiếp sang điểm nhấn tiếp theo,",
+    "Khi ghép thêm mảnh ghép này vào bức tranh chung,",
+    "Tiếp mạch quan sát từ lá trước,",
+    "Mở rộng sang góc nhìn kế tiếp của trải bài,"
   ],
   "contrast_connectors_vi": [
     "Dù vậy, điểm cần lưu tâm là sự đối lập nhẹ giữa hai nhịp năng lượng:",
-    "Song song với đà tiến đó, trải bài cũng đặt ra một điểm cân đối:"
+    "Song song với đà tiến đó, trải bài cũng đặt ra một điểm cân đối:",
+    "Tuy nhiên, vì hai lá đang gợi mở hai hướng khác nhau nên",
+    "Trái ngược với sắc thái trước đó,",
+    "Đặt cạnh lá trước từ một góc nhìn đối lập,",
+    "Xét trên sự tương phản giữa hai lá bài,",
+    "Song song với góc nhìn trước đó, từ một khía cạnh khác",
+    "Để tìm điểm dung hòa giữa hai góc nhìn khác biệt,",
+    "Vì hai lá đang nêu hai nhu cầu không hoàn toàn giống nhau nên",
+    "Khi đặt thêm một góc nhìn đối chiếu,",
+    "Trước sự khác biệt khá rõ giữa hai lá bài,",
+    "Thay vì chọn một bỏ một, khi nhìn thẳng vào điểm giằng co"
   ],
   "reinforce_connectors_vi": [
     "Cộng hưởng cùng mạch năng lượng vừa rồi,",
-    "Điều này càng được củng cố khi nhìn vào sự đồng điệu giữa các lá:"
+    "Điều này càng được củng cố khi nhìn vào sự đồng điệu giữa các lá:",
+    "Tiếp tục làm nổi bật cùng một chủ đề,",
+    "Đồng điệu với nhịp ý vừa rồi,",
+    "Nối dài thông điệp từ lá trước,",
+    "Cùng làm rõ thêm trọng tâm của câu hỏi,",
+    "Hướng về cùng một trục ý nghĩa,",
+    "Không dừng lại ở một tín hiệu đơn lẻ,",
+    "Tiếp nối mạch ý nhất quán từ lá trước,",
+    "Bổ trợ cho điểm chung giữa hai lá bài,",
+    "Bồi đắp thêm cho lớp nghĩa vừa nêu,",
+    "Đồng thuận với góc nhìn của lá trước,"
   ],
   "synthesis_openings_vi": [
     "Tổng hòa các lá bài trong phiên chiêm nghiệm về {topic_vi} hôm nay,",
     "Khi đặt toàn bộ trải bài cạnh câu hỏi về {topic_vi},",
-    "Nhìn xuyên suốt các vị trí đã rút cho chủ đề {topic_vi},"
+    "Nhìn xuyên suốt các vị trí đã rút cho chủ đề {topic_vi},",
+    "Gom lại những mảnh ghép chính xoay quanh {topic_vi},",
+    "Đặt bức tranh chung của trải bài vào bối cảnh {topic_vi},",
+    "Sau khi đi qua từng vị trí trong chủ đề {topic_vi},",
+    "Tóm lược lại mạch ý về {topic_vi} lúc này,",
+    "Nhìn từ tổng thể các lá bài dành cho {topic_vi},",
+    "Khi kết nối các tín hiệu thành một mạch rõ ràng về {topic_vi},",
+    "Từ những điểm chạm nổi bật nhất trong chủ đề {topic_vi},",
+    "Khép lại phần đọc từng lá để nhìn toàn cảnh {topic_vi},",
+    "Tại điểm hội tụ rõ nhất của trải bài về {topic_vi} lúc này,",
+    "Xâu chuỗi lại những gì vừa hiện ra quanh {topic_vi},",
+    "Đứng lùi lại một bước để quan sát toàn bộ trải bài {topic_vi},",
+    "Nhìn từ điều đọng lại rõ rệt nhất qua các lá bài về {topic_vi},",
+    "Nếu tóm gọn tinh thần của trải bài {topic_vi} trong một mạch ý,"
   ]
 }

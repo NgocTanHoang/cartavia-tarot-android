@@ -156,5 +156,5 @@ data class TarotKnowledgeBase(
     val curatedPrompts: List<CuratedPromptSpec> = emptyList(),
     val curatedActions: List<CuratedActionSpec> = emptyList(),
     val nlpLexicon: VietnameseNlpLexicon = VietnameseNlpLexicon(),
-    val knowledgeBaseVersion: String = "2.1.0"
+    val knowledgeBaseVersion: String = "2.2.0"
 )

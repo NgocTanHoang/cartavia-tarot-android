@@ -1190,6 +1190,511 @@
       "target_id": "swords_04",
       "type": "RESOLUTION",
       "synthesis_vi": "Áp lực ôm đồm nhiều việc cùng lúc cần được giải tỏa bằng một quãng nghỉ có chủ đích."
+    },
+    {
+      "source_id": "major_09",
+      "target_id": "major_00",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Khoảng lặng suy tư sâu sắc giúp bước khởi đầu mới trở nên tỉnh táo thay vì bốc đồng.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_06",
+      "target_id": "major_11",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự lựa chọn từ trái tim đi cùng tinh thần công bằng, trách nhiệm giúp quyết định bền vững hơn.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_13",
+      "target_id": "major_14",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Sau khi khép lại một giai đoạn cũ, sự điều độ giúp tâm thế hồi phục và ổn định dần trở lại.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_18",
+      "target_id": "swords_01",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Khi sương mù cảm xúc còn dày, một nhát cắt tư duy rành mạch giúp tách bạch sự thật và suy diễn.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_03",
+      "target_id": "major_04",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự nuôi dưỡng mềm mại kết hợp cùng khung kỷ luật rõ ràng tạo nên môi trường phát triển bền vững.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_05",
+      "target_id": "major_00",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Một bên đề cao khuôn khổ truyền thống, bên kia thôi thúc thử nghiệm lối đi mới ít ràng buộc.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_08",
+      "target_id": "major_07",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sức bền điềm tĩnh nâng đỡ cho ý chí tiến bước, tránh việc đốt sức quá nhanh ở chặng đầu.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_10",
+      "target_id": "major_14",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Giữa những xoay vần khó đoán, sự điều độ giúp bạn giữ nhịp cân bằng ổn định thay vì phản ứng cực đoan.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_11",
+      "target_id": "major_05",
+      "type": "REINFORCING",
+      "synthesis_vi": "Chuẩn mực đạo đức, tính minh bạch và trách nhiệm với cam kết là điểm giao rõ rệt giữa hai lá bài này.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_15",
+      "target_id": "major_06",
+      "type": "TENSION",
+      "synthesis_vi": "Sự gắn bó dựa trên thói quen hoặc phụ thuộc cần được phân biệt rõ với lựa chọn tự nguyện lành mạnh.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_16",
+      "target_id": "major_13",
+      "type": "REINFORCING",
+      "synthesis_vi": "Cả hai lá cùng phản ánh lúc những cấu trúc lỗi thời chạm ngưỡng cần tháo gỡ để mở khoảng trống cho điều mới.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_17",
+      "target_id": "major_19",
+      "type": "TRANSITION",
+      "synthesis_vi": "Niềm hy vọng lặng lẽ gợi mở khả năng chuyển hóa thành sự ấm áp, rõ ràng và tin tưởng vào bản thân hơn.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_20",
+      "target_id": "major_21",
+      "type": "TRANSITION",
+      "synthesis_vi": "Quá trình nhìn lại và tha thứ cho những gì đã qua giúp bạn khép lại chu kỳ một cách trọn vẹn.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_01",
+      "target_id": "major_02",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Hành động chủ động bên ngoài cần đi song hành với trực giác lắng nghe tinh tế bên trong.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_08",
+      "target_id": "major_12",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Bản lĩnh không chỉ là kiên trì giữ vững nội lực mà còn là sự điềm tĩnh khi tạm dừng để đổi góc nhìn.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_19",
+      "target_id": "major_21",
+      "type": "REINFORCING",
+      "synthesis_vi": "Sự sáng tỏ và việc ghi nhận thành quả tạo nên cảm giác đủ đầy, sẵn sàng cho chặng mới.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "cups_08",
+      "target_id": "wands_02",
+      "type": "TRANSITION",
+      "synthesis_vi": "Khi can đảm rời khỏi điều không còn nuôi dưỡng mình, tầm nhìn cho hướng đi mới dần mở rộng.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "wands_01",
+      "target_id": "wands_03",
+      "type": "TRANSITION",
+      "synthesis_vi": "Tia sáng cảm hứng ban đầu có thể phát triển thành tầm nhìn cụ thể hơn khi bạn sẵn sàng mở rộng hướng đi.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "wands_02",
+      "target_id": "pentacles_02",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Việc hoạch định tương lai cần đi kèm khả năng xoay xở linh hoạt nguồn lực trong hiện tại.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "wands_05",
+      "target_id": "cups_02",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Những va chạm quan điểm có thể hạ nhiệt nếu các bên quay lại lắng nghe thiện chí ban đầu.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "wands_06",
+      "target_id": "pentacles_06",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự ghi nhận đạt được sẽ bền hơn khi đi cùng tinh thần chia sẻ và trao đổi công bằng.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "wands_07",
+      "target_id": "swords_04",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Thế phòng thủ căng thẳng kéo dài cần được thay bằng một khoảng nghỉ để hồi sức.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "wands_09",
+      "target_id": "major_08",
+      "type": "REINFORCING",
+      "synthesis_vi": "Dù chuỗi thử thách vừa qua không ít mỏi mệt, sức bền thầm lặng bên trong vẫn đủ nâng đỡ bạn đứng vững.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "wands_11",
+      "target_id": "wands_12",
+      "type": "REINFORCING",
+      "synthesis_vi": "Sự tò mò học hỏi kết hợp với nhiệt huyết hành động tạo nên động lực thử nghiệm mạnh mẽ.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "wands_13",
+      "target_id": "wands_14",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sức hút tự tin đi cùng tầm nhìn dài hạn giúp bạn dẫn dắt mục tiêu một cách điềm tĩnh.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "cups_01",
+      "target_id": "cups_02",
+      "type": "REINFORCING",
+      "synthesis_vi": "Cảm xúc cởi mở ban đầu dễ dàng tìm thấy sự đồng điệu và tương tác hai chiều.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "cups_03",
+      "target_id": "cups_10",
+      "type": "REINFORCING",
+      "synthesis_vi": "Niềm vui chia sẻ cùng bạn bè, người thân bồi đắp cảm giác thuộc về và gắn kết.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "cups_04",
+      "target_id": "cups_01",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Sự chán nản thu mình có thể khiến bạn vô tình bỏ qua một cơ hội kết nối mới ngay trước mắt.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "cups_07",
+      "target_id": "swords_01",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Giữa nhiều lựa chọn mộng mơ, tư duy phân tích rõ ràng giúp bạn chọn ra một ưu tiên thực tế.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "cups_09",
+      "target_id": "cups_04",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Trải bài nhắc đối chiếu giữa sự hài lòng thực sự bên trong và cảm giác hờ hững nhất thời.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "cups_11",
+      "target_id": "cups_13",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự nhạy cảm chân thành được nâng đỡ bởi khả năng thấu cảm điềm tĩnh và ranh giới vững.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "cups_12",
+      "target_id": "swords_12",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Một bên đi theo nhịp cảm xúc dịu dàng, bên kia thúc đẩy hành động lý trí và tốc độ.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "cups_14",
+      "target_id": "pentacles_14",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự chín chắn về cảm xúc kết hợp với nền tảng thực tế vững vàng tạo nên chỗ dựa tin cậy.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "swords_02",
+      "target_id": "swords_01",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Thế giằng co lưỡng lự có thể được tháo gỡ dễ hơn khi bạn gọi tên thẳng thắn điều mình thực sự biết.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "swords_03",
+      "target_id": "major_17",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Nỗi buồn sau một trải nghiệm khó chịu có thể dịu lại dần khi bạn cho phép mình bước vào nhịp hồi phục.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "swords_04",
+      "target_id": "major_09",
+      "type": "REINFORCING",
+      "synthesis_vi": "Tạm rời khỏi tiếng ồn bên ngoài là lời mời chung của hai lá bài này để đầu óc lắng lại và hồi phục sự tỉnh táo.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "swords_05",
+      "target_id": "swords_06",
+      "type": "TRANSITION",
+      "synthesis_vi": "Sau những tranh cãi hơn thua gây mệt mỏi, lựa chọn lùi lại để giữ bình yên là bước đi khôn ngoan.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "swords_07",
+      "target_id": "major_11",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Lối đi vòng né tránh va chạm được đặt cạnh lời nhắc về sự minh bạch và thẳng thắn.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "swords_08",
+      "target_id": "swords_01",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Cảm giác bị bó buộc bởi nỗi lo có thể nhẹ dần khi bạn tách bạch và kiểm chứng từng giả định bằng lý trí.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "swords_10",
+      "target_id": "wands_01",
+      "type": "TRANSITION",
+      "synthesis_vi": "Khi một giai đoạn kiệt sức thực sự khép lại, tia sáng cho một khởi đầu mới có cơ hội xuất hiện.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "swords_11",
+      "target_id": "swords_13",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự tò mò đặt câu hỏi được rèn giũa thành góc nhìn sắc bén, thẳng thắn nhưng vẫn giữ ranh giới.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "swords_14",
+      "target_id": "major_11",
+      "type": "REINFORCING",
+      "synthesis_vi": "Tính khách quan, kỷ luật tư duy và quyết định công tâm được củng cố mạnh mẽ khi hai lá đứng cạnh nhau.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "pentacles_01",
+      "target_id": "pentacles_08",
+      "type": "REINFORCING",
+      "synthesis_vi": "Cơ hội thực tế ban đầu cần được nuôi dưỡng bằng sự kiên trì rèn nghề từng ngày.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "pentacles_02",
+      "target_id": "major_14",
+      "type": "REINFORCING",
+      "synthesis_vi": "Khả năng cân đối nhiều đầu việc cùng lúc phản ánh tinh thần điều độ và linh hoạt.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "pentacles_03",
+      "target_id": "cups_03",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Tinh thần hợp tác chuyên môn đi cùng bầu không khí gắn kết giúp nhóm làm việc hiệu quả.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "pentacles_04",
+      "target_id": "pentacles_06",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Tâm thế giữ chặt vì sợ thiếu được cân đối bởi bài học về sự lưu thông và chia sẻ hợp lý.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "pentacles_05",
+      "target_id": "pentacles_06",
+      "type": "RESOLUTION",
+      "synthesis_vi": "Khi cảm thấy hụt hơi về nguồn lực, cởi mở đón nhận sự hỗ trợ xung quanh có thể mở ra lối thoát thực tế.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "pentacles_07",
+      "target_id": "pentacles_09",
+      "type": "TRANSITION",
+      "synthesis_vi": "Quãng thời gian kiên nhẫn đánh giá và điều chỉnh có thể góp phần tạo nên sự tự chủ vững vàng hơn.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "pentacles_09",
+      "target_id": "pentacles_13",
+      "type": "REINFORCING",
+      "synthesis_vi": "Sự độc lập chín chắn đi cùng khả năng chăm sóc bản thân và không gian sống chu đáo.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "pentacles_11",
+      "target_id": "pentacles_03",
+      "type": "REINFORCING",
+      "synthesis_vi": "Tinh thần ham học từ nền tảng cơ bản rất phù hợp để tham gia môi trường rèn luyện thực tế.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "pentacles_12",
+      "target_id": "wands_08",
+      "type": "CONTRASTING",
+      "synthesis_vi": "Nhịp bước chậm rãi, chắc chắn giúp kiềm lại sự nôn nóng muốn thấy kết quả ngay lập tức.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "pentacles_13",
+      "target_id": "cups_13",
+      "type": "COMPLEMENTARY",
+      "synthesis_vi": "Sự chăm lo thiết thực trong đời sống khi đi cùng lòng thấu cảm sẽ tạo nên chỗ dựa nâng đỡ trọn vẹn.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "pentacles_14",
+      "target_id": "major_04",
+      "type": "REINFORCING",
+      "synthesis_vi": "Năng lực quản trị nguồn lực ổn định và tinh thần gánh vác dài hạn cộng hưởng rõ giữa cặp lá này.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_00",
+      "target_id": "wands_11",
+      "type": "REINFORCING",
+      "synthesis_vi": "Tinh thần sẵn sàng thử nghiệm cái mới hòa nhịp cùng sự hào hứng tươi mới và tò mò học hỏi.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_07",
+      "target_id": "wands_06",
+      "type": "REINFORCING",
+      "synthesis_vi": "Nỗ lực bền bỉ khi giữ vững tay lái qua thử thách gợi mở cơ hội được ghi nhận xứng đáng.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
+    },
+    {
+      "source_id": "major_12",
+      "target_id": "swords_04",
+      "type": "REINFORCING",
+      "synthesis_vi": "Chủ động dừng lại để quan sát giúp bạn nhìn ra những góc khuất mà khi vội vàng mình dễ bỏ sót.",
+      "review_status": "APPROVED",
+      "version": "2.2.0",
+      "reviewer_type": "AI"
     }
-  ]
+  ],
+  "knowledge_base_version": "2.2.0"
 }

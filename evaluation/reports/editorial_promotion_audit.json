@@ -1,0 +1,17 @@
+{
+  "mode": "apply",
+  "eligible_counts": {
+    "fragments": 186,
+    "prompts": 24,
+    "actions": 24,
+    "relationships": 56,
+    "transitions": 45,
+    "transitions_by_group": {
+      "slot_connectors_vi": 12,
+      "contrast_connectors_vi": 10,
+      "reinforce_connectors_vi": 10,
+      "synthesis_openings_vi": 13
+    }
+  },
+  "skipped_invalid": []
+}

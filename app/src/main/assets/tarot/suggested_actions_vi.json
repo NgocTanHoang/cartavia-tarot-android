@@ -90,6 +90,366 @@
       "text_vi": "Hãy dành vài phút yên tĩnh ghi xuống một thói quen hoặc nỗi bận tâm không còn phù hợp, rồi chọn một hoạt động nhẹ nhàng giúp bạn làm mới nhịp sống tuần này.",
       "version": "1.0.0",
       "review_status": "APPROVED"
+    },
+    {
+      "id": "act_career_02",
+      "concepts": [
+        "COURAGE",
+        "SELF_TRUST",
+        "CLARITY"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "text_vi": "Hãy thử chọn một vị trí hoặc kỹ năng mình quan tâm, tóm tắt ba điểm mạnh thực tế của bản thân ra giấy để chuẩn bị vững vàng cho lần trao đổi tới.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_career_03",
+      "concepts": [
+        "PRIORITIZATION",
+        "DISCIPLINE"
+      ],
+      "focus": [
+        "CAREER",
+        "GENERAL"
+      ],
+      "text_vi": "Trước giờ ngủ tối nay, bạn có thể thử khoanh tròn hai đầu việc quan trọng nhất cho sáng mai và cân nhắc dời các việc phụ sang khung giờ sau.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_career_04",
+      "concepts": [
+        "ADAPTABILITY",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "text_vi": "Nếu đang vướng ở một đầu việc chuyên môn, bạn có thể chủ động gửi một tin nhắn ngắn gọn nhờ đồng nghiệp hoặc người có kinh nghiệm góp ý thêm góc nhìn thực tế.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_career_05",
+      "concepts": [
+        "RESOURCE_MANAGEMENT",
+        "CONSISTENCY"
+      ],
+      "focus": [
+        "CAREER",
+        "GENERAL"
+      ],
+      "text_vi": "Nếu có khoảng trống mười lăm phút, bạn có thể rà lại những kỹ năng đã dùng gần đây rồi chọn một phần nhỏ muốn ôn tập đều đặn mỗi tuần.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_love_02",
+      "concepts": [
+        "EXPLORATION",
+        "TRUST"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "text_vi": "Nếu đang tìm hiểu ai đó, trong cuộc trò chuyện tới bạn có thể đặt một câu hỏi mở về sở thích đời thường để lắng nghe tự nhiên hơn thay vì suy đoán.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_love_03",
+      "concepts": [
+        "COMMUNICATION",
+        "MUTUAL_SUPPORT"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "text_vi": "Nếu đang ở xa nhau, hai bạn có thể thống nhất một khung giờ gọi ngắn mười lăm phút vào cuối tuần để chia sẻ nhịp sống thường ngày một cách nhẹ nhàng và rõ ràng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_love_04",
+      "concepts": [
+        "CONFLICT",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "text_vi": "Khi cuộc trao đổi có dấu hiệu căng thẳng, bạn có thể đề nghị tạm dừng hai mươi phút để uống nước và hít thở đều trước khi quay lại nói tiếp câu chuyện.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_love_05",
+      "concepts": [
+        "SELF_COMPASSION",
+        "LETTING_GO"
+      ],
+      "focus": [
+        "LOVE",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Thử dọn gọn lại một góc không gian cá nhân hoặc cất bớt những món đồ gợi chuyện cũ, rồi tự thưởng cho mình một bữa tối ấm áp và ngủ sớm.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_love_06",
+      "concepts": [
+        "RECONCILIATION",
+        "ACCOUNTABILITY"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "text_vi": "Trước khi mở lời hàn gắn, bạn có thể ghi nhanh ra giấy ba điều bản thân sẵn sàng điều chỉnh và ba ranh giới cần được tôn trọng để trao đổi minh bạch.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_fam_01",
+      "concepts": [
+        "PATIENCE",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "text_vi": "Nếu thấy phù hợp và sẵn lòng, bạn có thể gọi điện hoặc nhắn một lời hỏi thăm ngắn cho người thân, lắng nghe trọn vẹn mà chưa vội tranh luận đúng sai.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_fam_02",
+      "concepts": [
+        "RECOGNITION",
+        "CONNECTION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "text_vi": "Nếu thấy phù hợp, bạn có thể gửi một lời ghi nhận chân thành hoặc rủ người thân cùng chuẩn bị bữa cơm nhỏ để chia sẻ khoảng thời gian ấm áp bên nhau.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_fam_03",
+      "concepts": [
+        "REST",
+        "MUTUAL_SUPPORT"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "text_vi": "Nếu đang thấy mỏi mệt vì lo toan chuyện gia đình, bạn có thể chủ động nhờ một người thân khác chia sẻ bớt một việc nhỏ trong tuần để giữ sức bền.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_fam_04",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "BALANCE"
+      ],
+      "focus": [
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Nếu lịch sinh hoạt cho phép, bạn có thể dành khoảng ba mươi phút yên tĩnh cho sở thích cá nhân để giữ không gian riêng và cân bằng tinh thần hơn.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_grw_01",
+      "concepts": [
+        "EMOTIONAL_AWARENESS",
+        "REST"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Khi cảm thấy nặng lòng, bạn có thể đi bộ chậm mười lăm phút ở nơi thoáng đãng và gọi tên đúng cảm xúc hiện tại trên một trang giấy mà không cần tự đánh giá.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_grw_02",
+      "concepts": [
+        "PERSPECTIVE_SHIFT",
+        "GROUNDING"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER"
+      ],
+      "text_vi": "Thử viết lại một tình huống khó xử gần đây dưới góc nhìn của người quan sát khách quan, từ đó chọn một điều chỉnh nhỏ bạn làm được ngay.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_grw_03",
+      "concepts": [
+        "RENEWAL",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Cuối tuần này bạn có thể thử một hoạt động nhẹ nhàng đã lâu chưa làm, như đọc một chương sách mới hoặc sắp xếp lại góc bàn quen để đổi gió.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_grw_04",
+      "concepts": [
+        "COMPLETION",
+        "RECOGNITION"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER"
+      ],
+      "text_vi": "Tối nay bạn có thể thử liệt kê ba việc nhỏ mình đã làm ổn trong tuần qua vào sổ tay để ghi nhận nỗ lực thực tế của bản thân.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_grw_05",
+      "concepts": [
+        "INNER_CONFLICT",
+        "CLARITY"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "text_vi": "Khi thấy đầu óc phân tán bởi nhiều suy nghĩ trái chiều, bạn có thể hẹn giờ mười phút ghi tự do hết ra giấy rồi khoanh lại đúng một điều cần giải quyết hôm nay.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_gen_01",
+      "concepts": [
+        "TIMING",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE"
+      ],
+      "text_vi": "Nếu một quyết định chưa thực sự gấp rút, bạn có thể cho mình thêm hai mươi bốn giờ để quan sát thông tin rồi mới chốt phương án sau giấc ngủ đủ.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_gen_02",
+      "concepts": [
+        "PERSONAL_AGENCY",
+        "COURAGE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Bạn có thể thử chọn một việc nhỏ đang tạm hoãn rồi hẹn giờ đúng mười phút để khởi động phần dễ nhất, giúp mình lấy lại nhịp chủ động.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_gen_03",
+      "concepts": [
+        "INTEGRITY",
+        "SELF_TRUST"
+      ],
+      "focus": [
+        "GENERAL",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Hôm nay bạn có thể thử rà lại một lời hứa nhỏ với chính mình, như ngủ đúng giờ hay uống đủ nước, rồi giữ trọn điều đó nhẹ nhàng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_gen_04",
+      "concepts": [
+        "GROUNDING",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "FAMILY",
+        "CAREER"
+      ],
+      "text_vi": "Giữa nhịp làm việc bận rộn, bạn có thể đặt một lời nhắc đứng dậy vươn vai năm phút sau mỗi hai giờ và uống một cốc nước ấm để giữ sự tỉnh táo.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_gen_05",
+      "concepts": [
+        "VULNERABILITY",
+        "TRUST"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "text_vi": "Nếu thấy sẵn lòng, chia sẻ một băn khoăn vừa phải với người bạn đáng tin và nói rõ bạn chỉ cần được lắng nghe thay vì nhận lời khuyên ngay.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
+    },
+    {
+      "id": "act_gen_06",
+      "concepts": [
+        "EXPECTATIONS",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE"
+      ],
+      "text_vi": "Tối nay bạn có thể thử hạ bớt một kỳ vọng cầu toàn không cần thiết cho ngày mai, thay bằng một mục tiêu vừa sức giúp bạn kết thúc ngày làm việc nhẹ nhàng.",
+      "version": "2.2.0",
+      "review_status": "APPROVED",
+      "reviewer_type": "AI"
     }
-  ]
+  ],
+  "knowledge_base_version": "2.2.0"
 }
