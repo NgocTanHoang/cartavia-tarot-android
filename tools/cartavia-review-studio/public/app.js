@@ -227,6 +227,14 @@ function renderEditorial() {
 async function loadPreview() {
   const data = await api('/api/preview/samples');
   state.preview.samples = data.samples || [];
+  state.preview.support = data.staging_category_support || {};
+  const supportEl = document.getElementById('preview-support-box');
+  if (supportEl) {
+    supportEl.innerHTML = '<strong>Staging 5-Category Wiring:</strong> ' +
+      Object.entries(state.preview.support)
+        .map(([k, v]) => `<span class="badge">${escapeHtml(k)}: ${escapeHtml(v)}</span>`)
+        .join(' ');
+  }
   const sel = document.getElementById('prev-sample-select');
   sel.innerHTML = state.preview.samples.map((s) => `<option value="${s.id}">${escapeHtml(s.spread_title_en)} · ${escapeHtml(s.focus)} · ${escapeHtml(s.scenario_label_vi)}</option>`).join('');
   sel.onchange = renderPreview;
@@ -250,89 +258,150 @@ function renderPreview() {
   const s = state.preview.samples.find((x) => x.id === id) || state.preview.samples[0];
   if (!s) return;
   document.getElementById('preview-container').innerHTML =
-    renderEngineCard('RuleBasedTarotInterpreter (Baseline)', s.rule_based) +
-    renderEngineCard('Enhanced V2.2 (Production APPROVED)', s.enhanced_v22_production) +
-    renderEngineCard('Enhanced V2.2 + Staging (EXPERIMENTAL)', s.enhanced_v22_staging_experimental);
+    renderEngineCard('Variant 1: RuleBasedTarotInterpreter (Prod)', s.rule_based) +
+    renderEngineCard('Variant 2: Enhanced V2.2 (Production APPROVED)', s.enhanced_v22_production) +
+    renderEngineCard('Variant 3: Enhanced V2.2 + Staging (EXPERIMENTAL)', s.enhanced_v22_staging_experimental);
 }
 
-// 4. HUMAN EVALUATION (BLIND)
+// 4. HUMAN EVALUATION (BLIND — ZERO ENGINE IDENTIFIERS)
 const CRITERIA = [
   'context_relevance', 'tarot_semantic', 'orientation', 'natural_vietnamese', 'coherence',
   'relationship_quality', 'specificity', 'actionability', 'reflection_usefulness', 'safety'
 ];
+const OPTIONS = ['Option A', 'Option B', 'Option C'];
 
 async function loadHumanEval() {
   const data = await api('/api/human-eval');
+  state.humanEval.packetId = data.packet_id || 'g4101-blind-v2';
   state.humanEval.cases = data.cases || [];
   state.humanEval.submissions = data.submissions || {};
   const sel = document.getElementById('he-case-select');
-  sel.innerHTML = state.humanEval.cases.map((c) => {
-    const done = state.humanEval.submissions[c.case_id]?.completed ? '✓ ' : '';
-    return `<option value="${c.case_id}">${done}#${c.case_index} (${c.case_id}) · ${c.spread_title_en}</option>`;
-  }).join('');
+  const renderSelect = () => {
+    const cur = sel.value || state.humanEval.cases[0]?.anonymous_case_id;
+    sel.innerHTML = state.humanEval.cases.map((c) => {
+      const sub = state.humanEval.submissions[c.anonymous_case_id];
+      const mark = sub?.completed ? '✓ ' : (sub ? '◐ ' : '');
+      return `<option value="${c.anonymous_case_id}">${mark}#${c.case_index} (${c.anonymous_case_id}) · ${escapeHtml(c.spread_title_en)}</option>`;
+    }).join('');
+    if (cur) sel.value = cur;
+  };
+  state.humanEval.renderSelect = renderSelect;
+  renderSelect();
   sel.onchange = renderHumanEvalCase;
+  document.getElementById('he-prev-btn').onclick = () => {
+    const idx = state.humanEval.cases.findIndex((x) => x.anonymous_case_id === sel.value);
+    if (idx > 0) {
+      sel.value = state.humanEval.cases[idx - 1].anonymous_case_id;
+      renderHumanEvalCase();
+    }
+  };
+  document.getElementById('he-next-btn').onclick = () => {
+    const idx = state.humanEval.cases.findIndex((x) => x.anonymous_case_id === sel.value);
+    if (idx >= 0 && idx < state.humanEval.cases.length - 1) {
+      sel.value = state.humanEval.cases[idx + 1].anonymous_case_id;
+      renderHumanEvalCase();
+    }
+  };
   renderHumanEvalCase();
 }
 
 function renderHumanEvalCase() {
+  const total = state.humanEval.cases.length || 36;
   const completedCount = Object.values(state.humanEval.submissions).filter((s) => s.completed).length;
-  document.getElementById('he-stats').textContent = `Completed: ${completedCount}/${state.humanEval.cases.length}`;
-  const cid = document.getElementById('he-case-select').value;
-  const c = state.humanEval.cases.find((x) => x.case_id === cid) || state.humanEval.cases[0];
-  if (!c) return;
-  const saved = state.humanEval.submissions[c.case_id] || { scores: {}, comment: '', completed: false };
+  const partialCount = Object.values(state.humanEval.submissions).filter((s) => !s.completed).length;
+  document.getElementById('he-stats').textContent = `Packet: ${state.humanEval.packetId} · Completed: ${completedCount}/${total} · In-progress: ${partialCount}`;
+  document.getElementById('he-progress-bar').style.width = `${Math.round((completedCount / total) * 100)}%`;
 
-  const slots = ['Engine A', 'Engine B', 'Engine C'];
+  const cid = document.getElementById('he-case-select').value;
+  const c = state.humanEval.cases.find((x) => x.anonymous_case_id === cid) || state.humanEval.cases[0];
+  if (!c) return;
+  const saved = state.humanEval.submissions[c.anonymous_case_id] || { scores: {}, comment: '', completed: false };
+  if (saved.reviewer_id && !document.getElementById('he-reviewer').value) {
+    document.getElementById('he-reviewer').value = saved.reviewer_id;
+  }
+
+  const cardsSummary = (c.drawn_cards || []).map((d) => `${d.card_name_en} (${d.orientation})`).join(', ');
   document.getElementById('humaneval-container').innerHTML = `
     <div class="he-card">
-      <h3>Scenario #${c.case_index}: ${escapeHtml(c.spread_title_en)} · ${escapeHtml(c.focus)}</h3>
+      <h3>Scenario #${c.case_index} (${escapeHtml(c.anonymous_case_id)}): ${escapeHtml(c.spread_title_en)} · ${escapeHtml(c.focus)}</h3>
       <p><strong>Câu hỏi:</strong> ${escapeHtml(c.question_vi)}</p>
+      <p><strong>Lá bài:</strong> ${escapeHtml(cardsSummary)}</p>
       <div class="preview-grid">
-        ${slots.map((slot) => {
-          const out = c.engines?.[slot];
+        ${OPTIONS.map((slot) => {
+          const out = c.options?.[slot];
           return `<div class="preview-col">
             <h4>${slot}</h4>
             <p>${escapeHtml(out?.overall_synthesis)}</p>
-            ${(out?.positions || []).map((p) => `<p><small>${escapeHtml(p.position_vi)}: ${escapeHtml(p.meaning_vi)}</small></p>`).join('')}
-            <p><small><strong>Hành động:</strong> ${escapeHtml(out?.suggested_action)}</small></p>
-            <p><small><strong>Tự vấn:</strong> ${escapeHtml(out?.reflection_prompt)}</small></p>
+            ${(out?.positions || []).map((p) => `<p><small><strong>${escapeHtml(p.position_vi)} (${escapeHtml(p.card_name_en)} · ${escapeHtml(p.orientation)}):</strong> ${escapeHtml(p.meaning_vi)}</small></p>`).join('')}
+            <p><small><strong>Gợi ý hành động:</strong> ${escapeHtml(out?.suggested_action)}</small></p>
+            <p><small><strong>Câu hỏi tự vấn:</strong> ${escapeHtml(out?.reflection_prompt)}</small></p>
           </div>`;
         }).join('')}
       </div>
       <table>
-        <thead><tr><th>Criterion (1–5)</th><th>Engine A</th><th>Engine B</th><th>Engine C</th></tr></thead>
+        <thead><tr><th>Criterion (1–5)</th><th>Option A</th><th>Option B</th><th>Option C</th></tr></thead>
         <tbody>
           ${CRITERIA.map((cr) => `<tr>
             <td>${cr}</td>
-            ${slots.map((slot) => `<td><input type="number" min="1" max="5" data-slot="${slot}" data-crit="${cr}" value="${saved.scores?.[slot]?.[cr] ?? ''}" style="width:64px" /></td>`).join('')}
+            ${OPTIONS.map((slot) => `<td><input type="number" min="1" max="5" data-slot="${slot}" data-crit="${cr}" value="${saved.scores?.[slot]?.[cr] ?? ''}" style="width:64px" /></td>`).join('')}
           </tr>`).join('')}
         </tbody>
       </table>
+      <div id="he-incomplete-warning" class="subtitle" style="margin:6px 0"></div>
       <textarea id="he-comment" rows="2" style="width:100%" placeholder="Reviewer comments...">${escapeHtml(saved.comment || '')}</textarea>
       <div class="btn-row">
-        <button class="btn secondary" id="he-save-draft">Save Partial Session</button>
+        <button class="btn secondary" id="he-save-draft">Save &amp; Resume Later</button>
         <button class="btn" id="he-save-complete">Mark Scenario Completed</button>
       </div>
     </div>`;
 
+  const updateMissing = () => {
+    const inputs = Array.from(document.querySelectorAll('#humaneval-container input[data-slot]'));
+    const filled = inputs.filter((i) => {
+      const v = Number(i.value);
+      return Number.isInteger(v) && v >= 1 && v <= 5;
+    }).length;
+    const missing = inputs.length - filled;
+    document.getElementById('he-incomplete-warning').textContent = missing > 0
+      ? `Incomplete: ${missing} of ${inputs.length} criterion scores remaining before marking completed.`
+      : 'All 30 criterion scores filled (1–5). Ready to mark completed.';
+    return missing;
+  };
+  document.querySelectorAll('#humaneval-container input[data-slot]').forEach((inp) => {
+    inp.addEventListener('input', updateMissing);
+  });
+  updateMissing();
+
   const saveFn = async (completed) => {
-    const scores = { 'Engine A': {}, 'Engine B': {}, 'Engine C': {} };
+    const missing = updateMissing();
+    if (completed && missing > 0) {
+      alert(`Please score all 30 cells (1–5) before marking completed (${missing} missing), or click Save & Resume Later.`);
+      return;
+    }
+    const scores = { 'Option A': {}, 'Option B': {}, 'Option C': {} };
     document.querySelectorAll('#humaneval-container input[data-slot]').forEach((inp) => {
-      if (inp.value) scores[inp.dataset.slot][inp.dataset.crit] = Number(inp.value);
+      const v = Number(inp.value);
+      if (inp.value && Number.isInteger(v) && v >= 1 && v <= 5) {
+        scores[inp.dataset.slot][inp.dataset.crit] = v;
+      }
     });
     const resp = await api('/api/human-eval/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        case_id: c.case_id,
-        reviewer_id: document.getElementById('he-reviewer').value || 'reviewer_1',
+        packet_id: state.humanEval.packetId,
+        anonymous_case_id: c.anonymous_case_id,
+        reviewer_id: document.getElementById('he-reviewer').value.trim(),
         scores,
         comment: document.getElementById('he-comment').value,
         completed,
       }),
     });
-    state.humanEval.submissions[c.case_id] = resp.saved;
-    renderHumanEvalCase();
+    if (resp.ok) {
+      state.humanEval.submissions[c.anonymous_case_id] = resp.saved;
+      state.humanEval.renderSelect();
+      renderHumanEvalCase();
+    }
   };
   document.getElementById('he-save-draft').onclick = () => saveFn(false);
   document.getElementById('he-save-complete').onclick = () => saveFn(true);
