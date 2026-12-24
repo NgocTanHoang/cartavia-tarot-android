@@ -8,7 +8,7 @@ import androidx.room.RoomDatabase
         JournalEntryEntity::class,
         LegalConsentEntity::class
     ],
-    version = 2,
+    version = 4,
     exportSchema = false
 )
 abstract class CartaviaDatabase : RoomDatabase() {

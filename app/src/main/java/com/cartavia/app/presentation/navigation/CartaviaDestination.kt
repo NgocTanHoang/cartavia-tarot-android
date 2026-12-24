@@ -40,5 +40,14 @@ sealed interface CartaviaDestination {
     data object Journal : CartaviaDestination
 
     @Serializable
+    data class JournalDetail(val entryId: Long) : CartaviaDestination
+
+    @Serializable
     data object CrisisSupport : CartaviaDestination
+
+    @Serializable
+    data object Settings : CartaviaDestination
+
+    @Serializable
+    data object LegalReview : CartaviaDestination
 }

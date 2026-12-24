@@ -16,14 +16,14 @@ import kotlinx.coroutines.flow.stateIn
 import java.text.Normalizer
 import javax.inject.Inject
 
-enum class CollectionFilter(val labelVi: String) {
-    ALL("Tất cả (78)"),
-    MAJOR("Ẩn Chính (22)"),
-    MINOR("Ẩn Phụ (56)"),
-    WANDS("Gậy (14)"),
-    CUPS("Cốc (14)"),
-    SWORDS("Kiếm (14)"),
-    PENTACLES("Tiền (14)")
+enum class CollectionFilter(val label: String) {
+    ALL("All"),
+    MAJOR("Major Arcana"),
+    MINOR("Minor Arcana"),
+    WANDS("Wands"),
+    CUPS("Cups"),
+    SWORDS("Swords"),
+    PENTACLES("Pentacles")
 }
 
 data class LibraryUiState(

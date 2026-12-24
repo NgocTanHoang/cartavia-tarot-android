@@ -18,13 +18,19 @@ import androidx.navigation.NavBackStackEntry
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.navigation
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
+import com.cartavia.app.core.designsystem.component.CartaviaBottomDock
+import com.cartavia.app.core.designsystem.component.CartaviaDockTab
+import com.cartavia.app.core.designsystem.component.rememberDockScrollState
+import com.cartavia.app.core.designsystem.component.resolveDockTabForRoute
 import com.cartavia.app.core.designsystem.theme.CartaviaTheme
 import com.cartavia.app.domain.model.SpreadType
 import com.cartavia.app.presentation.home.HomeScreen
-import com.cartavia.app.presentation.journal.JournalPlaceholderScreen
+import com.cartavia.app.presentation.journal.JournalDetailScreen
+import com.cartavia.app.presentation.journal.JournalScreen
 import com.cartavia.app.presentation.library.CardDetailScreen
 import com.cartavia.app.presentation.library.LibraryScreen
 import com.cartavia.app.presentation.onboarding.LegalDisclaimerScreen
@@ -37,6 +43,7 @@ import com.cartavia.app.presentation.reading.ReadingViewModel
 import com.cartavia.app.presentation.reading.ShuffleAndDrawScreen
 import com.cartavia.app.presentation.reading.SpreadSelectionScreen
 import com.cartavia.app.presentation.safety.CrisisSupportScreen
+import com.cartavia.app.presentation.settings.SettingsScreen
 
 @Composable
 fun CartaviaNavHost(
@@ -45,6 +52,15 @@ fun CartaviaNavHost(
 ) {
     val hasAcceptedTerms by legalDisclaimerViewModel.hasAcceptedCurrentTerms.collectAsState()
     val navController = rememberNavController()
+    val dockScrollState = rememberDockScrollState()
+    val navBackStackEntry by navController.currentBackStackEntryAsState()
+    val activeDockTab = resolveDockTabForRoute(navBackStackEntry?.destination?.route)
+
+    LaunchedEffect(activeDockTab) {
+        if (activeDockTab != null) {
+            dockScrollState.show()
+        }
+    }
 
     Scaffold(
         modifier = modifier.fillMaxSize(),
@@ -69,11 +85,16 @@ fun CartaviaNavHost(
                     CartaviaDestination.TermsGate
                 }
 
-                NavHost(
-                    navController = navController,
-                    startDestination = startDestination,
-                    modifier = Modifier.padding(innerPadding)
+                Box(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(innerPadding)
                 ) {
+                    NavHost(
+                        navController = navController,
+                        startDestination = startDestination,
+                        modifier = Modifier.fillMaxSize()
+                    ) {
                     composable<CartaviaDestination.TermsGate> {
                         LegalDisclaimerScreen(
                             onConfirmAccepted = {
@@ -95,7 +116,9 @@ fun CartaviaNavHost(
                                     CartaviaDestination.QuestionInput(preselectedOneCard = true)
                                 )
                             },
-                            onNavigateToJournal = { navController.navigate(CartaviaDestination.Journal) }
+                            onNavigateToJournal = { navController.navigate(CartaviaDestination.Journal) },
+                            onNavigateToSettings = { navController.navigate(CartaviaDestination.Settings) },
+                            nestedScrollConnection = dockScrollState.nestedScrollConnection
                         )
                     }
                     composable<CartaviaDestination.Library> {
@@ -103,7 +126,8 @@ fun CartaviaNavHost(
                             onBack = { navController.popBackStack() },
                             onCardSelected = { cardId ->
                                 navController.navigate(CartaviaDestination.CardDetail(cardId))
-                            }
+                            },
+                            nestedScrollConnection = dockScrollState.nestedScrollConnection
                         )
                     }
                     composable<CartaviaDestination.CardDetail> {
@@ -125,7 +149,8 @@ fun CartaviaNavHost(
                                     navController.navigate(
                                         CartaviaDestination.QuestionInput(preselectedOneCard = false)
                                     )
-                                }
+                                },
+                                nestedScrollConnection = dockScrollState.nestedScrollConnection
                             )
                         }
 
@@ -156,7 +181,9 @@ fun CartaviaNavHost(
                             PauseAndBreatheScreen(
                                 viewModel = viewModel,
                                 onContinueToShuffle = {
-                                    navController.navigate(CartaviaDestination.ShuffleAndDraw)
+                                    navController.navigate(CartaviaDestination.ShuffleAndDraw) {
+                                        popUpTo<CartaviaDestination.PauseAndBreathe> { inclusive = true }
+                                    }
                                 }
                             )
                         }
@@ -197,13 +224,82 @@ fun CartaviaNavHost(
                     }
 
                     composable<CartaviaDestination.Journal> {
-                        JournalPlaceholderScreen(onBack = { navController.popBackStack() })
+                        JournalScreen(
+                            onBack = { navController.popBackStack() },
+                            onEntryClick = { entryId ->
+                                navController.navigate(CartaviaDestination.JournalDetail(entryId))
+                            },
+                            onStartReading = {
+                                navController.navigate(CartaviaDestination.ReadingGraph)
+                            },
+                            nestedScrollConnection = dockScrollState.nestedScrollConnection
+                        )
+                    }
+                    composable<CartaviaDestination.JournalDetail> { entry ->
+                        val route = entry.toRoute<CartaviaDestination.JournalDetail>()
+                        JournalDetailScreen(
+                            entryId = route.entryId,
+                            onBack = { navController.popBackStack() }
+                        )
                     }
                     composable<CartaviaDestination.CrisisSupport> {
                         CrisisSupportScreen(
                             onReturnHome = {
                                 navController.popBackStack<CartaviaDestination.Home>(inclusive = false)
                             }
+                        )
+                    }
+                    composable<CartaviaDestination.Settings> {
+                        SettingsScreen(
+                            onBack = { navController.popBackStack() },
+                            onOpenLegalDisclaimer = {
+                                navController.navigate(CartaviaDestination.LegalReview)
+                            }
+                        )
+                    }
+                    composable<CartaviaDestination.LegalReview> {
+                        LegalDisclaimerScreen(
+                            onConfirmAccepted = { navController.popBackStack() }
+                        )
+                    }
+                }
+
+                    if (activeDockTab != null) {
+                        CartaviaBottomDock(
+                            selectedTab = activeDockTab,
+                            isVisible = dockScrollState.isVisible,
+                            onTabSelected = { tab ->
+                                dockScrollState.show()
+                                when (tab) {
+                                    CartaviaDockTab.HOME -> {
+                                        navController.navigate(CartaviaDestination.Home) {
+                                            popUpTo<CartaviaDestination.Home> { inclusive = false }
+                                            launchSingleTop = true
+                                        }
+                                    }
+                                    CartaviaDockTab.READING -> {
+                                        navController.navigate(CartaviaDestination.ReadingGraph) {
+                                            popUpTo<CartaviaDestination.Home> { saveState = false }
+                                            launchSingleTop = true
+                                        }
+                                    }
+                                    CartaviaDockTab.COLLECTION -> {
+                                        navController.navigate(CartaviaDestination.Library) {
+                                            popUpTo<CartaviaDestination.Home> { saveState = true }
+                                            launchSingleTop = true
+                                            restoreState = true
+                                        }
+                                    }
+                                    CartaviaDockTab.JOURNAL -> {
+                                        navController.navigate(CartaviaDestination.Journal) {
+                                            popUpTo<CartaviaDestination.Home> { saveState = true }
+                                            launchSingleTop = true
+                                            restoreState = true
+                                        }
+                                    }
+                                }
+                            },
+                            modifier = Modifier.align(Alignment.BottomCenter)
                         )
                     }
                 }

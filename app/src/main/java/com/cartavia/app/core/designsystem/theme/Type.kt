@@ -111,7 +111,7 @@ val CartaviaTypography = Typography(
         fontWeight = FontWeight.Medium,
         fontSize = 16.sp,
         lineHeight = 24.sp,
-        letterSpacing = 0.15.sp,
+        letterSpacing = 0.sp,
         platformStyle = VietnameseSafePlatformStyle
     ),
     titleSmall = TextStyle(
@@ -119,23 +119,23 @@ val CartaviaTypography = Typography(
         fontWeight = FontWeight.Medium,
         fontSize = 14.sp,
         lineHeight = 21.sp,
-        letterSpacing = 0.1.sp,
+        letterSpacing = 0.sp,
         platformStyle = VietnameseSafePlatformStyle
     ),
     bodyLarge = TextStyle(
         fontFamily = BeVietnamProFamily,
         fontWeight = FontWeight.Normal,
-        fontSize = 16.sp,
-        lineHeight = 25.sp,
-        letterSpacing = 0.15.sp,
+        fontSize = 15.sp,
+        lineHeight = 23.sp,
+        letterSpacing = 0.sp,
         platformStyle = VietnameseSafePlatformStyle
     ),
     bodyMedium = TextStyle(
         fontFamily = BeVietnamProFamily,
         fontWeight = FontWeight.Normal,
-        fontSize = 14.sp,
-        lineHeight = 22.sp,
-        letterSpacing = 0.2.sp,
+        fontSize = 13.5.sp,
+        lineHeight = 20.sp,
+        letterSpacing = 0.sp,
         platformStyle = VietnameseSafePlatformStyle
     ),
     bodySmall = TextStyle(
@@ -143,31 +143,31 @@ val CartaviaTypography = Typography(
         fontWeight = FontWeight.Normal,
         fontSize = 12.sp,
         lineHeight = 18.sp,
-        letterSpacing = 0.25.sp,
+        letterSpacing = 0.sp,
         platformStyle = VietnameseSafePlatformStyle
     ),
     labelLarge = TextStyle(
         fontFamily = BeVietnamProFamily,
-        fontWeight = FontWeight.SemiBold,
+        fontWeight = FontWeight.Medium,
         fontSize = 13.sp,
-        lineHeight = 20.sp,
-        letterSpacing = 1.2.sp,
+        lineHeight = 19.sp,
+        letterSpacing = 0.sp,
         platformStyle = VietnameseSafePlatformStyle
     ),
     labelMedium = TextStyle(
         fontFamily = BeVietnamProFamily,
         fontWeight = FontWeight.Medium,
         fontSize = 12.sp,
-        lineHeight = 18.sp,
-        letterSpacing = 1.0.sp,
+        lineHeight = 17.sp,
+        letterSpacing = 0.sp,
         platformStyle = VietnameseSafePlatformStyle
     ),
     labelSmall = TextStyle(
         fontFamily = BeVietnamProFamily,
-        fontWeight = FontWeight.Medium,
+        fontWeight = FontWeight.Normal,
         fontSize = 11.sp,
-        lineHeight = 16.sp,
-        letterSpacing = 1.0.sp,
+        lineHeight = 15.sp,
+        letterSpacing = 0.sp,
         platformStyle = VietnameseSafePlatformStyle
     )
 )

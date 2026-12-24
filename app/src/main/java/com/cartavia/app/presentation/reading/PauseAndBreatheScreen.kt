@@ -2,26 +2,27 @@ package com.cartavia.app.presentation.reading
 
 import android.provider.Settings
 import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Button
-import androidx.compose.material3.ButtonDefaults
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -35,6 +36,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalContext
@@ -44,9 +46,11 @@ import androidx.compose.ui.unit.dp
 import coil.imageLoader
 import coil.request.CachePolicy
 import coil.request.ImageRequest
+import com.cartavia.app.core.designsystem.component.CartaviaPrimaryButton
+import com.cartavia.app.core.designsystem.component.CartaviaTextAction
 import com.cartavia.app.core.designsystem.theme.AntiqueGold
-import com.cartavia.app.core.designsystem.theme.Bordeaux
 import com.cartavia.app.core.designsystem.theme.CartaviaTheme
+import com.cartavia.app.core.designsystem.theme.GoldLight
 import com.cartavia.app.core.designsystem.theme.Ivory
 import kotlinx.coroutines.delay
 
@@ -71,7 +75,7 @@ fun PauseAndBreatheScreen(
         }.getOrDefault(false)
     }
 
-    // 4GB RAM safeguard: preload ONLY the 1 or 3 locked 720x1200 WebP assets into Coil cache
+    // 4GB RAM safeguard: preload ONLY the drawn 720x1200 WebP assets into Coil cache
     LaunchedEffect(uiState.precomputedDraws) {
         val loader = context.imageLoader
         uiState.precomputedDraws.forEach { drawn ->
@@ -98,20 +102,33 @@ fun PauseAndBreatheScreen(
         }
     }
 
-    val breathScale = if (reduceMotion) {
-        0.78f
+    val breathScale: Float
+    val cycleProgress: Float
+    if (reduceMotion) {
+        breathScale = 0.78f
+        cycleProgress = 1f
     } else {
         val transition = rememberInfiniteTransition(label = "breathing_prism")
-        val animated by transition.animateFloat(
+        val animatedScale by transition.animateFloat(
             initialValue = 0.62f,
-            targetValue = 1.0f,
+            targetValue = 0.96f,
             animationSpec = infiniteRepeatable(
                 animation = tween(durationMillis = 4_000, easing = FastOutSlowInEasing),
                 repeatMode = RepeatMode.Reverse
             ),
             label = "breath_scale"
         )
-        animated
+        val animatedProgress by transition.animateFloat(
+            initialValue = 0f,
+            targetValue = 1f,
+            animationSpec = infiniteRepeatable(
+                animation = tween(durationMillis = 4_000, easing = LinearEasing),
+                repeatMode = RepeatMode.Restart
+            ),
+            label = "breath_progress"
+        )
+        breathScale = animatedScale
+        cycleProgress = animatedProgress
     }
 
     Surface(
@@ -119,117 +136,121 @@ fun PauseAndBreatheScreen(
         color = MaterialTheme.colorScheme.background,
         contentColor = MaterialTheme.colorScheme.onBackground
     ) {
-        Column(
+        BoxWithConstraints(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(horizontal = tokens.spaceLg, vertical = tokens.spaceXl),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.SpaceBetween
+                .statusBarsPadding()
+                .navigationBarsPadding(),
+            contentAlignment = Alignment.Center
         ) {
-            Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                Text(
-                    text = "Pause & Breathe",
-                    style = MaterialTheme.typography.headlineMedium,
-                    color = MaterialTheme.colorScheme.onBackground
-                )
-                Spacer(modifier = Modifier.height(tokens.spaceSm))
-                Text(
-                    text = "Hãy dành một chút thời gian để tập trung vào điều bạn đang suy nghĩ.",
-                    style = MaterialTheme.typography.bodyLarge,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    textAlign = TextAlign.Center
-                )
-            }
-
-            Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                Canvas(modifier = Modifier.size(220.dp)) {
-                    val cx = size.width / 2f
-                    val cy = size.height / 2f
-                    val outerRadius = (size.minDimension / 2f) * breathScale
-                    val diamondH = outerRadius * 0.85f
-                    val diamondW = outerRadius * 0.56f
-
-                    drawCircle(
-                        color = AntiqueGold.copy(alpha = 0.25f),
-                        radius = size.minDimension / 2f,
-                        center = Offset(cx, cy),
-                        style = Stroke(width = 1.dp.toPx())
-                    )
-                    drawCircle(
-                        color = AntiqueGold,
-                        radius = outerRadius,
-                        center = Offset(cx, cy),
-                        style = Stroke(width = 1.5.dp.toPx())
-                    )
-
-                    val prismPath = Path().apply {
-                        moveTo(cx, cy - diamondH)
-                        lineTo(cx + diamondW, cy)
-                        lineTo(cx, cy + diamondH)
-                        lineTo(cx - diamondW, cy)
-                        close()
-                    }
-                    drawPath(
-                        path = prismPath,
-                        color = Ivory.copy(alpha = 0.7f),
-                        style = Stroke(width = 1.dp.toPx())
-                    )
-                    drawCircle(
-                        color = AntiqueGold,
-                        radius = 3.dp.toPx(),
-                        center = Offset(cx, cy)
-                    )
-                }
-
-                Spacer(modifier = Modifier.height(tokens.spaceMd))
-
-                Text(
-                    text = if (reduceMotion) {
-                        "Tĩnh tâm · Hít thở đều trước khi rút bài"
-                    } else {
-                        breathPhases[breathPhaseIndex]
-                    },
-                    style = MaterialTheme.typography.titleLarge,
-                    color = CartaviaTheme.extendedColors.goldAccent
-                )
-            }
+            val isTablet = maxWidth >= 600.dp
 
             Column(
-                modifier = Modifier.fillMaxWidth(),
-                verticalArrangement = Arrangement.spacedBy(tokens.spaceSm)
+                modifier = Modifier
+                    .widthIn(max = 680.dp)
+                    .fillMaxWidth()
+                    .padding(horizontal = tokens.spaceLg, vertical = tokens.spaceLg),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(20.dp, Alignment.CenterVertically)
             ) {
-                Button(
-                    onClick = onContinueToShuffle,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(52.dp),
-                    shape = RoundedCornerShape(tokens.radiusEditorial),
-                    border = BorderStroke(tokens.borderHairline, AntiqueGold),
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = Bordeaux,
-                        contentColor = Ivory
-                    )
+                Column(
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(tokens.spaceXs)
                 ) {
                     Text(
-                        text = "Bắt đầu xào bài",
-                        style = MaterialTheme.typography.labelLarge
+                        text = "Pause & Breathe",
+                        style = MaterialTheme.typography.headlineMedium,
+                        color = MaterialTheme.colorScheme.onBackground
+                    )
+                    Text(
+                        text = "Hãy dành một nhịp thở 4 giây để tĩnh tâm trước khi rút bài.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        textAlign = TextAlign.Center
                     )
                 }
 
-                OutlinedButton(
-                    onClick = onContinueToShuffle,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(tokens.minTouchTarget),
-                    shape = RoundedCornerShape(tokens.radiusEditorial),
-                    border = BorderStroke(
-                        tokens.borderHairline,
-                        CartaviaTheme.extendedColors.hairlineBorder
-                    )
+                Column(
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(tokens.spaceSm)
                 ) {
+                    Canvas(modifier = Modifier.size(180.dp)) {
+                        val cx = size.width / 2f
+                        val cy = size.height / 2f
+                        val outerRadius = (size.minDimension / 2f) * breathScale
+                        val diamondH = outerRadius * 0.85f
+                        val diamondW = outerRadius * 0.56f
+
+                        // Base outer track
+                        drawCircle(
+                            color = AntiqueGold.copy(alpha = 0.22f),
+                            radius = size.minDimension / 2f,
+                            center = Offset(cx, cy),
+                            style = Stroke(width = 1.dp.toPx())
+                        )
+
+                        // Subtle 4-second circular progress arc
+                        drawArc(
+                            color = GoldLight,
+                            startAngle = -90f,
+                            sweepAngle = 360f * cycleProgress,
+                            useCenter = false,
+                            style = Stroke(width = 2.dp.toPx(), cap = StrokeCap.Round)
+                        )
+
+                        drawCircle(
+                            color = AntiqueGold.copy(alpha = 0.8f),
+                            radius = outerRadius,
+                            center = Offset(cx, cy),
+                            style = Stroke(width = 1.25.dp.toPx())
+                        )
+
+                        val prismPath = Path().apply {
+                            moveTo(cx, cy - diamondH)
+                            lineTo(cx + diamondW, cy)
+                            lineTo(cx, cy + diamondH)
+                            lineTo(cx - diamondW, cy)
+                            close()
+                        }
+                        drawPath(
+                            path = prismPath,
+                            color = Ivory.copy(alpha = 0.7f),
+                            style = Stroke(width = 1.dp.toPx())
+                        )
+                        drawCircle(
+                            color = GoldLight,
+                            radius = 3.dp.toPx(),
+                            center = Offset(cx, cy)
+                        )
+                    }
+
                     Text(
+                        text = if (reduceMotion) {
+                            "Tĩnh tâm · Hít thở đều trước khi rút bài"
+                        } else {
+                            breathPhases[breathPhaseIndex]
+                        },
+                        style = MaterialTheme.typography.titleLarge,
+                        color = CartaviaTheme.extendedColors.goldAccent
+                    )
+                }
+
+                Spacer(modifier = Modifier.height(tokens.spaceXs))
+
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(tokens.spaceXs)
+                ) {
+                    CartaviaPrimaryButton(
+                        text = "Bắt đầu xào bài",
+                        onClick = onContinueToShuffle,
+                        isTablet = isTablet
+                    )
+
+                    CartaviaTextAction(
                         text = "Bỏ qua",
-                        style = MaterialTheme.typography.labelLarge
+                        onClick = onContinueToShuffle
                     )
                 }
             }

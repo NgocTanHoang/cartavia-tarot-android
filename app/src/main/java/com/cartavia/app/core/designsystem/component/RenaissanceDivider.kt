@@ -19,13 +19,16 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.cartavia.app.R
 import com.cartavia.app.core.designsystem.theme.CartaviaTheme
+import com.cartavia.app.core.designsystem.theme.LocalCartaviaColors
 
 @Composable
 fun RenaissanceDivider(
     modifier: Modifier = Modifier
 ) {
-    val lineColor = CartaviaTheme.extendedColors.hairlineBorder
-    val starColor = CartaviaTheme.extendedColors.goldAccent
+    val extended = LocalCartaviaColors.current
+    val lineColor = extended.hairlineBorder
+    val starColor = extended.ornamentAccent
+    val starStrokeWidth = if (extended.isDark) 1.2.dp else 1.4.dp
     val description = stringResource(id = R.string.cd_renaissance_divider)
 
     Canvas(
@@ -67,7 +70,7 @@ fun RenaissanceDivider(
         drawPath(
             path = starPath,
             color = starColor,
-            style = Stroke(width = 1.2.dp.toPx(), join = StrokeJoin.Round)
+            style = Stroke(width = starStrokeWidth.toPx(), join = StrokeJoin.Round)
         )
         drawCircle(
             color = starColor,
