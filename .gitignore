@@ -33,3 +33,6 @@ models_cache/
 **/node_modules/
 node_modules/
 app-release-bench-signed.apk
+
+# Private blind evaluation answer keys (never commit publicly)
+evaluation/private/
