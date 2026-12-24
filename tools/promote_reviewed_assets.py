@@ -91,7 +91,37 @@ def main() -> int:
         entry["sha256"] = sha256_file(FULL_DIR / f"{cid}.webp")
 
     manifest["approved_count"] = sum(1 for c in manifest["cards"] if c.get("status") == "APPROVED")
+    manifest["generated_pending_review_count"] = sum(1 for c in manifest["cards"] if c.get("status") in ("GENERATED_PENDING_REVIEW", "NEEDS_REVISION"))
+    manifest["prompt_ready_count"] = sum(1 for c in manifest["cards"] if c.get("status") == "PROMPT_READY")
     MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    # Synchronize branding/tarot-deck/asset-provenance.csv for promoted cards
+    prov_path = ROOT / "branding/tarot-deck/asset-provenance.csv"
+    if prov_path.exists() and eligible:
+        import csv
+        from datetime import datetime, timezone
+        promoted_map = {e["card_id"]: e for e, _, _ in eligible}
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        with prov_path.open("r", encoding="utf-8", newline="") as f:
+            reader = csv.DictReader(f)
+            fieldnames = reader.fieldnames
+            rows = list(reader)
+        for row in rows:
+            cid = row.get("card_id")
+            if cid in promoted_map:
+                dec = decisions.get(cid, {})
+                row["artist_or_source"] = dec.get("source_attribution", "CARTAVIA AI Art Draft (Visual QA Approved)")
+                row["commercial_use_approved"] = "true"
+                row["approval_date"] = today
+                row["status"] = "APPROVED"
+                row["full_dimensions"] = "720x1200"
+                row["thumb_dimensions"] = "240x400"
+                row["sha256"] = promoted_map[cid]["sha256"]
+        with prov_path.open("w", encoding="utf-8", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=fieldnames)
+            writer.writeheader()
+            writer.writerows(rows)
+
     print(f"Promoted {len(eligible)} assets. Total APPROVED: {manifest['approved_count']}/78")
     return 0
 
