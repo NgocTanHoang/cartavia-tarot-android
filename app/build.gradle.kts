@@ -26,20 +26,21 @@ android {
         applicationId = "com.cartavia.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0-g0"
+        versionCode = 2
+        versionName = "0.4.9-internal-beta"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        buildConfigField("String", "GEMINI_API_KEY", "\"${geminiApiKey.replace("\"", "\\\"")}\"")
         buildConfigField("String", "CARTAVIA_BACKEND_URL", "\"${backendUrl.replace("\"", "\\\"")}\"")
     }
 
     buildTypes {
         debug {
             buildConfigField("boolean", "ENABLE_EXPERIMENTAL_SLM", "true")
+            buildConfigField("String", "GEMINI_API_KEY", "\"${geminiApiKey.replace("\"", "\\\"")}\"")
         }
         release {
             buildConfigField("boolean", "ENABLE_EXPERIMENTAL_SLM", "false")
+            buildConfigField("String", "GEMINI_API_KEY", "\"\"")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(

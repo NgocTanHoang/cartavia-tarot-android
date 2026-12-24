@@ -28,3 +28,8 @@ branding/tarot-deck/approved/
 *.safetensors
 *.onnx
 models_cache/
+
+# Local Review Studio & Procedural PoC dependencies / temporary signed bench APKs
+**/node_modules/
+node_modules/
+app-release-bench-signed.apk
