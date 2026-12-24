@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>CARTAVIA Consolidated Artwork Comparison Gallery</title>
+<style>
+  body { margin: 0; font-family: system-ui, sans-serif; padding: 18px; background: #1C1B19; color: #F4EFE6; }
+  body.vellum { background: #F4EFE6; color: #1E1D1B; }
+  .bar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; align-items: center; }
+  button { padding: 7px 12px; border: 1px solid #8C6628; background: transparent; color: inherit; border-radius: 4px; cursor: pointer; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+  .card { border: 1px solid rgba(140,102,40,0.45); border-radius: 6px; padding: 10px; }
+  .card img { width: 100%; aspect-ratio: 3 / 5; object-fit: cover; border-radius: 4px; }
+  .card img.rev { transform: rotate(180deg); }
+  .card img.thumb { width: 120px; display: block; margin: 0 auto; }
+  .meta { font-size: 0.82rem; margin-top: 8px; }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <strong>CARTAVIA — Consolidated Artwork Comparison Gallery (G4.10.1)</strong>
+    <button onclick="document.body.classList.toggle('vellum')">Toggle Obsidian / Vellum</button>
+    <button onclick="document.querySelectorAll('.card img').forEach(i => i.classList.toggle('rev'))">Toggle Upright / Reversed (180°)</button>
+    <button onclick="document.querySelectorAll('.card img').forEach(i => i.classList.toggle('thumb'))">Toggle Full / Thumbnail</button>
+  </div>
+  <div class="grid" id="grid"></div>
+<script>
+const items = [{"label": "Major Ref: The Fool", "status": "APPROVED", "rel": "../../../app/src/main/assets/tarot/full/major_00.webp"}, {"label": "Major Ref: The Empress", "status": "APPROVED", "rel": "../../../app/src/main/assets/tarot/full/major_03.webp"}, {"label": "Major Ref: The Hermit", "status": "APPROVED", "rel": "../../../app/src/main/assets/tarot/full/major_09.webp"}, {"label": "Major Ref: The Star", "status": "APPROVED", "rel": "../../../app/src/main/assets/tarot/full/major_17.webp"}, {"label": "AI Draft: Ace of Wands", "status": "GENERATED_PENDING_REVIEW", "rel": "../../../branding/tarot-deck/drafts/wands_01.png"}, {"label": "AI Draft: Ace of Cups", "status": "GENERATED_PENDING_REVIEW", "rel": "../../../branding/tarot-deck/drafts/cups_01.png"}, {"label": "AI Draft: Ace of Swords", "status": "GENERATED_PENDING_REVIEW", "rel": "../../../branding/tarot-deck/drafts/swords_01.png"}, {"label": "AI Draft: Ace of Pentacles", "status": "GENERATED_PENDING_REVIEW", "rel": "../../../branding/tarot-deck/drafts/pentacles_01.png"}, {"label": "AI Draft: Queen of Wands", "status": "GENERATED_PENDING_REVIEW", "rel": "../../../branding/tarot-deck/drafts/wands_13.png"}, {"label": "AI Draft: Queen of Cups", "status": "GENERATED_PENDING_REVIEW", "rel": "../../../branding/tarot-deck/drafts/cups_13.png"}, {"label": "AI Draft: Queen of Swords", "status": "GENERATED_PENDING_REVIEW", "rel": "../../../branding/tarot-deck/drafts/swords_13.png"}, {"label": "AI Draft: Queen of Pentacles", "status": "GENERATED_PENDING_REVIEW", "rel": "../../../branding/tarot-deck/drafts/pentacles_13.png"}, {"label": "Procedural PoC: Ace of Wands", "status": "POC_EXPERIMENTAL", "rel": "../../../branding/tarot-deck/procedural-poc/wands_01_hires.png"}, {"label": "Procedural PoC: Three of Swords", "status": "POC_EXPERIMENTAL", "rel": "../../../branding/tarot-deck/procedural-poc/swords_03_hires.png"}, {"label": "Procedural PoC: Eight of Pentacles", "status": "POC_EXPERIMENTAL", "rel": "../../../branding/tarot-deck/procedural-poc/pentacles_08_hires.png"}];
+document.getElementById('grid').innerHTML = items.map(it => `
+  <div class="card">
+    <img src="${it.rel}" alt="${it.label}" />
+    <div class="meta"><strong>${it.label}</strong><br/><small>${it.status}</small></div>
+  </div>`).join('');
+</script>
+</body>
+</html>
