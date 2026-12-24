@@ -1,18 +1,22 @@
 package com.cartavia.app.presentation.reading
 
+import com.cartavia.app.core.database.JournalEntryEntity
 import com.cartavia.app.core.safety.CrisisKeywordFilter
 import com.cartavia.app.core.util.ResultState
 import com.cartavia.app.domain.engine.DefaultOfflineInterpretationEngine
 import com.cartavia.app.domain.engine.DefaultShuffleEngine
 import com.cartavia.app.domain.engine.DefaultSpreadEngine
+import com.cartavia.app.domain.engine.OfflineCompositionalInterpreter
 import com.cartavia.app.domain.engine.ReadingFocus
 import com.cartavia.app.domain.model.Arcana
 import com.cartavia.app.domain.model.CardKeywords
 import com.cartavia.app.domain.model.CardMeaningSet
 import com.cartavia.app.domain.model.CardValence
+import com.cartavia.app.domain.model.DeckScope
 import com.cartavia.app.domain.model.SpreadType
 import com.cartavia.app.domain.model.Suit
 import com.cartavia.app.domain.model.TarotCard
+import com.cartavia.app.domain.repository.JournalRepository
 import com.cartavia.app.domain.repository.TarotRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -41,7 +45,9 @@ class ReadingViewModelTest {
         sampleCard("major_00", 0, "0", "The Fool", "Kẻ Khờ"),
         sampleCard("major_01", 1, "I", "The Magician", "Nhà Ảo Thuật"),
         sampleCard("major_02", 2, "II", "The High Priestess", "Nữ Tu Tối Cao"),
-        sampleCard("major_17", 17, "XVII", "The Star", "Ngôi Sao")
+        sampleCard("major_03", 3, "III", "The Empress", "Nữ Hoàng"),
+        sampleCard("major_17", 17, "XVII", "The Star", "Ngôi Sao"),
+        sampleCard("wands_01", 1, "1", "Ace of Wands", "Át Gậy", arcana = Arcana.MINOR, suit = Suit.WANDS)
     )
 
     private val fakeRepository = object : TarotRepository {
@@ -64,11 +70,21 @@ class ReadingViewModelTest {
         Dispatchers.resetMain()
     }
 
+    private val fakeJournalRepository = object : JournalRepository {
+        override fun observeEntries(topicLabelVi: String?): Flow<List<JournalEntryEntity>> = flowOf(emptyList())
+        override fun observeEntryById(id: Long): Flow<JournalEntryEntity?> = flowOf(null)
+        override suspend fun getEntryById(id: Long): JournalEntryEntity? = null
+        override suspend fun saveEntry(entry: JournalEntryEntity): Long = 1L
+        override suspend fun updatePersonalNote(id: Long, personalNoteVi: String) {}
+        override suspend fun deleteEntry(id: Long) {}
+    }
+
     private fun createViewModel(): ReadingViewModel = ReadingViewModel(
         tarotRepository = fakeRepository,
+        journalRepository = fakeJournalRepository,
         spreadEngine = DefaultSpreadEngine(),
         shuffleEngine = DefaultShuffleEngine(SecureRandom()),
-        interpretationEngine = DefaultOfflineInterpretationEngine(),
+        interpretationEngine = OfflineCompositionalInterpreter(),
         crisisKeywordFilter = CrisisKeywordFilter()
     )
 
@@ -101,6 +117,13 @@ class ReadingViewModelTest {
         val threeDraws = vm.uiState.value.precomputedDraws
         assertEquals(3, threeDraws.size)
         assertEquals(3, threeDraws.map { it.card.id }.distinct().size)
+
+        vm.selectSpread(SpreadType.FIVE_CARD_CROSS)
+        vm.selectDeckScope(DeckScope.MAJOR_ARCANA_ONLY)
+        assertTrue(vm.submitIntentionAndLockDraw())
+        val fiveDraws = vm.uiState.value.precomputedDraws
+        assertEquals(5, fiveDraws.size)
+        assertTrue(fiveDraws.all { it.card.arcana == Arcana.MAJOR })
     }
 
     @Test
@@ -145,20 +168,66 @@ class ReadingViewModelTest {
         assertEquals(lockedOrientations, resultOrientations)
     }
 
+    @Test
+    fun `cut the deck transition and duplicate save guard work cleanly`() = runTest {
+        var saveCount = 0
+        val countingRepo = object : JournalRepository {
+            override fun observeEntries(topicLabelVi: String?) = flowOf(emptyList<JournalEntryEntity>())
+            override fun observeEntryById(id: Long) = flowOf(null)
+            override suspend fun getEntryById(id: Long): JournalEntryEntity? = null
+            override suspend fun saveEntry(entry: JournalEntryEntity): Long {
+                saveCount++
+                return 42L
+            }
+            override suspend fun updatePersonalNote(id: Long, personalNoteVi: String) {}
+            override suspend fun deleteEntry(id: Long) {}
+        }
+        val vm = ReadingViewModel(
+            tarotRepository = fakeRepository,
+            journalRepository = countingRepo,
+            spreadEngine = DefaultSpreadEngine(),
+            shuffleEngine = DefaultShuffleEngine(SecureRandom()),
+            interpretationEngine = OfflineCompositionalInterpreter(),
+            crisisKeywordFilter = CrisisKeywordFilter()
+        )
+        advanceUntilIdle()
+
+        assertTrue(vm.submitIntentionAndLockDraw())
+        assertFalse(vm.uiState.value.isShuffleCompleted)
+        assertFalse(vm.uiState.value.isDeckCutCompleted)
+
+        vm.markShuffleCompleted()
+        assertTrue(vm.uiState.value.isShuffleCompleted)
+        assertFalse(vm.uiState.value.isDeckCutCompleted)
+
+        vm.markDeckCutCompleted()
+        assertTrue(vm.uiState.value.isDeckCutCompleted)
+
+        vm.saveCurrentReadingToJournal()
+        advanceUntilIdle()
+        vm.saveCurrentReadingToJournal()
+        advanceUntilIdle()
+
+        assertEquals(1, saveCount)
+        assertEquals(42L, vm.uiState.value.savedJournalEntryId)
+    }
+
     private fun sampleCard(
         id: String,
         number: Int,
         roman: String,
         nameEn: String,
-        nameVi: String
+        nameVi: String,
+        arcana: Arcana = Arcana.MAJOR,
+        suit: Suit = Suit.NONE
     ): TarotCard = TarotCard(
         id = id,
         cardNumber = number,
         romanNumeral = roman,
         nameEn = nameEn,
         nameVi = nameVi,
-        arcana = Arcana.MAJOR,
-        suit = Suit.NONE,
+        arcana = arcana,
+        suit = suit,
         element = "AIR",
         imagePath = "tarot/full/$id.webp",
         thumbnailPath = "tarot/thumbnails/$id.webp",
