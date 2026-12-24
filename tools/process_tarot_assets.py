@@ -52,7 +52,7 @@ def process_image(
     thumb_dir: Path,
     center_crop: bool,
 ) -> tuple[str, str, str]:
-    card_id = png_path.stem
+    card_id = png_path.stem.lower()
     with Image.open(png_path) as raw:
         img = raw.convert("RGBA")
         w, h = img.size
@@ -162,8 +162,9 @@ def main() -> int:
         full_dim, thumb_dim, checksum = process_image(
             png_path, full_dir, thumb_dir, args.center_crop
         )
-        updates[png_path.stem] = (full_dim, thumb_dim, checksum)
-        print(f"Processed {png_path.stem}: full={full_dim}, thumb={thumb_dim}, sha256={checksum[:12]}...")
+        cid = png_path.stem.lower()
+        updates[cid] = (full_dim, thumb_dim, checksum)
+        print(f"Processed {cid}: full={full_dim}, thumb={thumb_dim}, sha256={checksum[:12]}...")
 
     update_provenance_csv(args.provenance_csv, updates)
     print(f"Updated provenance CSV for {len(updates)} card(s).")

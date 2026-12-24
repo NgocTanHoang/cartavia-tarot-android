@@ -1,26 +1,26 @@
 card_id,card_name_en,card_name_vi,arcana,suit,artist_or_source,license_type,commercial_use_approved,approval_date,status,full_dimensions,thumb_dimensions,sha256
-major_00,The Fool,Kẻ Khờ,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-27,APPROVED,720x1200,240x400,e036ab457051c31a2de238a5052d5f113e0360278bea899ce03d2f75019fa0ef
-major_01,The Magician,Nhà Ảo Thuật,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-27,APPROVED,720x1200,240x400,222715488fb2a8c9b3717e81a7f5e061c89e3efdb71d0c42040a0bce6ab83525
-major_02,The High Priestess,Nữ Tu Tối Cao,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-27,APPROVED,720x1200,240x400,787c943ff6d327c99d7cd254e41663c4d067e3b01c80c009e50b8c6d245389cb
-major_03,The Empress,Nữ Hoàng,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-27,APPROVED,720x1200,240x400,fc09f8f134bcdca677de7c9cd87b4f77093eeb155366e37a7127e7c05c8e8115
-major_04,The Emperor,Hoàng Đế,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-27,APPROVED,720x1200,240x400,7132810980707ce630fc502382dc3630060e8b81a6e5da2503f013c8c31288cd
-major_05,The Hierophant,Giáo Hoàng,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-27,APPROVED,720x1200,240x400,79aa3fe31c76af01813601db42aae62c2c9586059accabb969f4dcb4f45a9cf9
-major_06,The Lovers,Đôi Lứa,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-27,APPROVED,720x1200,240x400,c231d24c4280339a106a8b06c6974291c9cf24d1a2329d37b37715f90f225f50
-major_07,The Chariot,Cỗ Xe,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-27,APPROVED,720x1200,240x400,4802352693483512d66280c6cbb912122e1feb0cdbcdb57524a920c82b7cb051
-major_08,Strength,Sức Mạnh,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-27,APPROVED,720x1200,240x400,eaa08f9e639d8193ee3cf1071bcada1cfe7ae6577e28abdce3f2362902bdd2f6
-major_09,The Hermit,Ẩn Sĩ,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-major_10,Wheel of Fortune,Bánh Xe Vận Mệnh,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-major_11,Justice,Công Lý,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-major_12,The Hanged Man,Người Treo Ngược,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-major_13,Death,Sự Chuyển Hóa,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-major_14,Temperance,Điều Độ,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-major_15,The Devil,Ám Ảnh,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-major_16,The Tower,Tòa Tháp,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-major_17,The Star,Ngôi Sao,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-27,APPROVED,720x1200,240x400,53751926762b5cb6dd143c53b183f134a1387bf1c43866a803f1096c3adc4e02
-major_18,The Moon,Mặt Trăng,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-major_19,The Sun,Mặt Trời,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-major_20,Judgement,Phán Xét,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-major_21,The World,Thế Giới,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
+major_00,The Fool,Kẻ Khờ,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,e036ab457051c31a2de238a5052d5f113e0360278bea899ce03d2f75019fa0ef
+major_01,The Magician,Nhà Ảo Thuật,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,222715488fb2a8c9b3717e81a7f5e061c89e3efdb71d0c42040a0bce6ab83525
+major_02,The High Priestess,Nữ Tu Tối Cao,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,787c943ff6d327c99d7cd254e41663c4d067e3b01c80c009e50b8c6d245389cb
+major_03,The Empress,Nữ Hoàng,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,fc09f8f134bcdca677de7c9cd87b4f77093eeb155366e37a7127e7c05c8e8115
+major_04,The Emperor,Hoàng Đế,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,7132810980707ce630fc502382dc3630060e8b81a6e5da2503f013c8c31288cd
+major_05,The Hierophant,Giáo Hoàng,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,79aa3fe31c76af01813601db42aae62c2c9586059accabb969f4dcb4f45a9cf9
+major_06,The Lovers,Đôi Lứa,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,c231d24c4280339a106a8b06c6974291c9cf24d1a2329d37b37715f90f225f50
+major_07,The Chariot,Cỗ Xe,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,4802352693483512d66280c6cbb912122e1feb0cdbcdb57524a920c82b7cb051
+major_08,Strength,Sức Mạnh,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,eaa08f9e639d8193ee3cf1071bcada1cfe7ae6577e28abdce3f2362902bdd2f6
+major_09,The Hermit,Ẩn Sĩ,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,234e3ff4f17a74b0f3a4f61f9ff61e778b627dbb52e5c3749971a7ad13010b86
+major_10,Wheel of Fortune,Bánh Xe Vận Mệnh,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,99dc11d00df0864fff82176086323f91edb9d9d4ff0ef497ae65c77fab489461
+major_11,Justice,Công Lý,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,59cc3e68aad9bdbff7e90e12fdc996a42f9344dd3aa25b725c277af9f1ef4283
+major_12,The Hanged Man,Người Treo Ngược,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,fbcfe58d826c49712503476c3afa0e0afab56bd1c236141c3e716d8dfb369fa7
+major_13,Death,Sự Chuyển Hóa,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,5c4a6e02766d7bd67143a3f56609c56756a316387ac9af1ca5949c83002a47b8
+major_14,Temperance,Điều Độ,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,9d2459a626eb8a0d3223c01ab8bda4529034b0e1b2d12f5c767f787be9e90775
+major_15,The Devil,Ám Ảnh,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,11115f44a94db0fcfbb87c4e5592e4af341d3cdae5eb86ca6a821891fbf975ef
+major_16,The Tower,Tòa Tháp,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,93844366de4795edf07631ddce9744cb06c8279f219a4d9ae8a16c49d8414848
+major_17,The Star,Ngôi Sao,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,53751926762b5cb6dd143c53b183f134a1387bf1c43866a803f1096c3adc4e02
+major_18,The Moon,Mặt Trăng,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,a0b96dcb18c6c8c661afb30fdb6291df2977246970c0acecaca36ed57b807504
+major_19,The Sun,Mặt Trời,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,5bc2b563d8fe6ec77aa3b7acf35d4cc535d8673253e8d601e63e99e9c793abbe
+major_20,Judgement,Phán Xét,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,27ac25fc1997c072846a5c71ae80b8ff72f72e36978d57f453a430b57dfff361
+major_21,The World,Thế Giới,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,fea92701e5d33a3dafe0c5958867c5d5dee70778ab8d2a733114ea0a7567aca6
 wands_01,Ace of Wands,Át Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 wands_02,Two of Wands,Hai Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 wands_03,Three of Wands,Ba Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
