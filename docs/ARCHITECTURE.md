@@ -1,50 +1,50 @@
-# CARTAVIA — Technical Architecture (G0–G3)
+# CARTAVIA — Technical Architecture (G0–G4)
 
 ## 1. Architectural Principles
-- **Clean Architecture + MVVM** with Unidirectional Data Flow (UDF).
-- **100% Offline-First (G0–G3):** All tarot deck data is bundled in `app/src/main/assets/tarot/tarot_cards_vi.json` and all personal journal data resides in Room (`CartaviaDatabase`).
-- **Strict Gating:** No Retrofit/OkHttp/Ktor, no Google Sign-In, and no Google Play Billing dependencies exist in G0–G3.
+- **Clean Architecture + MVVM** with Unidirectional Data Flow (UDF) via `StateFlow`.
+- **Offline-First Core (G0–G3):** All 78 tarot cards and knowledge base datasets reside in `app/src/main/assets/tarot/` (`tarot_cards_vi.json`, `spreads.json`, `scenarios.json`, `combinations.json`, `templates_vi.json`), and all personal journal & legal audit records reside locally in Room (`CartaviaDatabase` v4) and Jetpack DataStore (`ThemePreferencesRepository`).
+- **Hybrid 3-Tier AI Routing (G4):** `AiProviderRouter` implements `ReadingInterpreter` and unifies Tier 3 (`CartaviaAiBackendClient` / `ResilientReadingInterpreter` Gemini cascade), Tier 2 (`LocalSlmInterpreter` via LiteRT-LM), and Tier 1 (`RuleBasedTarotInterpreter`), with `SafetyValidator` protecting both input and output.
 
 ---
 
 ## 2. Package Structure (`com.cartavia.app`)
 ```text
 com.cartavia.app/
-├── CartaviaApplication.kt       # @HiltAndroidApp entry point
-├── MainActivity.kt              # @AndroidEntryPoint, edge-to-edge host
+├── CartaviaApplication.kt       # @HiltAndroidApp + onTrimMemory SLM lifecycle
+├── MainActivity.kt              # @AndroidEntryPoint, cold-start theme sync
 ├── core/
 │   ├── designsystem/
 │   │   ├── theme/               # Color.kt, Tokens.kt, Type.kt, Theme.kt
-│   │   └── component/           # EditorialCard.kt, RenaissanceDivider.kt, CartaviaLogo.kt
-│   ├── database/                # Room entities, DAOs, CartaviaDatabase
-│   ├── di/                      # Hilt modules (CartaviaModule.kt)
+│   │   └── component/           # CartaviaBottomDock.kt, TarotCardFrame.kt, EditorialCard.kt, RenaissanceDivider.kt, CartaviaLogo.kt
+│   ├── database/                # CartaviaDatabase (v4), JournalDao, JournalEntryEntity, LegalConsentDao, LegalConsentEntity
+│   ├── di/                      # CartaviaModule.kt (Bindings + Providers)
+│   ├── safety/                  # CrisisKeywordFilter.kt, LegalConsentManager.kt
+│   ├── theme/                   # ThemePreferencesRepository.kt (ThemeMode, AiRoutingMode, SLM & Gemini prefs)
 │   └── util/                    # ResultState.kt
 ├── domain/
-│   ├── model/                   # TarotCard, Spread, ReadingInterpretation
-│   ├── repository/              # TarotRepository, JournalRepository interfaces
-│   └── engine/                  # ShuffleEngine, SpreadEngine, OfflineInterpretationEngine
+│   ├── model/                   # TarotCard, TarotKnowledgeBase, Spread, EmotionalProbe, ReadingInterpretation
+│   ├── repository/              # TarotRepository, JournalRepository, LegalConsentRepository
+│   ├── safety/                  # CrisisInterceptionEngine.kt, SafetyValidator.kt
+│   ├── nlp/                     # VietnameseTextNormalizer.kt, VietnameseNlpModels.kt, VietnameseNlpAnalyzer.kt
+│   └── engine/                  # ShuffleEngine, SpreadEngine, ContextBuilder, RuleBasedTarotInterpreter, enhanced/ (TarotKnowledgeGraph, ExpertRuleEngine, OfflineContentRetriever, NarrativeComposer, EnhancedTarotInterpreter), JournalPersonalizationAnalyzer, ResilientReadingInterpreter, AiProviderRouter
 ├── data/
-│   ├── local/                   # TarotCardDto, TarotAssetDataSource
-│   └── repository/              # OfflineTarotRepository
+│   ├── local/                   # TarotCardDto, TarotKnowledgeBaseDto, TarotAssetDataSource, slm/ (SlmModelCatalog, LocalSlmRuntime, LocalSlmInterpreter, SlmBenchmarkRunner)
+│   ├── remote/                  # CartaviaAiBackendClient, GeminiApiClient, GeminiModelCascade, NetworkConnectivityChecker
+│   └── repository/              # OfflineTarotRepository, OfflineJournalRepository, OfflineLegalConsentRepository
 └── presentation/
-    ├── navigation/              # CartaviaDestination, CartaviaNavHost
-    ├── home/                    # HomeScreen (G0 editorial shell)
-    ├── library/                 # LibraryPlaceholderScreen (G1 target)
-    ├── reading/                 # ReadingPlaceholderScreen (G2 target)
-    └── journal/                 # JournalPlaceholderScreen (G3 target)
+    ├── navigation/              # CartaviaDestination, CartaviaNavHost (with CartaviaBottomDock)
+    ├── onboarding/              # LegalDisclaimerScreen, LegalDisclaimerViewModel
+    ├── home/                    # HomeScreen
+    ├── library/                 # LibraryScreen, LibraryViewModel, CardDetailScreen, CardDetailViewModel
+    ├── reading/                 # SpreadSelectionScreen, QuestionInputScreen, PauseAndBreatheScreen, ShuffleAndDrawScreen, CardRevealScreen, ReadingResultScreen, ReadingViewModel
+    ├── journal/                 # JournalScreen, JournalDetailScreen, JournalViewModel
+    ├── settings/                # SettingsScreen, SettingsViewModel
+    └── safety/                  # CrisisSupportScreen
 ```
 
 ---
 
-## 3. Data & Domain Flow
-1. **Asset Loading:** `TarotAssetDataSource` reads `tarot/tarot_cards_vi.json` via `AssetManager` and decodes it with `kotlinx.serialization.json.Json` on `Dispatchers.IO`.
-2. **Repository Caching:** `OfflineTarotRepository` caches the decoded deck in memory and exposes `Flow<ResultState<List<TarotCard>>>` / lookup methods.
-3. **Reading Engines:**
-   - `ShuffleEngine` performs an unbiased Fisher-Yates shuffle with an injectable `Random` instance.
-   - `SpreadEngine` maps drawn cards to structured spread positions (*Daily Reflection*, *Three-Card Flow*, *Mind-Body-Spirit*).
-   - `OfflineInterpretationEngine` generates cohesive Vietnamese reflection summaries and open-ended journal prompts.
-
----
-
-## 4. G4–G5 Extension Seams (Design Only)
-- `TarotRepository` and `JournalRepository` are pure domain interfaces, allowing future G4 cloud sync or G5 AI-assisted interpretation to be added as new implementations without rewriting domain engines or UI components.
+## 3. Data, Safety & Interpretation Flow
+1. **Asset Loading:** `TarotAssetDataSource` reads `assets/tarot/*.json` via `AssetManager` and decodes them with `kotlinx.serialization.json.Json` on `Dispatchers.IO`. `OfflineTarotRepository` caches the 78-card deck and `TarotKnowledgeBase` in memory.
+2. **Pre-Draw Safety Gate:** `CrisisKeywordFilter` / `SafetyValidator` screens user input locally *before* `ShuffleEngine` (`SecureRandom` Fisher–Yates) or any AI/network call runs.
+3. **Unified 3-Tier Interpretation:** `AiProviderRouter` routes across `CartaviaAiBackendClient` (Backend Proxy), `LocalSlmInterpreter` (LiteRT-LM on-demand), and `RuleBasedTarotInterpreter` (6-part Vietnamese narrative with lexical deduplication), validating every AI output via `OutputSafetyValidator`.

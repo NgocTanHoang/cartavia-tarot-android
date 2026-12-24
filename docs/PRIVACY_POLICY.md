@@ -13,8 +13,10 @@
 
 ---
 
-## 2. Xử lý câu hỏi với AI (Áp dụng từ Giai đoạn G4–G5)
-Khi tính năng **Deep Reading** (tùy chọn sử dụng *Reading Credits*) được kích hoạt ở G4–G5:
+## 2. Xử lý câu hỏi với AI Đám mây & AI Thiết bị (Tùy chọn ở G4)
+Bên cạnh chế độ mặc định **100% ngoại tuyến (`Bản chuẩn Offline` / `Local SLM` trên thiết bị)**, người dùng có thể chủ động bật hoặc tắt tính năng **Luận giải AI đám mây (Google Gemini API / CARTAVIA Backend Proxy)** và nhập khóa API cá nhân trực tiếp trong mục **Settings**:
+- **Sàng lọc an toàn cục bộ trước khi gửi:** `CrisisKeywordFilter` luôn kiểm tra câu hỏi trên thiết bị *trước* khi bất kỳ dữ liệu nào rời khỏi máy.
+- **Xử lý ẩn danh:** Chỉ bối cảnh trải bài (tên lá bài, chiều lá, chủ đề, câu hỏi đã lọc) được gửi ẩn danh qua HTTPS để tổng hợp góc nhìn tham khảo; ứng dụng không gửi định danh cá nhân hay dữ liệu nhật ký *The Journal*.
 > *"Nội dung câu hỏi của bạn được xử lý ẩn danh qua AI để tạo góc nhìn tham khảo, không lưu trữ định danh cá nhân."*
 
 ---

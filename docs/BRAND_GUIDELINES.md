@@ -28,10 +28,10 @@ CARTAVIA evokes a Florentine archival folio: quiet `Nero` obsidian or `Ivory` ve
 
 ---
 
-## 3. Canonical Color Tokens (`branding/colors/cartavia-colors.json`)
-- **Dark Mode (Default):** `Nero` (`#252522`) background, `NeroSoft` (`#302F2A`) elevated surface, `Ivory` (`#F5F0E6`) text, `DividerDark` (`#45433D`) rules, `GoldLight` (`#D0B77D`) subtle highlights.
-- **Light Mode:** `Ivory` (`#F5F0E6`) background, `Pergamena` (`#E9DFC9`) parchment surface, `Nero` (`#252522`) text, `DividerLight` (`#D6CCB9`) rules, `AntiqueGold` (`#B18A4A`) highlights.
-- **Brand & Semantic Accents:** `Bordeaux` (`#702F3B`) & `BordeauxDeep` (`#4B202A`) for primary/selected states; `Olive` (`#747B65`) for botanical/historical accents; `MutedStone` (`#8C887E`) for secondary text.
+## 3. Canonical Color Tokens (`Color.kt` & `docs/CARTAVIA_DESIGN_SYSTEM.md` v1.1)
+- **Dark Mode — `Warm Obsidian` (Default):** `#1C1B19` background (`WarmObsidian`), `#272522` surface (`SmokedUmber`), `#33302B` elevated (`WarmSlate`), `#F4EFE6` primary text (`SoftWarmIvory`), `#C4BEB2` secondary text (`BrightAlabaster`), `#E2C88B` champagne gold ornament (`ChampagneGold`), `#3E3B35` divider (`DarkBorderSubtle`), `#7A3341` primary action (`WarmBordeaux`).
+- **Light Mode — `Florentine Vellum`:** `#F2ECE1` / `#F4EFE6` background (`FlorentineVellum`), `#E6DEC8` surface (`AgedPergamena`), `#FAF6EE` elevated (`SoftIvoryHighlight`), `#1E1D1B` / `#1E1D1A` ink text (`EngravingInk`), `#524E46` sepia secondary text (`RichSepiaInk`), `#8C6628` bronze-gold ornament (`BurnishedBronzeGold`), `#CFC5B2` divider (`LightBorderSubtle`), `#6B2735` primary action (`DeepBordeauxInk`).
+- **Semantic Accents:** `BordeauxDeep` (`#4B202A`) for pressed states; `Olive` (`#747B65`) for grounded botanical/calm micro-action indicators.
 
 ---
 

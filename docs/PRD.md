@@ -32,23 +32,21 @@ CARTAVIA is a private, tactile sanctuary for mindful self-reflection through the
 
 ---
 
-## 3. Gated Scope (G0–G3 Offline-First)
-- **G0 (Phase 0 — Current):** Workspace, governance `SKILL.md` suite, mathematical vector brand system, `CartaviaTheme` (Dark `Nero` default + Light `Ivory`/`Pergamena`), `tarot_cards_vi.json` schema + 4 prototype cards, `SecureRandom` Fisher-Yates shuffle & deterministic synthesis engine.
-- **G1:** Complete 78-card `tarot_cards_vi.json` + *The Collection* & *Card Anatomy* screens.
-- **G2:** *Daily Draw*, *Choose Your Spread*, *The Reading* with pre-animation `SecureRandom` draw & deterministic synergy synthesis.
-- **G3:** *The Journal* & *My Readings* persisted locally in Room.
-- **G4–G5 (Deferred):** Backend APIs, Google Sign-In, *Deep Reading* & *Reading Credits* via Google Play Billing.
+## 3. Gated Scope (G0–G4 Implemented, G5 Deferred)
+- **G0–G3 (Completed):** Governance `SKILL.md` suite, `CartaviaTheme` Dual Theme (`Warm Obsidian` & `Florentine Vellum`), complete 78-card `assets/tarot/tarot_cards_vi.json`, *The Collection* & *Card Anatomy*, *Daily Draw*, *Choose Your Spread*, *The Reading* with pre-animation `SecureRandom` draw, *The Journal* persisted locally in Room, and `CartaviaBottomDock`.
+- **G4 (Implemented):** Hybrid 3-tier `AiProviderRouter` (`CartaviaAiBackendClient` / Gemini cascade + optional `LocalSlmInterpreter` via LiteRT-LM + `RuleBasedTarotInterpreter` baseline) protected by 3-layer `SafetyValidator`.
+- **G5 (Deferred):** *Deep Reading* & *Reading Credits* via Google Play Billing + optional user account sync.
 
 ---
 
 ## 4. Non-Functional Requirements
-- **4GB RAM Android Performance:** Zero heavy backdrop blurs; Coil thumbnail caching and strict downsampling (never load all 78 WebP images into memory at once); no on-device LLM/embedding models.
+- **4GB RAM Target Class Performance:** Zero heavy backdrop blurs; Coil thumbnail caching and strict downsampling (never load all 78 WebP images into memory at once); optional Local SLM strictly capped (`2,048` context tokens, `1,350 MB` PSS ceiling, on-demand loading only). Benchmark verified on `TECNO_CLA5` (`7,685 MB` physical RAM).
 - **Accessibility & Motion:** Minimum `48dp` touch targets; respect system reduced-motion settings and user haptic preferences.
 
 ---
 
 ## 5. Legal & Psychological Safety Protection (4 Layers)
-1. **Mandatory Pre-App Legal Gate & Age Gate (16+):** Full-screen editorial Terms & Disclaimer (`TermsAgreementScreen`) requiring explicit confirmation of non-professional entertainment scope and `16+` age eligibility before entering `Home`.
+1. **Mandatory Pre-App Legal Gate & Age Gate (16+):** Full-screen editorial Terms & Disclaimer (`LegalDisclaimerScreen`) requiring explicit confirmation of non-professional entertainment scope and `16+` age eligibility before entering `Home`.
 2. **Consent Audit Log (`terms_v1.0`):** Persists `has_accepted_terms`, `accepted_terms_version`, `hasConfirmedAge16Plus`, and `acceptedAtEpochMillis` locally in Room (`legal_consent_log`). G4–G5 *Deep Reading* also displays: *"Nội dung câu hỏi của bạn được xử lý ẩn danh qua AI để tạo góc nhìn tham khảo, không lưu trữ định danh cá nhân."*
 3. **Client-Side Crisis Interception:** `CrisisInterceptionEngine` scans user input locally before shuffling or AI calls. On severe distress/self-harm indicators, reading is halted and `CrisisSupportScreen` provides direct-dial Vietnamese hotlines (`111`, `096 306 1414`, `115`).
 4. **Google Play & Vietnam Compliance:** Published strictly under **Lifestyle** or **Entertainment** (never Medical / Health & Fitness), backed by [docs/PRIVACY_POLICY.md](PRIVACY_POLICY.md) with developer contact email (`support@cartavia.app`).
