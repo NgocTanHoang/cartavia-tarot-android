@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1200" width="720" height="1200">
+    <!-- Florentine Artisan Terrace & Workshop Bench -->
+    <path d="M 110 850 L 610 850 L 610 1030 L 110 1030 Z" fill="#E9DFC9" stroke="#252522" stroke-width="1.6" />
+    <path d="M 135 815 L 585 815 L 585 850 L 135 850 Z" fill="#F5F0E6" stroke="#252522" stroke-width="1.6" />
+    <!-- Vertical Craftsmanship Pillar -->
+    <rect x="200" y="185" width="110" height="630" fill="#F5F0E6" stroke="#252522" stroke-width="1.6" />
+    <rect x="410" y="245" width="110" height="570" fill="#F5F0E6" stroke="#252522" stroke-width="1.6" />
+    <path d="M 124.0 864.5 Q 143.3 866.1 146.7 874.1" stroke="#252522" stroke-width="0.84" fill="none" opacity="0.35" />
+<path d="M 128.9 874.8 Q 153.5 878.3 162.2 888.2" stroke="#252522" stroke-width="0.88" fill="none" opacity="0.35" />
+<path d="M 131.3 884.9 Q 154.2 888.0 161.1 897.4" stroke="#252522" stroke-width="0.80" fill="none" opacity="0.35" />
+<path d="M 133.9 894.0 Q 158.2 894.9 166.4 902.2" stroke="#252522" stroke-width="0.96" fill="none" opacity="0.35" />
+<path d="M 138.1 905.4 Q 155.4 905.5 156.7 912.0" stroke="#252522" stroke-width="0.67" fill="none" opacity="0.35" />
+<path d="M 140.3 914.4 Q 160.7 918.9 165.1 929.7" stroke="#252522" stroke-width="0.70" fill="none" opacity="0.35" />
+<path d="M 143.5 925.0 Q 166.2 929.4 172.8 940.2" stroke="#252522" stroke-width="0.75" fill="none" opacity="0.35" />
+<path d="M 145.9 934.9 Q 163.2 937.8 164.6 947.1" stroke="#252522" stroke-width="0.76" fill="none" opacity="0.35" />
+<path d="M 148.7 945.1 Q 172.2 949.2 179.7 959.7" stroke="#252522" stroke-width="0.96" fill="none" opacity="0.35" />
+<path d="M 152.1 955.4 Q 169.4 959.4 170.7 969.9" stroke="#252522" stroke-width="0.86" fill="none" opacity="0.35" />
+<path d="M 155.5 965.3 Q 174.3 967.0 177.1 975.1" stroke="#252522" stroke-width="1.13" fill="none" opacity="0.35" />
+<path d="M 159.0 974.3 Q 177.6 974.6 180.2 981.3" stroke="#252522" stroke-width="0.76" fill="none" opacity="0.35" />
+<path d="M 161.2 985.6 Q 186.3 987.7 195.3 996.2" stroke="#252522" stroke-width="0.99" fill="none" opacity="0.35" />
+<path d="M 164.2 996.1 Q 185.8 998.0 191.4 1006.4" stroke="#252522" stroke-width="0.96" fill="none" opacity="0.35" />
+    <path d="M 510.6 865.0 Q 514.1 873.9 533.7 876.4" stroke="#252522" stroke-width="0.71" fill="none" opacity="0.35" />
+<path d="M 512.8 875.9 Q 516.6 886.9 536.4 891.6" stroke="#252522" stroke-width="0.82" fill="none" opacity="0.35" />
+<path d="M 516.2 886.1 Q 524.4 892.8 548.7 893.0" stroke="#252522" stroke-width="0.70" fill="none" opacity="0.35" />
+<path d="M 519.5 894.3 Q 522.5 903.3 541.5 905.8" stroke="#252522" stroke-width="1.03" fill="none" opacity="0.35" />
+<path d="M 523.4 905.3 Q 525.9 914.3 544.4 916.9" stroke="#252522" stroke-width="0.71" fill="none" opacity="0.35" />
+<path d="M 526.0 914.7 Q 528.6 923.2 547.3 925.3" stroke="#252522" stroke-width="1.00" fill="none" opacity="0.35" />
+<path d="M 527.8 925.2 Q 530.6 932.5 549.5 933.4" stroke="#252522" stroke-width="0.81" fill="none" opacity="0.35" />
+<path d="M 530.8 933.9 Q 534.6 945.0 554.4 949.8" stroke="#252522" stroke-width="1.01" fill="none" opacity="0.35" />
+<path d="M 535.3 944.4 Q 542.5 951.5 565.8 952.3" stroke="#252522" stroke-width="0.71" fill="none" opacity="0.35" />
+<path d="M 537.5 954.7 Q 539.0 961.1 556.4 961.0" stroke="#252522" stroke-width="0.67" fill="none" opacity="0.35" />
+<path d="M 540.4 965.6 Q 550.2 972.3 576.0 972.6" stroke="#252522" stroke-width="1.12" fill="none" opacity="0.35" />
+<path d="M 543.7 975.7 Q 545.4 985.3 563.1 988.4" stroke="#252522" stroke-width="0.92" fill="none" opacity="0.35" />
+<path d="M 546.6 983.8 Q 552.9 992.0 575.2 993.9" stroke="#252522" stroke-width="1.07" fill="none" opacity="0.35" />
+<path d="M 550.3 994.1 Q 552.5 1001.5 570.7 1002.5" stroke="#252522" stroke-width="0.72" fill="none" opacity="0.35" />
+    
+  <g transform="translate(150.0, 810.0) rotate(-44.3)">
+    <path d="M 0 0 C 10.7 -9.9, 23.0 -6.9, 30.6 0 C 23.0 6.9, 10.7 9.9, 0 0 Z"
+      fill="#747B65" fill-opacity="0.65" stroke="#252522" stroke-width="1.4" />
+    <path d="M 2 0 Q 15.3 -1.2 28.2 0" stroke="#252522" stroke-width="0.9" fill="none" />
+  </g>
+
+  <g transform="translate(175.0, 780.0) rotate(-73.8)">
+    <path d="M 0 0 C 10.1 -9.3, 21.7 -6.5, 28.9 0 C 21.7 6.5, 10.1 9.3, 0 0 Z"
+      fill="#747B65" fill-opacity="0.65" stroke="#252522" stroke-width="1.4" />
+    <path d="M 2 0 Q 14.4 -1.2 26.6 0" stroke="#252522" stroke-width="0.9" fill="none" />
+  </g>
+
+  <g transform="translate(560.0, 810.0) rotate(-134.0)">
+    <path d="M 0 0 C 10.7 -9.9, 23.0 -6.9, 30.6 0 C 23.0 6.9, 10.7 9.9, 0 0 Z"
+      fill="#747B65" fill-opacity="0.65" stroke="#252522" stroke-width="1.4" />
+    <path d="M 2 0 Q 15.3 -1.2 28.2 0" stroke="#252522" stroke-width="0.9" fill="none" />
+  </g>
+
+  <g transform="translate(535.0, 780.0) rotate(-105.5)">
+    <path d="M 0 0 C 10.1 -9.3, 21.7 -6.5, 28.9 0 C 21.7 6.5, 10.1 9.3, 0 0 Z"
+      fill="#747B65" fill-opacity="0.65" stroke="#252522" stroke-width="1.4" />
+    <path d="M 2 0 Q 14.4 -1.2 26.6 0" stroke="#252522" stroke-width="0.9" fill="none" />
+  </g>
+    <!-- 8 Engraved Geometric Coins (Exact symbolic object count = 8) -->
+    
+  <g transform="translate(255.0, 250.0)">
+    <circle cx="0" cy="0" r="46" fill="#B18A4A" fill-opacity="0.72" stroke="#252522" stroke-width="2" />
+    <circle cx="0" cy="0" r="38.6" fill="none" stroke="#252522" stroke-width="1.1" />
+    <polygon points="0.0,-33.1 19.5,26.8 -31.5,-10.2 31.5,-10.2 -19.5,26.8" fill="none" stroke="#252522" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+
+  <g transform="translate(255.0, 370.0)">
+    <circle cx="0" cy="0" r="46" fill="#B18A4A" fill-opacity="0.72" stroke="#252522" stroke-width="2" />
+    <circle cx="0" cy="0" r="38.6" fill="none" stroke="#252522" stroke-width="1.1" />
+    <polygon points="0.0,-33.1 19.5,26.8 -31.5,-10.2 31.5,-10.2 -19.5,26.8" fill="none" stroke="#252522" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+
+  <g transform="translate(255.0, 490.0)">
+    <circle cx="0" cy="0" r="46" fill="#B18A4A" fill-opacity="0.72" stroke="#252522" stroke-width="2" />
+    <circle cx="0" cy="0" r="38.6" fill="none" stroke="#252522" stroke-width="1.1" />
+    <polygon points="0.0,-33.1 19.5,26.8 -31.5,-10.2 31.5,-10.2 -19.5,26.8" fill="none" stroke="#252522" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+
+  <g transform="translate(255.0, 610.0)">
+    <circle cx="0" cy="0" r="46" fill="#B18A4A" fill-opacity="0.72" stroke="#252522" stroke-width="2" />
+    <circle cx="0" cy="0" r="38.6" fill="none" stroke="#252522" stroke-width="1.1" />
+    <polygon points="0.0,-33.1 19.5,26.8 -31.5,-10.2 31.5,-10.2 -19.5,26.8" fill="none" stroke="#252522" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+
+  <g transform="translate(255.0, 730.0)">
+    <circle cx="0" cy="0" r="46" fill="#B18A4A" fill-opacity="0.72" stroke="#252522" stroke-width="2" />
+    <circle cx="0" cy="0" r="38.6" fill="none" stroke="#252522" stroke-width="1.1" />
+    <polygon points="0.0,-33.1 19.5,26.8 -31.5,-10.2 31.5,-10.2 -19.5,26.8" fill="none" stroke="#252522" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+
+  <g transform="translate(465.0, 310.0)">
+    <circle cx="0" cy="0" r="46" fill="#B18A4A" fill-opacity="0.72" stroke="#252522" stroke-width="2" />
+    <circle cx="0" cy="0" r="38.6" fill="none" stroke="#252522" stroke-width="1.1" />
+    <polygon points="0.0,-33.1 19.5,26.8 -31.5,-10.2 31.5,-10.2 -19.5,26.8" fill="none" stroke="#252522" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+
+  <g transform="translate(465.0, 450.0)">
+    <circle cx="0" cy="0" r="46" fill="#B18A4A" fill-opacity="0.72" stroke="#252522" stroke-width="2" />
+    <circle cx="0" cy="0" r="38.6" fill="none" stroke="#252522" stroke-width="1.1" />
+    <polygon points="0.0,-33.1 19.5,26.8 -31.5,-10.2 31.5,-10.2 -19.5,26.8" fill="none" stroke="#252522" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+
+  <g transform="translate(465.0, 600.0)">
+    <circle cx="0" cy="0" r="52" fill="#B18A4A" fill-opacity="0.72" stroke="#252522" stroke-width="2" />
+    <circle cx="0" cy="0" r="43.7" fill="none" stroke="#252522" stroke-width="1.1" />
+    <polygon points="0.0,-37.4 22.0,30.3 -35.6,-11.6 35.6,-11.6 -22.0,30.3" fill="none" stroke="#252522" stroke-width="1.5" stroke-linejoin="round" />
+  </g>
+    <!-- Artisan Chisel & Compass on Workbench (craft symbol without human figure) -->
+    <line x1="280" y1="833" x2="440" y2="833" stroke="#702F3B" stroke-width="3" />
+    <path d="M 355 865 L 330 935 M 355 865 L 380 935" stroke="#252522" stroke-width="2" />
+  </svg>

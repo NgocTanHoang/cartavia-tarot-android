@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Ace of Wands (Procedural PoC)</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 720px; height: 1200px; overflow: hidden; background: #F5F0E6; }
+  .stage { position: relative; width: 720px; height: 1200px; }
+  canvas { position: absolute; inset: 0; width: 720px; height: 1200px; }
+  svg { position: absolute; inset: 0; width: 720px; height: 1200px; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <canvas id="parchment" width="720" height="1200"></canvas>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1200" width="720" height="1200">
+    <!-- Tuscan Arch Backdrop (inside safe area 82%x84%) -->
+    <path d="M 130 885 L 130 520 A 230 230 0 0 1 590 520 L 590 885" fill="none" stroke="#252522" stroke-width="1.5" opacity="0.45" />
+    <path d="M 155 885 L 155 525 A 205 205 0 0 1 565 525 L 565 885" fill="none" stroke="#252522" stroke-width="1" opacity="0.35" />
+    
+    <g id="limestone-cloister" opacity="0.88">
+      <path d="M 90 885 L 630 885 L 630 1050 L 90 1050 Z" fill="#E9DFC9" stroke="#252522" stroke-width="1.6" />
+      <line x1="90" y1="915" x2="630" y2="915" stroke="#252522" stroke-width="1.2" />
+      <line x1="180" y1="885" x2="180" y2="915" stroke="#252522" stroke-width="1" />
+      <line x1="310" y1="885" x2="310" y2="915" stroke="#252522" stroke-width="1" />
+      <line x1="450" y1="885" x2="450" y2="915" stroke="#252522" stroke-width="1" />
+      <line x1="560" y1="885" x2="560" y2="915" stroke="#252522" stroke-width="1" />
+      <path d="M 109.1 930.7 Q 129.2 933.3 129.3 943.9" stroke="#252522" stroke-width="0.98" fill="none" opacity="0.35" />
+<path d="M 113.0 937.6 Q 137.4 940.0 141.9 950.5" stroke="#252522" stroke-width="1.00" fill="none" opacity="0.35" />
+<path d="M 116.3 945.6 Q 143.2 948.8 150.2 960.0" stroke="#252522" stroke-width="0.97" fill="none" opacity="0.35" />
+<path d="M 118.5 954.7 Q 139.2 955.4 140.0 964.2" stroke="#252522" stroke-width="0.90" fill="none" opacity="0.35" />
+<path d="M 120.1 962.8 Q 147.8 965.9 155.4 977.0" stroke="#252522" stroke-width="0.92" fill="none" opacity="0.35" />
+<path d="M 122.8 970.1 Q 147.8 974.1 152.8 986.0" stroke="#252522" stroke-width="0.69" fill="none" opacity="0.35" />
+<path d="M 126.1 979.4 Q 149.5 979.0 152.8 986.5" stroke="#252522" stroke-width="1.08" fill="none" opacity="0.35" />
+<path d="M 128.1 988.2 Q 152.5 991.3 156.9 1002.4" stroke="#252522" stroke-width="0.87" fill="none" opacity="0.35" />
+<path d="M 131.6 995.5 Q 153.2 997.1 154.9 1006.7" stroke="#252522" stroke-width="0.69" fill="none" opacity="0.35" />
+<path d="M 134.4 1004.2 Q 157.6 1006.1 160.8 1016.0" stroke="#252522" stroke-width="0.92" fill="none" opacity="0.35" />
+<path d="M 137.3 1011.4 Q 158.7 1012.7 160.1 1022.0" stroke="#252522" stroke-width="0.68" fill="none" opacity="0.35" />
+<path d="M 139.3 1020.8 Q 166.4 1024.1 173.5 1035.4" stroke="#252522" stroke-width="1.02" fill="none" opacity="0.35" />
+      <path d="M 489.4 929.5 Q 492.8 937.2 512.1 938.5" stroke="#252522" stroke-width="0.80" fill="none" opacity="0.35" />
+<path d="M 492.2 939.3 Q 502.0 949.5 527.8 953.2" stroke="#252522" stroke-width="0.96" fill="none" opacity="0.35" />
+<path d="M 496.2 946.8 Q 506.0 956.6 531.9 960.0" stroke="#252522" stroke-width="0.98" fill="none" opacity="0.35" />
+<path d="M 498.0 954.7 Q 504.9 965.4 527.9 969.6" stroke="#252522" stroke-width="0.91" fill="none" opacity="0.35" />
+<path d="M 500.6 962.2 Q 508.0 968.5 531.5 968.5" stroke="#252522" stroke-width="0.69" fill="none" opacity="0.35" />
+<path d="M 503.4 970.8 Q 504.8 981.1 522.2 985.0" stroke="#252522" stroke-width="0.95" fill="none" opacity="0.35" />
+<path d="M 505.9 978.8 Q 509.4 986.2 529.0 987.2" stroke="#252522" stroke-width="0.99" fill="none" opacity="0.35" />
+<path d="M 509.4 986.3 Q 512.8 994.4 532.2 996.1" stroke="#252522" stroke-width="0.69" fill="none" opacity="0.35" />
+<path d="M 511.6 995.9 Q 516.7 1004.7 537.8 1007.2" stroke="#252522" stroke-width="0.73" fill="none" opacity="0.35" />
+<path d="M 514.9 1003.8 Q 523.2 1011.9 547.5 1013.7" stroke="#252522" stroke-width="0.94" fill="none" opacity="0.35" />
+<path d="M 518.3 1012.8 Q 524.9 1019.0 547.5 1018.8" stroke="#252522" stroke-width="1.14" fill="none" opacity="0.35" />
+<path d="M 520.8 1020.6 Q 529.9 1029.4 555.0 1031.9" stroke="#252522" stroke-width="0.95" fill="none" opacity="0.35" />
+      <!-- Pedestal supporting the single olive-wood staff -->
+      <path d="M 295 885 L 425 885 L 435 940 L 285 940 Z" fill="#F5F0E6" stroke="#252522" stroke-width="1.8" />
+      <path d="M 310 885 L 410 885 L 410 865 L 310 865 Z" fill="#702F3B" fill-opacity="0.22" stroke="#252522" stroke-width="1.5" />
+    </g>
+    <!-- Single Olive-Wood Staff (Exact symbolic object count = 1) -->
+    <g id="ace-of-wands-staff">
+      <line x1="321.9" y1="188.0" x2="272.5" y2="165.8" stroke="#B18A4A" stroke-width="1.4" opacity="0.85" />
+<line x1="327.3" y1="180.6" x2="299.4" y2="145.4" stroke="#B18A4A" stroke-width="1.4" opacity="0.85" />
+<line x1="334.1" y1="174.4" x2="309.4" y2="132.3" stroke="#B18A4A" stroke-width="1.4" opacity="0.85" />
+<line x1="342.1" y1="169.8" x2="326.2" y2="128.3" stroke="#B18A4A" stroke-width="1.4" opacity="0.85" />
+<line x1="350.9" y1="167.0" x2="339.1" y2="130.3" stroke="#B18A4A" stroke-width="1.4" opacity="0.85" />
+<line x1="360.0" y1="166.0" x2="360.0" y2="117.5" stroke="#B18A4A" stroke-width="1.4" opacity="0.85" />
+<line x1="369.1" y1="167.0" x2="381.0" y2="123.5" stroke="#B18A4A" stroke-width="1.4" opacity="0.85" />
+<line x1="377.9" y1="169.8" x2="395.3" y2="122.0" stroke="#B18A4A" stroke-width="1.4" opacity="0.85" />
+<line x1="385.9" y1="174.4" x2="407.5" y2="130.7" stroke="#B18A4A" stroke-width="1.4" opacity="0.85" />
+<line x1="392.7" y1="180.6" x2="429.2" y2="148.6" stroke="#B18A4A" stroke-width="1.4" opacity="0.85" />
+<line x1="398.1" y1="188.0" x2="436.9" y2="160.5" stroke="#B18A4A" stroke-width="1.4" opacity="0.85" />
+      <path d="M 342 215 C 340 400, 344 650, 340 885 L 380 885 C 376 650, 378 400, 376 215 C 366 205, 352 205, 342 215 Z"
+        fill="#C9B393" stroke="#252522" stroke-width="2.2" />
+      <path d="M 341.6 230 Q 343.7 560 339.6 900" stroke="#252522" stroke-width="1.02" fill="none" opacity="0.55" />
+<path d="M 344.8 230 Q 343.8 560 342.8 900" stroke="#252522" stroke-width="1.12" fill="none" opacity="0.55" />
+<path d="M 347.3 230 Q 351.0 560 345.3 900" stroke="#252522" stroke-width="0.84" fill="none" opacity="0.55" />
+<path d="M 349.3 230 Q 348.4 560 347.3 900" stroke="#252522" stroke-width="1.18" fill="none" opacity="0.55" />
+<path d="M 352.3 230 Q 355.3 560 350.3 900" stroke="#252522" stroke-width="0.99" fill="none" opacity="0.55" />
+<path d="M 354.5 230 Q 351.0 560 352.5 900" stroke="#252522" stroke-width="0.95" fill="none" opacity="0.55" />
+<path d="M 357.0 230 Q 354.6 560 355.0 900" stroke="#252522" stroke-width="1.16" fill="none" opacity="0.55" />
+<path d="M 359.9 230 Q 356.4 560 357.9 900" stroke="#252522" stroke-width="1.09" fill="none" opacity="0.55" />
+<path d="M 362.3 230 Q 363.0 560 360.3 900" stroke="#252522" stroke-width="0.73" fill="none" opacity="0.55" />
+<path d="M 365.3 230 Q 368.2 560 363.3 900" stroke="#252522" stroke-width="0.96" fill="none" opacity="0.55" />
+<path d="M 368.3 230 Q 371.7 560 366.3 900" stroke="#252522" stroke-width="1.08" fill="none" opacity="0.55" />
+<path d="M 370.1 230 Q 367.4 560 368.1 900" stroke="#252522" stroke-width="0.79" fill="none" opacity="0.55" />
+<path d="M 373.2 230 Q 369.2 560 371.2 900" stroke="#252522" stroke-width="1.09" fill="none" opacity="0.55" />
+<path d="M 375.3 230 Q 372.7 560 373.3 900" stroke="#252522" stroke-width="0.72" fill="none" opacity="0.55" />
+      <path d="M 358 360 C 350 375, 368 395, 356 410" stroke="#252522" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" />
+      <path d="M 362 590 C 354 605, 370 622, 360 638" stroke="#252522" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" />
+      
+  <g transform="translate(344.0, 300.0) rotate(-145.4)">
+    <path d="M 0 0 C 11.9 -11.0, 25.5 -7.7, 34.0 0 C 25.5 7.7, 11.9 11.0, 0 0 Z"
+      fill="#747B65" fill-opacity="0.65" stroke="#252522" stroke-width="1.4" />
+    <path d="M 2 0 Q 17.0 -1.2 31.3 0" stroke="#252522" stroke-width="0.9" fill="none" />
+  </g>
+
+  <g transform="translate(376.0, 335.0) rotate(-35.8)">
+    <path d="M 0 0 C 12.5 -11.6, 26.8 -8.1, 35.7 0 C 26.8 8.1, 12.5 11.6, 0 0 Z"
+      fill="#747B65" fill-opacity="0.65" stroke="#252522" stroke-width="1.4" />
+    <path d="M 2 0 Q 17.9 -1.2 32.8 0" stroke="#252522" stroke-width="0.9" fill="none" />
+  </g>
+
+  <g transform="translate(344.0, 410.0) rotate(-143.0)">
+    <path d="M 0 0 C 11.3 -10.4, 24.2 -7.3, 32.3 0 C 24.2 7.3, 11.3 10.4, 0 0 Z"
+      fill="#747B65" fill-opacity="0.65" stroke="#252522" stroke-width="1.4" />
+    <path d="M 2 0 Q 16.1 -1.2 29.7 0" stroke="#252522" stroke-width="0.9" fill="none" />
+  </g>
+
+  <g transform="translate(376.0, 460.0) rotate(-30.5)">
+    <path d="M 0 0 C 11.9 -11.0, 25.5 -7.7, 34.0 0 C 25.5 7.7, 11.9 11.0, 0 0 Z"
+      fill="#747B65" fill-opacity="0.65" stroke="#252522" stroke-width="1.4" />
+    <path d="M 2 0 Q 17.0 -1.2 31.3 0" stroke="#252522" stroke-width="0.9" fill="none" />
+  </g>
+
+  <g transform="translate(344.0, 545.0) rotate(-147.6)">
+    <path d="M 0 0 C 10.7 -9.9, 23.0 -6.9, 30.6 0 C 23.0 6.9, 10.7 9.9, 0 0 Z"
+      fill="#747B65" fill-opacity="0.65" stroke="#252522" stroke-width="1.4" />
+    <path d="M 2 0 Q 15.3 -1.2 28.2 0" stroke="#252522" stroke-width="0.9" fill="none" />
+  </g>
+
+  <g transform="translate(376.0, 610.0) rotate(-27.6)">
+    <path d="M 0 0 C 10.1 -9.3, 21.7 -6.5, 28.9 0 C 21.7 6.5, 10.1 9.3, 0 0 Z"
+      fill="#747B65" fill-opacity="0.65" stroke="#252522" stroke-width="1.4" />
+    <path d="M 2 0 Q 14.4 -1.2 26.6 0" stroke="#252522" stroke-width="0.9" fill="none" />
+  </g>
+
+  <g transform="translate(346.0, 730.0) rotate(-146.2)">
+    <path d="M 0 0 C 9.8 -9.0, 20.9 -6.3, 27.9 0 C 20.9 6.3, 9.8 9.0, 0 0 Z"
+      fill="#747B65" fill-opacity="0.65" stroke="#252522" stroke-width="1.4" />
+    <path d="M 2 0 Q 13.9 -1.2 25.6 0" stroke="#252522" stroke-width="0.9" fill="none" />
+  </g>
+    </g>
+  </svg>
+</div>
+<script>
+(function() {
+  const c = document.getElementById('parchment');
+  const ctx = c.getContext('2d');
+  const grad = ctx.createRadialGradient(360, 560, 80, 360, 600, 740);
+  grad.addColorStop(0, '#F5F0E6');
+  grad.addColorStop(1, '#E9DFC9');
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, 720, 1200);
+  let s = 101;
+  function rand() { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }
+  for (let i = 0; i < 6500; i++) {
+    const x = rand() * 720;
+    const y = rand() * 1200;
+    const alpha = 0.018 + rand() * 0.03;
+    ctx.fillStyle = rand() > 0.5 ? 'rgba(37,37,34,' + alpha + ')' : 'rgba(177,138,74,' + (alpha * 0.8) + ')';
+    ctx.fillRect(x, y, 1 + rand() * 1.8, 1 + rand() * 1.8);
+  }
+})();
+</script>
+</body>
+</html>
