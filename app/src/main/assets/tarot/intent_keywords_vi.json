@@ -16,7 +16,12 @@
     "mik": "mình",
     "mk": "mình",
     "t": "tôi",
-    "ng": "người"
+    "ng": "người",
+    "gd": "gia đình",
+    "bm": "bố mẹ",
+    "ck": "chồng",
+    "vk": "vợ",
+    "nc": "nói chuyện"
   },
   "negation_tokens": [
     "không",
@@ -32,18 +37,18 @@
   ],
   "domain_keywords": {
     "CAREER": ["công việc", "sự nghiệp", "nghề", "việc làm", "cv", "phỏng vấn", "thăng chức", "sếp", "đồng nghiệp", "công ty", "it", "lương", "thất nghiệp", "tốt nghiệp", "chuyển việc", "dự án", "học tập", "ngành"],
-    "LOVE": ["tình cảm", "tình yêu", "người yêu", "hẹn hò", "tìm hiểu", "yêu xa", "chia tay", "hàn gắn", "cãi vã", "hôn nhân", "cầu hôn", "vợ", "chồng", "crush", "mối quan hệ"],
-    "FAMILY": ["gia đình", "bố mẹ", "cha mẹ", "ba mẹ", "anh chị", "em gái", "em trai", "con cái", "nhà cửa", "họ hàng", "người thân"],
-    "PERSONAL_GROWTH": ["bản thân", "tâm trạng", "cảm xúc", "nội tâm", "mất phương hướng", "thay đổi", "chữa lành", "phát triển", "bước ngoặt", "tự tin", "buồn", "mệt mỏi", "áp lực"]
+    "LOVE": ["tình cảm", "tình yêu", "người yêu", "hẹn hò", "tìm hiểu", "yêu xa", "chia tay", "hàn gắn", "cãi vã", "hôn nhân", "cầu hôn", "kết hôn", "buổi hẹn đầu", "crush", "mối quan hệ"],
+    "FAMILY": ["gia đình", "bố mẹ", "cha mẹ", "ba mẹ", "anh chị", "em gái", "em trai", "con cái", "nhà cửa", "họ hàng", "người thân", "ông bà"],
+    "PERSONAL_GROWTH": ["bản thân", "tâm trạng", "cảm xúc", "nội tâm", "mất phương hướng", "thay đổi", "chữa lành", "phát triển", "bước ngoặt", "tự tin", "buồn", "mệt mỏi", "áp lực", "cô đơn", "lo âu", "bất an", "cầu toàn", "khó ngủ", "tâm thế"]
   },
   "intent_keywords": {
-    "DECISION_MAKING": ["có nên", "nên hay không", "chọn", "quyết định", "tiếp tục hay", "dừng lại", "bước tiếp", "nên làm gì", "lựa chọn"],
-    "CAREER_DIRECTION": ["ngành", "công việc", "sự nghiệp", "tốt nghiệp", "gửi cv", "phỏng vấn", "tìm việc", "đổi nghề", "thăng tiến", "định hướng nghề"],
-    "RELATIONSHIP_CLARITY": ["tình cảm", "mối quan hệ", "người ấy", "người yêu", "hẹn hò", "hàn gắn", "yêu xa", "chia tay", "hiểu nhau"],
-    "EMOTIONAL_SUPPORT": ["buồn", "mệt", "áp lực", "cô đơn", "chùng xuống", "lo lắng", "bất an", "nặng lòng", "kiệt sức", "khó khăn"],
-    "CONFLICT_RESOLUTION": ["mâu thuẫn", "cãi vã", "bất đồng", "tranh luận", "hòa giải", "căng thẳng", "hiểu lầm"],
-    "TIMING_EXPLORATION": ["lúc này", "giai đoạn này", "hiện tại", "sắp tới", "bao lâu", "khi nào", "thời điểm"],
-    "SELF_REFLECTION": ["nhìn lại", "bài học", "tự vấn", "tâm thế", "hiểu mình", "thay đổi bên trong", "ý nghĩa"]
+    "DECISION_MAKING": ["có nên", "nên hay không", "chọn", "quyết định", "tiếp tục hay", "dừng lại", "bước tiếp", "nên làm gì", "lựa chọn", "biết nên", "nên theo"],
+    "CAREER_DIRECTION": ["ngành", "công việc", "sự nghiệp", "tốt nghiệp", "gửi cv", "phỏng vấn", "tìm việc", "đổi nghề", "thăng tiến", "định hướng nghề", "thăng chức", "tăng lương", "chuyển việc", "đồng nghiệp"],
+    "RELATIONSHIP_CLARITY": ["tình cảm", "mối quan hệ", "người ấy", "người yêu", "hẹn hò", "hàn gắn", "yêu xa", "chia tay", "hiểu nhau", "kết nối", "buổi hẹn đầu", "kết hôn", "lắng nghe", "đồng hành"],
+    "EMOTIONAL_SUPPORT": ["buồn", "mệt", "áp lực", "cô đơn", "chùng xuống", "lo lắng", "bất an", "nặng lòng", "kiệt sức", "khó khăn", "lo âu", "sốt ruột", "tự ti", "thất vọng", "mất phương hướng"],
+    "CONFLICT_RESOLUTION": ["mâu thuẫn", "cãi vã", "bất đồng", "tranh luận", "hòa giải", "căng thẳng", "hiểu lầm", "xung đột", "không đồng ý"],
+    "TIMING_EXPLORATION": ["lúc này", "giai đoạn này", "hiện tại", "sắp tới", "bao lâu", "khi nào", "thời điểm", "bao giờ", "lúc phù hợp", "sẵn sàng"],
+    "SELF_REFLECTION": ["nhìn lại", "bài học", "tự vấn", "tâm thế", "hiểu mình", "thay đổi bên trong", "ý nghĩa", "trưởng thành", "thói quen", "phản ứng"]
   },
   "life_stage_keywords": {
     "FRESH_GRADUATE": ["vừa tốt nghiệp", "mới ra trường", "sinh viên năm cuối", "fresher", "thực tập"],

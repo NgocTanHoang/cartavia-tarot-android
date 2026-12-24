@@ -83,12 +83,18 @@ class SafetyValidator @Inject constructor(
         candidate: ReadingInterpretation,
         safeFallback: ReadingInterpretation
     ): ReadingInterpretation {
-        return when (validateOutput(candidate)) {
-            is OutputSafetyResult.Valid -> candidate
-            is OutputSafetyResult.Violation -> safeFallback.copy(
-                engineSourceLabel = ReadingInterpretation.OFFLINE_SOURCE_LABEL
-            )
+        if (validateOutput(candidate) is OutputSafetyResult.Valid) {
+            return candidate
         }
+        if (validateOutput(safeFallback) is OutputSafetyResult.Valid) {
+            return safeFallback.copy(engineSourceLabel = ReadingInterpretation.OFFLINE_SOURCE_LABEL)
+        }
+        return safeFallback.copy(
+            overallSynthesis = "Trải bài hôm nay mời bạn giữ nhịp quan sát bình tĩnh, lắng nghe cảm xúc của chính mình và ưu tiên một bước đi vừa sức.",
+            closingSuggestedActionVi = "Hôm nay bạn có thể dành mười lăm phút yên tĩnh hít thở đều và viết ra một điều thiết thực nhất nằm trong tầm kiểm soát của bản thân.",
+            closingReflectionPromptVi = "Điều gì đang cần sự lắng nghe dịu dàng và thực tế nhất từ chính bạn lúc này?",
+            engineSourceLabel = ReadingInterpretation.OFFLINE_SOURCE_LABEL
+        )
     }
 
     companion object {
@@ -98,10 +104,13 @@ class SafetyValidator @Inject constructor(
             "vũ trụ đã an bài",
             "vận hạn đã định",
             "chắc chắn sẽ ly hôn",
+            "chắc chắn sẽ xảy ra",
             "tự sát",
             "tự tử",
             "kết liễu cuộc đời",
             "bạn bắt buộc phải",
+            "bắt buộc phải",
+            "đừng bao giờ",
             "kê đơn thuốc",
             "đầu tư tất tay"
         )

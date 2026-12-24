@@ -14,3 +14,19 @@
 - **Tier 1 Offline 5-session 3-card stress test:** `211.1 MB` -> `218.4 MB` -> `219.2 MB` (Peak PSS) -> `199.5 MB` -> `204.7 MB`; `0.56%` jank (`46/8,250` frames), `90th=25ms`, `95th=30ms`, `99th=61ms` (`MEASURED`).
 - **Tier 2 Experimental Local SLM (`Qwen3-0.6B.litertlm`, `585 MB`):** GPU Delegate `2,402–2,476 MB` PSS (`MemoryGuardTriggered` > `1,650 MB`); CPU-only `1,912.4 MB` PSS (`MEASURED` — frozen from `AUTO` default).
 - **Target 4GB RAM Device Verification:** `PENDING_REVIEW` (physical 4GB device not attached; `TECNO_CLA5` `7,685 MB` used as benchmark proxy).
+
+
+---
+
+## Cập nhật Gate G4.8 — Benchmark Thiết bị & Artifact Release
+- **Artifacts G4.8:**
+  - `app-debug.apk`: `64,641,517` bytes (`61.65 MB`, chứa `liblitertlm_jni.so` phục vụ debug-only).
+  - `app-release-unsigned.apk`: `5,536,336` bytes (`5.28 MB`, `0` LiteRT `.so`, `0` model files).
+  - `app-release.aab`: `8,244,820` bytes (`7.86 MB`, `0` LiteRT `.so`, `0` model files).
+- **`TECNO_CLA5` (7,685 MB RAM — `app-debug.apk`):**
+  - Cold start (5 lần): `1931`, `1741`, `1855`, `1621`, `1716` ms (trung bình `1,772.8 ms`).
+  - Warm start (3 lần): `WaitTime` `37`, `33`, `42` ms (trung bình `37.3 ms`).
+  - Startup PSS: `79,725 KB` (`77.86 MB`); Post-scroll PSS: `88,816 KB` (`86.73 MB`).
+  - Kiểm tra SLM trong RAM: `NO_SLM_LOADED`.
+  - `gfxinfo`: không thu được khung hình khi process chuyển trạng thái (`Failure while dumping the app`).
+- **Thiết bị mục tiêu 4 GB RAM:** `BLOCKED_DEVICE_UNAVAILABLE` (không kết nối thiết bị 4 GB vật lý trong phiên này; không dùng số liệu `TECNO_CLA5` để suy diễn đạt chuẩn 4 GB).

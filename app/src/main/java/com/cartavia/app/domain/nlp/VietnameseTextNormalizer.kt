@@ -22,7 +22,12 @@ object VietnameseTextNormalizer {
         "bh" to "bao giờ",
         "vs" to "với",
         "mik" to "mình",
-        "mk" to "mình"
+        "mk" to "mình",
+        "gd" to "gia đình",
+        "bm" to "bố mẹ",
+        "ck" to "chồng",
+        "vk" to "vợ",
+        "nc" to "nói chuyện"
     )
 
     fun normalize(

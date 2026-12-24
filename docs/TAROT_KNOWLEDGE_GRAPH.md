@@ -16,3 +16,11 @@ Implemented as a zero-dependency in-memory graph in `TarotKnowledgeGraph.kt` bac
 - **Normalized weighted scoring:**
   `0.25 * cardRelevance + 0.20 * questionRelevance + 0.15 * positionRelevance + 0.15 * relationshipRelevance + 0.10 * emotionRelevance + 0.10 * trajectoryRelevance + 0.05 * historyRelevance`
   Weights are renormalized dynamically when optional signals (emotions, journal history) are unavailable, with deterministic ID tie-breaking.
+
+
+---
+
+## Cập nhật Gate G4.8 — Mở rộng & Tách Staging
+- Mở rộng `concepts.json` từ `20` lên `48` controlled concepts độc lập ngữ nghĩa, ánh xạ đầy đủ `78/78` lá cho cả `Upright` và `Reversed` trong `card_relationships.json` (`0` tham chiếu lỗi).
+- Tách bạch rõ production (`app/src/main/assets/tarot/`: `16` cặp quan hệ `APPROVED`, `10` fragments `APPROVED`, `6` prompts `APPROVED`, `6` actions `APPROVED`, `11` transitions) khỏi staging (`evaluation/staging_corpus/expanded_editorial_corpus_vi.json`: `56` quan hệ cặp bài, `186` fragments, `24` prompts, `24` actions, `53` transitions gắn `GENERATED_PENDING_REVIEW`).
+- Báo cáo kiểm toán tự động: `tools/audit_knowledge_base.py` -> `evaluation/reports/kb_coverage_audit.md` và `.json`.

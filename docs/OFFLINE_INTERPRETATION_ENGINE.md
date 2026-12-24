@@ -14,3 +14,11 @@
    - `TarotKnowledgeGraph`, `ExpertRuleEngine`, `OfflineContentRetriever`, `NarrativeComposer`.
    - Enforces semantic + lexical deduplication, English Tarot terms, non-fatalistic Vietnamese prose, and `25–40` word `suggested_action` compliance.
 5. **Layer 3 Output Safety:** `SafetyValidator.validateOrFallback` validates every output before rendering.
+
+
+---
+
+## Cập nhật Gate G4.8 — NarrativeComposer V2.2 & Kiểm soát Duyệt nội dung
+- Nâng cấp `NarrativeComposer` lên `enhanced-offline-2.2`: đa dạng hóa câu mở đầu và từ nối theo `sessionSeed` + loại quan hệ cặp bài (`CONTRASTING`, `TENSION`, `REINFORCING`, `COMPLEMENTARY`), 4 biến thể diễn giải chiều `Reversed` không định mệnh, và lọc trùng lặp theo cụm khái niệm (`CONCEPT_CLUSTERS`).
+- `ExpertRuleEngine` và `OfflineContentRetriever` kiểm tra bắt buộc `reviewStatus == "APPROVED"` trước khi đưa fragment, reflection prompt hoặc suggested action vào luận giải.
+- Cải thiện `VietnameseNlpAnalyzer` (trọng số cụm từ, tie-break theo vị trí xuất hiện sớm, hiệu chỉnh ngưỡng tin cậy cho `TIMING_EXPLORATION` và `SELF_REFLECTION`).

@@ -36,32 +36,58 @@ class VietnameseNlpAnalyzer @Inject constructor() {
 
         val domainScores = activeLexicon.intentDataset.domainKeywords.mapNotNull { (key, phrases) ->
             val focus = ReadingFocus.entries.firstOrNull { it.name == key } ?: return@mapNotNull null
-            val hits = phrases.count { normalized.containsPhrase(it) }
-            if (hits > 0) focus to hits else null
-        }.sortedByDescending { it.second }
+            val matched = phrases.filter { normalized.containsPhrase(it) }
+            if (matched.isNotEmpty()) {
+                val weightedScore: Int = matched.sumOf { phrase ->
+                    val w: Int = if (phrase.trim().contains(' ')) 2 else 1
+                    w
+                }
+                val earliestPos = matched.minOf { phrase ->
+                    earliestPhraseIndex(normalized, phrase)
+                }
+                Triple(focus, weightedScore, earliestPos)
+            } else null
+        }.sortedWith(
+            compareByDescending<Triple<ReadingFocus, Int, Int>> { it.second }
+                .thenBy { it.third }
+        )
         val detectedDomain = domainScores.firstOrNull()?.first
 
         val intentScores = activeLexicon.intentDataset.intentKeywords.mapNotNull { (key, phrases) ->
             val intent = QuestionIntent.entries.firstOrNull { it.name == key } ?: return@mapNotNull null
-            val hits = phrases.count { normalized.containsPhrase(it) }
-            if (hits > 0) {
+            val matched = phrases.filter { normalized.containsPhrase(it) }
+            if (matched.isNotEmpty()) {
                 val score = when (intent) {
-                    QuestionIntent.DECISION_MAKING, QuestionIntent.CONFLICT_RESOLUTION -> hits * 6
-                    QuestionIntent.EMOTIONAL_SUPPORT -> hits * 3
-                    QuestionIntent.RELATIONSHIP_CLARITY, QuestionIntent.CAREER_DIRECTION -> minOf(hits, 2) * 2
-                    else -> minOf(hits, 2)
+                    QuestionIntent.CONFLICT_RESOLUTION -> matched.size * 8
+                    QuestionIntent.DECISION_MAKING -> matched.sumOf { phrase ->
+                        val w: Int = if (phrase.trim() == "chọn") 2 else 6
+                        w
+                    }
+                    QuestionIntent.EMOTIONAL_SUPPORT -> matched.size * 3
+                    QuestionIntent.RELATIONSHIP_CLARITY,
+                    QuestionIntent.CAREER_DIRECTION,
+                    QuestionIntent.TIMING_EXPLORATION,
+                    QuestionIntent.SELF_REFLECTION -> minOf(matched.size, 2) * 2
+                    QuestionIntent.UNKNOWN -> 0
                 }
                 intent to score
             } else null
         }.sortedWith(compareByDescending<Pair<QuestionIntent, Int>> { it.second }.thenBy { it.first.ordinal })
 
-        val primaryIntent = intentScores.firstOrNull()?.first ?: QuestionIntent.UNKNOWN
-        val secondaryIntents = intentScores.drop(1).map { it.first }
+        val topIntentScore = intentScores.firstOrNull()?.second ?: 0
         val intentConfidence = when {
             intentScores.isEmpty() -> 0f
-            intentScores.first().second >= 2 -> 0.85f
-            else -> 0.60f
+            topIntentScore >= 6 -> 0.90f
+            topIntentScore >= 3 -> 0.75f
+            topIntentScore >= 1 -> 0.55f
+            else -> 0.0f
         }
+        val primaryIntent = if (intentConfidence < 0.45f) {
+            QuestionIntent.UNKNOWN
+        } else {
+            intentScores.firstOrNull()?.first ?: QuestionIntent.UNKNOWN
+        }
+        val secondaryIntents = intentScores.drop(1).map { it.first }
 
         val emotionLexicon = activeLexicon.emotionDataset.emotionKeywords.ifEmpty {
             defaultBuiltInLexicon().emotionDataset.emotionKeywords
@@ -105,6 +131,16 @@ class VietnameseNlpAnalyzer @Inject constructor() {
             lifeStageHint = lifeStageHint,
             inferredScenarioId = inferredScenarioId
         )
+    }
+
+    private fun earliestPhraseIndex(normalized: NormalizedVietnameseText, phrase: String): Int {
+        val normPhrase = VietnameseTextNormalizer.normalize(phrase).normalizedText
+        if (normPhrase.isBlank()) return Int.MAX_VALUE
+        val direct = " ${normalized.normalizedText} ".indexOf(" $normPhrase ")
+        if (direct >= 0) return direct
+        val strippedPhrase = VietnameseTextNormalizer.stripAccents(normPhrase)
+        val strippedIdx = " ${normalized.accentStrippedText} ".indexOf(" $strippedPhrase ")
+        return if (strippedIdx >= 0) strippedIdx else Int.MAX_VALUE
     }
 
     private fun detectQuestionType(

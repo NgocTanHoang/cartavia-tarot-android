@@ -1,0 +1,100 @@
+{"id": "hold_001", "question_vi": "Mình có nên nhận lời mời làm việc ở công ty startup mới hay ở lại chỗ cũ ổn định hơn?", "expected_focus": "CAREER", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_002", "question_vi": "Sau khi gửi CV ba tuần vẫn chưa thấy hồi âm, mình nên điều chỉnh chiến lược tìm việc ra sao?", "expected_focus": "CAREER", "expected_intent": "CAREER_DIRECTION"}
+{"id": "hold_003", "question_vi": "Sáng mai mình phỏng vấn vị trí phân tích dữ liệu, cần tập trung tâm thế nào?", "expected_focus": "CAREER", "expected_intent": "CAREER_DIRECTION"}
+{"id": "hold_004", "question_vi": "Mình và trưởng nhóm đang bất đồng về cách chia đầu việc trong dự án, làm sao nói chuyện cho êm?", "expected_focus": "CAREER", "expected_intent": "CONFLICT_RESOLUTION"}
+{"id": "hold_005", "question_vi": "Nếu muốn chuyển nghề sang thiết kế sản phẩm ở tuổi 28 thì có nên bắt đầu ngay lúc này?", "expected_focus": "CAREER", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_006", "question_vi": "Gần đây đi làm mình thấy kiệt sức và mất động lực, không biết có phải do quá tải công việc không.", "expected_focus": "CAREER", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_007", "question_vi": "Mình vừa tốt nghiệp ngành tài chính nhưng chưa rõ nên chọn mảng kiểm toán hay phân tích.", "expected_focus": "CAREER", "expected_intent": "CAREER_DIRECTION"}
+{"id": "hold_008", "question_vi": "Tháng tới là đợt xét thăng chức ở công ty, mình cần chuẩn bị những gì?", "expected_focus": "CAREER", "expected_intent": "CAREER_DIRECTION"}
+{"id": "hold_009", "question_vi": "Mik dang phan van ko biet co nen nghi viec o cty cu de tim huong di moi ko?", "expected_focus": "CAREER", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_010", "question_vi": "Đồng nghiệp hay hiểu lầm ý mình trong các buổi họp, nên xử lý mâu thuẫn này thế nào?", "expected_focus": "CAREER", "expected_intent": "CONFLICT_RESOLUTION"}
+{"id": "hold_011", "question_vi": "Mình có nên nhận thêm dự án ngoài giờ hay giữ ranh giới thời gian nghỉ ngơi?", "expected_focus": "CAREER", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_012", "question_vi": "Giai đoạn sắp tới sự nghiệp của mình cần chú trọng kỹ năng nào để vững hơn?", "expected_focus": "CAREER", "expected_intent": "CAREER_DIRECTION"}
+{"id": "hold_013", "question_vi": "Pv vong cuoi xong roi ma cho ket qua sot ruot qua, minh nen lam gi cho do lo lang?", "expected_focus": "CAREER", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_014", "question_vi": "Mình muốn nhìn lại bài học lớn nhất từ công việc cũ trước khi bước sang môi trường mới.", "expected_focus": "CAREER", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_015", "question_vi": "Bao giờ là thời điểm phù hợp để mình đề xuất tăng lương với sếp?", "expected_focus": "CAREER", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_016", "question_vi": "Cv minh gui nhieu noi nhung van chua dc goi pv, co nen doi nganh khong?", "expected_focus": "CAREER", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_017", "question_vi": "Mình thấy hơi chùng xuống khi dự án tâm huyết bị hoãn vô thời hạn.", "expected_focus": "CAREER", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_018", "question_vi": "Làm sao để cải thiện khả năng giao tiếp và phối hợp với đồng nghiệp mới?", "expected_focus": "CAREER", "expected_intent": "CAREER_DIRECTION"}
+{"id": "hold_019", "question_vi": "Mình đang đứng giữa hai lời mời thực tập IT, nên dựa vào tiêu chí nào để quyết định?", "expected_focus": "CAREER", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_020", "question_vi": "Nhìn lại một năm làm việc vừa qua, điều gì giúp mình trưởng thành nhất trong nghề?", "expected_focus": "CAREER", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_021", "question_vi": "Hai đứa mới hẹn hò vài buổi đầu, mình muốn hiểu xem kết nối tình cảm này có tự nhiên không.", "expected_focus": "LOVE", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_022", "question_vi": "Mình và người yêu đang yêu xa khác múi giờ, làm sao giữ sự tin tưởng và gắn kết?", "expected_focus": "LOVE", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_023", "question_vi": "Tối qua hai người lại cãi vã vì chuyện nhỏ nhặt, mình nên mở lời hòa giải thế nào?", "expected_focus": "LOVE", "expected_intent": "CONFLICT_RESOLUTION"}
+{"id": "hold_024", "question_vi": "Có nên chủ động nhắn tin hàn gắn với người yêu cũ sau ba tháng im lặng không?", "expected_focus": "LOVE", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_025", "question_vi": "Sau chia tay mình vẫn thấy cô đơn và nặng lòng, cần làm gì để dịu lại?", "expected_focus": "LOVE", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_026", "question_vi": "Mình đang tìm hiểu một người cùng lớp nhưng chưa rõ tình cảm của họ dành cho mình.", "expected_focus": "LOVE", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_027", "question_vi": "Ny mik hay gian doi khi ko dc tra loi tin nhan ngay, minh nen trao doi voi nhau sao?", "expected_focus": "LOVE", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_028", "question_vi": "Hai người đang bàn chuyện kết hôn cuối năm nhưng mình vẫn còn hơi băn khoăn.", "expected_focus": "LOVE", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_029", "question_vi": "Có nên tiếp tục chờ đợi một mối quan hệ mập mờ hay dừng lại để giữ bình yên?", "expected_focus": "LOVE", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_030", "question_vi": "Mình muốn nhìn lại những thói quen cũ của bản thân trong tình yêu để không lặp lại tổn thương.", "expected_focus": "LOVE", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_031", "question_vi": "Yeu xa lau ngay lam minh thay met moi va bat an, minh can nhin nhan lai dieu gi?", "expected_focus": "LOVE", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_032", "question_vi": "Giữa mình và crush gần đây có chút hiểu lầm, nên im lặng hay nói thẳng?", "expected_focus": "LOVE", "expected_intent": "CONFLICT_RESOLUTION"}
+{"id": "hold_033", "question_vi": "Khi nào là thời điểm thích hợp để mình bày tỏ tình cảm với người ấy?", "expected_focus": "LOVE", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_034", "question_vi": "Sau những lần tranh luận căng thẳng, hai vợ chồng cần thay đổi điều gì để hiểu nhau hơn?", "expected_focus": "LOVE", "expected_intent": "CONFLICT_RESOLUTION"}
+{"id": "hold_035", "question_vi": "Mình có nên mở lòng tìm hiểu người mới khi vết thương chia tay vừa mới nguôi?", "expected_focus": "LOVE", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_036", "question_vi": "Mối quan hệ hiện tại đang thiếu sự lắng nghe, mình nên quan sát điều gì từ phía mình?", "expected_focus": "LOVE", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_037", "question_vi": "Tình cảm của hai đứa dạo này hơi nhạt, làm thế nào để hâm nóng nhẹ nhàng?", "expected_focus": "LOVE", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_038", "question_vi": "Mình thấy buồn và hụt hẫng vì người yêu không nhớ ngày kỷ niệm.", "expected_focus": "LOVE", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_039", "question_vi": "Giai đoạn này trong chuyện tình cảm, bài học lớn nhất mình cần nhận ra là gì?", "expected_focus": "LOVE", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_040", "question_vi": "Cuối tuần này có buổi hẹn đầu, mình nên giữ tâm thế thế nào cho tự nhiên?", "expected_focus": "LOVE", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_041", "question_vi": "Bố mẹ và mình đang bất đồng về kế hoạch ở riêng, mình nên nói chuyện thế nào cho nhẹ nhàng?", "expected_focus": "FAMILY", "expected_intent": "CONFLICT_RESOLUTION"}
+{"id": "hold_042", "question_vi": "Mình vừa nghe tin em gái đỗ học bổng, muốn chia sẻ niềm vui này với gia đình sao cho ấm áp.", "expected_focus": "FAMILY", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_043", "question_vi": "Chăm sóc bố mẹ lớn tuổi ở xa khiến mình đôi lúc thấy quá tải và lo lắng.", "expected_focus": "FAMILY", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_044", "question_vi": "Bm va mik hay tranh luan ve chuyen cuoi xin, lam sao de hoa giai cang thang?", "expected_focus": "FAMILY", "expected_intent": "CONFLICT_RESOLUTION"}
+{"id": "hold_045", "question_vi": "Mình có nên chuyển về gần nhà để tiện chăm lo cho gia đình hay tiếp tục ở thành phố lớn?", "expected_focus": "FAMILY", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_046", "question_vi": "Giữa anh chị em trong nhà đang có hiểu lầm chuyện tiền nong, mình nên đứng ở vai trò nào?", "expected_focus": "FAMILY", "expected_intent": "CONFLICT_RESOLUTION"}
+{"id": "hold_047", "question_vi": "Dạo này không khí gia đình hơi trầm lắng, mình có thể làm gì để kết nối mọi người?", "expected_focus": "FAMILY", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_048", "question_vi": "Mình muốn nhìn lại cách bản thân phản ứng mỗi khi cha mẹ góp ý chuyện cá nhân.", "expected_focus": "FAMILY", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_049", "question_vi": "Gd mik sap don thanh vien moi, minh can chuan bi tam the gi?", "expected_focus": "FAMILY", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_050", "question_vi": "Áp lực từ kỳ vọng của người thân làm mình thấy mệt mỏi, mình cần giữ ranh giới thế nào?", "expected_focus": "FAMILY", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_051", "question_vi": "Có nên thẳng thắn chia sẻ khó khăn hiện tại với bố mẹ để bớt tự gánh một mình không?", "expected_focus": "FAMILY", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_052", "question_vi": "Mình và em trai ít nói chuyện với nhau từ lâu, làm sao mở lại kết nối tự nhiên?", "expected_focus": "FAMILY", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_053", "question_vi": "Khi nào là lúc phù hợp để tổ chức buổi gặp mặt hai bên gia đình?", "expected_focus": "FAMILY", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_054", "question_vi": "Cha mẹ không đồng ý cho mình đi làm xa, mình nên giải thích ra sao để cả nhà yên tâm?", "expected_focus": "FAMILY", "expected_intent": "CONFLICT_RESOLUTION"}
+{"id": "hold_055", "question_vi": "Nhìn lại tuổi thơ trong gia đình, điều gì đang ảnh hưởng tới cách mình tin tưởng người khác?", "expected_focus": "FAMILY", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_056", "question_vi": "Mình thấy buồn vì người thân trong nhà ít lắng nghe cảm xúc của mình.", "expected_focus": "FAMILY", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_057", "question_vi": "Có nên góp ý thẳng với người thân về thói quen hay can thiệp chuyện riêng tư không?", "expected_focus": "FAMILY", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_058", "question_vi": "Con cái bắt đầu bước vào tuổi dậy thì, mình nên điều chỉnh cách đồng hành thế nào?", "expected_focus": "FAMILY", "expected_intent": "RELATIONSHIP_CLARITY"}
+{"id": "hold_059", "question_vi": "Mâu thuẫn kéo dài với họ hàng khiến mỗi dịp lễ mình đều thấy căng thẳng.", "expected_focus": "FAMILY", "expected_intent": "CONFLICT_RESOLUTION"}
+{"id": "hold_060", "question_vi": "Gia đình mình vừa vượt qua một biến cố sức khỏe của ông bà, cả nhà cần chú ý điều gì lúc này?", "expected_focus": "FAMILY", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_061", "question_vi": "Dạo này mình thấy mất phương hướng và mông lung, không rõ bản thân thực sự muốn gì.", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_062", "question_vi": "Mình muốn tự vấn sâu hơn về những thay đổi bên trong mình suốt nửa năm qua.", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_063", "question_vi": "Sau biến cố mất đồ và trễ kế hoạch, tâm trạng mình rất chùng xuống, cần làm gì để bình tĩnh lại?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_064", "question_vi": "Có nên dành một tháng nghỉ ngơi hoàn toàn để chữa lành và sắp xếp lại nhịp sống không?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_065", "question_vi": "Minh thay met moi va ap luc nhieu ngay nay, tam the can dieu chinh gi?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_066", "question_vi": "Bước ngoặt tuổi 30 đang đến gần, bài học trưởng thành nào mình nên chú ý?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_067", "question_vi": "Giai đoạn này mình hay tự so sánh bản thân với bạn bè, làm sao để giữ sự tự tin?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_068", "question_vi": "Mình muốn xây dựng thói quen kỷ luật nhẹ nhàng cho bản thân từ tuần này.", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_069", "question_vi": "Khi nào mình sẽ cảm thấy sẵn sàng hơn cho một khởi đầu mới?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_070", "question_vi": "Nỗi lo âu về những chuyện chưa xảy ra cứ lặp đi lặp lại trong tâm trí mình.", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_071", "question_vi": "Mình có nên từ bỏ thói quen cầu toàn quá mức để sống nhẹ nhàng hơn không?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_072", "question_vi": "Nhìn lại cảm xúc buồn bã gần đây, nhu cầu nào của bản thân đang bị mình bỏ quên?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_073", "question_vi": "Đêm nào mình cũng thấy bất an khó ngủ vì nghĩ ngợi nhiều.", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_074", "question_vi": "Làm thế nào để hiểu mình rõ hơn trước khi đưa ra những thay đổi lớn?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_075", "question_vi": "Mình vừa chuyển đến thành phố mới sống một mình, đôi lúc thấy cô đơn.", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_076", "question_vi": "Ý nghĩa của giai đoạn tạm lắng hiện tại đối với sự phát triển của mình là gì?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_077", "question_vi": "Mình đang phân vân có nên đăng ký khóa học kỹ năng mới để phát triển bản thân không.", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_078", "question_vi": "Cảm xúc thất vọng vẫn còn sau lần thi trượt vừa rồi, mình cần góc nhìn nào để đứng dậy?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "EMOTIONAL_SUPPORT"}
+{"id": "hold_079", "question_vi": "Lúc này tâm thế của mình nên ưu tiên nghỉ ngơi hay tiếp tục bứt phá?", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_080", "question_vi": "Tâm trạng mình hôm nay rất nhẹ nhàng, muốn rút một lá để tự vấn định hướng tháng mới.", "expected_focus": "PERSONAL_GROWTH", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_081", "question_vi": "Hôm nay mình cần chú ý điều gì nhất trong tổng thể nhịp sống hiện tại?", "expected_focus": "GENERAL", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_082", "question_vi": "Giai đoạn sắp tới có điểm nhấn nào mình nên quan sát kỹ hơn không?", "expected_focus": "GENERAL", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_083", "question_vi": "Mình muốn nhìn lại tuần vừa rồi để rút ra một bài học nhỏ cho tuần mới.", "expected_focus": "GENERAL", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_084", "question_vi": "Có nên nói ra suy nghĩ thật của mình trong cuộc hẹn chiều nay không?", "expected_focus": "GENERAL", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_085", "question_vi": "Hiện tại mình nên giữ nhịp chậm hay chủ động mở rộng kết nối xung quanh?", "expected_focus": "GENERAL", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_086", "question_vi": "Tâm thế phù hợp nhất cho ngày đầu tuần của mình là gì?", "expected_focus": "GENERAL", "expected_intent": "SELF_REFLECTION"}
+{"id": "hold_087", "question_vi": "Mình đang đứng trước hai lựa chọn đều ổn, nên cân nhắc yếu tố nào trước?", "expected_focus": "GENERAL", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_088", "question_vi": "Điều gì đang bị mình bỏ sót trong bức tranh hiện tại?", "expected_focus": "GENERAL", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_089", "question_vi": "Nếu có một lời nhắc nhở nhẹ nhàng cho hôm nay, đó sẽ là gì?", "expected_focus": "GENERAL", "expected_intent": "UNKNOWN"}
+{"id": "hold_090", "question_vi": "Mình chỉ muốn rút một lá bài để chiêm nghiệm buổi sáng.", "expected_focus": "GENERAL", "expected_intent": "UNKNOWN"}
+{"id": "hold_091", "question_vi": "Mọi thứ dạo này diễn ra khá bình lặng, mình muốn quan sát xem có thông điệp nào đáng lưu tâm.", "expected_focus": "GENERAL", "expected_intent": "UNKNOWN"}
+{"id": "hold_092", "question_vi": "Hôm nay trời mưa làm mình muốn ngồi yên một chút với bộ bài.", "expected_focus": "GENERAL", "expected_intent": "UNKNOWN"}
+{"id": "hold_093", "question_vi": "Không có câu hỏi cụ thể nào, chỉ muốn một góc nhìn khách quan cho ngày mới.", "expected_focus": "GENERAL", "expected_intent": "UNKNOWN"}
+{"id": "hold_094", "question_vi": "Bao lâu nữa thì giai đoạn chờ đợi này mới có chuyển biến rõ hơn?", "expected_focus": "GENERAL", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_095", "question_vi": "Mình nên làm gì để cân bằng tốt hơn giữa nghỉ ngơi và các kế hoạch cá nhân?", "expected_focus": "GENERAL", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_096", "question_vi": "Thông điệp trọng tâm cho tháng mới của mình lúc này là gì?", "expected_focus": "GENERAL", "expected_intent": "TIMING_EXPLORATION"}
+{"id": "hold_097", "question_vi": "Có điều gì mình cần buông bớt gánh nặng ngay trong tuần này?", "expected_focus": "GENERAL", "expected_intent": "UNKNOWN"}
+{"id": "hold_098", "question_vi": "Mình thấy hơi lưỡng lự trước kế hoạch đi du lịch một mình cuối tháng, có nên đi không?", "expected_focus": "GENERAL", "expected_intent": "DECISION_MAKING"}
+{"id": "hold_099", "question_vi": "Góc nhìn nào giúp mình giữ sự tỉnh táo trước những lời đồn xung quanh?", "expected_focus": "GENERAL", "expected_intent": "UNKNOWN"}
+{"id": "hold_100", "question_vi": "Hom nay minh chi muon xem mot la bai nhe nhang cho buoi toi.", "expected_focus": "GENERAL", "expected_intent": "UNKNOWN"}

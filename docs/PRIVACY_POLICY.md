@@ -31,3 +31,11 @@ Bên cạnh chế độ mặc định **100% ngoại tuyến (`Bản chuẩn Off
 ## 4. Liên hệ & Yêu cầu Gỡ bỏ Nội dung (Tuân thủ quy định tại Việt Nam)
 Mọi phản hồi, góp ý hoặc yêu cầu gỡ bỏ nội dung theo quy định quản lý ứng dụng tại Việt Nam, xin vui lòng liên hệ trực tiếp nhà phát triển qua email:
 - **Email:** `support@cartavia.app`
+
+
+---
+
+## Cập nhật Gate G4.8 — Cứng hóa Quyền riêng tư
+- `android:allowBackup="false"` trong `app/src/main/AndroidManifest.xml` nhằm ngăn sao lưu tự động dữ liệu nhật ký chiêm nghiệm (`CartaviaDatabase` / DataStore) lên đám mây.
+- Đã kiểm toán mã nguồn `app/src/main/java`: không ghi log câu hỏi cá nhân, ghi chú Journal hay nội dung khủng hoảng ra logcat.
+- Local SLM (LiteRT-LM) được đóng băng ở chế độ Debug-only và loại bỏ hoàn toàn khỏi bản phát hành Release.
