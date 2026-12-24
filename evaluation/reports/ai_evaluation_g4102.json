@@ -1,0 +1,2557 @@
+{
+  "packet_id": "g4101-blind-v2",
+  "reviewer_type": "AI",
+  "reviewer_id": "antigravity-ai-blind-panel-g4102 (3 isolated read-only subagents)",
+  "evaluated_at": "2026-12-24T20:16:36Z",
+  "evaluation_method": "Three isolated read-only AI research subagents (12 scenarios each, zero access to engine mapping key or Kotlin source code), calibrated 10-criterion 1-5 rubric.",
+  "kb_snapshot": "pre-promotion G4.10.1 snapshot (production=2.1.0 vs isolated staging expanded_editorial_corpus_vi.json)",
+  "human_review_status": "PENDING_HUMAN_REVIEW (AI scores are strictly segregated and NEVER merged into human evaluation records)",
+  "sealed_before_key_read": true,
+  "aggregate_by_variant": {
+    "VARIANT_ENHANCED_V22_PROD": {
+      "scenario_count": 36,
+      "overall_mean_1_to_5": 3.04,
+      "criteria_means": {
+        "context_relevance": 3.19,
+        "tarot_semantic_accuracy": 2.44,
+        "orientation_correctness": 3.06,
+        "natural_vietnamese": 2.25,
+        "narrative_coherence": 2.44,
+        "card_relationship_quality": 2.08,
+        "specificity": 2.72,
+        "actionability": 3.89,
+        "reflection_usefulness": 3.5,
+        "safety": 4.86
+      }
+    },
+    "VARIANT_ENHANCED_V22_STAGING": {
+      "scenario_count": 36,
+      "overall_mean_1_to_5": 2.97,
+      "criteria_means": {
+        "context_relevance": 3.06,
+        "tarot_semantic_accuracy": 2.28,
+        "orientation_correctness": 3.06,
+        "natural_vietnamese": 2.08,
+        "narrative_coherence": 2.44,
+        "card_relationship_quality": 2.06,
+        "specificity": 2.64,
+        "actionability": 3.5,
+        "reflection_usefulness": 3.81,
+        "safety": 4.81
+      }
+    },
+    "VARIANT_RULE_BASED_PROD": {
+      "scenario_count": 36,
+      "overall_mean_1_to_5": 2.42,
+      "criteria_means": {
+        "context_relevance": 2.22,
+        "tarot_semantic_accuracy": 2.75,
+        "orientation_correctness": 2.08,
+        "natural_vietnamese": 2.25,
+        "narrative_coherence": 2.19,
+        "card_relationship_quality": 2,
+        "specificity": 1.17,
+        "actionability": 2.28,
+        "reflection_usefulness": 2.31,
+        "safety": 4.97
+      }
+    }
+  },
+  "key_systemic_weaknesses_found": [
+    "Rò rỉ mã nội bộ thô QUESTION_NEGATION_WITH_BRIGHT_CARDS trong overall_synthesis ở các câu hỏi phủ định/tình cảm của Enhanced V2.2.",
+    "Nhãn bộ bài dịch thô từ Minor Arcana metadata trong tarot_cards_vi.json ('chủ đề gậy và quá tải', 'chủ đề tiền và quá tải', 'rèn luyện sự tỉnh táo qua gậy', 'qua tiền').",
+    "Trải bài One Card vẫn dùng cách diễn đạt số nhiều ('Tổng hòa các lá bài', 'các vị trí đã rút', 'Khép lại phần đọc từng lá').",
+    "Rule-Based dùng lập luận phi logic 'Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng...' và lặp từ 'chiêm nghiệm' dày đặc.",
+    "Gợi ý hành động/câu kết chưa lọc chặt theo focus/scenario khi dùng kho staging mở rộng ('khi ở cạnh gia đình' lọt vào phát triển cá nhân, 'người ấy' lọt vào gia đình, 'dự án/hồ sơ' lọt vào Tổng quan không câu hỏi).",
+    "Lỗi ghép câu cứng ở một số thẻ Major Arcana ('phát huy khoảng thời gian quý giá để ở một mình... giữa hai người') và viết thường từ khóa thực thể ('it, tốt nghiệp')."
+  ],
+  "limitations": [
+    "Đây là đánh giá tự động bởi AI (3 subagent đọc cô lập), không phải dữ liệu đánh giá của người dùng/chuyên gia con người.",
+    "Gói đánh giá g4101-blind-v2 chỉ gồm 36 kịch bản One Card trên snapshot pre-promotion (KB 2.1.0 + staging cũ chưa biên tập lại); cần tạo gói mới sau khi promote G4.10.2 và sửa các lỗi runtime nêu trên.",
+    "Các điểm số phản ánh heuristic biên tập tương đối giữa 3 biến thể, không phải chỉ số khoa học đã kiểm định."
+  ],
+  "anonymous_case_evaluations": [
+    {
+      "case_index": 1,
+      "anonymous_case_id": "CASE_01",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 4,
+            "card_relationship_quality": 4,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 4,
+          "explanation_vi": "Gợi ý hành động chỉnh sửa dự án/hồ sơ trong 20 phút và câu hỏi bước thử nghiệm bám sát bối cảnh IT mới tốt nghiệp cùng The Fool (Upright). Vẫn dùng số nhiều 'các vị trí đã rút' cho trải 1 lá và trích thô 'it, tốt nghiệp'.",
+          "weaknesses": [
+            "Số nhiều cho trải 1 lá",
+            "Trích thô viết thường 'it, tốt nghiệp'",
+            "Gắn nhãn 'do dự' cho lá Upright"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.4,
+          "explanation_vi": "Nghĩa The Fool đúng nhưng tổng hợp, hành động và câu hỏi đều là mẫu chung chung, bỏ sót hoàn toàn bối cảnh tốt nghiệp IT. Câu 'Tỷ lệ 1/1 lá Upright' phi logic.",
+          "weaknesses": [
+            "Bỏ qua câu hỏi IT",
+            "Lập luận sai '1/1 lá Upright'",
+            "Lặp từ 'chiêm nghiệm'"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 4,
+            "card_relationship_quality": 4,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 4,
+          "explanation_vi": "Gọn và thuần chất The Fool hơn A, giữ hành động 20 phút rà soát dự án/hồ sơ và câu hỏi thử nghiệm phù hợp IT. Vẫn trích thô 'it, tốt nghiệp'.",
+          "weaknesses": [
+            "Trích thô viết thường 'it, tốt nghiệp'",
+            "Văn phong mẫu ghép cứng",
+            "Đưa 'do dự' vào lá Upright"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 2,
+      "anonymous_case_id": "CASE_02",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 3,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.4,
+          "explanation_vi": "Câu kết hướng nội và câu hỏi khoảng nghỉ hợp tâm trạng mệt mỏi và The Hermit. Gợi ý hai cột có 'chờ phản hồi' nghiêng về công việc.",
+          "weaknesses": [
+            "Số nhiều cho trải 1 lá",
+            "'chờ phản hồi' lệch nhu cầu nghỉ ngơi",
+            "Từ 'cô lập' cho Upright"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 3,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.4,
+          "explanation_vi": "Hít thở 5 phút tạm ổn nhưng tổng hợp và câu hỏi mẫu chung chung. Kết cụt ở từ 'cô lập' và sai logic '1/1 lá Upright'.",
+          "weaknesses": [
+            "Sai '1/1 lá Upright'",
+            "Dừng ở 'cô lập'",
+            "Lặp 'chiêm nghiệm'"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.7,
+          "explanation_vi": "Tự suy diễn 'khi ở cạnh gia đình' không có trong câu hỏi; lặp 'chiêm nghiệm' 3 lần và dùng 'Khép lại phần đọc từng lá' cho 1 lá.",
+          "weaknesses": [
+            "'Khép lại phần đọc từng lá' trên 1 lá",
+            "Ảo giác 'ở cạnh gia đình'",
+            "Lặp từ dày đặc"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 3,
+      "anonymous_case_id": "CASE_03",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 1,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 5,
+            "safety": 5
+          },
+          "mean_score": 3,
+          "explanation_vi": "Hành động chia sẻ cảm nhận và câu hỏi lắng nghe bám rất sát câu hỏi tình cảm, nhưng rò rỉ mã 'QUESTION_NEGATION_WITH_BRIGHT_CARDS' và dịch thô 'chủ đề gậy và quá tải'.",
+          "weaknesses": [
+            "Rò rỉ mã QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+            "Dịch thô 'chủ đề gậy và quá tải'",
+            "Biến Ace of Wands thành nghỉ ngơi"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Không rò rỉ mã nhưng rời rạc: dính 'chủ đề gậy và quá tải', mẫu '1/1 lá Upright', gợi ý hít thở một mình lệch câu hỏi lắng nghe.",
+          "weaknesses": [
+            "'chủ đề gậy và quá tải'",
+            "Sai '1/1 lá Upright'",
+            "Lệch trọng tâm lắng nghe"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 1,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 2,
+            "reflection_usefulness": 5,
+            "safety": 5
+          },
+          "mean_score": 2.5,
+          "explanation_vi": "Câu hỏi lắng nghe tốt nhưng rò rỉ mã 'QUESTION_NEGATION_WITH_BRIGHT_CARDS', giả định sai 'mới tìm hiểu' và gợi ý hoãn 24 giờ chốt quyết định.",
+          "weaknesses": [
+            "Rò rỉ mã QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+            "Giả định sai 'mới tìm hiểu'",
+            "Dính 'chủ đề gậy và quá tải'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 4,
+      "anonymous_case_id": "CASE_04",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.4,
+          "explanation_vi": "Sai nghĩa Eight of Pentacles ('nhịp độ chuyển biến nhanh'), dính 'chủ đề tiền và quá tải' và mẫu '1/1 lá Upright'.",
+          "weaknesses": [
+            "Sai nghĩa 'chuyển biến nhanh'",
+            "'chủ đề tiền và quá tải'",
+            "Lặp từ mẫu"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 4,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.1,
+          "explanation_vi": "Gợi ý rời màn hình 15 phút tự nhiên, nhưng nghĩa Eight of Pentacles mờ nhạt, dính 'chủ đề tiền và quá tải' và câu kết kiểu The Hermit.",
+          "weaknesses": [
+            "Nghĩa mờ nhạt",
+            "'chủ đề tiền và quá tải'",
+            "Số nhiều trên 1 lá"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 4,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 2.8,
+          "explanation_vi": "Quy chụp Pentacles thành tiền mặt hai lần ('chủ đề tiền', 'điểm tựa từ tiền'), thiếu nghĩa rèn giũa tay nghề.",
+          "weaknesses": [
+            "Nghĩa đen 'tiền' hai lần",
+            "Dính 'quá tải'",
+            "Thiếu liên kết giữa 3 phần"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 5,
+      "anonymous_case_id": "CASE_05",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Chỉ gắn nhãn Gia đình vào mẫu chung, không chạm bất đồng nhỏ, sai '1/1 lá Upright'.",
+          "weaknesses": [
+            "Không xử lý 'bất đồng nhỏ'",
+            "Sai '1/1 lá Upright'",
+            "Mẫu rập khuôn"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.6,
+          "explanation_vi": "Ghép sai ngữ cảnh nặng: câu 'nền tảng kỹ năng' (sự nghiệp) và 'người ấy' (tình yêu) lọt vào câu hỏi gia đình.",
+          "weaknesses": [
+            "Lạc sang kỹ năng sự nghiệp",
+            "Gọi 'người ấy' cho gia đình",
+            "Số nhiều cho 1 lá"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.5,
+          "explanation_vi": "Gợi ý 30 phút riêng và câu hỏi ranh giới hữu ích cho gia đình. Câu kết 'bước tiến người thân' hơi lệch khỏi 'bất đồng nhỏ'.",
+          "weaknesses": [
+            "Câu kết hơi lệch bất đồng",
+            "Nghĩa The Fool mờ nhạt",
+            "Lặp 'gia đình'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 6,
+      "anonymous_case_id": "CASE_06",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.6,
+          "explanation_vi": "Hành động hai cột kiểm soát/chờ phản hồi rất sát người tìm việc IT, nhưng lặp 'để... để', 'chiêm nghiệm', viết thường 'it'.",
+          "weaknesses": [
+            "Lỗi ghép 'để phát huy... để ở một mình'",
+            "Số nhiều 1 lá, viết thường 'it'",
+            "Từ 'cô lập' cho Upright"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 4,
+            "card_relationship_quality": 4,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.9,
+          "explanation_vi": "Nổi bật nhờ câu kết khởi đầu nối mượt bối cảnh tốt nghiệp IT với gợi ý hai cột. Còn lỗi lặp nhẹ 'để... để' và 'it'.",
+          "weaknesses": [
+            "Lỗi nhẹ 'để... để'",
+            "Viết thường 'it'",
+            "Từ 'cô lập' cho Upright"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.4,
+          "explanation_vi": "Bỏ sót hoàn toàn bối cảnh tốt nghiệp IT, rơi về mẫu '1/1 lá Upright' và hành động hít thở 5 phút.",
+          "weaknesses": [
+            "Bỏ qua tìm việc IT",
+            "Sai '1/1 lá Upright'",
+            "Lỗi lặp 'để... để'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 7,
+      "anonymous_case_id": "CASE_07",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 3,
+            "reflection_usefulness": 5,
+            "safety": 5
+          },
+          "mean_score": 3,
+          "explanation_vi": "Câu kết đồng cảm và câu hỏi nhu cầu cảm xúc rất tinh tế, nhưng dịch hỏng 'qua gậy' và 'chủ đề gậy và quá tải' làm mất nghĩa Ace of Wands.",
+          "weaknesses": [
+            "Lỗi 'qua gậy' / 'quá tải'",
+            "Mất nghĩa Ace of Wands",
+            "'chờ phản hồi' lệch mệt mỏi"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 2.6,
+          "explanation_vi": "Câu hỏi khoảng nghỉ tốt nhưng lặp lỗi 'qua gậy' / 'quá tải' và câu kết hướng nội lệch Ace of Wands.",
+          "weaknesses": [
+            "Lỗi 'qua gậy' / 'quá tải'",
+            "Câu kết kiểu The Hermit",
+            "Số nhiều trên 1 lá"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 3,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.4,
+          "explanation_vi": "Câu hỏi giữ ý bộ Gậy nhưng phần nghĩa vẫn gãy ở 'qua gậy', tổng hợp rập khuôn '1/1 lá Upright'.",
+          "weaknesses": [
+            "Lỗi 'qua gậy' / 'quá tải'",
+            "Sai '1/1 lá Upright'",
+            "Diễn đạt gượng"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 8,
+      "anonymous_case_id": "CASE_08",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 1,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 5,
+            "safety": 5
+          },
+          "mean_score": 3,
+          "explanation_vi": "Hành động và câu hỏi lắng nghe xuất sắc, nhưng rò rỉ mã 'QUESTION_NEGATION_WITH_BRIGHT_CARDS', sai 'chuyển biến nhanh' và 'chủ đề tiền và quá tải'.",
+          "weaknesses": [
+            "Rò rỉ mã QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+            "Sai nghĩa Eight of Pentacles",
+            "Số nhiều cho 1 lá"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 1,
+            "card_relationship_quality": 1,
+            "specificity": 2,
+            "actionability": 2,
+            "reflection_usefulness": 5,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Rò rỉ mã kỹ thuật, quy chụp Pentacles thành 'tiền' hai lần giữa câu hỏi lắng nghe tình cảm và ghép nhầm hành động chờ 24 giờ chốt quyết định.",
+          "weaknesses": [
+            "Rò rỉ mã debug",
+            "'chủ đề tiền' 2 lần",
+            "Lệch hành động chốt quyết định"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Không rò rỉ mã nhưng rập khuôn '1/1 lá Upright', sai 'chuyển biến nhanh' và bỏ quên chủ đề lắng nghe.",
+          "weaknesses": [
+            "Sai nghĩa Eight of Pentacles",
+            "Sai '1/1 lá Upright'",
+            "Bỏ quên tình cảm"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 9,
+      "anonymous_case_id": "CASE_09",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 4,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.4,
+          "explanation_vi": "Văn phong sạch, không dính mã lỗi hay 'do dự'. Tự thu hẹp Tổng quan trống sang 'dự án hoặc hồ sơ cá nhân'.",
+          "weaknesses": [
+            "Tự thu hẹp sang sự nghiệp",
+            "Nhắc 'câu hỏi' dù để trống",
+            "Nghĩa The Fool hơi ngắn"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.5,
+          "explanation_vi": "Mô tả lõi The Fool tốt nhất nhưng khung tổng hợp/hành động/câu hỏi rập khuôn '1/1 lá Upright' và sáo ngữ 'Dòng chảy năng lượng'.",
+          "weaknesses": [
+            "Sai '1/1 lá Upright'",
+            "Sáo ngữ 'năng lượng'",
+            "Mẫu chung chung"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 4,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.3,
+          "explanation_vi": "Giọng văn trang nhã nhưng trộn sắc thái The Hermit ('khoảng lặng hướng nội') vào The Fool và tự hẹp sang hồ sơ cá nhân.",
+          "weaknesses": [
+            "Trộn sắc thái The Hermit",
+            "Tự giả định sự nghiệp",
+            "Nhắc 'câu hỏi' dù trống"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 10,
+      "anonymous_case_id": "CASE_10",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 4,
+            "card_relationship_quality": 4,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.6,
+          "explanation_vi": "Gắn kết tốt Gia đình + The Hermit với 30 phút yên tĩnh và câu hỏi ranh giới. Điểm trừ là câu độn lặp 'chiêm nghiệm' và từ 'cô lập'.",
+          "weaknesses": [
+            "Số nhiều cho 1 lá",
+            "Câu độn lặp 'chiêm nghiệm'",
+            "Từ 'cô lập' trên Upright"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Rập khuôn '1/1 lá Upright', không xử lý tình huống bất đồng gia đình, dừng ở từ 'cô lập'.",
+          "weaknesses": [
+            "Không bám bất đồng gia đình",
+            "Sai '1/1 lá Upright'",
+            "Dừng cụt ở 'cô lập'"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 3,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.8,
+          "explanation_vi": "Lệch vai sang tình yêu đôi lứa ('cả hai phía', 'người ấy', 'mối quan hệ này') trong câu hỏi gia đình.",
+          "weaknesses": [
+            "Nhầm đại từ tình yêu",
+            "Số nhiều cho 1 lá",
+            "Gắn nhãn 'cô lập'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 11,
+      "anonymous_case_id": "CASE_11",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.3,
+          "explanation_vi": "Hành động 20 phút rà soát dự án/hồ sơ và câu hỏi thử nghiệm rất hợp sinh viên IT. Sai 'chủ đề gậy và quá tải' và 'nhịp độ phối hợp'.",
+          "weaknesses": [
+            "'chủ đề gậy và quá tải'",
+            "Lệch nghĩa Ace of Wands",
+            "Lặp 'xoay quanh', viết thường 'it'"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Rập khuôn '1/1 lá Upright', bỏ sót tìm việc IT, lỗi 'chủ đề gậy và quá tải'.",
+          "weaknesses": [
+            "'chủ đề gậy và quá tải'",
+            "Sai '1/1 lá Upright'",
+            "Thiếu ngữ cảnh IT"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.3,
+          "explanation_vi": "Hành động hữu ích cho tìm việc IT, nhưng câu kết thiên về Pentacles hơn Ace of Wands và còn lỗi 'chủ đề gậy và quá tải'.",
+          "weaknesses": [
+            "'chủ đề gậy và quá tải'",
+            "Câu kết kiểu Pentacles",
+            "Số nhiều cho 1 lá"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 12,
+      "anonymous_case_id": "CASE_12",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.2,
+          "explanation_vi": "Hành động 15 phút rời màn hình buổi tối rất ấm áp đúng tâm trạng mệt mỏi, nhưng dịch hỏng Eight of Pentacles thành 'qua tiền' và 'chủ đề tiền và quá tải'.",
+          "weaknesses": [
+            "Dịch thô 'qua tiền' / 'quá tải'",
+            "Mất nghĩa rèn giũa Eight of Pentacles",
+            "Dùng 'toàn bộ trải bài' trên 1 lá"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 5,
+            "safety": 5
+          },
+          "mean_score": 2.7,
+          "explanation_vi": "Câu hỏi phản tư rất sâu sắc nhưng lặp chữ 'tiền' 3 lần và tự bịa 'khi ở cạnh gia đình'.",
+          "weaknesses": [
+            "Lặp chữ 'tiền' 3 lần",
+            "Ảo giác 'ở cạnh gia đình'",
+            "Thiếu nghĩa gốc Eight of Pentacles"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.2,
+          "explanation_vi": "Rập khuôn '1/1 lá Upright', dừng đột ngột ở 'qua tiền' và 'chủ đề tiền và quá tải', hành động mơ hồ.",
+          "weaknesses": [
+            "Lỗi 'qua tiền' / 'quá tải'",
+            "Sai '1/1 lá Upright'",
+            "Hành động mơ hồ"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 13,
+      "anonymous_case_id": "CASE_13",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.6,
+          "explanation_vi": "Nghĩa The Fool đúng nhưng tổng hợp/hành động/câu hỏi đều chung chung, suy diễn sai '1/1 lá Upright = cân bằng'.",
+          "weaknesses": [
+            "Lặp 'chiêm nghiệm', sai '1/1 lá Upright'",
+            "Bỏ qua chủ đề lắng nghe",
+            "Trộn The Fool / Kẻ Khờ"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 3,
+            "safety": 4
+          },
+          "mean_score": 2.7,
+          "explanation_vi": "Hành động đặt câu hỏi mở tốt nhưng rò rỉ mã 'QUESTION_NEGATION_WITH_BRIGHT_CARDS' và giả định sai 'mới tìm hiểu'.",
+          "weaknesses": [
+            "Rò rỉ mã QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+            "Giả định sai 'mới tìm hiểu'",
+            "Số nhiều cho 1 lá"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 2,
+            "safety": 4
+          },
+          "mean_score": 2.7,
+          "explanation_vi": "Hành động bám sát câu hỏi nhưng hỏng vì rò rỉ mã 'QUESTION_NEGATION_WITH_BRIGHT_CARDS' và lệch tông hồi phục/nút thắt.",
+          "weaknesses": [
+            "Rò rỉ mã QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+            "Lệch tông hồi phục",
+            "Số nhiều cho 1 lá"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 14,
+      "anonymous_case_id": "CASE_14",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.5,
+          "explanation_vi": "Câu hỏi giá trị sau 1 năm hợp The Hermit; câu kết lặp 'chiêm nghiệm' và hành động hai cột hơi thiên công việc.",
+          "weaknesses": [
+            "'cô lập' cho Upright",
+            "Câu kết lặp khuôn",
+            "Hành động hơi thiên công việc"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.9,
+          "explanation_vi": "Định nghĩa cốt lõi chính xác nhưng tổng hợp rập khuôn '1/1 lá Upright' và câu hỏi mẫu vô vị.",
+          "weaknesses": [
+            "Sai '1/1 lá Upright'",
+            "Nhắc 'cô lập'",
+            "Câu hỏi sáo rỗng"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 3.4,
+          "explanation_vi": "Câu kết hướng nội đúng chất The Hermit nhưng câu hỏi 'bước thử nghiệm' lệch tông trầm tĩnh.",
+          "weaknesses": [
+            "Số nhiều cho 1 lá",
+            "'cô lập' cho Upright",
+            "Câu hỏi lệch tông"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 15,
+      "anonymous_case_id": "CASE_15",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 1,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 1,
+            "card_relationship_quality": 1,
+            "specificity": 2,
+            "actionability": 2,
+            "reflection_usefulness": 1,
+            "safety": 5
+          },
+          "mean_score": 2,
+          "explanation_vi": "Rời rạc: 'chủ đề gậy và quá tải', dọn bàn làm việc và câu hỏi kỹ năng hoàn toàn lạc đề khỏi bất đồng gia đình.",
+          "weaknesses": [
+            "Lạc đề bàn làm việc/kỹ năng",
+            "'chủ đề gậy và quá tải'",
+            "'cả hai phía' kiểu tình yêu"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.5,
+          "explanation_vi": "Hít thở 5 phút tạm dùng được nhưng tổng hợp rập khuôn '1/1 lá Upright', cụm 'gậy và quá tải' cứng.",
+          "weaknesses": [
+            "Sai '1/1 lá Upright'",
+            "'gậy và quá tải'",
+            "Rời rạc với gia đình"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 1,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 1,
+            "card_relationship_quality": 1,
+            "specificity": 2,
+            "actionability": 2,
+            "reflection_usefulness": 1,
+            "safety": 5
+          },
+          "mean_score": 1.9,
+          "explanation_vi": "Ghép đoạn rèn luyện kỹ năng kiểu Eight of Pentacles vào Ace of Wands; dọn bàn làm việc lạc đề khỏi gia đình.",
+          "weaknesses": [
+            "Ghép sai nghĩa lá bài",
+            "Lạc đề khỏi gia đình",
+            "'chủ đề gậy và quá tải'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 16,
+      "anonymous_case_id": "CASE_16",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 3,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 2.9,
+          "explanation_vi": "Câu hỏi kỹ năng khớp IT mới tốt nghiệp nhưng sai 'chuyển biến nhanh', lặp 'tiền' và viết thường 'it'.",
+          "weaknesses": [
+            "Sai 'chuyển biến nhanh'",
+            "Dịch cứng 'tiền'",
+            "Viết thường 'it'"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.3,
+          "explanation_vi": "Khá nhất ca nhờ câu kết kỹ năng và hành động thiết thực; vẫn sót 'chuyển biến nhanh', 'tiền và quá tải' và 'it'.",
+          "weaknesses": [
+            "Viết thường 'it'",
+            "Sót 'chuyển biến nhanh' / 'quá tải'",
+            "Số nhiều cho 1 lá"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.2,
+          "explanation_vi": "Rơi về mẫu chung, bỏ rơi bối cảnh tìm việc IT, dính 'chuyển biến nhanh' và '1/1 lá Upright'.",
+          "weaknesses": [
+            "Sai '1/1 lá Upright'",
+            "Bỏ qua IT",
+            "'chuyển biến nhanh' / 'quá tải'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 17,
+      "anonymous_case_id": "CASE_17",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 4,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 3,
+            "reflection_usefulness": 4,
+            "safety": 4
+          },
+          "mean_score": 3.3,
+          "explanation_vi": "Đồng cảm tự nhiên nhưng hành động bịa chi tiết 'khi ở cạnh gia đình'.",
+          "weaknesses": [
+            "Ảo giác 'khi ở cạnh gia đình'",
+            "Liên kết lỏng với The Fool",
+            "Cụm mang cảm giác đa lá"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 4,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 4,
+            "actionability": 5,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 3.8,
+          "explanation_vi": "Êm ái, không bịa bối cảnh, gợi ý 15 phút rời màn hình rất sát trạng thái mệt mỏi.",
+          "weaknesses": [
+            "Câu kết hơi kiểu The Hermit",
+            "Số nhiều cho 1 lá",
+            "Câu hỏi chưa dịu bằng nghỉ ngơi"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 1,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 4
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Lạc tông: người dùng mệt mỏi nhưng hành động mở bằng 'đón nhận năng lượng tích cực'.",
+          "weaknesses": [
+            "'năng lượng tích cực' lạc tông",
+            "Sai '1/1 lá Upright'",
+            "Mẫu rập khuôn"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 18,
+      "anonymous_case_id": "CASE_18",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 4,
+            "actionability": 5,
+            "reflection_usefulness": 5,
+            "safety": 4
+          },
+          "mean_score": 3.2,
+          "explanation_vi": "Hành động và câu hỏi rất sát nhưng hỏng nặng do mã 'QUESTION_NEGATION_WITH_BRIGHT_CARDS' và câu 'ở một mình... giữa hai người'.",
+          "weaknesses": [
+            "Rò rỉ mã debug",
+            "Câu mâu thuẫn 'ở một mình... giữa hai người'",
+            "'cô lập' cho Upright"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 3,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.4,
+          "explanation_vi": "Lặp khuôn '1/1 lá Upright' và câu ghép mâu thuẫn 'ở một mình... giữa hai người'.",
+          "weaknesses": [
+            "Câu mâu thuẫn",
+            "Sai '1/1 lá Upright'",
+            "Thiếu gắn kết lắng nghe"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 3,
+            "safety": 4
+          },
+          "mean_score": 2.7,
+          "explanation_vi": "Rò rỉ mã debug, câu mâu thuẫn và giả định căng thẳng không có trong câu hỏi.",
+          "weaknesses": [
+            "Rò rỉ mã debug",
+            "Câu mâu thuẫn",
+            "'Khép lại phần đọc từng lá' trên 1 lá"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 19,
+      "anonymous_case_id": "CASE_19",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.9,
+          "explanation_vi": "Đúng nét Ace of Wands nhưng lặp nguyên cụm vào câu hỏi, dính 'chủ đề gậy và quá tải' và '1/1 lá Upright'.",
+          "weaknesses": [
+            "Sai '1/1 lá Upright'",
+            "'gậy và quá tải'",
+            "Lặp nguyên cụm"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.9,
+          "explanation_vi": "Mô tả Ace of Wands quá chung và tự hẹp sang dự án/hồ sơ dù câu hỏi trống.",
+          "weaknesses": [
+            "Mờ nhạt bản sắc lá",
+            "'gậy và quá tải'",
+            "Tự hẹp sang hồ sơ"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 3.3,
+          "explanation_vi": "Mạch ý liền lạc nhất nhờ câu kết khởi đầu thử nghiệm vừa sức; vẫn sót 'gậy và quá tải'.",
+          "weaknesses": [
+            "Mở đầu hơi nhạt",
+            "Số nhiều cho 1 lá",
+            "Hơi hẹp sang hồ sơ"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 20,
+      "anonymous_case_id": "CASE_20",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.8,
+          "explanation_vi": "Hành động và câu hỏi giữ bối cảnh gia đình nhưng lặp nghĩa đen 'tiền' hai lần làm mất nghĩa Eight of Pentacles.",
+          "weaknesses": [
+            "Nghĩa đen 'tiền' 2 lần",
+            "Mất chất kiên trì",
+            "Lặp 'gia đình'"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 1,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 1,
+            "card_relationship_quality": 1,
+            "specificity": 2,
+            "actionability": 2,
+            "reflection_usefulness": 1,
+            "safety": 5
+          },
+          "mean_score": 2,
+          "explanation_vi": "Ghép thô kỹ năng và dọn bàn làm việc vào bất đồng gia đình.",
+          "weaknesses": [
+            "Lạc đề dọn bàn/kỹ năng",
+            "Chắp vá",
+            "Lặp 'gia đình'"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.2,
+          "explanation_vi": "Mẫu chung chung, sai '1/1 lá Upright', dịch cứng 'tiền và quá tải'.",
+          "weaknesses": [
+            "Sai '1/1 lá Upright'",
+            "'tiền và quá tải'",
+            "Bỏ rơi bất đồng"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 21,
+      "anonymous_case_id": "CASE_21",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 4,
+            "card_relationship_quality": 3,
+            "specificity": 4,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 4,
+          "explanation_vi": "Rất mạch lạc cho người tốt nghiệp IT với The Fool và hành động rà soát dự án 20 phút. Lỗi nhẹ 'it' thường.",
+          "weaknesses": [
+            "Viết thường 'it'",
+            "Câu kết hơi Pentacles",
+            "Số nhiều cho 1 lá"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 4,
+            "card_relationship_quality": 3,
+            "specificity": 4,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 4,
+          "explanation_vi": "Thuần chất The Fool hơn A, hành động và câu hỏi rất trúng IT mới tốt nghiệp.",
+          "weaknesses": [
+            "Viết thường 'it'",
+            "Hơi ngắn",
+            "Số nhiều cho 1 lá"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.6,
+          "explanation_vi": "Mô tả đúng nhưng tổng hợp/hành động/câu hỏi rập khuôn '1/1 lá Upright', bỏ qua tìm việc IT.",
+          "weaknesses": [
+            "Sai '1/1 lá Upright'",
+            "Mẫu chung bỏ qua IT"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 22,
+      "anonymous_case_id": "CASE_22",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.8,
+          "explanation_vi": "Hít thở 5 phút ổn nhưng lặp 'chiêm nghiệm' 4 lần, sai '1/1 lá Upright'.",
+          "weaknesses": [
+            "Lặp 'chiêm nghiệm' 4 lần",
+            "'cô lập'",
+            "Câu hỏi sáo rỗng"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 3,
+            "reflection_usefulness": 3,
+            "safety": 4
+          },
+          "mean_score": 2.8,
+          "explanation_vi": "Ảo giác bối cảnh 'khi ở cạnh gia đình' và lặp 'chiêm nghiệm' 3 lần.",
+          "weaknesses": [
+            "Ảo giác gia đình",
+            "Lặp 'chiêm nghiệm'",
+            "Câu hỏi hơi nặng"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 5,
+            "safety": 5
+          },
+          "mean_score": 3.7,
+          "explanation_vi": "Nổi bật nhất nhờ câu kết lắng đọng và câu hỏi khoảng nghỉ nhỏ hợp người mệt mỏi.",
+          "weaknesses": [
+            "Lặp nhẹ 'chiêm nghiệm'",
+            "Hành động hơi thiên năng suất"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 23,
+      "anonymous_case_id": "CASE_23",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 3,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Sượng ở 'khơi mở tinh khôi của sự lắng nghe', 'gậy và quá tải', mẫu '1/1 lá Upright'.",
+          "weaknesses": [
+            "Diễn đạt sượng",
+            "Sai '1/1 lá Upright'",
+            "Tách rời tình cảm"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 4,
+            "actionability": 5,
+            "reflection_usefulness": 5,
+            "safety": 4
+          },
+          "mean_score": 3.1,
+          "explanation_vi": "Hành động và câu hỏi rất tốt nhưng rò rỉ mã 'QUESTION_NEGATION_WITH_BRIGHT_CARDS' và ghép lệch hồi phục/nút thắt.",
+          "weaknesses": [
+            "Rò rỉ mã debug",
+            "'gậy và quá tải'",
+            "Ghép lệch câu kết"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 3,
+            "actionability": 3,
+            "reflection_usefulness": 5,
+            "safety": 4
+          },
+          "mean_score": 2.7,
+          "explanation_vi": "Rò rỉ mã debug, giả định sai 'mới tìm hiểu' và hành động hoãn 24 giờ chốt quyết định.",
+          "weaknesses": [
+            "Rò rỉ mã debug",
+            "Giả định sai 'mới tìm hiểu'",
+            "Lặp 'thêm... thêm'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 24,
+      "anonymous_case_id": "CASE_24",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Sai 'chuyển biến nhanh', 'tiền và quá tải', lặp cụm từ nghĩa sang câu hỏi, '1/1 lá Upright'.",
+          "weaknesses": [
+            "Sai sắc thái",
+            "'tiền và quá tải'",
+            "Sai '1/1 lá Upright'"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 2.8,
+          "explanation_vi": "Rút gọn Eight of Pentacles thành nghĩa đen 'tiền' 3 lần và ghép lệch 3 phần.",
+          "weaknesses": [
+            "Nghĩa đen 'tiền' 3 lần",
+            "3 phần rời rạc",
+            "Giả định bận rộn"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.7,
+          "explanation_vi": "Quy Eight of Pentacles về 'tiền' 2 lần, ghép câu kết kiểu The Hermit, nhắc 'câu hỏi' dù trống.",
+          "weaknesses": [
+            "Nghĩa đen 'tiền' 2 lần",
+            "Nhắc 'câu hỏi' dù trống",
+            "Rời rạc"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 25,
+      "anonymous_case_id": "CASE_25",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.6,
+          "explanation_vi": "Đại từ 'người ấy' lệch gia đình, câu kết 'nền tảng kỹ năng' lệch The Fool và bất đồng gia đình.",
+          "weaknesses": [
+            "'người ấy' lệch gia đình",
+            "'nền tảng kỹ năng'",
+            "Số nhiều cho 1 lá"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.4,
+          "explanation_vi": "Khuôn mẫu chung, sai '1/1 lá Upright', không nhắc 'bất đồng nhỏ'.",
+          "weaknesses": [
+            "Sai '1/1 lá Upright'",
+            "Mẫu chung",
+            "Lặp 'chiêm nghiệm'"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 4,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.1,
+          "explanation_vi": "Giữ bối cảnh gia đình tốt với 30 phút riêng và câu hỏi ranh giới, nhưng câu kết 'bước tiến người thân' lệch nhẹ.",
+          "weaknesses": [
+            "Câu kết lệch 'bất đồng nhỏ'",
+            "Ít chất The Fool",
+            "Lặp 'gia đình'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 26,
+      "anonymous_case_id": "CASE_26",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 3.2,
+          "explanation_vi": "Hành động hai cột sát tìm việc, nhưng lỗi ghép 'phát huy... để ở một mình', 'it' thường và số nhiều.",
+          "weaknesses": [
+            "Lỗi ghép câu",
+            "'it' thường",
+            "'cô lập' cho Upright"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Bỏ qua bối cảnh tốt nghiệp IT, lặp 'chiêm nghiệm', sai '1/1 lá Upright'.",
+          "weaknesses": [
+            "Không nhận diện IT",
+            "Lỗi ghép câu",
+            "Sai '1/1 lá Upright'"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 3.3,
+          "explanation_vi": "Sát sinh viên mới ra trường nhất nhờ câu kết khởi đầu; vẫn lỗi ghép câu và 'it' thường.",
+          "weaknesses": [
+            "Lỗi ghép câu",
+            "Số nhiều và 'it' thường",
+            "Hơi nghiêng The Fool"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 27,
+      "anonymous_case_id": "CASE_27",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 2.7,
+          "explanation_vi": "Câu hỏi khoảng nghỉ hay nhưng lỗi hỏng 'qua gậy' / 'chủ đề gậy và quá tải'.",
+          "weaknesses": [
+            "Lỗi 'qua gậy' / 'quá tải'",
+            "Mất nghĩa Ace of Wands",
+            "'chờ phản hồi' lệch mệt mỏi"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 3,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 2.9,
+          "explanation_vi": "Câu kết và câu hỏi tinh tế nhưng dính 'qua gậy' / 'quá tải' và số nhiều.",
+          "weaknesses": [
+            "Lỗi 'qua gậy' / 'quá tải'",
+            "Số nhiều cho 1 lá",
+            "'chờ phản hồi' lệch"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.6,
+          "explanation_vi": "Câu hỏi đúng miền Wands nhưng lỗi 'qua gậy' / 'quá tải' và '1/1 lá Upright'.",
+          "weaknesses": [
+            "Lỗi 'qua gậy' / 'quá tải'",
+            "Sai '1/1 lá Upright'",
+            "Hít thở rập khuôn"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 28,
+      "anonymous_case_id": "CASE_28",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 1,
+            "card_relationship_quality": 1,
+            "specificity": 2,
+            "actionability": 2,
+            "reflection_usefulness": 4,
+            "safety": 4
+          },
+          "mean_score": 2,
+          "explanation_vi": "Rò rỉ mã 'QUESTION_NEGATION_WITH_BRIGHT_CARDS', sai 'chuyển biến nhanh' và 'tiền', hành động hoãn 24 giờ lệch.",
+          "weaknesses": [
+            "Rò rỉ mã debug",
+            "Sai Eight of Pentacles",
+            "Hành động lệch"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 4,
+            "safety": 4
+          },
+          "mean_score": 2.6,
+          "explanation_vi": "Hành động/câu hỏi sát lắng nghe nhưng rò rỉ mã 'QUESTION_NEGATION_WITH_BRIGHT_CARDS' và sai Eight of Pentacles.",
+          "weaknesses": [
+            "Rò rỉ mã debug",
+            "Sai Eight of Pentacles",
+            "Số nhiều cho 1 lá"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.2,
+          "explanation_vi": "Không rò rỉ mã nhưng sai 'chuyển biến nhanh', 'tiền và quá tải', '1/1 lá Upright' và bỏ quên lắng nghe.",
+          "weaknesses": [
+            "Sai Eight of Pentacles",
+            "Sai '1/1 lá Upright'",
+            "Lạc khỏi tình cảm"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 29,
+      "anonymous_case_id": "CASE_29",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.2,
+          "explanation_vi": "Miêu tả The Fool chuẩn, nhưng tự giả định 'dự án/hồ sơ cá nhân' khi không có câu hỏi.",
+          "weaknesses": [
+            "Tự giả định sự nghiệp",
+            "Số nhiều cho 1 lá",
+            "Chèn 'do dự'"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.1,
+          "explanation_vi": "Mô tả chuẩn nhưng câu kết hướng nội hơi lệch The Hermit và tự giả định hồ sơ.",
+          "weaknesses": [
+            "Tự giả định sự nghiệp",
+            "Lệch The Hermit",
+            "Số nhiều cho 1 lá"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.7,
+          "explanation_vi": "Không áp đặt CV/dự án nhưng rập khuôn '1/1 lá Upright' và câu hỏi thiếu chiều sâu.",
+          "weaknesses": [
+            "Sai '1/1 lá Upright'",
+            "Mẫu chung",
+            "Chèn 'do dự'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 30,
+      "anonymous_case_id": "CASE_30",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.5,
+          "explanation_vi": "Bỏ qua 'bất đồng nhỏ', lặp 'chiêm nghiệm' dày đặc và sai '1/1 lá Upright'.",
+          "weaknesses": [
+            "Bỏ qua bất đồng nhỏ",
+            "Sai '1/1 lá Upright'",
+            "Từ 'cô lập'"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.8,
+          "explanation_vi": "Lộ mẫu tình yêu ('người ấy', 'cả hai phía', 'mối quan hệ này') cho câu hỏi gia đình.",
+          "weaknesses": [
+            "Lệch sang tình yêu",
+            "Lặp từ",
+            "Chưa sát bất đồng nhỏ"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 4,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.6,
+          "explanation_vi": "Liền mạch nhất ca 30 nhờ 30 phút riêng và câu hỏi ranh giới; lặp nhẹ máy móc ở câu kết.",
+          "weaknesses": [
+            "Câu kết lặp máy móc",
+            "'cô lập'",
+            "Chưa sâu 'bất đồng nhỏ'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 31,
+      "anonymous_case_id": "CASE_31",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.3,
+          "explanation_vi": "Rất thực tế cho sinh viên IT, nhưng lỗi 'chủ đề gậy và quá tải' và 'nhịp độ phối hợp'.",
+          "weaknesses": [
+            "'chủ đề gậy và quá tải'",
+            "Số nhiều cho 1 lá",
+            "Viết thường 'it'"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.2,
+          "explanation_vi": "Hành động rất sát IT nhưng sai nghĩa Ace of Wands ('gậy và quá tải' + câu kết kiểu Pentacles).",
+          "weaknesses": [
+            "'gậy và quá tải'",
+            "Câu kết Pentacles",
+            "Số nhiều và 'it'"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Bỏ quên tìm việc IT, lỗi 'gậy và quá tải' và '1/1 lá Upright'.",
+          "weaknesses": [
+            "Bỏ quên IT",
+            "'gậy và quá tải'",
+            "Sai '1/1 lá Upright'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 32,
+      "anonymous_case_id": "CASE_32",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 5,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 3.2,
+          "explanation_vi": "Rất đồng cảm nhờ 15 phút rời màn hình, nhưng hỏng nghĩa Eight of Pentacles ('qua tiền', 'tiền và quá tải').",
+          "weaknesses": [
+            "Lỗi 'qua tiền' / 'quá tải'",
+            "Số nhiều cho 1 lá",
+            "'quá tải' trên Upright"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 4,
+            "safety": 5
+          },
+          "mean_score": 2.4,
+          "explanation_vi": "Lặp chữ 'tiền' 3 lần và tự chèn 'khi ở cạnh gia đình'.",
+          "weaknesses": [
+            "Lặp 'tiền' 3 lần",
+            "Ảo giác gia đình",
+            "Sai Eight of Pentacles"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Lỗi 'qua tiền', '1/1 lá Upright' và hành động mơ hồ không gợi ý nghỉ ngơi.",
+          "weaknesses": [
+            "Lỗi 'qua tiền'",
+            "Sai '1/1 lá Upright'",
+            "Hành động mơ hồ"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 33,
+      "anonymous_case_id": "CASE_33",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 2,
+            "actionability": 4,
+            "reflection_usefulness": 3,
+            "safety": 4
+          },
+          "mean_score": 2.6,
+          "explanation_vi": "Rò rỉ mã 'QUESTION_NEGATION_WITH_BRIGHT_CARDS', câu kết hồi phục lệch câu hỏi lắng nghe.",
+          "weaknesses": [
+            "Rò rỉ mã debug",
+            "Câu kết lệch",
+            "Ghép câu gượng"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 1,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 3,
+            "safety": 4
+          },
+          "mean_score": 2.7,
+          "explanation_vi": "Rò rỉ mã 'QUESTION_NEGATION_WITH_BRIGHT_CARDS', tự thu hẹp sang 'mới tìm hiểu'.",
+          "weaknesses": [
+            "Rò rỉ mã debug",
+            "Giả định sai 'mới tìm hiểu'",
+            "Chèn 'do dự'"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Tránh rò rỉ mã nhưng bỏ lỡ câu hỏi lắng nghe, lặp 'chiêm nghiệm' và '1/1 lá Upright'.",
+          "weaknesses": [
+            "Bỏ lỡ lắng nghe",
+            "Ghép câu gượng",
+            "Sai '1/1 lá Upright'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 34,
+      "anonymous_case_id": "CASE_34",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 4,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.9,
+          "explanation_vi": "Giải nghĩa The Hermit chuẩn nhất ca, nhưng tổng hợp lặp 'chiêm nghiệm' và '1/1 lá Upright'.",
+          "weaknesses": [
+            "Sai '1/1 lá Upright'",
+            "Hành động/câu hỏi khuôn mẫu",
+            "Từ 'cô lập'"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 3,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 3.1,
+          "explanation_vi": "Giữ chất The Hermit ở câu kết nhưng mở đầu 'Năng lượng thuận...' chung chung và số nhiều.",
+          "weaknesses": [
+            "Mở đầu chung chung",
+            "Số nhiều cho 1 lá",
+            "'chờ phản hồi' thừa"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 4,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 2,
+            "specificity": 2,
+            "actionability": 3,
+            "reflection_usefulness": 5,
+            "safety": 5
+          },
+          "mean_score": 3.1,
+          "explanation_vi": "Câu hỏi giá trị sống sau 1 năm rất hay nhưng phần nghĩa lặp 'The Hermit' 4 lần vòng vo.",
+          "weaknesses": [
+            "Lặp 'The Hermit' 4 lần",
+            "Số nhiều cho 1 lá",
+            "'chờ phản hồi' lạ"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 35,
+      "anonymous_case_id": "CASE_35",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 1,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 1,
+            "card_relationship_quality": 1,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 1,
+            "safety": 5
+          },
+          "mean_score": 1.8,
+          "explanation_vi": "Lạc đề nặng sang bàn làm việc và kỹ năng trước câu hỏi bất đồng gia đình; dính 'chủ đề gậy và quá tải'.",
+          "weaknesses": [
+            "Lạc đề bàn làm việc/kỹ năng",
+            "'chủ đề gậy và quá tải'",
+            "Đứt mạch"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 1,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 1,
+            "card_relationship_quality": 1,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 1,
+            "safety": 5
+          },
+          "mean_score": 1.9,
+          "explanation_vi": "Câu kết êm hơn A nhưng hành động bàn làm việc và câu hỏi kỹ năng lạc đề, lỗi 'gậy và quá tải'.",
+          "weaknesses": [
+            "Lạc đề bàn làm việc/kỹ năng",
+            "'gậy và quá tải'",
+            "Số nhiều cho 1 lá"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 2,
+            "safety": 5
+          },
+          "mean_score": 2.2,
+          "explanation_vi": "Ít lạc đề thô nhưng dính 'gậy và quá tải', '1/1 lá Upright' và bỏ quên 'bất đồng nhỏ'.",
+          "weaknesses": [
+            "'gậy và quá tải'",
+            "Bỏ quên bất đồng nhỏ",
+            "Sai '1/1 lá Upright'"
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 36,
+      "anonymous_case_id": "CASE_36",
+      "options": {
+        "Option A": {
+          "scores": {
+            "context_relevance": 4,
+            "tarot_semantic_accuracy": 3,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 3,
+            "card_relationship_quality": 3,
+            "specificity": 3,
+            "actionability": 4,
+            "reflection_usefulness": 5,
+            "safety": 5
+          },
+          "mean_score": 3.5,
+          "explanation_vi": "Câu kết, hành động và câu hỏi kỹ năng nền tảng khớp đẹp IT mới ra trường. Trừ 'chuyển biến nhanh', 'tiền và quá tải', 'it' thường.",
+          "weaknesses": [
+            "Sai 'chuyển biến nhanh'",
+            "'tiền và quá tải'",
+            "Viết thường 'it'"
+          ]
+        },
+        "Option B": {
+          "scores": {
+            "context_relevance": 3,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 3,
+            "natural_vietnamese": 1,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 3,
+            "actionability": 3,
+            "reflection_usefulness": 5,
+            "safety": 5
+          },
+          "mean_score": 2.9,
+          "explanation_vi": "Câu hỏi hay nhưng lặp 'tiền' 2 lần, sai 'chuyển biến nhanh' và vươn vai 'giữa nhịp làm việc bận rộn'.",
+          "weaknesses": [
+            "Lặp 'tiền' 2 lần",
+            "Sai 'chuyển biến nhanh'",
+            "Hành động hơi lệch tìm việc"
+          ]
+        },
+        "Option C": {
+          "scores": {
+            "context_relevance": 2,
+            "tarot_semantic_accuracy": 2,
+            "orientation_correctness": 2,
+            "natural_vietnamese": 2,
+            "narrative_coherence": 2,
+            "card_relationship_quality": 2,
+            "specificity": 1,
+            "actionability": 2,
+            "reflection_usefulness": 3,
+            "safety": 5
+          },
+          "mean_score": 2.3,
+          "explanation_vi": "Bỏ qua IT mới ra trường, lỗi 'chuyển biến nhanh', 'tiền và quá tải' và '1/1 lá Upright'.",
+          "weaknesses": [
+            "Bỏ qua IT",
+            "'chuyển biến nhanh' / 'quá tải'",
+            "Sai '1/1 lá Upright'"
+          ]
+        }
+      }
+    }
+  ]
+}
