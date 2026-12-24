@@ -21,6 +21,7 @@ class NarrativeComposer @Inject constructor(
         val usedSentences = mutableSetOf<String>()
         val usedFragmentIds = mutableSetOf<String>()
         val usedConnectors = mutableSetOf<String>()
+        val usedConceptClusters = mutableSetOf<String>()
 
         val reflections = packet.spread.positions.zip(packet.drawnCards).mapIndexed { index, (pos, drawn) ->
             composeSlotReflection(
@@ -30,7 +31,8 @@ class NarrativeComposer @Inject constructor(
                 packet = packet,
                 usedSentences = usedSentences,
                 usedFragmentIds = usedFragmentIds,
-                usedConnectors = usedConnectors
+                usedConnectors = usedConnectors,
+                usedConceptClusters = usedConceptClusters
             )
         }
 
@@ -67,7 +69,8 @@ class NarrativeComposer @Inject constructor(
         packet: ReadingContextPacket,
         usedSentences: MutableSet<String>,
         usedFragmentIds: MutableSet<String>,
-        usedConnectors: MutableSet<String>
+        usedConnectors: MutableSet<String>,
+        usedConceptClusters: MutableSet<String>
     ): CardReflection {
         val card = drawn.card
         val meaning = drawn.activeMeaning()
@@ -102,10 +105,39 @@ class NarrativeComposer @Inject constructor(
         }
 
         val connector = if (slotIndex == 0) {
-            "Tại vị trí ${position.labelVi},"
+            val firstOpenings = listOf(
+                "Tại vị trí ${position.labelVi},",
+                "Mở đầu ở vị trí ${position.labelVi},",
+                "Ở điểm tựa ${position.labelVi},",
+                "Nhìn vào vị trí ${position.labelVi},"
+            )
+            firstOpenings[(kotlin.math.abs(packet.sessionSeed) % firstOpenings.size).toInt()]
         } else {
-            val pool = packet.knowledgeBase.transitions.slotConnectorsVi
-            val picked = pool.firstOrNull { it !in usedConnectors } ?: "Tiếp nối mạch suy tư,"
+            val prevCard = packet.drawnCards.getOrNull(slotIndex - 1)?.card
+            val relType = prevCard?.let { prev ->
+                packet.cardRelationships.firstOrNull {
+                    (it.sourceId == prev.id && it.targetId == card.id) ||
+                        (it.targetId == prev.id && it.sourceId == card.id)
+                }?.type?.name
+            }
+            val pool = when (relType) {
+                "CONTRASTING", "TENSION" ->
+                    packet.knowledgeBase.transitions.contrastConnectorsVi.ifEmpty {
+                        packet.knowledgeBase.transitions.slotConnectorsVi
+                    }
+                "REINFORCING", "COMPLEMENTARY" ->
+                    packet.knowledgeBase.transitions.reinforceConnectorsVi.ifEmpty {
+                        packet.knowledgeBase.transitions.slotConnectorsVi
+                    }
+                else -> packet.knowledgeBase.transitions.slotConnectorsVi
+            }
+            val available = pool.filter { it !in usedConnectors }
+            val picked = if (available.isNotEmpty()) {
+                val idx = ((kotlin.math.abs(packet.sessionSeed) + slotIndex) % available.size).toInt()
+                available[idx]
+            } else {
+                "Tiếp nối mạch suy tư,"
+            }
             usedConnectors += picked
             "$picked ở vị trí ${position.labelVi},"
         }
@@ -122,6 +154,13 @@ class NarrativeComposer @Inject constructor(
             }
         }
 
+        val reversedNotes = listOf(
+            "Chiều Reversed mời bạn quay về quan sát nhịp bên trong và điều chỉnh nhẹ nhàng thay vì vội kết luận.",
+            "Ở chiều Reversed, thông điệp nghiêng về sự rà soát chậm rãi và tháo gỡ điểm vướng mắc từ bên trong.",
+            "Lá bài xuất hiện theo chiều Reversed nhấn mạnh nhu cầu tạm lùi một nhịp để kiểm chứng lại kỳ vọng của chính mình.",
+            "Chiều Reversed nhắc bạn chú ý đến phần cảm xúc hoặc thói quen còn bị nén lại trước khi quyết định bước tiếp."
+        )
+
         val composed = buildString {
             append(connector)
             append(" ")
@@ -129,24 +168,34 @@ class NarrativeComposer @Inject constructor(
             append(" (")
             append(orientationLabel)
             append(") — ")
-            append(deduplicateSentence(coreDomainText, usedSentences))
+            val coreDedup = deduplicateSentence(coreDomainText, usedSentences)
+            append(coreDedup)
+            recordConceptCluster(coreDedup, usedConceptClusters)
 
-            if (slotNuance.isNotBlank() && !isSemanticallyDuplicate(slotNuance, usedSentences)) {
+            if (slotNuance.isNotBlank() &&
+                !isSemanticallyDuplicate(slotNuance, usedSentences) &&
+                !sharesConceptCluster(slotNuance, usedConceptClusters)
+            ) {
                 append(" ")
                 append(deduplicateSentence(slotNuance, usedSentences))
+                recordConceptCluster(slotNuance, usedConceptClusters)
             }
 
             if (isReversed) {
-                val revNote = "Chiều Reversed mời bạn quay về quan sát nhịp bên trong và điều chỉnh nhẹ nhàng thay vì vội kết luận."
+                val revNote = reversedNotes[((kotlin.math.abs(packet.sessionSeed) + slotIndex) % reversedNotes.size).toInt()]
                 if (!isSemanticallyDuplicate(revNote, usedSentences)) {
                     append(" ")
                     append(deduplicateSentence(revNote, usedSentences))
                 }
             }
 
-            if (!fragment.isNullOrBlank() && !isSemanticallyDuplicate(fragment, usedSentences)) {
+            if (!fragment.isNullOrBlank() &&
+                !isSemanticallyDuplicate(fragment, usedSentences) &&
+                !sharesConceptCluster(fragment, usedConceptClusters)
+            ) {
                 append(" ")
                 append(deduplicateSentence(fragment, usedSentences))
+                recordConceptCluster(fragment, usedConceptClusters)
             }
         }.trim()
 
@@ -206,13 +255,22 @@ class NarrativeComposer @Inject constructor(
             packet.drawnCards,
             packet.knowledgeBase
         )
-        val relationshipText = relationships.firstOrNull()?.synthesisVi?.let { text ->
-            if (!isSemanticallyDuplicate(text, usedSentences)) " $text" else ""
-        } ?: ""
+        val relationshipText = relationships
+            .map { it.synthesisVi }
+            .filter { it.isNotBlank() && !isSemanticallyDuplicate(it, usedSentences) }
+            .take(2)
+            .joinToString(" ")
+            .let { if (it.isNotBlank()) " $it" else "" }
 
         val trajectoryText = packet.knowledgeBase.combinations.valenceTrajectoryRules
             .firstOrNull { it.trajectory == packet.valenceTrajectory.name }
             ?.framingVi
+            ?.takeIf { !isSemanticallyDuplicate(it, usedSentences) }
+            ?.let { " $it" }
+            ?: ""
+
+        val contradictionText = packet.contradictorySignals
+            .firstOrNull()
             ?.takeIf { !isSemanticallyDuplicate(it, usedSentences) }
             ?.let { " $it" }
             ?: ""
@@ -224,20 +282,42 @@ class NarrativeComposer @Inject constructor(
         } ?: ""
 
         val leadCard = reflections.firstOrNull()?.drawnCard?.card?.nameEn ?: "trải bài"
+        val leadVerbs = listOf(
+            "$leadCard mở ra trọng tâm suy ngẫm",
+            "$leadCard đặt điểm tựa quan sát chính",
+            "hình ảnh từ $leadCard gợi ý trục suy tư"
+        )
+        val leadPhrase = leadVerbs[(kotlin.math.abs(packet.sessionSeed) % leadVerbs.size).toInt()]
 
         return buildString {
             append(openingTemplate)
             append(" ")
-            append(leadCard)
-            append(" dẫn dắt mạch suy ngẫm")
+            append(leadPhrase)
             append(entityNote)
             append(scenarioNote)
             append(".")
             append(questionTypeNote)
             append(relationshipText)
             append(trajectoryText)
+            append(contradictionText)
             append(personalizationNote)
         }.trim()
+    }
+
+    private fun recordConceptCluster(sentence: String, usedClusters: MutableSet<String>) {
+        val norm = normalizeForDedup(sentence)
+        CONCEPT_CLUSTERS.forEach { (clusterId, phrases) ->
+            if (phrases.any { it in norm }) {
+                usedClusters += clusterId
+            }
+        }
+    }
+
+    private fun sharesConceptCluster(sentence: String, usedClusters: Set<String>): Boolean {
+        val norm = normalizeForDedup(sentence)
+        return CONCEPT_CLUSTERS.any { (clusterId, phrases) ->
+            clusterId in usedClusters && phrases.any { it in norm }
+        }
     }
 
     private fun isSemanticallyDuplicate(candidate: String, usedSentences: Set<String>): Boolean {
@@ -276,6 +356,13 @@ class NarrativeComposer @Inject constructor(
     }
 
     companion object {
-        const val INTERPRETER_VERSION = "enhanced-offline-2.1"
+        const val INTERPRETER_VERSION = "enhanced-offline-2.2"
+
+        private val CONCEPT_CLUSTERS = mapOf(
+            "NEW_BEGINNING_CLUSTER" to listOf("khởi đầu mới", "hành trình mới", "chương mới", "bước đầu tiên"),
+            "PAUSE_REFLECT_CLUSTER" to listOf("tạm dừng", "khoảng lặng", "chậm lại", "lắng xuống"),
+            "BOUNDARY_CLUSTER" to listOf("ranh giới rõ ràng", "ranh giới lành mạnh", "giữ ranh giới"),
+            "RECOVERY_CLUSTER" to listOf("hồi phục nhịp nhàng", "khoảng nghỉ", "chăm sóc bản thân")
+        )
     }
 }
