@@ -287,7 +287,7 @@ class SemanticRegressionV23Test {
 
         // Situation - Challenge - Advice (all Reversed, no chronological trajectory cliché)
         val sca = enhanced.interpretEnhanced(
-            spreadEngine.getSpread(SpreadType.MIND_BODY_SPIRIT),
+            spreadEngine.getSpread(SpreadType.SITUATION_CHALLENGE_ADVICE),
             listOf(
                 DrawnCard(deck.getValue("wands_10"), CardOrientation.REVERSED),
                 DrawnCard(deck.getValue("swords_08"), CardOrientation.REVERSED),

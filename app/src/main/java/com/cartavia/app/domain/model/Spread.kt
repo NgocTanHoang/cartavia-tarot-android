@@ -23,10 +23,16 @@ enum class SpreadType(
         subtitleVi = "Dòng chảy chuyển biến qua thời gian",
         cardCount = 3
     ),
-    MIND_BODY_SPIRIT(
+    SITUATION_CHALLENGE_ADVICE(
         titleEn = "Situation – Challenge – Advice",
         titleVi = "Tình huống – Thử thách – Gợi mở",
         subtitleVi = "Bối cảnh, nút thắt và hướng tiếp cận nhẹ nhàng",
+        cardCount = 3
+    ),
+    MIND_BODY_SPIRIT(
+        titleEn = "Mind – Body – Spirit",
+        titleVi = "Tâm trí – Thân thể – Nội tâm",
+        subtitleVi = "Suy nghĩ, trải nghiệm thể chất và giá trị bên trong",
         cardCount = 3
     ),
     FIVE_CARD_CROSS(

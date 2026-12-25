@@ -46,7 +46,7 @@
       ]
     },
     {
-      "id": "MIND_BODY_SPIRIT",
+      "id": "SITUATION_CHALLENGE_ADVICE",
       "title_en": "Situation – Challenge – Advice",
       "subtitle_vi": "Bối cảnh, nút thắt và hướng tiếp cận nhẹ nhàng",
       "card_count": 3,
@@ -71,6 +71,35 @@
           "label_en": "Advice",
           "label_vi": "Gợi mở",
           "psychological_role_vi": "Hướng tiếp cận cân bằng và một bước hành động nhỏ khả thi ngay lúc này."
+        }
+      ]
+    },
+    {
+      "id": "MIND_BODY_SPIRIT",
+      "title_en": "Mind – Body – Spirit",
+      "subtitle_vi": "Suy nghĩ, trải nghiệm thể chất và giá trị bên trong",
+      "card_count": 3,
+      "slots": [
+        {
+          "index": 0,
+          "slot_role": "present",
+          "label_en": "Mind",
+          "label_vi": "Tâm trí",
+          "psychological_role_vi": "Dòng suy nghĩ, niềm tin và cách bạn đang diễn giải vấn đề."
+        },
+        {
+          "index": 1,
+          "slot_role": "challenge",
+          "label_en": "Body",
+          "label_vi": "Thân thể",
+          "psychological_role_vi": "Nhịp năng lượng, phản ứng thể chất và nhu cầu nghỉ ngơi thực tế."
+        },
+        {
+          "index": 2,
+          "slot_role": "advice",
+          "label_en": "Spirit",
+          "label_vi": "Nội tâm",
+          "psychological_role_vi": "Giá trị cốt lõi và chiều sâu lắng đọng giúp bạn giữ vững sự cân bằng."
         }
       ]
     },

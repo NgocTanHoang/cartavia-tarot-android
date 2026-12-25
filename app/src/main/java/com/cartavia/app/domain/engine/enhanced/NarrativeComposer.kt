@@ -370,11 +370,17 @@ class NarrativeComposer @Inject constructor(
                 val future = cards.getOrNull(2) ?: "Tương lai"
                 "Nhìn xuyên suốt dòng thời gian về $topicVi$entityNote$scenarioNote, nền tảng từ $past đang dẫn tới điểm tựa $present, còn $future chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định."
             }
-            SpreadType.MIND_BODY_SPIRIT -> {
+            SpreadType.SITUATION_CHALLENGE_ADVICE -> {
                 val situation = cards.getOrNull(0) ?: "Tình huống"
                 val challenge = cards.getOrNull(1) ?: "Thử thách"
                 val advice = cards.getOrNull(2) ?: "Gợi mở"
                 "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề $topicVi$entityNote$scenarioNote, bối cảnh $situation đang chạm vào nút thắt $challenge, từ đó $advice đề xuất một hướng tiếp cận trực tiếp để tháo gỡ."
+            }
+            SpreadType.MIND_BODY_SPIRIT -> {
+                val mind = cards.getOrNull(0) ?: "Tâm trí"
+                val body = cards.getOrNull(1) ?: "Thân thể"
+                val spirit = cards.getOrNull(2) ?: "Nội tâm"
+                "Nhìn qua ba chiều Tâm trí – Thân thể – Nội tâm về chủ đề $topicVi$entityNote$scenarioNote, dòng suy nghĩ $mind đang phản chiếu qua trải nghiệm thể chất $body, và điểm tựa giá trị $spirit giúp bạn giữ được sự cân bằng bên trong."
             }
             else -> {
                 val openings = packet.knowledgeBase.transitions.synthesisOpeningsVi
@@ -409,7 +415,9 @@ class NarrativeComposer @Inject constructor(
             .let { if (it.isNotBlank()) " $it" else "" }
 
         // Apply valence trajectory framing only where semantically meaningful (chronological / 5-card spreads)
-        val trajectoryText = if (packet.spread.type != SpreadType.MIND_BODY_SPIRIT) {
+        val trajectoryText = if (packet.spread.type != SpreadType.MIND_BODY_SPIRIT &&
+            packet.spread.type != SpreadType.SITUATION_CHALLENGE_ADVICE
+        ) {
             packet.knowledgeBase.combinations.valenceTrajectoryRules
                 .firstOrNull { it.trajectory == packet.valenceTrajectory.name }
                 ?.framingVi

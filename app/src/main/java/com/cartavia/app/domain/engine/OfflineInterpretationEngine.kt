@@ -196,7 +196,7 @@ class OfflineCompositionalInterpreter @Inject constructor() : ReadingInterpreter
                 "Dòng chảy thời gian trên khía cạnh $focusVi đi qua $names, $shiftNote. $balanceObservation"
             }
 
-            SpreadType.MIND_BODY_SPIRIT -> {
+            SpreadType.SITUATION_CHALLENGE_ADVICE -> {
                 val situation = reflections.getOrNull(0)
                 val challenge = reflections.getOrNull(1)
                 val advice = reflections.getOrNull(2)
@@ -206,6 +206,21 @@ class OfflineCompositionalInterpreter @Inject constructor() : ReadingInterpreter
                         "${challenge.drawnCard.card.nameEn} (${orientationLabel(challenge.drawnCard.orientation)}) " +
                         "trên phương diện $focusVi, lá ${advice.drawnCard.card.nameEn} mở ra nhịp cầu nhẹ nhàng: " +
                         "${advice.suggestedActionVi} $balanceObservation"
+                } else {
+                    "${reflections.joinToString(" ") { it.focusedMeaningVi }} $balanceObservation"
+                }
+            }
+
+            SpreadType.MIND_BODY_SPIRIT -> {
+                val mind = reflections.getOrNull(0)
+                val body = reflections.getOrNull(1)
+                val spirit = reflections.getOrNull(2)
+                if (mind != null && body != null && spirit != null) {
+                    "Qua ba chiều Tâm trí – Thân thể – Nội tâm trên phương diện $focusVi, góc nhìn ${mind.drawnCard.card.nameEn} " +
+                        "(${orientationLabel(mind.drawnCard.orientation)}) song hành cùng nhịp thể chất " +
+                        "${body.drawnCard.card.nameEn} (${orientationLabel(body.drawnCard.orientation)}), " +
+                        "và điểm tựa ${spirit.drawnCard.card.nameEn} mời bạn quay về sự lắng nghe bên trong: " +
+                        "${spirit.suggestedActionVi} $balanceObservation"
                 } else {
                     "${reflections.joinToString(" ") { it.focusedMeaningVi }} $balanceObservation"
                 }

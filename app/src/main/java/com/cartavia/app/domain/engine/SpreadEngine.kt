@@ -55,8 +55,8 @@ class DefaultSpreadEngine @Inject constructor() : SpreadEngine {
                 )
             )
         ),
-        SpreadType.MIND_BODY_SPIRIT to SpreadDefinition(
-            type = SpreadType.MIND_BODY_SPIRIT,
+        SpreadType.SITUATION_CHALLENGE_ADVICE to SpreadDefinition(
+            type = SpreadType.SITUATION_CHALLENGE_ADVICE,
             positions = listOf(
                 SpreadPosition(
                     index = 0,
@@ -79,6 +79,35 @@ class DefaultSpreadEngine @Inject constructor() : SpreadEngine {
                     labelEn = "Advice",
                     labelVi = "Gợi mở",
                     promptVi = "Hướng tiếp cận nhẹ nhàng và bước nhỏ phù hợp lúc này",
+                    normalizedX = 0.80f,
+                    normalizedY = 0.55f
+                )
+            )
+        ),
+        SpreadType.MIND_BODY_SPIRIT to SpreadDefinition(
+            type = SpreadType.MIND_BODY_SPIRIT,
+            positions = listOf(
+                SpreadPosition(
+                    index = 0,
+                    labelEn = "Mind",
+                    labelVi = "Tâm trí",
+                    promptVi = "Dòng suy nghĩ, góc nhìn nhận thức và điều bạn đang bận tâm",
+                    normalizedX = 0.20f,
+                    normalizedY = 0.55f
+                ),
+                SpreadPosition(
+                    index = 1,
+                    labelEn = "Body",
+                    labelVi = "Thân thể",
+                    promptVi = "Trạng thái năng lượng, nhịp sinh hoạt và cảm nhận thể chất",
+                    normalizedX = 0.50f,
+                    normalizedY = 0.42f
+                ),
+                SpreadPosition(
+                    index = 2,
+                    labelEn = "Spirit",
+                    labelVi = "Nội tâm",
+                    promptVi = "Giá trị cốt lõi và điểm tựa tinh thần sâu bên trong bạn",
                     normalizedX = 0.80f,
                     normalizedY = 0.55f
                 )
