@@ -20,13 +20,27 @@ class SemanticContentPlanBuilder @Inject constructor(
     ): SemanticContentPlan {
         val cardPlans = packet.spread.positions.zip(packet.drawnCards).mapIndexed { index, (pos, drawn) ->
             val meaning = drawn.activeMeaning()
-            val domainSummary = when (packet.focus) {
-                ReadingFocus.LOVE -> drawn.card.domains.love
-                ReadingFocus.CAREER -> drawn.card.domains.career
-                ReadingFocus.FAMILY -> drawn.card.domains.family
-                ReadingFocus.PERSONAL_GROWTH -> drawn.card.domains.personalGrowth
-                ReadingFocus.GENERAL -> drawn.card.domains.wellbeing
-            }.ifBlank { meaning.coreMeaningVariants.firstOrNull() ?: meaning.general }
+            val domainSummary = if (drawn.orientation == CardOrientation.REVERSED) {
+                when (packet.focus) {
+                    ReadingFocus.LOVE -> meaning.love
+                    ReadingFocus.CAREER -> meaning.career
+                    ReadingFocus.FAMILY,
+                    ReadingFocus.PERSONAL_GROWTH,
+                    ReadingFocus.GENERAL ->
+                        meaning.coreMeaningVariants.firstOrNull()?.ifBlank { meaning.general }
+                            ?: meaning.general
+                }
+            } else {
+                when (packet.focus) {
+                    ReadingFocus.LOVE -> meaning.love
+                    ReadingFocus.CAREER -> meaning.career
+                    ReadingFocus.FAMILY -> drawn.card.domains.family.ifBlank { meaning.general }
+                    ReadingFocus.PERSONAL_GROWTH -> drawn.card.domains.personalGrowth.ifBlank { meaning.general }
+                    ReadingFocus.GENERAL ->
+                        meaning.coreMeaningVariants.firstOrNull()?.ifBlank { meaning.general }
+                            ?: meaning.general
+                }
+            }.ifBlank { meaning.general }
 
             val concepts = knowledgeGraph.resolveConceptsForCard(drawn, packet.knowledgeBase)
                 .take(4)
@@ -44,7 +58,7 @@ class SemanticContentPlanBuilder @Inject constructor(
                 orientation = if (drawn.orientation == CardOrientation.REVERSED) "R" else "U",
                 positionLabelEn = pos.labelEn,
                 positionRole = shortPositionCode(packet.spread.type, index, pos.labelEn),
-                coreMeaningVi = conciseSentence(domainSummary, maxChars = 90),
+                coreMeaningVi = conciseSentence(domainSummary, maxChars = 200),
                 concepts = concepts,
                 symbolismKeywords = symbolismKeywords
             )
@@ -84,8 +98,7 @@ class SemanticContentPlanBuilder @Inject constructor(
             scenarioId = packet.scenario?.id,
             scenarioLabelVi = packet.scenario?.labelVi,
             emotion = packet.nlpAnalysis.detectedEmotions.firstOrNull()?.name
-                ?: packet.emotionalProbe?.name
-                ?: "CALM",
+                ?: mapEmotionalProbeToSemanticTag(packet.emotionalProbe),
             spreadType = packet.spread.type.name,
             spreadCode = spreadShortCode(packet.spread.type),
             cards = cardPlans,
@@ -151,8 +164,30 @@ class SemanticContentPlanBuilder @Inject constructor(
         ReadingFocus.GENERAL -> "tổng quan"
     }
 
+    private fun mapEmotionalProbeToSemanticTag(
+        probe: com.cartavia.app.domain.model.EmotionalProbeOption?
+    ): String = when (probe) {
+        com.cartavia.app.domain.model.EmotionalProbeOption.MIST_IVORY,
+        com.cartavia.app.domain.model.EmotionalProbeOption.QUIET_OLIVE,
+        com.cartavia.app.domain.model.EmotionalProbeOption.OBSERVING -> "CALM"
+        com.cartavia.app.domain.model.EmotionalProbeOption.AMBER_GOLD,
+        com.cartavia.app.domain.model.EmotionalProbeOption.READY_TO_MOVE -> "HOPEFUL"
+        com.cartavia.app.domain.model.EmotionalProbeOption.HALF_OPEN_DOOR,
+        com.cartavia.app.domain.model.EmotionalProbeOption.LANTERN_IN_MIST,
+        com.cartavia.app.domain.model.EmotionalProbeOption.CONTEMPLATING -> "UNCERTAIN"
+        com.cartavia.app.domain.model.EmotionalProbeOption.DEEP_BORDEAUX,
+        com.cartavia.app.domain.model.EmotionalProbeOption.NEEDING_COMFORT -> "SENSITIVE"
+        com.cartavia.app.domain.model.EmotionalProbeOption.HIDDEN_STREAM,
+        com.cartavia.app.domain.model.EmotionalProbeOption.WIND_TOWER -> "ANXIOUS"
+        null -> "CALM"
+    }
+
     private fun conciseSentence(raw: String, maxChars: Int): String {
         val cleaned = raw.trim().replace(Regex("\\s+"), " ")
+        val firstSentenceEnd = cleaned.indexOf('.')
+        if (firstSentenceEnd in 20 until maxChars) {
+            return cleaned.substring(0, firstSentenceEnd + 1)
+        }
         if (cleaned.length <= maxChars) return cleaned
         val cut = cleaned.substring(0, maxChars)
         val lastSpace = cut.lastIndexOf(' ')

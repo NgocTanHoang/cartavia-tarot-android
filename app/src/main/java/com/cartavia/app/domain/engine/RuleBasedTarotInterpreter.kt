@@ -98,8 +98,16 @@ class RuleBasedTarotInterpreter @Inject constructor(
                 ?: meaning.general
             ReadingFocus.LOVE -> meaning.love
             ReadingFocus.CAREER -> meaning.career
-            ReadingFocus.FAMILY -> card.domains.family.ifBlank { meaning.general }
-            ReadingFocus.PERSONAL_GROWTH -> card.domains.personalGrowth.ifBlank { meaning.general }
+            ReadingFocus.FAMILY -> if (isReversed) {
+                meaning.coreMeaningVariants.firstOrNull()?.ifBlank { meaning.general } ?: meaning.general
+            } else {
+                card.domains.family.ifBlank { meaning.general }
+            }
+            ReadingFocus.PERSONAL_GROWTH -> if (isReversed) {
+                meaning.coreMeaningVariants.firstOrNull()?.ifBlank { meaning.general } ?: meaning.general
+            } else {
+                card.domains.personalGrowth.ifBlank { meaning.general }
+            }
         }
 
         val slotNuance = when {

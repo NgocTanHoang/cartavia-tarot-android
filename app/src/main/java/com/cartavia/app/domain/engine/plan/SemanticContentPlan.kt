@@ -35,6 +35,6 @@ data class SemanticContentPlan(
     @SerialName("internal_metadata") val internalMetadata: SemanticPlanInternalMetadata? = null
 ) {
     companion object {
-        const val SCHEMA_VERSION = "1.0.0"
+        const val SCHEMA_VERSION = "1.1.0"
     }
 }
