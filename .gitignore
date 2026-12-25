@@ -26,8 +26,13 @@ branding/tarot-deck/approved/
 *.litertlm
 *.gguf
 *.safetensors
-*.onnx
+*.bin
 models_cache/
+research/cartavia-slm/models/
+research/cartavia-slm/build/
+research/cartavia-slm/llama.cpp/
+checkpoints/
+training_outputs/
 
 # Local Review Studio & Procedural PoC dependencies / temporary signed bench APKs
 **/node_modules/
