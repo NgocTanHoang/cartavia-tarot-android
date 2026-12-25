@@ -39,8 +39,8 @@
                 "interpreter_version": "enhanced-offline-2.3",
                 "knowledge_base_version": "2.3.0",
                 "overall_synthesis": "Đặt The Sun (Upright) cạnh băn khoăn về Tình cảm trong bối cảnh Tìm hiểu / Buổi hẹn đầu (Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng.), trọng tâm nằm ở cách bạn quan sát tình huống thực tế và chọn bước phản hồi vừa sức.",
-                "suggested_action": "Tối nay bạn có thể thử hạ bớt một kỳ vọng cầu toàn không cần thiết cho ngày mai, thay bằng một mục tiêu vừa sức giúp bạn kết thúc ngày làm việc nhẹ nhàng.",
-                "reflection_prompt": "Hai hướng suy nghĩ đang giằng co trong bạn thực chất đều đang ưu tiên giữ lấy điều gì?",
+                "suggested_action": "Hôm nay bạn không cần ép bản thân phải quên ngay; hãy thử ra ngoài đi bộ hai mươi phút hoặc trò chuyện với một người bạn tin cậy để giữ nhịp sinh hoạt ổn định.",
+                "reflection_prompt": "Bạn đang tìm hiểu con người thật của đối phương hôm nay, hay đang vô thức gắn lên họ hình mẫu mà mình mong đợi?",
                 "positions": [
                     {
                         "position_en": "Focal Insight",
@@ -56,8 +56,8 @@
                 "interpreter_version": "enhanced-offline-2.3",
                 "knowledge_base_version": "2.2.0-staging-preview",
                 "overall_synthesis": "Đặt The Sun (Upright) cạnh băn khoăn về Tình cảm trong bối cảnh Tìm hiểu / Buổi hẹn đầu (Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng.), trọng tâm nằm ở cách bạn quan sát tình huống thực tế và chọn bước phản hồi vừa sức.",
-                "suggested_action": "Tối nay bạn có thể thử hạ bớt một kỳ vọng cầu toàn không cần thiết cho ngày mai, thay bằng một mục tiêu vừa sức giúp bạn kết thúc ngày làm việc nhẹ nhàng.",
-                "reflection_prompt": "Hai hướng suy nghĩ đang giằng co trong bạn thực chất đều đang ưu tiên giữ lấy điều gì?",
+                "suggested_action": "Hôm nay bạn không cần ép bản thân phải quên ngay; hãy thử ra ngoài đi bộ hai mươi phút hoặc trò chuyện với một người bạn tin cậy để giữ nhịp sinh hoạt ổn định.",
+                "reflection_prompt": "Bạn đang tìm hiểu con người thật của đối phương hôm nay, hay đang vô thức gắn lên họ hình mẫu mà mình mong đợi?",
                 "positions": [
                     {
                         "position_en": "Focal Insight",
@@ -117,7 +117,7 @@
                 "knowledge_base_version": "2.3.0",
                 "overall_synthesis": "Nhìn xuyên suốt dòng thời gian về Sự nghiệp (xoay quanh CV, phỏng vấn, công việc) trong bối cảnh Thất nghiệp / Tìm việc (Giữ vững lòng tự tin, chia nhỏ lộ trình tìm kiếm và chăm sóc nhịp sinh hoạt hằng ngày.), nền tảng từ The Fool đang dẫn tới điểm tựa Ace of Wands, còn The Star chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Thay vì áp đặt câu trả lời có hoặc không cứng nhắc, trải bài soi chiếu các yếu tố cần cân nhắc để bạn tự quyết định. The Fool và The Star cùng xoay quanh trục chiêm nghiệm chung. Dù câu hỏi mang theo chút băn khoăn hay dè dặt, trải bài vẫn gợi ra một điểm sáng thực tế để bạn cân nhắc.",
                 "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
-                "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                "reflection_prompt": "Trong danh sách việc cần làm tuần này, đâu là một đầu việc mang lại tác động rõ ràng nhất nếu bạn tập trung hoàn thành?",
                 "positions": [
                     {
                         "position_en": "Past",
@@ -150,7 +150,7 @@
                 "knowledge_base_version": "2.2.0-staging-preview",
                 "overall_synthesis": "Nhìn xuyên suốt dòng thời gian về Sự nghiệp (xoay quanh CV, phỏng vấn, công việc) trong bối cảnh Thất nghiệp / Tìm việc (Giữ vững lòng tự tin, chia nhỏ lộ trình tìm kiếm và chăm sóc nhịp sinh hoạt hằng ngày.), nền tảng từ The Fool đang dẫn tới điểm tựa Ace of Wands, còn The Star chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Thay vì áp đặt câu trả lời có hoặc không cứng nhắc, trải bài soi chiếu các yếu tố cần cân nhắc để bạn tự quyết định. The Fool và The Star cùng xoay quanh trục chiêm nghiệm chung. Dù câu hỏi mang theo chút băn khoăn hay dè dặt, trải bài vẫn gợi ra một điểm sáng thực tế để bạn cân nhắc.",
                 "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
-                "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+                "reflection_prompt": "Trong danh sách việc cần làm tuần này, đâu là một đầu việc mang lại tác động rõ ràng nhất nếu bạn tập trung hoàn thành?",
                 "positions": [
                     {
                         "position_en": "Past",
@@ -182,7 +182,7 @@
         {
             "id": "preview_3",
             "spread_type": "MIND_BODY_SPIRIT",
-            "spread_title_en": "Situation – Challenge – Advice",
+            "spread_title_en": "Mind – Body – Spirit",
             "focus": "PERSONAL_GROWTH",
             "scenario_id": "growth_lost_direction",
             "scenario_label_vi": "Mất phương hướng",
@@ -196,94 +196,94 @@
                 "reflection_prompt": "Kỹ năng hay thói quen nền tảng nào nếu được bạn rèn đều đặn mỗi ngày sẽ tạo khác biệt lớn sau ba tháng?",
                 "positions": [
                     {
-                        "position_en": "Situation",
-                        "position_vi": "Tình huống",
+                        "position_en": "Mind",
+                        "position_vi": "Tâm trí",
                         "card_id": "major_09",
                         "card_name_en": "The Hermit",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Tại vị trí Tình huống, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu nhu cầu lắng lại chiêm nghiệm và tự đối thoại bình tĩnh. Trong bối cảnh Mất phương hướng: Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại."
+                        "meaning_vi": "Tại vị trí Tâm trí, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu nhu cầu lắng lại chiêm nghiệm và tự đối thoại bình tĩnh. Trong bối cảnh Mất phương hướng: Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại."
                     },
                     {
-                        "position_en": "Challenge",
-                        "position_vi": "Thử thách",
+                        "position_en": "Body",
+                        "position_vi": "Thân thể",
                         "card_id": "swords_03",
                         "card_name_en": "Three of Swords",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Tại vị trí Thử thách, Three of Swords (Reversed) — Vượt qua sự thật khó nghe giúp bạn trưởng thành và thực tế hơn. Kéo dài nỗi đau bằng tự trách hoặc khép kín phòng bị. (Chiều Reversed nhấn mạnh sự tự quan sát bên trong, nhịp chậm lại hoặc điểm cần điều chỉnh nhẹ nhàng, không phải điềm xấu cố định.)"
+                        "meaning_vi": "Tại vị trí Thân thể, Three of Swords (Reversed) — Vượt qua sự thật khó nghe giúp bạn trưởng thành và thực tế hơn. Cảm giác đau lòng hoặc đối diện sự thật khó chịu đang cần được nâng niu. (Chiều Reversed nhấn mạnh sự tự quan sát bên trong, nhịp chậm lại hoặc điểm cần điều chỉnh nhẹ nhàng, không phải điềm xấu cố định.)"
                     },
                     {
-                        "position_en": "Advice",
-                        "position_vi": "Gợi mở",
+                        "position_en": "Spirit",
+                        "position_vi": "Nội tâm",
                         "card_id": "pentacles_08",
                         "card_name_en": "Eight of Pentacles",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Tại vị trí Gợi mở, Eight of Pentacles (Upright) — Sự tự tin bền vững nhất được xây từ năng lực thực chất qua từng giờ luyện tập. Giữ nhịp thực hành đều đặn mỗi ngày và trân trọng từng bước tiến nhỏ."
+                        "meaning_vi": "Tại vị trí Nội tâm, Eight of Pentacles (Upright) — Sự tự tin bền vững nhất được xây từ năng lực thực chất qua từng giờ luyện tập. Cần sự tập trung, kiên trì và trau chuốt từng bước nhỏ."
                     }
                 ]
             },
             "enhanced_v22_production": {
                 "interpreter_version": "enhanced-offline-2.3",
                 "knowledge_base_version": "2.3.0",
-                "overall_synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Cảm xúc & Phát triển trong bối cảnh Mất phương hướng (Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại.), bối cảnh The Hermit đang chạm vào nút thắt Three of Swords, từ đó Eight of Pentacles đề xuất một hướng tiếp cận trực tiếp để tháo gỡ.",
-                "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
-                "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                "overall_synthesis": "Nhìn qua ba chiều Tâm trí – Thân thể – Nội tâm về chủ đề Cảm xúc & Phát triển trong bối cảnh Mất phương hướng (Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại.), dòng suy nghĩ The Hermit đang phản chiếu qua trải nghiệm thể chất Three of Swords, và điểm tựa giá trị Eight of Pentacles giúp bạn giữ được sự cân bằng bên trong.",
+                "suggested_action": "Sau một biến cố lớn, bạn có thể ghi lại ba điều nhỏ vẫn đang nâng đỡ mình mỗi ngày, từ giấc ngủ, bữa ăn đến những người vẫn ở cạnh lắng nghe.",
+                "reflection_prompt": "Nếu một người bạn thân đang mang nỗi buồn giống hệt bạn lúc này, bạn sẽ nói với họ câu an ủi dịu dàng nào trước tiên?",
                 "positions": [
                     {
-                        "position_en": "Situation",
-                        "position_vi": "Tình huống",
+                        "position_en": "Mind",
+                        "position_vi": "Tâm trí",
                         "card_id": "major_09",
                         "card_name_en": "The Hermit",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Tại vị trí Tình huống, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu nhu cầu lắng lại chiêm nghiệm và tự đối thoại bình tĩnh. Thu mình lại một quãng vừa đủ để tự đối chiếu giống việc cầm ngọn đèn nhỏ soi từng bước chân; sự rõ ràng nảy nở khi bạn không còn vội chạy theo nhịp đám đông."
+                        "meaning_vi": "Tại vị trí Tâm trí, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu nhu cầu lắng lại chiêm nghiệm và tự đối thoại bình tĩnh. Thu mình lại một quãng vừa đủ để tự đối chiếu giống việc cầm ngọn đèn nhỏ soi từng bước chân; sự rõ ràng nảy nở khi bạn không còn vội chạy theo nhịp đám đông."
                     },
                     {
-                        "position_en": "Challenge",
-                        "position_vi": "Thử thách",
+                        "position_en": "Body",
+                        "position_vi": "Thân thể",
                         "card_id": "swords_03",
                         "card_name_en": "Three of Swords",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Khi ghép thêm mảnh ghép này vào bức tranh chung, ở vị trí Thử thách, Three of Swords (Reversed) — Vượt qua sự thật khó nghe giúp bạn trưởng thành và thực tế hơn. Kéo dài nỗi đau bằng tự trách hoặc khép kín phòng bị. Ở chiều Reversed, thông điệp nghiêng về sự rà soát chậm rãi và tháo gỡ điểm vướng mắc từ bên trong. Lúc cảm thấy mất phương hướng, thay vì cố nhìn bản đồ cả năm năm tới, hãy thu gọn tiêu cự về một việc mang lại cảm giác rõ ràng ngay tuần này."
+                        "meaning_vi": "Khi ghép thêm mảnh ghép này vào bức tranh chung, ở vị trí Thân thể, Three of Swords (Reversed) — Vượt qua sự thật khó nghe giúp bạn trưởng thành và thực tế hơn. Cảm giác đau lòng hoặc đối diện sự thật khó chịu đang cần được nâng niu. Ở chiều Reversed, thông điệp nghiêng về sự rà soát chậm rãi và tháo gỡ điểm vướng mắc từ bên trong. Lúc cảm thấy mất phương hướng, thay vì cố nhìn bản đồ cả năm năm tới, hãy thu gọn tiêu cự về một việc mang lại cảm giác rõ ràng ngay tuần này."
                     },
                     {
-                        "position_en": "Advice",
-                        "position_vi": "Gợi mở",
+                        "position_en": "Spirit",
+                        "position_vi": "Nội tâm",
                         "card_id": "pentacles_08",
                         "card_name_en": "Eight of Pentacles",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Khi đặt cạnh vị trí trước đó, ở vị trí Gợi mở, Eight of Pentacles (Upright) — Sự tự tin bền vững nhất được xây từ năng lực thực chất qua từng giờ luyện tập. Giữ nhịp thực hành đều đặn mỗi ngày và trân trọng từng bước tiến nhỏ. Sự tiến bộ bền bỉ đến từ lặp lại có chủ đích những kỹ năng cốt lõi mỗi ngày, giữ thái độ kiên nhẫn của người thợ chăm chút từng chi tiết nhỏ."
+                        "meaning_vi": "Khi đặt cạnh vị trí trước đó, ở vị trí Nội tâm, Eight of Pentacles (Upright) — Sự tự tin bền vững nhất được xây từ năng lực thực chất qua từng giờ luyện tập. Cần sự tập trung, kiên trì và trau chuốt từng bước nhỏ. Sự tiến bộ bền bỉ đến từ lặp lại có chủ đích những kỹ năng cốt lõi mỗi ngày, giữ thái độ kiên nhẫn của người thợ chăm chút từng chi tiết nhỏ."
                     }
                 ]
             },
             "enhanced_v22_staging_experimental": {
                 "interpreter_version": "enhanced-offline-2.3",
                 "knowledge_base_version": "2.2.0-staging-preview",
-                "overall_synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Cảm xúc & Phát triển trong bối cảnh Mất phương hướng (Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại.), bối cảnh The Hermit đang chạm vào nút thắt Three of Swords, từ đó Eight of Pentacles đề xuất một hướng tiếp cận trực tiếp để tháo gỡ.",
-                "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
-                "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+                "overall_synthesis": "Nhìn qua ba chiều Tâm trí – Thân thể – Nội tâm về chủ đề Cảm xúc & Phát triển trong bối cảnh Mất phương hướng (Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại.), dòng suy nghĩ The Hermit đang phản chiếu qua trải nghiệm thể chất Three of Swords, và điểm tựa giá trị Eight of Pentacles giúp bạn giữ được sự cân bằng bên trong.",
+                "suggested_action": "Sau một biến cố lớn, bạn có thể ghi lại ba điều nhỏ vẫn đang nâng đỡ mình mỗi ngày, từ giấc ngủ, bữa ăn đến những người vẫn ở cạnh lắng nghe.",
+                "reflection_prompt": "Nếu một người bạn thân đang mang nỗi buồn giống hệt bạn lúc này, bạn sẽ nói với họ câu an ủi dịu dàng nào trước tiên?",
                 "positions": [
                     {
-                        "position_en": "Situation",
-                        "position_vi": "Tình huống",
+                        "position_en": "Mind",
+                        "position_vi": "Tâm trí",
                         "card_id": "major_09",
                         "card_name_en": "The Hermit",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Tại vị trí Tình huống, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu nhu cầu lắng lại chiêm nghiệm và tự đối thoại bình tĩnh. Thu mình lại một quãng vừa đủ để tự đối chiếu giống việc cầm ngọn đèn nhỏ soi từng bước chân; sự rõ ràng nảy nở khi bạn không còn vội chạy theo nhịp đám đông."
+                        "meaning_vi": "Tại vị trí Tâm trí, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu nhu cầu lắng lại chiêm nghiệm và tự đối thoại bình tĩnh. Thu mình lại một quãng vừa đủ để tự đối chiếu giống việc cầm ngọn đèn nhỏ soi từng bước chân; sự rõ ràng nảy nở khi bạn không còn vội chạy theo nhịp đám đông."
                     },
                     {
-                        "position_en": "Challenge",
-                        "position_vi": "Thử thách",
+                        "position_en": "Body",
+                        "position_vi": "Thân thể",
                         "card_id": "swords_03",
                         "card_name_en": "Three of Swords",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Khi dịch chuyển ánh nhìn sang lá tiếp theo, ở vị trí Thử thách, Three of Swords (Reversed) — Vượt qua sự thật khó nghe giúp bạn trưởng thành và thực tế hơn. Kéo dài nỗi đau bằng tự trách hoặc khép kín phòng bị. Ở chiều Reversed, thông điệp nghiêng về sự rà soát chậm rãi và tháo gỡ điểm vướng mắc từ bên trong. Khi Three of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận."
+                        "meaning_vi": "Khi dịch chuyển ánh nhìn sang lá tiếp theo, ở vị trí Thân thể, Three of Swords (Reversed) — Vượt qua sự thật khó nghe giúp bạn trưởng thành và thực tế hơn. Cảm giác đau lòng hoặc đối diện sự thật khó chịu đang cần được nâng niu. Ở chiều Reversed, thông điệp nghiêng về sự rà soát chậm rãi và tháo gỡ điểm vướng mắc từ bên trong. Cơ thể và tâm trí luôn gửi tín hiệu trước khi bạn thực sự quá tải; hạ bớt một kỳ vọng không cấp bách hôm nay là lựa chọn khôn ngoan."
                     },
                     {
-                        "position_en": "Advice",
-                        "position_vi": "Gợi mở",
+                        "position_en": "Spirit",
+                        "position_vi": "Nội tâm",
                         "card_id": "pentacles_08",
                         "card_name_en": "Eight of Pentacles",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Mở rộng ra lớp nghĩa kế cận, ở vị trí Gợi mở, Eight of Pentacles (Upright) — Sự tự tin bền vững nhất được xây từ năng lực thực chất qua từng giờ luyện tập. Giữ nhịp thực hành đều đặn mỗi ngày và trân trọng từng bước tiến nhỏ. Sự tiến bộ bền bỉ đến từ lặp lại có chủ đích những kỹ năng cốt lõi mỗi ngày, giữ thái độ kiên nhẫn của người thợ chăm chút từng chi tiết nhỏ."
+                        "meaning_vi": "Mở rộng ra lớp nghĩa kế cận, ở vị trí Nội tâm, Eight of Pentacles (Upright) — Sự tự tin bền vững nhất được xây từ năng lực thực chất qua từng giờ luyện tập. Cần sự tập trung, kiên trì và trau chuốt từng bước nhỏ. Sự tiến bộ bền bỉ đến từ lặp lại có chủ đích những kỹ năng cốt lõi mỗi ngày, giữ thái độ kiên nhẫn của người thợ chăm chút từng chi tiết nhỏ."
                     }
                 ]
             }
@@ -334,8 +334,8 @@
                 "interpreter_version": "enhanced-offline-2.3",
                 "knowledge_base_version": "2.3.0",
                 "overall_synthesis": "Nhìn xuyên suốt dòng thời gian về Gia đình (xoay quanh CV, công việc) trong bối cảnh Bất đồng quan điểm (Tôn trọng sự khác biệt thế hệ, giữ sự điềm tĩnh và bảo vệ ranh giới cảm xúc cá nhân.), nền tảng từ The Emperor đang dẫn tới điểm tựa Five of Cups, còn Temperance chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Tính kỷ luật và cấu trúc được cân bằng bởi sự mềm dẻo, điều độ trong cách ứng xử.",
-                "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
-                "reflection_prompt": "Khi đặt mình vào hoàn cảnh của người thân, điều gì khiến họ có phản ứng như vậy?",
+                "suggested_action": "Khi khác biệt thế hệ khiến bạn mệt mỏi, hãy giữ giọng nói nhẹ nhàng nhưng nhất quán về điều bạn tự chịu trách nhiệm, tránh tranh cãi kéo dài lúc đang nóng.",
+                "reflection_prompt": "Trong mối quan hệ gia đình này, bạn đang chờ lời xin lỗi trọn vẹn hay chỉ cần một nhịp cầu nhỏ để cả hai dễ thở hơn?",
                 "positions": [
                     {
                         "position_en": "Past",
@@ -367,7 +367,7 @@
                 "interpreter_version": "enhanced-offline-2.3",
                 "knowledge_base_version": "2.2.0-staging-preview",
                 "overall_synthesis": "Nhìn xuyên suốt dòng thời gian về Gia đình (xoay quanh CV, công việc) trong bối cảnh Bất đồng quan điểm (Tôn trọng sự khác biệt thế hệ, giữ sự điềm tĩnh và bảo vệ ranh giới cảm xúc cá nhân.), nền tảng từ The Emperor đang dẫn tới điểm tựa Five of Cups, còn Temperance chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Tính kỷ luật và cấu trúc được cân bằng bởi sự mềm dẻo, điều độ trong cách ứng xử.",
-                "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
+                "suggested_action": "Khi khác biệt thế hệ khiến bạn mệt mỏi, hãy giữ giọng nói nhẹ nhàng nhưng nhất quán về điều bạn tự chịu trách nhiệm, tránh tranh cãi kéo dài lúc đang nóng.",
                 "reflection_prompt": "Khi đặt mình vào hoàn cảnh của người thân, điều gì khiến họ có phản ứng như vậy?",
                 "positions": [
                     {

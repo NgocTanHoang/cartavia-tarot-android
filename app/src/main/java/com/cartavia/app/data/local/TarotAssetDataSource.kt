@@ -95,6 +95,9 @@ private data class CuratedPromptDto(
     val id: String,
     val concepts: List<String> = emptyList(),
     val focus: List<String> = emptyList(),
+    val scenarios: List<String> = emptyList(),
+    val intents: List<String> = emptyList(),
+    @SerialName("applicable_cards") val applicableCards: List<String> = emptyList(),
     @SerialName("text_vi") val textVi: String,
     val version: String = "1.0.0",
     @SerialName("review_status") val reviewStatus: String = "APPROVED"
@@ -111,6 +114,9 @@ private data class CuratedActionDto(
     val id: String,
     val concepts: List<String> = emptyList(),
     val focus: List<String> = emptyList(),
+    val scenarios: List<String> = emptyList(),
+    val intents: List<String> = emptyList(),
+    @SerialName("applicable_cards") val applicableCards: List<String> = emptyList(),
     @SerialName("text_vi") val textVi: String,
     val version: String = "1.0.0",
     @SerialName("review_status") val reviewStatus: String = "APPROVED"
@@ -182,11 +188,35 @@ class TarotAssetDataSource @Inject constructor(
         )
 
         val curatedPrompts = decodeOptional<ReflectionPromptsCatalogDto>(ASSET_PROMPTS_PATH)?.prompts
-            ?.map { CuratedPromptSpec(it.id, it.concepts, it.focus, it.textVi, it.version, it.reviewStatus) }
+            ?.map {
+                CuratedPromptSpec(
+                    id = it.id,
+                    concepts = it.concepts,
+                    focus = it.focus,
+                    scenarios = it.scenarios,
+                    intents = it.intents,
+                    applicableCards = it.applicableCards,
+                    textVi = it.textVi,
+                    version = it.version,
+                    reviewStatus = it.reviewStatus
+                )
+            }
             .orEmpty()
 
         val curatedActions = decodeOptional<SuggestedActionsCatalogDto>(ASSET_ACTIONS_PATH)?.actions
-            ?.map { CuratedActionSpec(it.id, it.concepts, it.focus, it.textVi, it.version, it.reviewStatus) }
+            ?.map {
+                CuratedActionSpec(
+                    id = it.id,
+                    concepts = it.concepts,
+                    focus = it.focus,
+                    scenarios = it.scenarios,
+                    intents = it.intents,
+                    applicableCards = it.applicableCards,
+                    textVi = it.textVi,
+                    version = it.version,
+                    reviewStatus = it.reviewStatus
+                )
+            }
             .orEmpty()
 
         val nlpLexicon = VietnameseNlpLexicon(

@@ -16,13 +16,13 @@
     "invalid_references": []
   },
   "corpus_counts": {
-    "spreads": 4,
+    "spreads": 5,
     "scenarios": 19,
     "intents": 7,
     "emotions": 8,
     "narrative_fragments": 196,
-    "reflection_prompts": 30,
-    "suggested_actions": 30,
+    "reflection_prompts": 62,
+    "suggested_actions": 90,
     "transitions_total": 56,
     "combination_rules": 4
   },
@@ -30,28 +30,28 @@
     "by_focus": {
       "GENERAL": {
         "fragments": 180,
-        "prompts": 11,
-        "actions": 14
+        "prompts": 21,
+        "actions": 18
       },
       "LOVE": {
         "fragments": 175,
-        "prompts": 10,
-        "actions": 10
+        "prompts": 18,
+        "actions": 28
       },
       "CAREER": {
         "fragments": 179,
-        "prompts": 17,
-        "actions": 14
+        "prompts": 23,
+        "actions": 30
       },
       "FAMILY": {
         "fragments": 174,
-        "prompts": 9,
-        "actions": 10
+        "prompts": 13,
+        "actions": 23
       },
       "PERSONAL_GROWTH": {
         "fragments": 176,
-        "prompts": 12,
-        "actions": 13
+        "prompts": 16,
+        "actions": 25
       }
     },
     "by_spread_position_fragments": {
@@ -71,24 +71,24 @@
       "SELF_REFLECTION": 13
     },
     "by_scenario_fragments": {
-      "family_celebration": 0,
-      "love_conflict": 2,
-      "career_promotion": 2,
-      "family_disagreement": 2,
-      "growth_new_beginning": 2,
-      "love_breakup": 2,
-      "family_reconciliation": 2,
-      "love_first_date": 2,
-      "career_interview": 2,
       "career_pivot": 0,
-      "growth_overcoming": 0,
+      "career_promotion": 2,
+      "family_reconciliation": 2,
+      "family_celebration": 0,
       "love_reconciliation": 1,
+      "family_disagreement": 2,
+      "growth_sadness": 3,
+      "love_breakup": 2,
       "love_proposal": 1,
       "love_long_distance": 2,
-      "career_job_search": 3,
-      "growth_sadness": 3,
       "growth_lost_direction": 2,
+      "growth_overcoming": 0,
+      "love_first_date": 2,
+      "career_job_search": 3,
+      "love_conflict": 2,
       "family_care_distance": 0,
+      "growth_new_beginning": 2,
+      "career_interview": 2,
       "career_colleague_conflict": 2
     },
     "by_emotion_fragments": {
@@ -117,8 +117,8 @@
     "missing_metadata": [],
     "review_status_breakdown": {
       "fragment:APPROVED": 196,
-      "prompt:APPROVED": 30,
-      "action:APPROVED": 30
+      "prompt:APPROVED": 62,
+      "action:APPROVED": 90
     },
     "unapproved_in_production_count": 0
   },

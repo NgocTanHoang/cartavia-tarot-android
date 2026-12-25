@@ -7,21 +7,21 @@
 - **Controlled Concepts:** 48
 - **Knowledge Graph Upright / Reversed:** 78/78 | 78/78
 - **Explicit Card Relationships:** 72
-- **Spreads:** 4 | **Scenarios:** 19 | **Intents:** 7 | **Emotions:** 8
+- **Spreads:** 5 | **Scenarios:** 19 | **Intents:** 7 | **Emotions:** 8
 - **Narrative Fragments:** 196
-- **Reflection Prompts:** 30
-- **Suggested Actions:** 30
+- **Reflection Prompts:** 62
+- **Suggested Actions:** 90
 - **Transitions:** 56
 
 ## 2. Coverage theo ReadingFocus
 
 | ReadingFocus | Fragments | Reflection Prompts | Suggested Actions |
 |---|---:|---:|---:|
-| `GENERAL` | 180 | 11 | 14 |
-| `LOVE` | 175 | 10 | 10 |
-| `CAREER` | 179 | 17 | 14 |
-| `FAMILY` | 174 | 9 | 10 |
-| `PERSONAL_GROWTH` | 176 | 12 | 13 |
+| `GENERAL` | 180 | 21 | 18 |
+| `LOVE` | 175 | 18 | 28 |
+| `CAREER` | 179 | 23 | 30 |
+| `FAMILY` | 174 | 13 | 23 |
+| `PERSONAL_GROWTH` | 176 | 16 | 25 |
 
 ## 3. Coverage theo Spread Position (Fragments)
 
