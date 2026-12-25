@@ -38,17 +38,31 @@ class OfflineContentRetriever @Inject constructor(
         packet: ReadingContextPacket,
         fallbackAction: String
     ): String {
+        // For Daily Draw or broad General readings with no user question, prefer the drawn card's curated action
+        if (packet.drawnCards.size == 1 &&
+            packet.userQuestionVi.isBlank() &&
+            packet.scenario == null &&
+            packet.focus == com.cartavia.app.domain.engine.ReadingFocus.GENERAL
+        ) {
+            return fallbackAction
+        }
         val recentActions = packet.personalizationContext?.recentActionTexts.orEmpty().toSet()
         val focusName = packet.focus.name
-        val candidates = packet.knowledgeBase.curatedActions
+        val approved = packet.knowledgeBase.curatedActions
             .filter { it.reviewStatus.equals("APPROVED", ignoreCase = true) && it.textVi !in recentActions }
-            .sortedWith(
-                compareByDescending<CuratedActionSpec> { act ->
-                    val focusHit = if (focusName in act.focus) 2 else 0
-                    val conceptHits = act.concepts.count { it in concepts }
-                    focusHit + conceptHits
-                }.thenBy { it.id }
-            )
+        val exactFocus = approved.filter { focusName in it.focus }
+        val pool = if (exactFocus.isNotEmpty()) {
+            exactFocus
+        } else {
+            approved.filter { "GENERAL" in it.focus || it.focus.isEmpty() }
+        }
+        val candidates = pool.sortedWith(
+            compareByDescending<CuratedActionSpec> { act ->
+                val conceptHits = act.concepts.count { it in concepts }
+                val focusStrict = if (act.focus == listOf(focusName)) 1 else 0
+                conceptHits * 2 + focusStrict
+            }.thenBy { it.id }
+        )
         val chosen = candidates.firstOrNull()?.textVi
         return if (!chosen.isNullOrBlank()) chosen else fallbackAction
     }
@@ -58,17 +72,30 @@ class OfflineContentRetriever @Inject constructor(
         packet: ReadingContextPacket,
         fallbackPrompt: String
     ): String {
+        if (packet.drawnCards.size == 1 &&
+            packet.userQuestionVi.isBlank() &&
+            packet.scenario == null &&
+            packet.focus == com.cartavia.app.domain.engine.ReadingFocus.GENERAL
+        ) {
+            return fallbackPrompt
+        }
         val recentPrompts = packet.personalizationContext?.recentPromptTexts.orEmpty().toSet()
         val focusName = packet.focus.name
-        val candidates = packet.knowledgeBase.curatedPrompts
+        val approved = packet.knowledgeBase.curatedPrompts
             .filter { it.reviewStatus.equals("APPROVED", ignoreCase = true) && it.textVi !in recentPrompts }
-            .sortedWith(
-                compareByDescending<CuratedPromptSpec> { prm ->
-                    val focusHit = if (focusName in prm.focus) 2 else 0
-                    val conceptHits = prm.concepts.count { it in concepts }
-                    focusHit + conceptHits
-                }.thenBy { it.id }
-            )
+        val exactFocus = approved.filter { focusName in it.focus }
+        val pool = if (exactFocus.isNotEmpty()) {
+            exactFocus
+        } else {
+            approved.filter { "GENERAL" in it.focus || it.focus.isEmpty() }
+        }
+        val candidates = pool.sortedWith(
+            compareByDescending<CuratedPromptSpec> { prm ->
+                val conceptHits = prm.concepts.count { it in concepts }
+                val focusStrict = if (prm.focus == listOf(focusName)) 1 else 0
+                conceptHits * 2 + focusStrict
+            }.thenBy { it.id }
+        )
         val chosen = candidates.firstOrNull()?.textVi
         return if (!chosen.isNullOrBlank()) chosen else fallbackPrompt
     }

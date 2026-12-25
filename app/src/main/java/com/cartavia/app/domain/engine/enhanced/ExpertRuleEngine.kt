@@ -41,7 +41,8 @@ class ExpertRuleEngine @Inject constructor() {
                     (frag.applicableCards.isEmpty() || drawn.card.id in frag.applicableCards) &&
                     (frag.orientation == null || frag.orientation.equals(orientationName, ignoreCase = true)) &&
                     (frag.focus.isEmpty() || focusName in frag.focus) &&
-                    (frag.position.isEmpty() || posRole in frag.position)
+                    (frag.position.isEmpty() || posRole in frag.position) &&
+                    (frag.scenario.isEmpty() || (scenarioId != null && scenarioId in frag.scenario))
             }
             .map { frag ->
                 val score = computeNormalizedScore(

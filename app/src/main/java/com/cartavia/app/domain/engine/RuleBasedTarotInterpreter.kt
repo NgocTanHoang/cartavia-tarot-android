@@ -114,12 +114,17 @@ class RuleBasedTarotInterpreter @Inject constructor(
             else -> card.positionNuances.present
         }
 
-        val openingTemplate = pickUnusedOpening(
-            sectionKey = "spread_position",
-            kb = packet.knowledgeBase,
-            usedOpenings = usedOpenings,
-            fallback = "Tại vị trí ${position.labelVi},"
-        ).replace("{slot_label_vi}", position.labelVi)
+        val isSingleCard = packet.drawnCards.size == 1
+        val openingTemplate = if (isSingleCard) {
+            ""
+        } else {
+            pickUnusedOpening(
+                sectionKey = "spread_position",
+                kb = packet.knowledgeBase,
+                usedOpenings = usedOpenings,
+                fallback = "Tại vị trí ${position.labelVi},"
+            ).replace("{slot_label_vi}", position.labelVi)
+        }
 
         val reversedNote = if (isReversed) {
             " (Chiều Reversed nhấn mạnh sự tự quan sát bên trong, nhịp chậm lại hoặc điểm cần điều chỉnh nhẹ nhàng, không phải điềm xấu cố định.)"
@@ -134,8 +139,10 @@ class RuleBasedTarotInterpreter @Inject constructor(
         }
 
         val composedMeaning = buildString {
-            append(openingTemplate)
-            append(" ")
+            if (openingTemplate.isNotBlank()) {
+                append(openingTemplate)
+                append(" ")
+            }
             append(card.nameEn)
             append(" (")
             append(orientationLabel)
@@ -232,7 +239,25 @@ class RuleBasedTarotInterpreter @Inject constructor(
             ?.framingVi
             ?: "Tỷ lệ ${packet.uprightCount}/${packet.drawnCards.size} lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong."
 
-        val leadCard = reflections.firstOrNull()?.drawnCard?.card?.nameEn ?: "trải bài"
+        val leadCard = reflections.firstOrNull()?.drawnCard?.card?.nameEn ?: "lá bài"
+
+        if (packet.drawnCards.size == 1) {
+            val isDailyDraw = packet.userQuestionVi.isBlank() &&
+                packet.scenario == null &&
+                packet.focus == ReadingFocus.GENERAL
+            return buildString {
+                if (isDailyDraw) {
+                    append("Với lá $leadCard hôm nay, hãy giữ nhịp quan sát nhẹ nhàng qua những việc đời thường thay vì vội kết luận.")
+                } else {
+                    append("Với chủ đề $topicVi hôm nay, lá $leadCard đặt ra một góc nhìn tập trung")
+                    append(scenarioPart)
+                    append(".")
+                }
+                append(probePart)
+                append(" ")
+                append(trajectoryRuleText)
+            }.trim()
+        }
 
         return buildString {
             append(contextOpening)

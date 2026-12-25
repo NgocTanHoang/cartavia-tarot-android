@@ -30,7 +30,7 @@ data class ReadingInterpretation(
     val journalPromptsVi: List<String>,
     val engineSourceLabel: String = OFFLINE_SOURCE_LABEL,
     val interpreterVersion: String = "rule-based-1.0",
-    val knowledgeBaseVersion: String = "2.1.0"
+    val knowledgeBaseVersion: String = "2.3.0"
 ) {
     /** Backward-compatible alias for overallSynthesis. */
     val synthesisVi: String
