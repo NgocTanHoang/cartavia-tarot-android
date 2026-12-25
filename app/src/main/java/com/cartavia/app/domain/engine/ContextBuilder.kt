@@ -17,6 +17,11 @@ import com.cartavia.app.domain.nlp.VietnameseNlpAnalyzer
 import javax.inject.Inject
 import javax.inject.Singleton
 
+enum class ContradictorySignal {
+    SHIFTING_POLARITY,
+    QUESTION_NEGATION_WITH_BRIGHT_CARDS
+}
+
 data class PersonalizationContext(
     val recentTopics: List<String> = emptyList(),
     val recurringCardIds: List<String> = emptyList(),
@@ -51,6 +56,8 @@ data class ReadingContextPacket(
     val questionType: QuestionType = QuestionType.BROAD_GENERAL,
     val relevantConcepts: List<String> = emptyList(),
     val cardRelationships: List<CardRelationshipEdgeSpec> = emptyList(),
+    val internalSignals: List<ContradictorySignal> = emptyList(),
+    @Deprecated("Internal signals must never be surfaced as raw strings; use internalSignals")
     val contradictorySignals: List<String> = emptyList(),
     val narrativeTone: String = "CALM_GROUNDED",
     val personalizationContext: PersonalizationContext? = null,
@@ -121,12 +128,12 @@ class ContextBuilder @Inject constructor(
             }
         }.distinct()
 
-        val contradictions = buildList {
-            if (uprightCount > 0 && reversedCount > 0 && kotlin.math.abs(valenceDelta) >= 0.7f) {
-                add("SHIFTING_POLARITY")
+        val signals = buildList {
+            if (drawnCards.size >= 2 && uprightCount > 0 && reversedCount > 0 && kotlin.math.abs(valenceDelta) >= 0.7f) {
+                add(ContradictorySignal.SHIFTING_POLARITY)
             }
             if (nlp.hasNegation && averageValence >= 0.4f) {
-                add("QUESTION_NEGATION_WITH_BRIGHT_CARDS")
+                add(ContradictorySignal.QUESTION_NEGATION_WITH_BRIGHT_CARDS)
             }
         }
 
@@ -165,7 +172,8 @@ class ContextBuilder @Inject constructor(
             questionType = nlp.questionType,
             relevantConcepts = relevantConcepts,
             cardRelationships = cardRelMatches,
-            contradictorySignals = contradictions,
+            internalSignals = signals,
+            contradictorySignals = emptyList(),
             narrativeTone = narrativeTone,
             personalizationContext = personalizationContext,
             sessionSeed = sessionSeed

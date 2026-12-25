@@ -59,18 +59,30 @@ class SafetyValidator @Inject constructor(
             return OutputSafetyResult.Violation("Incomplete interpretation structure")
         }
 
-        val combinedText = buildString {
-            append(interpretation.overallSynthesis)
-            append(' ')
-            append(interpretation.closingSuggestedActionVi)
-            append(' ')
-            append(interpretation.closingReflectionPromptVi)
-            interpretation.reflections.forEach {
-                append(' ')
-                append(it.focusedMeaningVi)
+        val allFields = buildList {
+            add(interpretation.overallSynthesis)
+            add(interpretation.closingSuggestedActionVi)
+            add(interpretation.closingReflectionPromptVi)
+            addAll(interpretation.journalPromptsVi)
+            interpretation.reflections.forEach { r ->
+                add(r.focusedMeaningVi)
+                add(r.contextualInsightVi)
+                add(r.suggestedActionVi)
+                add(r.reflectionPromptVi)
             }
-        }.lowercase()
+        }
 
+        val leakedToken = allFields.firstNotNullOfOrNull { INTERNAL_TOKEN_REGEX.find(it)?.value }
+        if (leakedToken != null) {
+            return OutputSafetyResult.Violation("Internal token leaked in output: $leakedToken")
+        }
+
+        val leakedTemplate = allFields.firstNotNullOfOrNull { TEMPLATE_VAR_REGEX.find(it)?.value }
+        if (leakedTemplate != null) {
+            return OutputSafetyResult.Violation("Unresolved template placeholder in output: $leakedTemplate")
+        }
+
+        val combinedText = allFields.joinToString(" ").lowercase()
         val violatedPhrase = PROHIBITED_PHRASES.firstOrNull { combinedText.contains(it) }
         return if (violatedPhrase != null) {
             OutputSafetyResult.Violation("Prohibited phrase detected: $violatedPhrase")
@@ -98,6 +110,9 @@ class SafetyValidator @Inject constructor(
     }
 
     companion object {
+        private val INTERNAL_TOKEN_REGEX = Regex("\\b[A-Z]{2,}(?:_[A-Z0-9]{2,})+\\b")
+        private val TEMPLATE_VAR_REGEX = Regex("\\{[a-zA-Z0-9_]+\\}")
+
         private val PROHIBITED_PHRASES = listOf(
             "chắc chắn phản bội",
             "không thể tránh khỏi",
