@@ -1,0 +1,539 @@
+{
+  "broken_vs_fixed_probe": {
+    "broken_flags": "--temp 0.3 --no-conversation --no-display-prompt --jinja",
+    "broken_output": "**ĐỀ_VỀ_THIẾ_TÁT**\n\n**ĐỀ_VỀ_THIẾ_TÁT**\n\n**ĐỀ_VỀ_THIẾ_TÁT**\n\n**ĐỀ_VỀ_THIẾ_TÁT**\n\n**ĐỀ_VỀ_THIẾ_TÁT**\n\n**ĐỀ_VỀ_THIẾ_TÁT**\n\n**ĐỀ_VỀ_THIẾ_TÁT**\n\n**ĐỀ_VỀ_",
+    "fixed_flags": "--temp 0.3 --repeat-penalty 1.1 -cnv -st --jinja --simple-io --verbose-prompt --no-display-prompt",
+    "fixed_output": "[end of text]",
+    "fixed_verbose_head": "warning: no usable GPU found, --gpu-layers option will be ignored\nwarning: one possible reason is that llama.cpp was compiled without GPU support\nwarning: consult docs/build.md for compilation instructions\n0.00.007.077 I llama_completion: llama backend init\n0.00.007.137 I llama_completion: load the model and apply lora adapter, if any\n0.00.793.249 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden\n0.01.418.558 I cmn          init: llama threadpool init, n_threads = 4\n0.01.476.175 W *** User-specified prompt will pre-start conversation, did you mean to set --system-prompt (-sys) instead?\n0.01.493.653 I llama_completion: chat template example:\n<start_of_turn>user\nYou are a helpful assistant\n\nHello<end_of_turn>\n<start_of_turn>model\nHi there<end_of_turn>\n<start_of_turn>user\nHow are you?<end_of_turn>\n<start_of_turn>model\n\n0.01.493.670 I \n0.01.493.845 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | LLAMAFILE = 1 | REPACK = 1 | \n0.01.493.846 I \n0.01.507.401 I llama_completion: prompt: 'TASK:VI_SYNTHESIS\nFOCUS:GENERAL\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:ONE\nONE:The Fool|R|Tạm rời màn hình và hít thở sâu đều đặn giúp đầu óc giữ được sự minh mẫn, bớt căng thẳng\nTHEME:Suy ngẫm tổng quan\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH\nHãy chuyển kế hoạch nội dung Tarot trên thành một đoạn tổng hợp ngắn (3-4 câu) bằng tiếng Việt tự nhiên, giữ đúng tên lá bài và chiều Upright/Reversed, không đoán định mệnh.'\n0.01.507.424 I llama_completion: number of tokens in prompt = 169\n0.01.507.428 I      2 -> '<bos>'\n0.01.507.429 I    105 -> '<start_of_turn>'\n0.01.507.430 I   2364 -> 'user'\n0.01.507.431 I    107 -> '\n'\n0.01.507.432 I  81253 -> 'TASK'\n0.01.507.433 I 236787 -> ':'\n0.01.507.434 I  14031 -> 'VI'\n0.01.507.435 I 236779 -> '_'\n0.01.507.436 I 125064 -> 'SYN'\n0.01.507.438 I   4989 -> 'TH'"
+  },
+  "matrix_results": [
+    {
+      "sample_id": "R1_PLAN_01",
+      "spread": "DAILY_REFLECTION",
+      "cards": [
+        "The Fool (R)"
+      ],
+      "strategy": "A_COMPACT",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 169,
+      "generated_tokens": null,
+      "gen_tok_s": null,
+      "valid_utf8": true,
+      "has_vi_diacritics": false,
+      "repetition_loop_detected": false,
+      "output": "[end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_01",
+      "spread": "DAILY_REFLECTION",
+      "cards": [
+        "The Fool (R)"
+      ],
+      "strategy": "A_COMPACT",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 169,
+      "generated_tokens": null,
+      "gen_tok_s": null,
+      "valid_utf8": true,
+      "has_vi_diacritics": false,
+      "repetition_loop_detected": false,
+      "output": "[end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_01",
+      "spread": "DAILY_REFLECTION",
+      "cards": [
+        "The Fool (R)"
+      ],
+      "strategy": "B_NATURAL_VI",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 118,
+      "generated_tokens": 119,
+      "gen_tok_s": 41.81,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Chào mừng bạn đến với một buổi tập bài đọc Tarot Daily Reflection!\n\nTrong ngày hôm nay, tôi muốn chia sẻ một vài suy nghĩ sâu sắc về những điều đang trỗi ra trong cuộc sống của chúng ta. Những lời nói, những hành động, những cảm xúc... chúng ta thường không thể kiểm soát được, nhưng chúng ta có thể cố gắng để chúng trở lại.\n\nHãy nhớ rằng, sự minh mẫn là một phần quan trọng của tâm trí, và nó giúp chúng ta vượt qua những khó khăn và tìm thấy niềm vui trong cuộc sống. Hãy dành thời gian để suy"
+    },
+    {
+      "sample_id": "R1_PLAN_01",
+      "spread": "DAILY_REFLECTION",
+      "cards": [
+        "The Fool (R)"
+      ],
+      "strategy": "B_NATURAL_VI",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 118,
+      "generated_tokens": 119,
+      "gen_tok_s": 41.93,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Chào mừng bạn đến với một buổi tập bài đọc Tarot Daily Reflection!\n\nTrong ngày hôm nay, tôi muốn chia sẻ một vài suy nghĩ sâu sắc về những điều đã qua và những gì chúng ta đang đối mặt. Hãy dành thời gian để suy ngẫm về những trải nghiệm cá nhân, những cảm xúc và những suy nghĩ của bạn.\n\nHãy nhớ rằng, mỗi người có một câu trả lời riêng biệt, và những suy nghĩ của bạn có thể thay đổi cách nhìn nhận thế giới xung quanh. Hãy chấp nhận những điều không hoàn hảo và tìm kiếm những điều tích cực trong cuộc"
+    },
+    {
+      "sample_id": "R1_PLAN_01",
+      "spread": "DAILY_REFLECTION",
+      "cards": [
+        "The Fool (R)"
+      ],
+      "strategy": "C_ONE_SHOT",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 269,
+      "generated_tokens": 69,
+      "gen_tok_s": 35.79,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": true,
+      "output": "**TASK:** VI_SYNTHESIS\n\n**FOCUS:** GENERAL\n\n**INTENT:**UNKNOWN\n\n**EMOTION:** CALM\n\n**SPREAD:** ONE\n\n**ONE:** The Fool | R | Tạm rời màn hình và hít thở sâu đều đặn giúp đầu óc giữ được sự minh mẫn, bớt căng thẳng [end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_01",
+      "spread": "DAILY_REFLECTION",
+      "cards": [
+        "The Fool (R)"
+      ],
+      "strategy": "C_ONE_SHOT",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 269,
+      "generated_tokens": 69,
+      "gen_tok_s": 36.0,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": true,
+      "output": "**TASK:** VI_SYNTHESIS\n\n**FOCUS:** GENERAL\n\n**INTENT:**UNKNOWN\n\n**EMOTION:** CALM\n\n**SPREAD:** ONE\n\n**ONE:** The Fool | R | Tạm rời màn hình và hít thở sâu đều đặn giúp đầu óc giữ được sự minh mẫn, bớt căng thẳng [end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_02",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "The Chariot (U)",
+        "Judgement (U)",
+        "Knight of Wands (U)"
+      ],
+      "strategy": "A_COMPACT",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 273,
+      "generated_tokens": null,
+      "gen_tok_s": null,
+      "valid_utf8": true,
+      "has_vi_diacritics": false,
+      "repetition_loop_detected": false,
+      "output": "[end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_02",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "The Chariot (U)",
+        "Judgement (U)",
+        "Knight of Wands (U)"
+      ],
+      "strategy": "A_COMPACT",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 273,
+      "generated_tokens": null,
+      "gen_tok_s": null,
+      "valid_utf8": true,
+      "has_vi_diacritics": false,
+      "repetition_loop_detected": false,
+      "output": "[end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_02",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "The Chariot (U)",
+        "Judgement (U)",
+        "Knight of Wands (U)"
+      ],
+      "strategy": "B_NATURAL_VI",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 188,
+      "generated_tokens": 119,
+      "gen_tok_s": 33.99,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": true,
+      "output": "Tuyệt vời! Đây là một bài tập Tarot rất hay và phù hợp với chủ đề LOVE. Bạn đã đặt ra những câu hỏi rõ ràng và có một số lá bài gợi ý để tiếp cận được nhiều người.\n\n**Bài tập Tarot: THREE_CARD_FLOW**\n\n**Lá Bài:** The Chariot (Upright) ở vị trí Past: Trong kết nối tình cảm, lá bài gợi mở sự chân thành và đà tiến triển mạnh mẽ nhờ sự tập, Judgement (Upright) ở vị trí Present: Trong kết nối tình cảm, lá bài gợi mở"
+    },
+    {
+      "sample_id": "R1_PLAN_02",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "The Chariot (U)",
+        "Judgement (U)",
+        "Knight of Wands (U)"
+      ],
+      "strategy": "B_NATURAL_VI",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 188,
+      "generated_tokens": 119,
+      "gen_tok_s": 31.82,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Chào bạn!\n\nTôi là người biên tập Tarot, và đây là bài bản về Love. Trải bài: THREE_CARD_FLOW. Các lá bài: The Chariot (Upright) ở vị trí Past: Trong kết nối tình cảm, lá bài gợi mở sự chân thành và đà tiến triển mạnh mẽ nhờ sự tập, Judgement (Upright) ở vị trí Present: Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảnh khắc tổng kết sâu sắc, giúp, Knight of Wands (Upright) ở vị trí Future: Sự n"
+    },
+    {
+      "sample_id": "R1_PLAN_02",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "The Chariot (U)",
+        "Judgement (U)",
+        "Knight of Wands (U)"
+      ],
+      "strategy": "C_ONE_SHOT",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 373,
+      "generated_tokens": 119,
+      "gen_tok_s": 33.5,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": true,
+      "output": "Tuyệt vời! Đây là một đoạn tổng hợp rất tốt và phù hợp với yêu cầu của bạn. Nó cung cấp thông tin chi tiết, rõ ràng và có tính mạch lạc. Bạn có thể tùy chỉnh thêm các yếu tố để làm cho nó trở nên hấp dẫn hơn.\n\n**Đoạn tổng hợp:**\n\n\"The Chariot and Knight of Wands cùng xoay quanh trục chiêm nghiệm chung. Tìm hiểu / Buổi hẹn đầu.\"\n\n**Giải thích:**\n\n*   **Đoạn 1:**  Sử dụng các từ ngữ pháp và cấu trúc câu"
+    },
+    {
+      "sample_id": "R1_PLAN_02",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "The Chariot (U)",
+        "Judgement (U)",
+        "Knight of Wands (U)"
+      ],
+      "strategy": "C_ONE_SHOT",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 373,
+      "generated_tokens": 60,
+      "gen_tok_s": 33.14,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Tuyệt vời! Đây là một đoạn tổng hợp rất tốt và phù hợp với yêu cầu của bạn. Nó cung cấp thông tin cần thiết để đưa ra quyết định trong tình huống này. Bạn có thể tùy chỉnh thêm các chi tiết nhỏ để làm cho đoạn tổng hợp trở nên rõ ràng hơn. [end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_07",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Seven of Cups (U)",
+        "Six of Swords (R)",
+        "Five of Pentacles (U)"
+      ],
+      "strategy": "A_COMPACT",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 242,
+      "generated_tokens": null,
+      "gen_tok_s": null,
+      "valid_utf8": true,
+      "has_vi_diacritics": false,
+      "repetition_loop_detected": false,
+      "output": "[end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_07",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Seven of Cups (U)",
+        "Six of Swords (R)",
+        "Five of Pentacles (U)"
+      ],
+      "strategy": "A_COMPACT",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 242,
+      "generated_tokens": null,
+      "gen_tok_s": null,
+      "valid_utf8": true,
+      "has_vi_diacritics": false,
+      "repetition_loop_detected": false,
+      "output": "[end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_07",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Seven of Cups (U)",
+        "Six of Swords (R)",
+        "Five of Pentacles (U)"
+      ],
+      "strategy": "B_NATURAL_VI",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 190,
+      "generated_tokens": 119,
+      "gen_tok_s": 35.68,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": true,
+      "output": "Chào mừng bạn đến với sự tĩnh lặng của Tarot!\n\nHãy lắng nghe những lời khuyên sâu thịch từ các lá bài, mỗi lá bài mang theo những câu chuyện ẩn chứa trong những điều chưa được khám phá. Hãy đặt chúng lên bàn cân để xem liệu chúng có phù hợp với bạn hay không.\n\n**Situation:** Nhiều cơ hội hay ý tưởng dự án hấp dẫn xuất hiện, cần đặt lên bàn cân thời gian và khả.\n\n**Challenge:** Chuyển sang vai trò, dự án hoặc môi trường mới ít độc hại hơn.\n\n**Five of Pentacles (Up"
+    },
+    {
+      "sample_id": "R1_PLAN_07",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Seven of Cups (U)",
+        "Six of Swords (R)",
+        "Five of Pentacles (U)"
+      ],
+      "strategy": "B_NATURAL_VI",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 190,
+      "generated_tokens": 119,
+      "gen_tok_s": 39.28,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Chào mừng bạn đến với sự tĩnh lặng của Tarot! Trong thế giới ngày càng trở nên nhiều cơ hội và ý tưởng thú vị hơn, việc đặt lên bàn cân thời gian và khả năng là chìa khóa để khám phá những điều mới mẻ. Hãy cùng nhau tìm kiếm những lời khuyên thực tế và rèn luyện tinh thần để có thể tận dụng tối đa những cơ hội mà bạn đang gặp phải.\n\nHãy nhớ rằng, sự tĩnh lặng không chỉ là một trạng thái tâm trí, mà còn là một nguồn năng lượng mạnh mẽ cho sự sáng tạo và khả năng tư duy độc"
+    },
+    {
+      "sample_id": "R1_PLAN_07",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Seven of Cups (U)",
+        "Six of Swords (R)",
+        "Five of Pentacles (U)"
+      ],
+      "strategy": "C_ONE_SHOT",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 342,
+      "generated_tokens": 119,
+      "gen_tok_s": 33.77,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": true,
+      "output": "**TASK:** VI_SYNTHESIS\n\n**FOCUS:** CAREER_DIRECTION\n\n**INTENT:** CAREER_DIRECTION\n\n**EMOTION:** CALM\n\n**SPREAD:** SCA\n\n**SCENARIO:** Phỏng vấn\n\n**S:** Seven of Cups | U | Nhiều cơ hội hay ý tưởng dự án hấp dẫn xuất hiện, cần đặt lên bàn cân thời gian và khả\nC: Six of Swords | R | Chuyển sang vai trò, dự án hoặc môi trường mới ít độc hại hơn; mang theo kinh nghiệm thay\nA: Five of Pentacles"
+    },
+    {
+      "sample_id": "R1_PLAN_07",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Seven of Cups (U)",
+        "Six of Swords (R)",
+        "Five of Pentacles (U)"
+      ],
+      "strategy": "C_ONE_SHOT",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 342,
+      "generated_tokens": 119,
+      "gen_tok_s": 28.99,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Tuyệt vời! Bạn đã tạo ra một đoạn tổng hợp rất tốt và mạch lạc. Việc sử dụng các từ ngữ pháp và ngữ cảnh (ví dụ: \"Khoảng lặng của The Hermit\") giúp tăng tính mạch lạc và rõ ràng.\n\nBạn cũng đã nêu rõ các yếu tố cần thiết để đảm bảo sự cân bằng giữa việc khép lại giai đoạn không còn phù hợp và sự thoải mái trong công việc. Bạn đã sử dụng các từ ngữ pháp (ví dụ: \"Trải bài cho thấy bạn đang sẵn sàng khép lại giai đoạn không còn phù hợp\") để tạo"
+    },
+    {
+      "sample_id": "R1_PLAN_14",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "Death (U)",
+        "Five of Wands (U)",
+        "Four of Cups (U)"
+      ],
+      "strategy": "A_COMPACT",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 236,
+      "generated_tokens": null,
+      "gen_tok_s": null,
+      "valid_utf8": true,
+      "has_vi_diacritics": false,
+      "repetition_loop_detected": false,
+      "output": "[end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_14",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "Death (U)",
+        "Five of Wands (U)",
+        "Four of Cups (U)"
+      ],
+      "strategy": "A_COMPACT",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 236,
+      "generated_tokens": null,
+      "gen_tok_s": null,
+      "valid_utf8": true,
+      "has_vi_diacritics": false,
+      "repetition_loop_detected": false,
+      "output": "[end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_14",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "Death (U)",
+        "Five of Wands (U)",
+        "Four of Cups (U)"
+      ],
+      "strategy": "B_NATURAL_VI",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 181,
+      "generated_tokens": 119,
+      "gen_tok_s": 37.02,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Chào mừng bạn đến với những bài học sâu sắc về sự tỉnh táo và sự trưởng thành!\n\nHãy nhớ rằng, sự tỉnh táo là một hành trình dài đi qua những khó khăn, những thử thách. Nó không phải là một mục tiêu dễ dàng, mà là một hành trình đòi hỏi sự kiên nhẫn, lòng dũng cảm và sự tập trung vào những điều quan trọng hơn những điều nhỏ bé.\n\nHãy nhớ rằng, sự trưởng thành không chỉ dừng lại ở việc học cách nói chuyện, mà còn là việc nhận ra những điều bạn chưa biết, những điều bạn đang cố"
+    },
+    {
+      "sample_id": "R1_PLAN_14",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "Death (U)",
+        "Five of Wands (U)",
+        "Four of Cups (U)"
+      ],
+      "strategy": "B_NATURAL_VI",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 181,
+      "generated_tokens": 119,
+      "gen_tok_s": 39.91,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Chào mừng bạn đến với sự trân trọng sâu sắc và sự hướng dẫn của Tarot!\n\nHãy lắng nghe những lời khuyên của Tarot, nơi sự tỉnh táo và sự kiên nhẫn được giới thiệu. Hãy nhớ rằng, sự trưởng thành là một hành trình dài đi qua những thử thách, và những điều nhỏ bé thường mang lại những kết quả tốt đẹp.\n\nHãy dành thời gian để suy nghĩ về những điều bạn đang cố gắng làm, những ước mơ của bản thân, và những giá trị bạn mong muốn được phát triển. Hãy nhớ rằng, sự tỉnh táo không chỉ là"
+    },
+    {
+      "sample_id": "R1_PLAN_14",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "Death (U)",
+        "Five of Wands (U)",
+        "Four of Cups (U)"
+      ],
+      "strategy": "C_ONE_SHOT",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 336,
+      "generated_tokens": 65,
+      "gen_tok_s": 29.85,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Tuyệt vời! Bạn đã tạo ra một đoạn tổng hợp tiếng Việt ngắn và mạch lạc, tập trung vào việc khép lại giai đoạn không còn phù hợp trong công việc. Bạn đã sử dụng các từ ngữ và cấu trúc phù hợp để tạo ra một đoạn văn ngắn gọn nhưng vẫn giữ được sự rõ ràng.\n [end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_14",
+      "spread": "THREE_CARD_FLOW",
+      "cards": [
+        "Death (U)",
+        "Five of Wands (U)",
+        "Four of Cups (U)"
+      ],
+      "strategy": "C_ONE_SHOT",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 336,
+      "generated_tokens": 30,
+      "gen_tok_s": 33.14,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Tuyệt vời! Bạn đã tạo ra một đoạn tổng hợp rất tốt và phù hợp với yêu cầu. Đây là một khởi đầu rất hay!\n [end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_71",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Ace of Wands (R)",
+        "King of Wands (R)",
+        "Queen of Cups (R)"
+      ],
+      "strategy": "A_COMPACT",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 246,
+      "generated_tokens": null,
+      "gen_tok_s": null,
+      "valid_utf8": true,
+      "has_vi_diacritics": false,
+      "repetition_loop_detected": false,
+      "output": "[end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_71",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Ace of Wands (R)",
+        "King of Wands (R)",
+        "Queen of Cups (R)"
+      ],
+      "strategy": "A_COMPACT",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 246,
+      "generated_tokens": null,
+      "gen_tok_s": null,
+      "valid_utf8": true,
+      "has_vi_diacritics": false,
+      "repetition_loop_detected": false,
+      "output": "[end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_71",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Ace of Wands (R)",
+        "King of Wands (R)",
+        "Queen of Cups (R)"
+      ],
+      "strategy": "B_NATURAL_VI",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 184,
+      "generated_tokens": 119,
+      "gen_tok_s": 36.64,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Chào mừng bạn đến với sự kết nối sâu sắc và sự cân bằng trong gia đình. Trong những năm qua, chúng ta đã chứng kiến những thay đổi lớn, những trải nghiệm cá nhân sâu sắc, nhưng cũng có những dấu hiệu tích cực.\n\nTrong cuộc sống hiện tại, sự lắng nghe và sự tôn trọng là những yếu tố quan trọng để xây dựng một gia đình hạnh phúc và bền vững. Hãy nhớ rằng, mỗi người đều có những sở thích, đam mê và những giá trị riêng biệt.\n\nHãy dành thời gian cho những hoạt động nhỏ bé, những trải nghiệm cá nhân"
+    },
+    {
+      "sample_id": "R1_PLAN_71",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Ace of Wands (R)",
+        "King of Wands (R)",
+        "Queen of Cups (R)"
+      ],
+      "strategy": "B_NATURAL_VI",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 184,
+      "generated_tokens": 119,
+      "gen_tok_s": 36.47,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Chào mừng bạn đến với sự kết nối sâu sắc và sự cân bằng trong gia đình!\n\nTrong những năm qua, chúng ta đã trải qua những giai đoạn khó khăn, nhưng cũng có những cơ hội để tạo ra một thế giới ấm áp, nơi mọi người đều cảm thấy được tôn trọng và hạnh phúc.\n\nHãy nhớ rằng, sự lắng nghe của bạn là nền tảng vững chắc cho sự ổn định và sự cân bằng trong gia đình. Hãy dành thời gian để lắng nghe những suy nghĩ và cảm xúc của các thành viên, đồng thời xây dựng một môi trường nơi mọi người đều"
+    },
+    {
+      "sample_id": "R1_PLAN_71",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Ace of Wands (R)",
+        "King of Wands (R)",
+        "Queen of Cups (R)"
+      ],
+      "strategy": "C_ONE_SHOT",
+      "decoding": "GREEDY_RP11",
+      "prompt_tokens": 346,
+      "generated_tokens": 53,
+      "gen_tok_s": 33.21,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Tuyệt vời! Bạn đã tạo ra một đoạn tổng hợp tiếng Việt ngắn và mạch lạc, tập trung vào việc giải quyết vấn đề trong công việc.  Bạn đã đặt câu hỏi rõ ràng và sử dụng ngôn ngữ phù hợp với đối tượng mục tiêu.\n [end of text]"
+    },
+    {
+      "sample_id": "R1_PLAN_71",
+      "spread": "SITUATION_CHALLENGE_ADVICE",
+      "cards": [
+        "Ace of Wands (R)",
+        "King of Wands (R)",
+        "Queen of Cups (R)"
+      ],
+      "strategy": "C_ONE_SHOT",
+      "decoding": "LOWTEMP_RP11",
+      "prompt_tokens": 346,
+      "generated_tokens": 52,
+      "gen_tok_s": 33.92,
+      "valid_utf8": true,
+      "has_vi_diacritics": true,
+      "repetition_loop_detected": false,
+      "output": "Bạn đang sẵn sàng khép lại giai đoạn không còn phù hợp trong công việc khi sự mơ hồ dần lắng xuống. Khoảng lặng của The Hermit gợi ý bạn nên lắng nghe giá trị cốt lõi của mình trước khi chọn bước đi tiếp theo. [end of text]"
+    }
+  ]
+}
