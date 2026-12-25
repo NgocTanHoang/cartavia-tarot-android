@@ -20,8 +20,8 @@
             "session_seed": 42,
             "rule_based": {
                 "interpreter_version": "rule-based-1.0",
-                "knowledge_base_version": "2.1.0",
-                "overall_synthesis": "Trong không gian chiêm nghiệm về Tình cảm hôm nay, The Sun mở ra mạch chiêm nghiệm với bối cảnh Tìm hiểu / Buổi hẹn đầu (Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng.). Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 1/1 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
+                "knowledge_base_version": "2.3.0",
+                "overall_synthesis": "Với chủ đề Tình cảm hôm nay, lá The Sun đặt ra một góc nhìn tập trung với bối cảnh Tìm hiểu / Buổi hẹn đầu (Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng.). Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ.",
                 "suggested_action": "Để nuôi dưỡng sự bình ổn nội tâm, một bước nhỏ phù hợp lúc này là chia sẻ cảm nhận thật của bạn một cách điềm tĩnh với người tin cậy.",
                 "reflection_prompt": "Điều gì ở lá Mặt Trời đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?",
                 "positions": [
@@ -31,16 +31,16 @@
                         "card_id": "major_19",
                         "card_name_en": "The Sun",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Tại vị trí Thông điệp trọng tâm, The Sun (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề rạng rỡ và áp lực tỏa sáng. Trong bối cảnh Tìm hiểu / Buổi hẹn đầu: Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng."
+                        "meaning_vi": "The Sun (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề rạng rỡ và áp lực tỏa sáng. Trong bối cảnh Tìm hiểu / Buổi hẹn đầu: Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng."
                     }
                 ]
             },
             "enhanced_v22_production": {
-                "interpreter_version": "enhanced-offline-2.2",
-                "knowledge_base_version": "2.2.0",
-                "overall_synthesis": "Khép lại phần đọc từng lá để nhìn toàn cảnh Tình cảm, The Sun mở ra trọng tâm suy ngẫm trong bối cảnh Tìm hiểu / Buổi hẹn đầu (Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng.).",
-                "suggested_action": "Nếu một quyết định chưa thực sự gấp rút, bạn có thể cho mình thêm hai mươi bốn giờ để quan sát thông tin rồi mới chốt phương án sau giấc ngủ đủ.",
-                "reflection_prompt": "Điều gì sẽ thay đổi nếu bạn cho phép quyết định này có thêm vài ngày lắng lại trước khi chốt?",
+                "interpreter_version": "enhanced-offline-2.3",
+                "knowledge_base_version": "2.3.0",
+                "overall_synthesis": "Đặt The Sun (Upright) cạnh băn khoăn về Tình cảm trong bối cảnh Tìm hiểu / Buổi hẹn đầu (Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng.), trọng tâm nằm ở cách bạn quan sát tình huống thực tế và chọn bước phản hồi vừa sức.",
+                "suggested_action": "Tối nay bạn có thể thử hạ bớt một kỳ vọng cầu toàn không cần thiết cho ngày mai, thay bằng một mục tiêu vừa sức giúp bạn kết thúc ngày làm việc nhẹ nhàng.",
+                "reflection_prompt": "Hai hướng suy nghĩ đang giằng co trong bạn thực chất đều đang ưu tiên giữ lấy điều gì?",
                 "positions": [
                     {
                         "position_en": "Focal Insight",
@@ -48,16 +48,16 @@
                         "card_id": "major_19",
                         "card_name_en": "The Sun",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Ở điểm tựa Thông điệp trọng tâm, The Sun (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề rạng rỡ và áp lực tỏa sáng. Sự ấm áp, minh bạch và niềm vui giản dị thường hiện diện gần hơn bạn nghĩ; cho phép mình đón nhận trọn vẹn khoảnh khắc hiện tại thay vì lo xa quá sớm."
+                        "meaning_vi": "The Sun (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề rạng rỡ và áp lực tỏa sáng. Sự ấm áp, minh bạch và niềm vui giản dị thường hiện diện gần hơn bạn nghĩ; cho phép mình đón nhận trọn vẹn khoảnh khắc hiện tại thay vì lo xa quá sớm."
                     }
                 ]
             },
             "enhanced_v22_staging_experimental": {
-                "interpreter_version": "enhanced-offline-2.2",
+                "interpreter_version": "enhanced-offline-2.3",
                 "knowledge_base_version": "2.2.0-staging-preview",
-                "overall_synthesis": "Nhìn xuyên suốt các vị trí đã rút cho chủ đề Tình cảm, The Sun mở ra trọng tâm suy ngẫm trong bối cảnh Tìm hiểu / Buổi hẹn đầu (Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng.).",
-                "suggested_action": "Nếu một quyết định chưa thực sự gấp rút, bạn có thể cho mình thêm hai mươi bốn giờ để quan sát thông tin rồi mới chốt phương án sau giấc ngủ đủ.",
-                "reflection_prompt": "Điều gì sẽ thay đổi nếu bạn cho phép quyết định này có thêm vài ngày lắng lại trước khi chốt?",
+                "overall_synthesis": "Đặt The Sun (Upright) cạnh băn khoăn về Tình cảm trong bối cảnh Tìm hiểu / Buổi hẹn đầu (Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng.), trọng tâm nằm ở cách bạn quan sát tình huống thực tế và chọn bước phản hồi vừa sức.",
+                "suggested_action": "Tối nay bạn có thể thử hạ bớt một kỳ vọng cầu toàn không cần thiết cho ngày mai, thay bằng một mục tiêu vừa sức giúp bạn kết thúc ngày làm việc nhẹ nhàng.",
+                "reflection_prompt": "Hai hướng suy nghĩ đang giằng co trong bạn thực chất đều đang ưu tiên giữ lấy điều gì?",
                 "positions": [
                     {
                         "position_en": "Focal Insight",
@@ -65,7 +65,7 @@
                         "card_id": "major_19",
                         "card_name_en": "The Sun",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Ở điểm tựa Thông điệp trọng tâm, The Sun (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề rạng rỡ và áp lực tỏa sáng. Sự ấm áp, minh bạch và niềm vui giản dị thường hiện diện gần hơn bạn nghĩ; cho phép mình đón nhận trọn vẹn khoảnh khắc hiện tại thay vì lo xa quá sớm."
+                        "meaning_vi": "The Sun (Upright) — Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh giữa hai người. Tâm thế hiện tại đang soi chiếu rõ chủ đề rạng rỡ và áp lực tỏa sáng. Sự ấm áp, minh bạch và niềm vui giản dị thường hiện diện gần hơn bạn nghĩ; cho phép mình đón nhận trọn vẹn khoảnh khắc hiện tại thay vì lo xa quá sớm."
                     }
                 ]
             }
@@ -81,7 +81,7 @@
             "session_seed": 43,
             "rule_based": {
                 "interpreter_version": "rule-based-1.0",
-                "knowledge_base_version": "2.1.0",
+                "knowledge_base_version": "2.3.0",
                 "overall_synthesis": "Trong không gian chiêm nghiệm về Sự nghiệp hôm nay, The Fool mở ra mạch chiêm nghiệm với bối cảnh Thất nghiệp / Tìm việc (Giữ vững lòng tự tin, chia nhỏ lộ trình tìm kiếm và chăm sóc nhịp sinh hoạt hằng ngày.). Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 2/3 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
                 "suggested_action": "Giữa nhịp sống bận rộn hiện tại, hãy dành cho mình một khoảng lặng năm phút để hít thở sâu và ghi nhận điều bạn đang làm tốt.",
                 "reflection_prompt": "Nếu chỉ giữ lại một điều cốt lõi từ Ngôi Sao cho hôm nay, bạn muốn chọn điều gì?",
@@ -100,7 +100,7 @@
                         "card_id": "wands_01",
                         "card_name_en": "Ace of Wands",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Tại vị trí Hiện tại, Ace of Wands (Reversed) — Trong công việc, lá bài chỉ ra cảm giác ngập ngừng trước hạt giống mới của cách phân bổ thời gian và sức lực. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. (Chiều Reversed nhấn mạnh sự tự quan sát bên trong, nhịp chậm lại hoặc điểm cần điều chỉnh nhẹ nhàng, không phải điềm xấu cố định.)"
+                        "meaning_vi": "Tại vị trí Hiện tại, Ace of Wands (Reversed) — Kế hoạch công việc cần được thu gọn phạm vi và xác định ưu tiên rõ ràng hơn trước khi dồn thêm công sức. Một tia cảm hứng mới đang có mặt, sẵn sàng cho phép thử thực tế đầu tiên. (Chiều Reversed nhấn mạnh sự tự quan sát bên trong, nhịp chậm lại hoặc điểm cần điều chỉnh nhẹ nhàng, không phải điềm xấu cố định.)"
                     },
                     {
                         "position_en": "Future",
@@ -113,9 +113,9 @@
                 ]
             },
             "enhanced_v22_production": {
-                "interpreter_version": "enhanced-offline-2.2",
-                "knowledge_base_version": "2.2.0",
-                "overall_synthesis": "Tại điểm hội tụ rõ nhất của trải bài về Sự nghiệp lúc này, The Fool đặt điểm tựa quan sát chính xoay quanh mối quan tâm về cv, phỏng vấn, công việc trong bối cảnh Thất nghiệp / Tìm việc (Giữ vững lòng tự tin, chia nhỏ lộ trình tìm kiếm và chăm sóc nhịp sinh hoạt hằng ngày.). Thay vì áp đặt một câu trả lời có hoặc không cứng nhắc, trải bài soi chiếu những yếu tố cần cân nhắc để bạn tự quyết định. The Fool và The Star cùng xoay quanh trục chiêm nghiệm chung. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                "interpreter_version": "enhanced-offline-2.3",
+                "knowledge_base_version": "2.3.0",
+                "overall_synthesis": "Nhìn xuyên suốt dòng thời gian về Sự nghiệp (xoay quanh CV, phỏng vấn, công việc) trong bối cảnh Thất nghiệp / Tìm việc (Giữ vững lòng tự tin, chia nhỏ lộ trình tìm kiếm và chăm sóc nhịp sinh hoạt hằng ngày.), nền tảng từ The Fool đang dẫn tới điểm tựa Ace of Wands, còn The Star chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Thay vì áp đặt câu trả lời có hoặc không cứng nhắc, trải bài soi chiếu các yếu tố cần cân nhắc để bạn tự quyết định. The Fool và The Star cùng xoay quanh trục chiêm nghiệm chung. Dù câu hỏi mang theo chút băn khoăn hay dè dặt, trải bài vẫn gợi ra một điểm sáng thực tế để bạn cân nhắc.",
                 "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
                 "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
                 "positions": [
@@ -125,7 +125,7 @@
                         "card_id": "major_00",
                         "card_name_en": "The Fool",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Nhìn vào vị trí Quá khứ, The Fool (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm theo từng bước thực tế. Nền tảng từ giai đoạn trước gắn với bài học khởi đầu mới của Kẻ Khờ. Những trải nghiệm ở vị trí Quá khứ không nhằm giữ bạn ở lại phía sau, mà để bạn nhận ra thói quen và bài học nào đang theo mình đến hiện tại."
+                        "meaning_vi": "Nhìn vào vị trí Quá khứ, The Fool (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm theo từng bước thực tế. Nền tảng từ giai đoạn trước gắn với bài học khởi đầu mới của Kẻ Khờ. Nền tảng trước đây từng có lúc căng thẳng hoặc giằng co, nhưng chính quãng đó đã giúp bạn hiểu rõ hơn giới hạn chịu đựng của bản thân."
                     },
                     {
                         "position_en": "Present",
@@ -133,7 +133,7 @@
                         "card_id": "wands_01",
                         "card_name_en": "Ace of Wands",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Chuyển tiếp sang điểm nhấn tiếp theo, ở vị trí Hiện tại, Ace of Wands (Reversed) — Trong công việc, lá bài chỉ ra cảm giác ngập ngừng trước hạt giống mới của cách phân bổ thời gian và sức lực. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Chiều Reversed mời bạn quay về quan sát nhịp bên trong và điều chỉnh nhẹ nhàng thay vì vội kết luận. Khi phản hồi từ bên ngoài chưa đến kịp kỳ vọng, cảm giác chênh vênh là phản ứng tự nhiên; khoảng lặng này cho phép bạn rà soát lại hướng tiếp cận thay vì tự phủ nhận năng lực."
+                        "meaning_vi": "Chuyển tiếp sang điểm nhấn tiếp theo, ở vị trí Hiện tại, Ace of Wands (Reversed) — Kế hoạch công việc cần được thu gọn phạm vi và xác định ưu tiên rõ ràng hơn trước khi dồn thêm công sức. Một tia cảm hứng mới đang có mặt, sẵn sàng cho phép thử thực tế đầu tiên. Chiều Reversed mời bạn quay về quan sát nhịp bên trong và điều chỉnh nhẹ nhàng thay vì vội kết luận. Khi phản hồi từ bên ngoài chưa đến kịp kỳ vọng, cảm giác chênh vênh là phản ứng tự nhiên; khoảng lặng này cho phép bạn rà soát lại hướng tiếp cận thay vì tự phủ nhận năng lực."
                     },
                     {
                         "position_en": "Future",
@@ -141,14 +141,14 @@
                         "card_id": "major_17",
                         "card_name_en": "The Star",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Tiếp nối mạch suy tư ấy, ở vị trí Tương lai, The Star (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thở dịu dàng mang lại cảm giác phục hồi, niềm tin lặng lẽ và nguồn cảm hứng mới theo từng bước thực tế. Xu hướng chuyển biến tự nhiên đang mở ra nếu bạn tiếp tục nuôi dưỡng hy vọng. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        "meaning_vi": "Tiếp nối mạch suy tư ấy, ở vị trí Tương lai, The Star (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thở dịu dàng mang lại cảm giác phục hồi, niềm tin lặng lẽ và nguồn cảm hứng mới theo từng bước thực tế. Xu hướng chuyển biến tự nhiên đang mở ra nếu bạn tiếp tục nuôi dưỡng hy vọng. Giữ sự cân bằng giữa chủ động hành động và lắng nghe giới hạn cá nhân sẽ giúp bạn duy trì sự vững vàng trước những biến động nhỏ."
                     }
                 ]
             },
             "enhanced_v22_staging_experimental": {
-                "interpreter_version": "enhanced-offline-2.2",
+                "interpreter_version": "enhanced-offline-2.3",
                 "knowledge_base_version": "2.2.0-staging-preview",
-                "overall_synthesis": "Gom lại những mảnh ghép chính xoay quanh Sự nghiệp, The Fool đặt điểm tựa quan sát chính xoay quanh mối quan tâm về cv, phỏng vấn, công việc trong bối cảnh Thất nghiệp / Tìm việc (Giữ vững lòng tự tin, chia nhỏ lộ trình tìm kiếm và chăm sóc nhịp sinh hoạt hằng ngày.). Thay vì áp đặt một câu trả lời có hoặc không cứng nhắc, trải bài soi chiếu những yếu tố cần cân nhắc để bạn tự quyết định. The Fool và The Star cùng xoay quanh trục chiêm nghiệm chung. QUESTION_NEGATION_WITH_BRIGHT_CARDS",
+                "overall_synthesis": "Nhìn xuyên suốt dòng thời gian về Sự nghiệp (xoay quanh CV, phỏng vấn, công việc) trong bối cảnh Thất nghiệp / Tìm việc (Giữ vững lòng tự tin, chia nhỏ lộ trình tìm kiếm và chăm sóc nhịp sinh hoạt hằng ngày.), nền tảng từ The Fool đang dẫn tới điểm tựa Ace of Wands, còn The Star chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Thay vì áp đặt câu trả lời có hoặc không cứng nhắc, trải bài soi chiếu các yếu tố cần cân nhắc để bạn tự quyết định. The Fool và The Star cùng xoay quanh trục chiêm nghiệm chung. Dù câu hỏi mang theo chút băn khoăn hay dè dặt, trải bài vẫn gợi ra một điểm sáng thực tế để bạn cân nhắc.",
                 "suggested_action": "Hôm nay bạn có thể dành hai mươi phút rà soát lại một dự án hoặc hồ sơ cá nhân, chọn đúng một điểm có thể chỉnh sửa rõ ràng hơn rồi tạm nghỉ ngơi nhẹ nhàng.",
                 "reflection_prompt": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
                 "positions": [
@@ -166,7 +166,7 @@
                         "card_id": "wands_01",
                         "card_name_en": "Ace of Wands",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Đi sâu hơn vào lát cắt tiếp theo, ở vị trí Hiện tại, Ace of Wands (Reversed) — Trong công việc, lá bài chỉ ra cảm giác ngập ngừng trước hạt giống mới của cách phân bổ thời gian và sức lực. Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải. Chiều Reversed mời bạn quay về quan sát nhịp bên trong và điều chỉnh nhẹ nhàng thay vì vội kết luận. Khi phản hồi từ bên ngoài chưa đến kịp kỳ vọng, cảm giác chênh vênh là phản ứng tự nhiên; khoảng lặng này cho phép bạn rà soát lại hướng tiếp cận thay vì tự phủ nhận năng lực."
+                        "meaning_vi": "Đi sâu hơn vào lát cắt tiếp theo, ở vị trí Hiện tại, Ace of Wands (Reversed) — Kế hoạch công việc cần được thu gọn phạm vi và xác định ưu tiên rõ ràng hơn trước khi dồn thêm công sức. Một tia cảm hứng mới đang có mặt, sẵn sàng cho phép thử thực tế đầu tiên. Chiều Reversed mời bạn quay về quan sát nhịp bên trong và điều chỉnh nhẹ nhàng thay vì vội kết luận. Khi phản hồi từ bên ngoài chưa đến kịp kỳ vọng, cảm giác chênh vênh là phản ứng tự nhiên; khoảng lặng này cho phép bạn rà soát lại hướng tiếp cận thay vì tự phủ nhận năng lực."
                     },
                     {
                         "position_en": "Future",
@@ -174,7 +174,7 @@
                         "card_id": "major_17",
                         "card_name_en": "The Star",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Đặt bên cạnh bối cảnh trước đó, ở vị trí Tương lai, The Star (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thở dịu dàng mang lại cảm giác phục hồi, niềm tin lặng lẽ và nguồn cảm hứng mới theo từng bước thực tế. Xu hướng chuyển biến tự nhiên đang mở ra nếu bạn tiếp tục nuôi dưỡng hy vọng. Nhịp tiến bền vững lúc này nằm ở những thói quen đều đặn và việc củng cố nền tảng kỹ năng từng chút một mỗi ngày."
+                        "meaning_vi": "Đặt bên cạnh bối cảnh trước đó, ở vị trí Tương lai, The Star (Upright) — Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thở dịu dàng mang lại cảm giác phục hồi, niềm tin lặng lẽ và nguồn cảm hứng mới theo từng bước thực tế. Xu hướng chuyển biến tự nhiên đang mở ra nếu bạn tiếp tục nuôi dưỡng hy vọng. Giữ sự cân bằng giữa chủ động hành động và lắng nghe giới hạn cá nhân sẽ giúp bạn duy trì sự vững vàng trước những biến động nhỏ."
                     }
                 ]
             }
@@ -190,10 +190,10 @@
             "session_seed": 44,
             "rule_based": {
                 "interpreter_version": "rule-based-1.0",
-                "knowledge_base_version": "2.1.0",
+                "knowledge_base_version": "2.3.0",
                 "overall_synthesis": "Trong không gian chiêm nghiệm về Cảm xúc & Phát triển hôm nay, The Hermit mở ra mạch chiêm nghiệm với bối cảnh Mất phương hướng (Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại.). Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 2/3 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
-                "suggested_action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
-                "reflection_prompt": "Nếu chỉ giữ lại một điều cốt lõi từ Tám Tiền cho hôm nay, bạn muốn chọn điều gì?",
+                "suggested_action": "Hãy chọn một kỹ năng cốt lõi trong công việc hoặc cuộc sống và dành trọn vẹn hai mươi lăm phút thực hành tập trung không xao nhãng hôm nay.",
+                "reflection_prompt": "Kỹ năng hay thói quen nền tảng nào nếu được bạn rèn đều đặn mỗi ngày sẽ tạo khác biệt lớn sau ba tháng?",
                 "positions": [
                     {
                         "position_en": "Situation",
@@ -201,7 +201,7 @@
                         "card_id": "major_09",
                         "card_name_en": "The Hermit",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Tại vị trí Tình huống, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Trong bối cảnh Mất phương hướng: Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại."
+                        "meaning_vi": "Tại vị trí Tình huống, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu nhu cầu lắng lại chiêm nghiệm và tự đối thoại bình tĩnh. Trong bối cảnh Mất phương hướng: Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại."
                     },
                     {
                         "position_en": "Challenge",
@@ -209,7 +209,7 @@
                         "card_id": "swords_03",
                         "card_name_en": "Three of Swords",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Tại vị trí Thử thách, Three of Swords (Reversed) — Trên hành trình nội tâm, Ba Kiếm mời bạn rèn luyện sự tỉnh táo qua kiếm. Điểm cần quan sát kỹ là cảm giác quá tải khi đối diện thay đổi. (Chiều Reversed nhấn mạnh sự tự quan sát bên trong, nhịp chậm lại hoặc điểm cần điều chỉnh nhẹ nhàng, không phải điềm xấu cố định.)"
+                        "meaning_vi": "Tại vị trí Thử thách, Three of Swords (Reversed) — Vượt qua sự thật khó nghe giúp bạn trưởng thành và thực tế hơn. Kéo dài nỗi đau bằng tự trách hoặc khép kín phòng bị. (Chiều Reversed nhấn mạnh sự tự quan sát bên trong, nhịp chậm lại hoặc điểm cần điều chỉnh nhẹ nhàng, không phải điềm xấu cố định.)"
                     },
                     {
                         "position_en": "Advice",
@@ -217,16 +217,16 @@
                         "card_id": "pentacles_08",
                         "card_name_en": "Eight of Pentacles",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Tại vị trí Gợi mở, Eight of Pentacles (Upright) — Trên hành trình nội tâm, Tám Tiền mời bạn rèn luyện sự tỉnh táo qua tiền. Hãy ưu tiên một bước nhỏ thực tế phản ánh tinh thần tiền ngay hôm nay."
+                        "meaning_vi": "Tại vị trí Gợi mở, Eight of Pentacles (Upright) — Sự tự tin bền vững nhất được xây từ năng lực thực chất qua từng giờ luyện tập. Giữ nhịp thực hành đều đặn mỗi ngày và trân trọng từng bước tiến nhỏ."
                     }
                 ]
             },
             "enhanced_v22_production": {
-                "interpreter_version": "enhanced-offline-2.2",
-                "knowledge_base_version": "2.2.0",
-                "overall_synthesis": "Xâu chuỗi lại những gì vừa hiện ra quanh Cảm xúc & Phát triển, hình ảnh từ The Hermit gợi ý trục suy tư trong bối cảnh Mất phương hướng (Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại.). The Hermit và Eight of Pentacles cùng xoay quanh trục chiêm nghiệm chung.",
-                "suggested_action": "Nếu lịch sinh hoạt cho phép, bạn có thể dành khoảng ba mươi phút yên tĩnh cho sở thích cá nhân để giữ không gian riêng và cân bằng tinh thần hơn.",
-                "reflection_prompt": "Lựa chọn nào khiến bạn cảm thấy tôn trọng giá trị sống của chính mình nhất khi nhìn lại sau một năm nữa?",
+                "interpreter_version": "enhanced-offline-2.3",
+                "knowledge_base_version": "2.3.0",
+                "overall_synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Cảm xúc & Phát triển trong bối cảnh Mất phương hướng (Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại.), bối cảnh The Hermit đang chạm vào nút thắt Three of Swords, từ đó Eight of Pentacles đề xuất một hướng tiếp cận trực tiếp để tháo gỡ.",
+                "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
                 "positions": [
                     {
                         "position_en": "Situation",
@@ -234,7 +234,7 @@
                         "card_id": "major_09",
                         "card_name_en": "The Hermit",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Tại vị trí Tình huống, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Thu mình lại một quãng vừa đủ để tự đối chiếu giống việc cầm ngọn đèn nhỏ soi từng bước chân; sự rõ ràng nảy nở khi bạn không còn vội chạy theo nhịp đám đông."
+                        "meaning_vi": "Tại vị trí Tình huống, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu nhu cầu lắng lại chiêm nghiệm và tự đối thoại bình tĩnh. Thu mình lại một quãng vừa đủ để tự đối chiếu giống việc cầm ngọn đèn nhỏ soi từng bước chân; sự rõ ràng nảy nở khi bạn không còn vội chạy theo nhịp đám đông."
                     },
                     {
                         "position_en": "Challenge",
@@ -242,7 +242,7 @@
                         "card_id": "swords_03",
                         "card_name_en": "Three of Swords",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Khi ghép thêm mảnh ghép này vào bức tranh chung, ở vị trí Thử thách, Three of Swords (Reversed) — Trên hành trình nội tâm, Ba Kiếm mời bạn rèn luyện sự tỉnh táo qua kiếm. Điểm cần quan sát kỹ là cảm giác quá tải khi đối diện thay đổi. Ở chiều Reversed, thông điệp nghiêng về sự rà soát chậm rãi và tháo gỡ điểm vướng mắc từ bên trong. Bên cạnh việc chờ xem thời điểm nào thích hợp hơn, câu hỏi hữu ích lúc này là điều gì cần chín muồi thêm trước khi bạn hành động."
+                        "meaning_vi": "Khi ghép thêm mảnh ghép này vào bức tranh chung, ở vị trí Thử thách, Three of Swords (Reversed) — Vượt qua sự thật khó nghe giúp bạn trưởng thành và thực tế hơn. Kéo dài nỗi đau bằng tự trách hoặc khép kín phòng bị. Ở chiều Reversed, thông điệp nghiêng về sự rà soát chậm rãi và tháo gỡ điểm vướng mắc từ bên trong. Lúc cảm thấy mất phương hướng, thay vì cố nhìn bản đồ cả năm năm tới, hãy thu gọn tiêu cự về một việc mang lại cảm giác rõ ràng ngay tuần này."
                     },
                     {
                         "position_en": "Advice",
@@ -250,16 +250,16 @@
                         "card_id": "pentacles_08",
                         "card_name_en": "Eight of Pentacles",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Khi đặt cạnh vị trí trước đó, ở vị trí Gợi mở, Eight of Pentacles (Upright) — Trên hành trình nội tâm, Tám Tiền mời bạn rèn luyện sự tỉnh táo qua tiền. Hãy ưu tiên một bước nhỏ thực tế phản ánh tinh thần tiền ngay hôm nay. Sự tiến bộ bền bỉ đến từ lặp lại có chủ đích những kỹ năng cốt lõi mỗi ngày, giữ thái độ kiên nhẫn của người thợ chăm chút từng chi tiết nhỏ."
+                        "meaning_vi": "Khi đặt cạnh vị trí trước đó, ở vị trí Gợi mở, Eight of Pentacles (Upright) — Sự tự tin bền vững nhất được xây từ năng lực thực chất qua từng giờ luyện tập. Giữ nhịp thực hành đều đặn mỗi ngày và trân trọng từng bước tiến nhỏ. Sự tiến bộ bền bỉ đến từ lặp lại có chủ đích những kỹ năng cốt lõi mỗi ngày, giữ thái độ kiên nhẫn của người thợ chăm chút từng chi tiết nhỏ."
                     }
                 ]
             },
             "enhanced_v22_staging_experimental": {
-                "interpreter_version": "enhanced-offline-2.2",
+                "interpreter_version": "enhanced-offline-2.3",
                 "knowledge_base_version": "2.2.0-staging-preview",
-                "overall_synthesis": "Đặt bức tranh chung của trải bài vào bối cảnh Cảm xúc & Phát triển, hình ảnh từ The Hermit gợi ý trục suy tư trong bối cảnh Mất phương hướng (Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại.). The Hermit và Eight of Pentacles cùng xoay quanh trục chiêm nghiệm chung.",
-                "suggested_action": "Nếu lịch sinh hoạt cho phép, bạn có thể dành khoảng ba mươi phút yên tĩnh cho sở thích cá nhân để giữ không gian riêng và cân bằng tinh thần hơn.",
-                "reflection_prompt": "Lựa chọn nào khiến bạn cảm thấy tôn trọng giá trị sống của chính mình nhất khi nhìn lại sau một năm nữa?",
+                "overall_synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Cảm xúc & Phát triển trong bối cảnh Mất phương hướng (Giảm áp lực phải có câu trả lời ngay, quay về quan sát từng nhu cầu nhỏ trong hiện tại.), bối cảnh The Hermit đang chạm vào nút thắt Three of Swords, từ đó Eight of Pentacles đề xuất một hướng tiếp cận trực tiếp để tháo gỡ.",
+                "suggested_action": "Hãy thử dành mười lăm phút buổi tối tách khỏi màn hình điện thoại, hít thở chậm và ghi lại một điều nhỏ khiến bạn cảm thấy dễ chịu trong ngày hôm nay.",
+                "reflection_prompt": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
                 "positions": [
                     {
                         "position_en": "Situation",
@@ -267,7 +267,7 @@
                         "card_id": "major_09",
                         "card_name_en": "The Hermit",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Tại vị trí Tình huống, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập. Thu mình lại một quãng vừa đủ để tự đối chiếu giống việc cầm ngọn đèn nhỏ soi từng bước chân; sự rõ ràng nảy nở khi bạn không còn vội chạy theo nhịp đám đông."
+                        "meaning_vi": "Tại vị trí Tình huống, The Hermit (Upright) — Trên hành trình nội tâm, Ẩn Sĩ mời bạn rèn luyện sự tỉnh táo qua chiêm nghiệm. Tâm thế hiện tại đang soi chiếu nhu cầu lắng lại chiêm nghiệm và tự đối thoại bình tĩnh. Thu mình lại một quãng vừa đủ để tự đối chiếu giống việc cầm ngọn đèn nhỏ soi từng bước chân; sự rõ ràng nảy nở khi bạn không còn vội chạy theo nhịp đám đông."
                     },
                     {
                         "position_en": "Challenge",
@@ -275,7 +275,7 @@
                         "card_id": "swords_03",
                         "card_name_en": "Three of Swords",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Khi dịch chuyển ánh nhìn sang lá tiếp theo, ở vị trí Thử thách, Three of Swords (Reversed) — Trên hành trình nội tâm, Ba Kiếm mời bạn rèn luyện sự tỉnh táo qua kiếm. Điểm cần quan sát kỹ là cảm giác quá tải khi đối diện thay đổi. Ở chiều Reversed, thông điệp nghiêng về sự rà soát chậm rãi và tháo gỡ điểm vướng mắc từ bên trong. Khi Three of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận."
+                        "meaning_vi": "Khi dịch chuyển ánh nhìn sang lá tiếp theo, ở vị trí Thử thách, Three of Swords (Reversed) — Vượt qua sự thật khó nghe giúp bạn trưởng thành và thực tế hơn. Kéo dài nỗi đau bằng tự trách hoặc khép kín phòng bị. Ở chiều Reversed, thông điệp nghiêng về sự rà soát chậm rãi và tháo gỡ điểm vướng mắc từ bên trong. Khi Three of Swords xuất hiện ở chiều Reversed, trọng tâm chuyển về việc rà soát quá tải trước khi vội đưa ra kết luận."
                     },
                     {
                         "position_en": "Advice",
@@ -283,7 +283,7 @@
                         "card_id": "pentacles_08",
                         "card_name_en": "Eight of Pentacles",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Mở rộng ra lớp nghĩa kế cận, ở vị trí Gợi mở, Eight of Pentacles (Upright) — Trên hành trình nội tâm, Tám Tiền mời bạn rèn luyện sự tỉnh táo qua tiền. Hãy ưu tiên một bước nhỏ thực tế phản ánh tinh thần tiền ngay hôm nay. Sự tiến bộ bền bỉ đến từ lặp lại có chủ đích những kỹ năng cốt lõi mỗi ngày, giữ thái độ kiên nhẫn của người thợ chăm chút từng chi tiết nhỏ."
+                        "meaning_vi": "Mở rộng ra lớp nghĩa kế cận, ở vị trí Gợi mở, Eight of Pentacles (Upright) — Sự tự tin bền vững nhất được xây từ năng lực thực chất qua từng giờ luyện tập. Giữ nhịp thực hành đều đặn mỗi ngày và trân trọng từng bước tiến nhỏ. Sự tiến bộ bền bỉ đến từ lặp lại có chủ đích những kỹ năng cốt lõi mỗi ngày, giữ thái độ kiên nhẫn của người thợ chăm chút từng chi tiết nhỏ."
                     }
                 ]
             }
@@ -299,7 +299,7 @@
             "session_seed": 45,
             "rule_based": {
                 "interpreter_version": "rule-based-1.0",
-                "knowledge_base_version": "2.1.0",
+                "knowledge_base_version": "2.3.0",
                 "overall_synthesis": "Trong không gian chiêm nghiệm về Gia đình hôm nay, The Emperor mở ra mạch chiêm nghiệm với bối cảnh Bất đồng quan điểm (Tôn trọng sự khác biệt thế hệ, giữ sự điềm tĩnh và bảo vệ ranh giới cảm xúc cá nhân.). Dòng chảy năng lượng hiện tại mời bạn quan sát điềm tĩnh từng chuyển biến nhỏ. Tỷ lệ 2/3 lá Upright cho thấy sự cân bằng giữa chủ động bên ngoài và tự vấn bên trong.",
                 "suggested_action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
                 "reflection_prompt": "Nếu chỉ giữ lại một điều cốt lõi từ Điều Độ cho hôm nay, bạn muốn chọn điều gì?",
@@ -318,7 +318,7 @@
                         "card_id": "cups_05",
                         "card_name_en": "Five of Cups",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Tại vị trí Hiện tại, Five of Cups (Reversed) — Trong gia đình, Năm Cốc gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải. (Chiều Reversed nhấn mạnh sự tự quan sát bên trong, nhịp chậm lại hoặc điểm cần điều chỉnh nhẹ nhàng, không phải điềm xấu cố định.)"
+                        "meaning_vi": "Tại vị trí Hiện tại, Five of Cups (Reversed) — Sự nâng đỡ thầm lặng của gia đình vẫn là chiếc cốc nguyên vẹn đáng trân trọng. Cần thừa nhận nỗi tiếc nuối nhưng không để nó che mất phần còn lại. (Chiều Reversed nhấn mạnh sự tự quan sát bên trong, nhịp chậm lại hoặc điểm cần điều chỉnh nhẹ nhàng, không phải điềm xấu cố định.)"
                     },
                     {
                         "position_en": "Future",
@@ -331,11 +331,11 @@
                 ]
             },
             "enhanced_v22_production": {
-                "interpreter_version": "enhanced-offline-2.2",
-                "knowledge_base_version": "2.2.0",
-                "overall_synthesis": "Đứng lùi lại một bước để quan sát toàn bộ trải bài Gia đình, The Emperor mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về cv, công việc trong bối cảnh Bất đồng quan điểm (Tôn trọng sự khác biệt thế hệ, giữ sự điềm tĩnh và bảo vệ ranh giới cảm xúc cá nhân.). Tính kỷ luật và cấu trúc được cân bằng bởi sự mềm dẻo, điều độ trong cách ứng xử.",
+                "interpreter_version": "enhanced-offline-2.3",
+                "knowledge_base_version": "2.3.0",
+                "overall_synthesis": "Nhìn xuyên suốt dòng thời gian về Gia đình (xoay quanh CV, công việc) trong bối cảnh Bất đồng quan điểm (Tôn trọng sự khác biệt thế hệ, giữ sự điềm tĩnh và bảo vệ ranh giới cảm xúc cá nhân.), nền tảng từ The Emperor đang dẫn tới điểm tựa Five of Cups, còn Temperance chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Tính kỷ luật và cấu trúc được cân bằng bởi sự mềm dẻo, điều độ trong cách ứng xử.",
                 "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
-                "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                "reflection_prompt": "Khi đặt mình vào hoàn cảnh của người thân, điều gì khiến họ có phản ứng như vậy?",
                 "positions": [
                     {
                         "position_en": "Past",
@@ -351,7 +351,7 @@
                         "card_id": "cups_05",
                         "card_name_en": "Five of Cups",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Tiếp mạch quan sát từ lá trước, ở vị trí Hiện tại, Five of Cups (Reversed) — Trong gia đình, Năm Cốc gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải. Lá bài xuất hiện theo chiều Reversed nhấn mạnh nhu cầu tạm lùi một nhịp để kiểm chứng lại kỳ vọng của chính mình. Khi chứng kiến bước tiến của người thân, sự ghi nhận chân thành và không so sánh giúp niềm vui chung trở nên nhẹ nhàng và gắn bó hơn."
+                        "meaning_vi": "Tiếp mạch quan sát từ lá trước, ở vị trí Hiện tại, Five of Cups (Reversed) — Sự nâng đỡ thầm lặng của gia đình vẫn là chiếc cốc nguyên vẹn đáng trân trọng. Cần thừa nhận nỗi tiếc nuối nhưng không để nó che mất phần còn lại. Lá bài xuất hiện theo chiều Reversed nhấn mạnh nhu cầu tạm lùi một nhịp để kiểm chứng lại kỳ vọng của chính mình. Ở vị trí Hiện tại, yếu tố đáng chú ý nhất là mức độ tỉnh táo và quyền chủ động bạn đang có trong cách phản hồi với hoàn cảnh."
                     },
                     {
                         "position_en": "Future",
@@ -359,16 +359,16 @@
                         "card_id": "major_14",
                         "card_name_en": "Temperance",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Chuyển sang lớp nghĩa tiếp theo, ở vị trí Tương lai, Temperance (Upright) — Trong gia đình, Điều Độ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Xu hướng chuyển biến tự nhiên đang mở ra nếu bạn tiếp tục nuôi dưỡng hài hòa. Khi những bước chuẩn bị nhỏ được tích lũy đủ lâu, hướng chuyển tiếp phía trước gợi mở sự ổn định rõ nét và cảm giác làm chủ tốt hơn."
+                        "meaning_vi": "Chuyển sang lớp nghĩa tiếp theo, ở vị trí Tương lai, Temperance (Upright) — Trong gia đình, Điều Độ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Xu hướng chuyển biến tự nhiên đang mở ra nếu bạn tiếp tục nuôi dưỡng hài hòa. Giữ sự cân bằng giữa chủ động hành động và lắng nghe giới hạn cá nhân sẽ giúp bạn duy trì sự vững vàng trước những biến động nhỏ."
                     }
                 ]
             },
             "enhanced_v22_staging_experimental": {
-                "interpreter_version": "enhanced-offline-2.2",
+                "interpreter_version": "enhanced-offline-2.3",
                 "knowledge_base_version": "2.2.0-staging-preview",
-                "overall_synthesis": "Sau khi đi qua từng vị trí trong chủ đề Gia đình, The Emperor mở ra trọng tâm suy ngẫm xoay quanh mối quan tâm về cv, công việc trong bối cảnh Bất đồng quan điểm (Tôn trọng sự khác biệt thế hệ, giữ sự điềm tĩnh và bảo vệ ranh giới cảm xúc cá nhân.). Tính kỷ luật và cấu trúc được cân bằng bởi sự mềm dẻo, điều độ trong cách ứng xử.",
+                "overall_synthesis": "Nhìn xuyên suốt dòng thời gian về Gia đình (xoay quanh CV, công việc) trong bối cảnh Bất đồng quan điểm (Tôn trọng sự khác biệt thế hệ, giữ sự điềm tĩnh và bảo vệ ranh giới cảm xúc cá nhân.), nền tảng từ The Emperor đang dẫn tới điểm tựa Five of Cups, còn Temperance chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Tính kỷ luật và cấu trúc được cân bằng bởi sự mềm dẻo, điều độ trong cách ứng xử.",
                 "suggested_action": "Bạn có thể sắp xếp lại lịch sinh hoạt hoặc bàn làm việc trong mười phút, ưu tiên hoàn thành trọn vẹn một đầu việc thiết thực trước khi chuyển sang kế hoạch mới.",
-                "reflection_prompt": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+                "reflection_prompt": "Khi đặt mình vào hoàn cảnh của người thân, điều gì khiến họ có phản ứng như vậy?",
                 "positions": [
                     {
                         "position_en": "Past",
@@ -384,7 +384,7 @@
                         "card_id": "cups_05",
                         "card_name_en": "Five of Cups",
                         "orientation": "REVERSED",
-                        "meaning_vi": "Cùng với nhịp cảm nhận vừa rồi, ở vị trí Hiện tại, Five of Cups (Reversed) — Trong gia đình, Năm Cốc gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải. Lá bài xuất hiện theo chiều Reversed nhấn mạnh nhu cầu tạm lùi một nhịp để kiểm chứng lại kỳ vọng của chính mình. Khi chứng kiến bước tiến của người thân, sự ghi nhận chân thành và không so sánh giúp niềm vui chung trở nên nhẹ nhàng và gắn bó hơn."
+                        "meaning_vi": "Cùng với nhịp cảm nhận vừa rồi, ở vị trí Hiện tại, Five of Cups (Reversed) — Sự nâng đỡ thầm lặng của gia đình vẫn là chiếc cốc nguyên vẹn đáng trân trọng. Cần thừa nhận nỗi tiếc nuối nhưng không để nó che mất phần còn lại. Lá bài xuất hiện theo chiều Reversed nhấn mạnh nhu cầu tạm lùi một nhịp để kiểm chứng lại kỳ vọng của chính mình. Ở vị trí Hiện tại, yếu tố đáng chú ý nhất là mức độ tỉnh táo và quyền chủ động bạn đang có trong cách phản hồi với hoàn cảnh."
                     },
                     {
                         "position_en": "Future",
@@ -392,7 +392,7 @@
                         "card_id": "major_14",
                         "card_name_en": "Temperance",
                         "orientation": "UPRIGHT",
-                        "meaning_vi": "Chuyển tiếp sang điểm nhấn tiếp theo, ở vị trí Tương lai, Temperance (Upright) — Trong gia đình, Điều Độ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Xu hướng chuyển biến tự nhiên đang mở ra nếu bạn tiếp tục nuôi dưỡng hài hòa. Nếu cân nhắc nối lại kết nối cũ, điều quyết định không nằm ở cảm xúc nhất thời mà ở việc cả hai có sẵn sàng sửa những thói quen từng gây tổn thương hay không."
+                        "meaning_vi": "Chuyển tiếp sang điểm nhấn tiếp theo, ở vị trí Tương lai, Temperance (Upright) — Trong gia đình, Điều Độ gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Xu hướng chuyển biến tự nhiên đang mở ra nếu bạn tiếp tục nuôi dưỡng hài hòa. Khi những bước chuẩn bị nhỏ được tích lũy đủ lâu, bức tranh phía trước hứa hẹn sự ổn định rõ nét và cảm giác làm chủ tốt hơn."
                     }
                 ]
             }
