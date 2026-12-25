@@ -33,13 +33,13 @@
       "card_id": "major_02",
       "upright_concepts": [
         "INTROSPECTION",
-        "HEALTHY_BOUNDARIES",
-        "TRUST"
+        "TRUST",
+        "CLARITY"
       ],
       "reversed_concepts": [
-        "CONNECTION",
         "INTROSPECTION",
-        "ACCEPTANCE"
+        "CLARITY",
+        "REST"
       ],
       "element": "WATER"
     },
@@ -47,13 +47,13 @@
       "card_id": "major_03",
       "upright_concepts": [
         "RECOVERY",
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "PATIENCE",
+        "CREATIVE_SPARK"
       ],
       "reversed_concepts": [
         "RECOVERY",
-        "INTROSPECTION",
-        "ACCEPTANCE"
+        "SELF_COMPASSION",
+        "REST"
       ],
       "element": "EARTH"
     },
@@ -74,14 +74,14 @@
     {
       "card_id": "major_05",
       "upright_concepts": [
-        "HEALTHY_BOUNDARIES",
         "STABILITY",
-        "EXPLORATION"
+        "TRUST",
+        "INTEGRITY"
       ],
       "reversed_concepts": [
         "EXPECTATIONS",
-        "INTROSPECTION",
-        "ACCEPTANCE"
+        "SELF_DISCOVERY",
+        "PERSONAL_AGENCY"
       ],
       "element": "EARTH"
     },
@@ -173,8 +173,8 @@
       "card_id": "major_12",
       "upright_concepts": [
         "REST",
-        "HEALTHY_BOUNDARIES",
-        "EXPLORATION"
+        "PERSPECTIVE_SHIFT",
+        "PATIENCE"
       ],
       "reversed_concepts": [
         "UNCERTAINTY",
@@ -186,9 +186,8 @@
     {
       "card_id": "major_13",
       "upright_concepts": [
-        "BEGINNING",
         "TRANSFORMATION",
-        "HEALTHY_BOUNDARIES"
+        "LETTING_GO"
       ],
       "reversed_concepts": [
         "TRANSFORMATION",
@@ -270,9 +269,9 @@
     {
       "card_id": "major_19",
       "upright_concepts": [
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE",
-        "SELF_DISCOVERY"
+        "CLARITY",
+        "SELF_DISCOVERY",
+        "ACCEPTANCE"
       ],
       "reversed_concepts": [
         "EXPECTATIONS",
@@ -298,9 +297,9 @@
     {
       "card_id": "major_21",
       "upright_concepts": [
-        "BEGINNING",
-        "HEALTHY_BOUNDARIES",
-        "BALANCE"
+        "COMPLETION",
+        "BALANCE",
+        "RECOGNITION"
       ],
       "reversed_concepts": [
         "PATIENCE",
@@ -313,40 +312,40 @@
       "card_id": "wands_01",
       "upright_concepts": [
         "BEGINNING",
-        "INTROSPECTION",
-        "STABILITY"
+        "CREATIVE_SPARK",
+        "PERSONAL_AGENCY"
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "CREATIVE_SPARK",
-        "COMMUNICATION"
+        "PRIORITIZATION",
+        "INTROSPECTION"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_02",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "BALANCE"
+        "EXPLORATION",
+        "PRIORITIZATION",
+        "STABILITY"
       ],
       "reversed_concepts": [
         "UNCERTAINTY",
         "PATIENCE",
-        "CREATIVE_SPARK"
+        "INTROSPECTION"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_03",
       "upright_concepts": [
-        "BEGINNING",
-        "INTROSPECTION",
-        "STABILITY"
+        "EXPLORATION",
+        "RESOURCE_MANAGEMENT",
+        "MUTUAL_SUPPORT"
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "CREATIVE_SPARK",
+        "ADAPTABILITY",
         "COMMUNICATION"
       ],
       "element": "FIRE"
@@ -354,154 +353,154 @@
     {
       "card_id": "wands_04",
       "upright_concepts": [
-        "INTROSPECTION",
         "STABILITY",
-        "BALANCE"
+        "CONNECTION",
+        "RECOGNITION"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "STABILITY",
-        "CREATIVE_SPARK"
+        "COMMUNICATION",
+        "CONNECTION",
+        "STABILITY"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_05",
       "upright_concepts": [
-        "INTROSPECTION",
         "CONFLICT",
-        "STABILITY"
+        "COMMUNICATION",
+        "PERSPECTIVE_SHIFT"
       ],
       "reversed_concepts": [
-        "PATIENCE",
         "CONFLICT",
-        "CREATIVE_SPARK"
+        "HEALTHY_BOUNDARIES",
+        "COMMUNICATION"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_06",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "BALANCE"
+        "RECOGNITION",
+        "SELF_TRUST",
+        "COURAGE"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "CREATIVE_SPARK",
-        "EXPECTATIONS"
+        "EXPECTATIONS",
+        "SELF_TRUST",
+        "INTROSPECTION"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_07",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "BALANCE"
+        "COURAGE",
+        "HEALTHY_BOUNDARIES",
+        "SELF_TRUST"
       ],
       "reversed_concepts": [
         "HEALTHY_BOUNDARIES",
-        "PATIENCE",
-        "CREATIVE_SPARK"
+        "REST",
+        "PRIORITIZATION"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_08",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "BALANCE"
+        "TIMING",
+        "PRIORITIZATION",
+        "ADAPTABILITY"
       ],
       "reversed_concepts": [
         "PATIENCE",
-        "CREATIVE_SPARK",
-        "COMMUNICATION"
+        "COMMUNICATION",
+        "TIMING"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_09",
       "upright_concepts": [
-        "INTROSPECTION",
         "PATIENCE",
-        "STABILITY"
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "CREATIVE_SPARK",
-        "COMMUNICATION"
+        "REST",
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_10",
       "upright_concepts": [
-        "INTROSPECTION",
         "RESPONSIBILITY",
-        "STABILITY"
+        "PRIORITIZATION",
+        "REST"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "CREATIVE_SPARK",
-        "COMMUNICATION"
+        "RESPONSIBILITY",
+        "MUTUAL_SUPPORT",
+        "REST"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_11",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "EXPLORATION"
+        "EXPLORATION",
+        "CREATIVE_SPARK",
+        "BEGINNING"
       ],
       "reversed_concepts": [
         "UNCERTAINTY",
         "PATIENCE",
-        "TRUST"
+        "CONSISTENCY"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_12",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "BALANCE"
+        "COURAGE",
+        "PERSONAL_AGENCY",
+        "PRIORITIZATION"
       ],
       "reversed_concepts": [
         "PATIENCE",
         "STABILITY",
-        "CREATIVE_SPARK"
+        "REST"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_13",
       "upright_concepts": [
-        "INTROSPECTION",
-        "PATIENCE",
-        "STABILITY"
+        "SELF_TRUST",
+        "COURAGE",
+        "PERSONAL_AGENCY"
       ],
       "reversed_concepts": [
-        "PATIENCE",
         "EMOTIONAL_AWARENESS",
-        "CREATIVE_SPARK"
+        "SELF_COMPASSION",
+        "EXPECTATIONS"
       ],
       "element": "FIRE"
     },
     {
       "card_id": "wands_14",
       "upright_concepts": [
-        "INTROSPECTION",
         "RESPONSIBILITY",
+        "PERSONAL_AGENCY",
         "STABILITY"
       ],
       "reversed_concepts": [
+        "COMMUNICATION",
         "PATIENCE",
-        "CREATIVE_SPARK",
-        "COMMUNICATION"
+        "CONFLICT"
       ],
       "element": "FIRE"
     },
@@ -509,41 +508,41 @@
       "card_id": "cups_01",
       "upright_concepts": [
         "BEGINNING",
-        "INTROSPECTION",
-        "CONNECTION"
+        "CONNECTION",
+        "EMOTIONAL_AWARENESS"
       ],
       "reversed_concepts": [
         "INTROSPECTION",
-        "CONNECTION",
-        "PATIENCE"
+        "SELF_COMPASSION",
+        "HEALTHY_BOUNDARIES"
       ],
       "element": "WATER"
     },
     {
       "card_id": "cups_02",
       "upright_concepts": [
-        "INTROSPECTION",
         "CONNECTION",
-        "STABILITY"
+        "MUTUAL_SUPPORT",
+        "COMMUNICATION"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "UNCERTAINTY",
-        "CONNECTION"
+        "COMMUNICATION",
+        "EXPECTATIONS",
+        "UNCERTAINTY"
       ],
       "element": "WATER"
     },
     {
       "card_id": "cups_03",
       "upright_concepts": [
-        "BEGINNING",
-        "INTROSPECTION",
-        "CONNECTION"
+        "CONNECTION",
+        "MUTUAL_SUPPORT",
+        "RECOGNITION"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "PATIENCE"
+        "HEALTHY_BOUNDARIES",
+        "REST",
+        "INTROSPECTION"
       ],
       "element": "WATER"
     },
@@ -551,68 +550,68 @@
       "card_id": "cups_04",
       "upright_concepts": [
         "INTROSPECTION",
-        "CONNECTION",
-        "STABILITY"
+        "EXPECTATIONS",
+        "PERSPECTIVE_SHIFT"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "PATIENCE"
+        "RENEWAL",
+        "EXPLORATION",
+        "ACCEPTANCE"
       ],
       "element": "WATER"
     },
     {
       "card_id": "cups_05",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "CONFLICT"
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS",
+        "SELF_COMPASSION"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "PATIENCE"
+        "RECOVERY",
+        "LETTING_GO",
+        "ACCEPTANCE"
       ],
       "element": "WATER"
     },
     {
       "card_id": "cups_06",
       "upright_concepts": [
-        "INTROSPECTION",
         "CONNECTION",
-        "STABILITY"
+        "TRUST",
+        "RECOVERY"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "PATIENCE"
+        "LETTING_GO",
+        "ADAPTABILITY",
+        "ACCEPTANCE"
       ],
       "element": "WATER"
     },
     {
       "card_id": "cups_07",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "STABILITY"
+        "UNCERTAINTY",
+        "EXPECTATIONS",
+        "PRIORITIZATION"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "HEALTHY_BOUNDARIES"
+        "CLARITY",
+        "PRIORITIZATION",
+        "GROUNDING"
       ],
       "element": "WATER"
     },
     {
       "card_id": "cups_08",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "STABILITY"
+        "LETTING_GO",
+        "COURAGE",
+        "TRANSITION"
       ],
       "reversed_concepts": [
+        "UNCERTAINTY",
         "INTROSPECTION",
-        "CONNECTION",
         "PATIENCE"
       ],
       "element": "WATER"
@@ -620,223 +619,223 @@
     {
       "card_id": "cups_09",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "PATIENCE"
+        "ACCEPTANCE",
+        "RECOGNITION",
+        "BALANCE"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "PATIENCE"
+        "EXPECTATIONS",
+        "SELF_DISCOVERY",
+        "INTROSPECTION"
       ],
       "element": "WATER"
     },
     {
       "card_id": "cups_10",
       "upright_concepts": [
-        "INTROSPECTION",
         "CONNECTION",
-        "RESPONSIBILITY"
+        "MUTUAL_SUPPORT",
+        "STABILITY"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "PATIENCE"
+        "EXPECTATIONS",
+        "COMMUNICATION",
+        "BALANCE"
       ],
       "element": "WATER"
     },
     {
       "card_id": "cups_11",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "STABILITY"
+        "EMOTIONAL_AWARENESS",
+        "CREATIVE_SPARK",
+        "VULNERABILITY"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "UNCERTAINTY",
-        "CONNECTION"
+        "EMOTIONAL_AWARENESS",
+        "HEALTHY_BOUNDARIES",
+        "GROUNDING"
       ],
       "element": "WATER"
     },
     {
       "card_id": "cups_12",
       "upright_concepts": [
-        "INTROSPECTION",
         "CONNECTION",
-        "STABILITY"
+        "VULNERABILITY",
+        "TRUST"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "PATIENCE"
+        "EXPECTATIONS",
+        "GROUNDING",
+        "ACCOUNTABILITY"
       ],
       "element": "WATER"
     },
     {
       "card_id": "cups_13",
       "upright_concepts": [
-        "INTROSPECTION",
+        "EMOTIONAL_AWARENESS",
         "CONNECTION",
-        "PATIENCE"
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "PATIENCE"
+        "EMOTIONAL_AWARENESS",
+        "HEALTHY_BOUNDARIES",
+        "REST"
       ],
       "element": "WATER"
     },
     {
       "card_id": "cups_14",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "RESPONSIBILITY"
+        "EMOTIONAL_AWARENESS",
+        "STABILITY",
+        "BALANCE"
       ],
       "reversed_concepts": [
-        "INTROSPECTION",
-        "CONNECTION",
-        "PATIENCE"
+        "EMOTIONAL_AWARENESS",
+        "VULNERABILITY",
+        "COMMUNICATION"
       ],
       "element": "WATER"
     },
     {
       "card_id": "swords_01",
       "upright_concepts": [
-        "BEGINNING",
-        "INTROSPECTION",
-        "CLARITY"
-      ],
-      "reversed_concepts": [
         "CLARITY",
         "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "INTEGRITY"
+      ],
+      "reversed_concepts": [
+        "UNCERTAINTY",
+        "CLARITY",
+        "COMMUNICATION"
       ],
       "element": "AIR"
     },
     {
       "card_id": "swords_02",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "UNCERTAINTY",
+        "INNER_CONFLICT",
+        "BALANCE"
       ],
       "reversed_concepts": [
-        "UNCERTAINTY",
         "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "PERSONAL_AGENCY",
+        "PRIORITIZATION"
       ],
       "element": "AIR"
     },
     {
       "card_id": "swords_03",
       "upright_concepts": [
-        "BEGINNING",
-        "INTROSPECTION",
-        "CLARITY"
+        "EMOTIONAL_AWARENESS",
+        "CLARITY",
+        "VULNERABILITY"
       ],
       "reversed_concepts": [
-        "CLARITY",
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "RECOVERY",
+        "ACCEPTANCE",
+        "SELF_COMPASSION"
       ],
       "element": "AIR"
     },
     {
       "card_id": "swords_04",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "REST",
+        "RECOVERY",
+        "INTROSPECTION"
       ],
       "reversed_concepts": [
-        "CLARITY",
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "REST",
+        "PATIENCE",
+        "RECOVERY"
       ],
       "element": "AIR"
     },
     {
       "card_id": "swords_05",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "CONFLICT",
+        "HEALTHY_BOUNDARIES",
+        "PERSPECTIVE_SHIFT"
       ],
       "reversed_concepts": [
-        "CLARITY",
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "RECONCILIATION",
+        "LETTING_GO",
+        "COMMUNICATION"
       ],
       "element": "AIR"
     },
     {
       "card_id": "swords_06",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "TRANSITION",
+        "RECOVERY",
+        "CLARITY"
       ],
       "reversed_concepts": [
-        "CLARITY",
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "LETTING_GO",
+        "UNCERTAINTY",
+        "TRANSITION"
       ],
       "element": "AIR"
     },
     {
       "card_id": "swords_07",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "INTEGRITY",
+        "HEALTHY_BOUNDARIES",
+        "ACCOUNTABILITY"
       ],
       "reversed_concepts": [
-        "CLARITY",
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "INTEGRITY",
+        "ACCOUNTABILITY",
+        "CLARITY"
       ],
       "element": "AIR"
     },
     {
       "card_id": "swords_08",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "UNCERTAINTY",
+        "INNER_CONFLICT",
+        "PERSPECTIVE_SHIFT"
       ],
       "reversed_concepts": [
+        "PERSONAL_AGENCY",
         "CLARITY",
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "COURAGE"
       ],
       "element": "AIR"
     },
     {
       "card_id": "swords_09",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "INNER_CONFLICT",
+        "UNCERTAINTY",
+        "SELF_COMPASSION"
       ],
       "reversed_concepts": [
+        "RECOVERY",
         "CLARITY",
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "MUTUAL_SUPPORT"
       ],
       "element": "AIR"
     },
     {
       "card_id": "swords_10",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "COMPLETION",
+        "RECOVERY",
+        "REST"
       ],
       "reversed_concepts": [
-        "CLARITY",
-        "HEALTHY_BOUNDARIES",
+        "RECOVERY",
+        "RENEWAL",
         "PATIENCE"
       ],
       "element": "AIR"
@@ -844,13 +843,13 @@
     {
       "card_id": "swords_11",
       "upright_concepts": [
-        "INTROSPECTION",
         "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "EXPLORATION",
+        "PERSPECTIVE_SHIFT"
       ],
       "reversed_concepts": [
-        "UNCERTAINTY",
-        "CLARITY",
+        "COMMUNICATION",
+        "PATIENCE",
         "HEALTHY_BOUNDARIES"
       ],
       "element": "AIR"
@@ -858,42 +857,42 @@
     {
       "card_id": "swords_12",
       "upright_concepts": [
-        "INTROSPECTION",
+        "COURAGE",
         "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "PRIORITIZATION"
       ],
       "reversed_concepts": [
-        "CLARITY",
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "PATIENCE",
+        "COMMUNICATION",
+        "CONFLICT"
       ],
       "element": "AIR"
     },
     {
       "card_id": "swords_13",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CLARITY",
-        "HEALTHY_BOUNDARIES"
-      ],
-      "reversed_concepts": [
         "CLARITY",
         "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "INDEPENDENCE"
+      ],
+      "reversed_concepts": [
+        "SELF_COMPASSION",
+        "COMMUNICATION",
+        "HEALTHY_BOUNDARIES"
       ],
       "element": "AIR"
     },
     {
       "card_id": "swords_14",
       "upright_concepts": [
-        "INTROSPECTION",
         "CLARITY",
-        "HEALTHY_BOUNDARIES"
+        "INTEGRITY",
+        "DISCIPLINE"
       ],
       "reversed_concepts": [
-        "CLARITY",
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE"
+        "ADAPTABILITY",
+        "EMOTIONAL_AWARENESS",
+        "COMMUNICATION"
       ],
       "element": "AIR"
     },
@@ -901,195 +900,195 @@
       "card_id": "pentacles_01",
       "upright_concepts": [
         "BEGINNING",
-        "INTROSPECTION",
-        "STABILITY"
+        "STABILITY",
+        "GROUNDING"
       ],
       "reversed_concepts": [
+        "RESOURCE_MANAGEMENT",
         "PATIENCE",
-        "STABILITY",
-        "COMMUNICATION"
+        "STABILITY"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_02",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "BALANCE"
+        "BALANCE",
+        "ADAPTABILITY",
+        "PRIORITIZATION"
       ],
       "reversed_concepts": [
-        "UNCERTAINTY",
-        "PATIENCE",
-        "STABILITY"
+        "PRIORITIZATION",
+        "RESOURCE_MANAGEMENT",
+        "REST"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_03",
       "upright_concepts": [
-        "BEGINNING",
-        "INTROSPECTION",
-        "STABILITY"
+        "MUTUAL_SUPPORT",
+        "CONSISTENCY",
+        "COMMUNICATION"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "STABILITY",
-        "COMMUNICATION"
+        "COMMUNICATION",
+        "ACCOUNTABILITY",
+        "CONFLICT"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_04",
       "upright_concepts": [
-        "INTROSPECTION",
         "STABILITY",
-        "BALANCE"
+        "RESOURCE_MANAGEMENT",
+        "HEALTHY_BOUNDARIES"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "STABILITY",
-        "COMMUNICATION"
+        "LETTING_GO",
+        "ADAPTABILITY",
+        "BALANCE"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_05",
       "upright_concepts": [
-        "INTROSPECTION",
-        "CONFLICT",
-        "STABILITY"
+        "VULNERABILITY",
+        "MUTUAL_SUPPORT",
+        "RESOURCE_MANAGEMENT"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "CONFLICT",
-        "STABILITY"
+        "RECOVERY",
+        "MUTUAL_SUPPORT",
+        "TRUST"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_06",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "BALANCE"
+        "MUTUAL_SUPPORT",
+        "BALANCE",
+        "INTEGRITY"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "STABILITY",
-        "EXPECTATIONS"
+        "HEALTHY_BOUNDARIES",
+        "EXPECTATIONS",
+        "INTEGRITY"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_07",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "BALANCE"
+        "PATIENCE",
+        "PERSPECTIVE_SHIFT",
+        "RESOURCE_MANAGEMENT"
       ],
       "reversed_concepts": [
-        "HEALTHY_BOUNDARIES",
-        "PATIENCE",
-        "STABILITY"
+        "EXPECTATIONS",
+        "ADAPTABILITY",
+        "PRIORITIZATION"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_08",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "BALANCE"
+        "DISCIPLINE",
+        "CONSISTENCY",
+        "STABILITY"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "STABILITY",
-        "COMMUNICATION"
+        "REST",
+        "ADAPTABILITY",
+        "BALANCE"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_09",
       "upright_concepts": [
-        "INTROSPECTION",
-        "PATIENCE",
+        "INDEPENDENCE",
+        "SELF_TRUST",
         "STABILITY"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "STABILITY",
-        "COMMUNICATION"
+        "MUTUAL_SUPPORT",
+        "VULNERABILITY",
+        "RESOURCE_MANAGEMENT"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_10",
       "upright_concepts": [
-        "INTROSPECTION",
+        "STABILITY",
         "RESPONSIBILITY",
-        "STABILITY"
+        "CONNECTION"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "STABILITY",
-        "COMMUNICATION"
+        "COMMUNICATION",
+        "HEALTHY_BOUNDARIES",
+        "RESOURCE_MANAGEMENT"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_11",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "EXPLORATION"
+        "EXPLORATION",
+        "DISCIPLINE",
+        "BEGINNING"
       ],
       "reversed_concepts": [
-        "UNCERTAINTY",
-        "PATIENCE",
-        "STABILITY"
+        "CONSISTENCY",
+        "PRIORITIZATION",
+        "PATIENCE"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_12",
       "upright_concepts": [
-        "INTROSPECTION",
-        "STABILITY",
-        "BALANCE"
+        "CONSISTENCY",
+        "DISCIPLINE",
+        "TRUST"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "STABILITY",
-        "COMMUNICATION"
+        "ADAPTABILITY",
+        "PERSPECTIVE_SHIFT",
+        "CONSISTENCY"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_13",
       "upright_concepts": [
-        "INTROSPECTION",
-        "PATIENCE",
+        "MUTUAL_SUPPORT",
+        "GROUNDING",
         "STABILITY"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "STABILITY",
-        "EMOTIONAL_AWARENESS"
+        "SELF_COMPASSION",
+        "REST",
+        "BALANCE"
       ],
       "element": "EARTH"
     },
     {
       "card_id": "pentacles_14",
       "upright_concepts": [
-        "INTROSPECTION",
+        "STABILITY",
         "RESPONSIBILITY",
-        "STABILITY"
+        "RESOURCE_MANAGEMENT"
       ],
       "reversed_concepts": [
-        "PATIENCE",
-        "STABILITY",
-        "COMMUNICATION"
+        "BALANCE",
+        "ADAPTABILITY",
+        "REST"
       ],
       "element": "EARTH"
     }
@@ -1696,5 +1695,5 @@
       "reviewer_type": "AI"
     }
   ],
-  "knowledge_base_version": "2.2.0"
+  "knowledge_base_version": "2.3.0"
 }

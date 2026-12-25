@@ -349,4 +349,10 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+    import sys
+    if "--force-overwrite-curated" not in sys.argv:
+        raise SystemExit(
+            "ABORTED: tarot_cards_vi.json (v2.3.0) contains curated 78-card semantics. "
+            "Pass --force-overwrite-curated only to regenerate from scratch."
+        )
     main()
