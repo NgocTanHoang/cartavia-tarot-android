@@ -1,0 +1,49 @@
+{
+  "dataset_version": "cartavia-sft-vi-1.0.0",
+  "candidates_generated": 1680,
+  "pilot_reviewed": 100,
+  "pilot_rewritten": 1,
+  "pilot_rejected": 0,
+  "approved_total": 1560,
+  "surplus_buffer_held_out": 120,
+  "splits": {
+    "train": 1248,
+    "validation": 156,
+    "test": 156
+  },
+  "bucket_distribution": {
+    "ONE_CARD": 468,
+    "DAILY_DRAW": 156,
+    "PPF": 312,
+    "SCA": 312,
+    "MBS": 156,
+    "DIFFICULT": 156
+  },
+  "focus_distribution": {
+    "GENERAL": 409,
+    "LOVE": 382,
+    "CAREER": 254,
+    "FAMILY": 255,
+    "PERSONAL_GROWTH": 260
+  },
+  "coverage": {
+    "unique_cards": 78,
+    "unique_card_orientation_pairs": 156
+  },
+  "token_stats_gemma3": {
+    "input_min": 106,
+    "input_max": 221,
+    "input_mean": 163.41,
+    "output_min": 56,
+    "output_max": 85,
+    "output_mean": 73.04,
+    "total_max_with_overhead": 319
+  },
+  "leakage_checks": {
+    "exact_target_overlap_between_splits": 0,
+    "prompt_overlap_train_val": 0,
+    "prompt_overlap_train_test": 0,
+    "prompt_overlap_val_test": 0,
+    "g4103_eval_overlap": 0
+  }
+}
