@@ -1,0 +1,14 @@
+{
+  "total_v23_evaluated": 120,
+  "v23_rejected_count": 101,
+  "v23_low_score_exported": 120,
+  "v23_mean_score": 3.42,
+  "root_cause_counts": {
+    "E_RUBRIC_MISMATCH_AND_A_BOILERPLATE": 4,
+    "C_D_UPSTREAM_METADATA_LEAK": 45,
+    "E_SCOPE_MISMATCH_OVERALL_VS_FULL": 70,
+    "A_ACTUAL_BOILERPLATE_QUALITY": 1
+  },
+  "key_finding": "R2.2 extracted only `overallSynthesis` (1-sentence framing boilerplate from NarrativeComposer V2.3) and compared it directly against full multi-card synthesis paragraphs (`v1.1.0`/`v1.2.0`), triggering harsh `REJECT=0` penalties. G4.10.3 (`4.438/5`) scored the COMPLETE 6-section reading (individual card meanings + relationships + suggested action + reflection prompt).",
+  "secondary_upstream_defect": "Upstream NLP entity leak e.g. `(xoay quanh IT)` appears inside `fallback_synthesis_vi` when `userQuestionVi` mentions Vietnamese word `ít` or ambiguous tokens."
+}

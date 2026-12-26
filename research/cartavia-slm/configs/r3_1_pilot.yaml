@@ -1,0 +1,60 @@
+# CARTAVIA R3.1 Pilot Training Config (TEMPLATE — DO NOT RUN ON RESTRICTED DATA)
+experiment_name: cartavia-270m-vi-r3-1-pilot
+status: PREPARED_AWAITING_CLEAN_ROOM_DATA
+seed: 42
+
+model:
+  base_model_id: google/gemma-3-270m-it
+  mirror_model_id: unsloth/gemma-3-270m-it
+  dtype: float16
+  attn_implementation: eager
+  use_cache: false
+  gradient_checkpointing: true
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  bias: none
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+data:
+  max_seq_len: 512
+  assistant_only_loss: true
+  train_path: research/cartavia-slm/datasets/clean_room/train.jsonl
+  validation_path: research/cartavia-slm/datasets/clean_room/validation.jsonl
+  forbidden_paths:
+    - research/cartavia-slm/datasets/v1.0.0/
+    - research/cartavia-slm/datasets/v1.1.0/
+    - research/cartavia-slm/datasets/v1.2.0/
+    - research/cartavia-slm/datasets/evaluation/
+  require_training_eligibility: PERMITTED
+
+training:
+  hardware: NvidiaTeslaT4
+  cuda_visible_devices: "0"
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 16
+  effective_batch_size: 32
+  num_train_epochs: 3
+  learning_rate: 1.0e-4
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.05
+  max_grad_norm: 1.0
+  fp16: true
+  bf16: false
+  logging_steps: 1
+  eval_strategy: epoch
+  save_strategy: epoch
+
+export:
+  target_quantization: Q4_K_M
+  max_ctx_runtime: 512
+  max_new_tokens_runtime: 120
