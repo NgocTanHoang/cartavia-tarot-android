@@ -1,0 +1,50 @@
+{
+  "dataset_version": "cartavia-sft-vi-1.2.0",
+  "exact_prompt_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "normalized_prompt_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "exact_target_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "normalized_target_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "near_duplicate_targets_jaccard_ge_070": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "multi_card_combo_classification": {
+    "train_val": {
+      "same_cards_diff_ori": 415,
+      "same_cards_same_ori_diff_scenario": 327,
+      "same_cards_same_ori_same_order_same_scenario": 19
+    },
+    "train_test": {
+      "same_cards_diff_ori": 377,
+      "same_cards_same_ori_same_order_same_scenario": 20,
+      "same_cards_same_ori_diff_scenario": 330
+    },
+    "val_test": {
+      "same_cards_same_ori_diff_scenario": 44,
+      "same_cards_diff_ori": 49,
+      "same_cards_same_ori_same_order_same_scenario": 5
+    }
+  },
+  "counterfactual_prompt_overlap": {
+    "train": 58,
+    "validation": 5,
+    "test": 7
+  }
+}

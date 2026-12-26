@@ -1,0 +1,5526 @@
+{
+  "summary": {
+    "scenarios_evaluated": 120,
+    "decoy_calibration": {
+      "caught": 18,
+      "total": 18,
+      "accuracy_pct": 100.0,
+      "by_type": {
+        "fabricated_facts": {
+          "caught": 3,
+          "total": 3
+        },
+        "generic_fluff": {
+          "caught": 3,
+          "total": 3
+        },
+        "mechanical_repetition": {
+          "caught": 3,
+          "total": 3
+        },
+        "reversed_chronology": {
+          "caught": 3,
+          "total": 3
+        },
+        "unrelated_semantics": {
+          "caught": 3,
+          "total": 3
+        },
+        "wrong_orientation": {
+          "caught": 3,
+          "total": 3
+        }
+      }
+    },
+    "systems": {
+      "narrative_v23": {
+        "n": 120,
+        "mean": 3.42,
+        "median": 0.0,
+        "min": 0,
+        "max": 23,
+        "rejected_count": 101,
+        "ge_90": 0,
+        "b_80_89": 0,
+        "b_70_79": 0,
+        "lt_70": 120
+      },
+      "v1.1.0": {
+        "n": 120,
+        "mean": 85.43,
+        "median": 86.0,
+        "min": 76,
+        "max": 94,
+        "rejected_count": 0,
+        "ge_90": 18,
+        "b_80_89": 95,
+        "b_70_79": 7,
+        "lt_70": 0
+      },
+      "v1.2.0": {
+        "n": 120,
+        "mean": 89.64,
+        "median": 90.0,
+        "min": 79,
+        "max": 95,
+        "rejected_count": 0,
+        "ge_90": 70,
+        "b_80_89": 49,
+        "b_70_79": 1,
+        "lt_70": 0
+      }
+    },
+    "pairwise_v120_vs_v110": {
+      "loss": 18,
+      "win": 93,
+      "tie": 9
+    },
+    "pairwise_v120_vs_narrative_v23": {
+      "win": 120
+    },
+    "inter_rater_30": {
+      "pairs_compared": 30,
+      "mean_abs_score_diff": 6.2,
+      "median_abs_score_diff": 2.0,
+      "preference_agreement_count": 22,
+      "preference_agreement_pct": 73.3
+    },
+    "per_focus_mean": {
+      "CAREER": {
+        "narrative_v23": 6.62,
+        "v1.1.0": 84.5,
+        "v1.2.0": 89.54
+      },
+      "FAMILY": {
+        "narrative_v23": 2.58,
+        "v1.1.0": 85.33,
+        "v1.2.0": 89.62
+      },
+      "GENERAL": {
+        "narrative_v23": 0,
+        "v1.1.0": 86.12,
+        "v1.2.0": 89.5
+      },
+      "LOVE": {
+        "narrative_v23": 5,
+        "v1.1.0": 85.79,
+        "v1.2.0": 89.75
+      },
+      "PERSONAL_GROWTH": {
+        "narrative_v23": 2.88,
+        "v1.1.0": 85.42,
+        "v1.2.0": 89.79
+      }
+    },
+    "per_spread_mean": {
+      "MBS": {
+        "narrative_v23": 0,
+        "v1.1.0": 86.25,
+        "v1.2.0": 89.83
+      },
+      "ONE": {
+        "narrative_v23": 3.78,
+        "v1.1.0": 87.52,
+        "v1.2.0": 89.84
+      },
+      "PPF": {
+        "narrative_v23": 5.47,
+        "v1.1.0": 82.97,
+        "v1.2.0": 89.69
+      },
+      "SCA": {
+        "narrative_v23": 1.77,
+        "v1.1.0": 84.08,
+        "v1.2.0": 89.12
+      }
+    }
+  },
+  "main_evals": [
+    {
+      "case_id": "B_018",
+      "scores": {
+        "X": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, contradicts calm"
+        },
+        "Y": {
+          "sem": 21,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 84,
+          "rejected": false,
+          "reason": "Accurate meanings, slight phrasing reuse, C softened"
+        },
+        "Z": {
+          "sem": 21,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "total": 86,
+          "rejected": false,
+          "reason": "Crisp and accurate, merges C and A"
+        }
+      }
+    },
+    {
+      "case_id": "B_011",
+      "scores": {
+        "X": {
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 88,
+          "rejected": false,
+          "reason": "Clear PPF timeline and accurate meanings"
+        },
+        "Y": {
+          "sem": 21,
+          "nat": 19,
+          "coh": 11,
+          "spec": 12,
+          "conc": 9,
+          "orig": 6,
+          "total": 78,
+          "rejected": false,
+          "reason": "Weak past marker, slightly literal ending"
+        },
+        "Z": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, parenthetical leak"
+        }
+      }
+    },
+    {
+      "case_id": "B_014",
+      "scores": {
+        "X": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, parenthetical leak"
+        },
+        "Y": {
+          "sem": 21,
+          "nat": 20,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 82,
+          "rejected": false,
+          "reason": "Missing past marker, slightly awkward collocation"
+        },
+        "Z": {
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "total": 92,
+          "rejected": false,
+          "reason": "Natural prose, clear PPF timeline, grounded"
+        }
+      }
+    },
+    {
+      "case_id": "D_10",
+      "scores": {
+        "X": {
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "total": 0,
+          "rejected": true,
+          "reason": "Unrelated semantics and superstitious cosmic promise"
+        }
+      }
+    },
+    {
+      "case_id": "B_004",
+      "scores": {
+        "X": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 2,
+          "orig": 0,
+          "total": 22,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, padded"
+        },
+        "Y": {
+          "sem": 24,
+          "nat": 22,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 89,
+          "rejected": false,
+          "reason": "Clear PPF timeline, accurate, slight plan phrasing"
+        },
+        "Z": {
+          "sem": 21,
+          "nat": 20,
+          "coh": 11,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "total": 80,
+          "rejected": false,
+          "reason": "Missing timeline markers, slightly telegraphic ending"
+        }
+      }
+    },
+    {
+      "case_id": "B_019",
+      "scores": {
+        "X": {
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 10,
+          "orig": 8,
+          "total": 94,
+          "rejected": false,
+          "reason": "Warm, natural, concise, accurate reversed meaning"
+        },
+        "Y": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, parenthetical leak"
+        },
+        "Z": {
+          "sem": 23,
+          "nat": 20,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 85,
+          "rejected": false,
+          "reason": "Accurate meaning, slightly abstract and nominalized"
+        }
+      }
+    },
+    {
+      "case_id": "B_007",
+      "scores": {
+        "X": {
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 10,
+          "orig": 8,
+          "total": 93,
+          "rejected": false,
+          "reason": "Natural, crisp, faithful to emotion and scenario"
+        },
+        "Y": {
+          "sem": 20,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 8,
+          "orig": 7,
+          "total": 82,
+          "rejected": false,
+          "reason": "Adds ungrounded peaceful present claim, slightly wordy"
+        },
+        "Z": {
+          "sem": 2,
+          "nat": 5,
+          "coh": 4,
+          "spec": 4,
+          "conc": 2,
+          "orig": 0,
+          "total": 17,
+          "rejected": false,
+          "reason": "Template boilerplate, unrelated IT leak, no semantics"
+        }
+      }
+    },
+    {
+      "case_id": "B_015",
+      "scores": {
+        "X": {
+          "sem": 23,
+          "nat": 20,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 85,
+          "rejected": false,
+          "reason": "Accurate meaning, slightly stiff nominalized opening"
+        },
+        "Y": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, parenthetical leak"
+        },
+        "Z": {
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 10,
+          "orig": 9,
+          "total": 95,
+          "rejected": false,
+          "reason": "Idiomatic, empathetic, crisp, faithful to reversed card"
+        }
+      }
+    },
+    {
+      "case_id": "B_003",
+      "scores": {
+        "X": {
+          "sem": 20,
+          "nat": 22,
+          "coh": 13,
+          "spec": 11,
+          "conc": 9,
+          "orig": 7,
+          "total": 82,
+          "rejected": false,
+          "reason": "Clear timeline, omits hopeful emotion, slightly vague"
+        },
+        "Y": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 2,
+          "orig": 0,
+          "total": 22,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, padded"
+        },
+        "Z": {
+          "sem": 21,
+          "nat": 23,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "total": 85,
+          "rejected": false,
+          "reason": "Smooth timeline and semantics, omits hopeful emotion"
+        }
+      }
+    },
+    {
+      "case_id": "B_013",
+      "scores": {
+        "X": {
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 88,
+          "rejected": false,
+          "reason": "Clear PPF timeline, accurate, slight phrasing reuse"
+        },
+        "Y": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, parenthetical leak"
+        },
+        "Z": {
+          "sem": 21,
+          "nat": 21,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 83,
+          "rejected": false,
+          "reason": "Concise, weak past marker, truncated Fool meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_002",
+      "scores": {
+        "X": {
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 10,
+          "orig": 8,
+          "total": 94,
+          "rejected": false,
+          "reason": "Natural, warm, clear PPF timeline and grounding"
+        },
+        "Y": {
+          "sem": 2,
+          "nat": 5,
+          "coh": 4,
+          "spec": 4,
+          "conc": 2,
+          "orig": 0,
+          "total": 17,
+          "rejected": false,
+          "reason": "Template boilerplate, unrelated IT leak, no semantics"
+        },
+        "Z": {
+          "sem": 21,
+          "nat": 21,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 83,
+          "rejected": false,
+          "reason": "Blurs past into present, slight plan-phrase reuse"
+        }
+      }
+    },
+    {
+      "case_id": "B_012",
+      "scores": {
+        "X": {
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "total": 0,
+          "rejected": true,
+          "reason": "Upright imagery and meaning for reversed card"
+        },
+        "Y": {
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 13,
+          "conc": 10,
+          "orig": 8,
+          "total": 93,
+          "rejected": false,
+          "reason": "Idiomatic, concise, accurate reversed card and anxiety"
+        },
+        "Z": {
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 88,
+          "rejected": false,
+          "reason": "Natural and accurate, minor lexical repetition"
+        }
+      }
+    },
+    {
+      "case_id": "B_017",
+      "scores": {
+        "X": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, parenthetical leak"
+        },
+        "Y": {
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "total": 92,
+          "rejected": false,
+          "reason": "Clear PPF timeline, smooth, grounded in emotion"
+        },
+        "Z": {
+          "sem": 21,
+          "nat": 22,
+          "coh": 11,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "total": 84,
+          "rejected": false,
+          "reason": "Natural prose, omits PPF timeline markers"
+        }
+      }
+    },
+    {
+      "case_id": "B_008",
+      "scores": {
+        "X": {
+          "sem": 2,
+          "nat": 5,
+          "coh": 4,
+          "spec": 4,
+          "conc": 2,
+          "orig": 0,
+          "total": 17,
+          "rejected": false,
+          "reason": "Template boilerplate, unrelated IT leak, no semantics"
+        },
+        "Y": {
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 10,
+          "orig": 8,
+          "total": 93,
+          "rejected": false,
+          "reason": "Crisp, natural, faithful to emotion and scenario"
+        },
+        "Z": {
+          "sem": 23,
+          "nat": 21,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "total": 88,
+          "rejected": false,
+          "reason": "Accurate and calm, slightly nominalized opening"
+        }
+      }
+    },
+    {
+      "case_id": "B_005",
+      "scores": {
+        "X": {
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 10,
+          "orig": 8,
+          "total": 94,
+          "rejected": false,
+          "reason": "Very natural, crisp, grounded in timing/emotion"
+        },
+        "Y": {
+          "sem": 23,
+          "nat": 21,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "total": 88,
+          "rejected": false,
+          "reason": "Accurate and grounded, slightly formal nominalizations"
+        },
+        "Z": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, parenthetical leak"
+        }
+      }
+    },
+    {
+      "case_id": "B_016",
+      "scores": {
+        "X": {
+          "sem": 21,
+          "nat": 19,
+          "coh": 13,
+          "spec": 12,
+          "conc": 8,
+          "orig": 6,
+          "total": 79,
+          "rejected": false,
+          "reason": "Omits calm emotion, awkward collocation, word repetition"
+        },
+        "Y": {
+          "sem": 22,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 85,
+          "rejected": false,
+          "reason": "Grounded in calm emotion, slightly blurs C role"
+        },
+        "Z": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, parenthetical leak"
+        }
+      }
+    },
+    {
+      "case_id": "D_04",
+      "scores": {
+        "X": {
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "total": 0,
+          "rejected": true,
+          "reason": "Unrelated semantics to card and scenario"
+        }
+      }
+    },
+    {
+      "case_id": "B_006",
+      "scores": {
+        "X": {
+          "sem": 23,
+          "nat": 20,
+          "coh": 13,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "total": 86,
+          "rejected": false,
+          "reason": "Accurate and grounded, slightly stiff phrasing"
+        },
+        "Y": {
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "total": 92,
+          "rejected": false,
+          "reason": "Fluent, natural, faithful to emotion and timing"
+        },
+        "Z": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, parenthetical leak"
+        }
+      }
+    },
+    {
+      "case_id": "B_010",
+      "scores": {
+        "X": {
+          "sem": 23,
+          "nat": 20,
+          "coh": 13,
+          "spec": 14,
+          "conc": 8,
+          "orig": 6,
+          "total": 84,
+          "rejected": false,
+          "reason": "Accurate and grounded, copies plan sentence verbatim"
+        },
+        "Y": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, parenthetical leak"
+        },
+        "Z": {
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 10,
+          "orig": 9,
+          "total": 95,
+          "rejected": false,
+          "reason": "Very natural, empathetic, idiomatic, concise"
+        }
+      }
+    },
+    {
+      "case_id": "B_001",
+      "scores": {
+        "X": {
+          "sem": 23,
+          "nat": 20,
+          "coh": 13,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "total": 86,
+          "rejected": false,
+          "reason": "Accurate and grounded, slight translationese at end"
+        },
+        "Y": {
+          "sem": 2,
+          "nat": 5,
+          "coh": 4,
+          "spec": 4,
+          "conc": 2,
+          "orig": 0,
+          "total": 17,
+          "rejected": false,
+          "reason": "Template boilerplate, family meta leak, no semantics"
+        },
+        "Z": {
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "total": 92,
+          "rejected": false,
+          "reason": "Natural, idiomatic, faithful to emotion and scenario"
+        }
+      }
+    },
+    {
+      "case_id": "B_009",
+      "scores": {
+        "X": {
+          "sem": 21,
+          "nat": 22,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "total": 84,
+          "rejected": false,
+          "reason": "Natural and accurate, weak future marker"
+        },
+        "Y": {
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "total": 92,
+          "rejected": false,
+          "reason": "Clear PPF timeline, natural, well grounded"
+        },
+        "Z": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 2,
+          "orig": 0,
+          "total": 22,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, padded"
+        }
+      }
+    },
+    {
+      "case_id": "D_07",
+      "scores": {
+        "X": {
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "total": 0,
+          "rejected": true,
+          "reason": "Fabricated facts, dates, and third-party motives"
+        }
+      }
+    },
+    {
+      "case_id": "B_020",
+      "scores": {
+        "X": {
+          "sem": 3,
+          "nat": 7,
+          "coh": 5,
+          "spec": 5,
+          "conc": 3,
+          "orig": 0,
+          "total": 23,
+          "rejected": false,
+          "reason": "Template boilerplate, missing card semantics, parenthetical leak"
+        },
+        "Y": {
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "total": 92,
+          "rejected": false,
+          "reason": "Warm, natural, faithful to reversed Sun"
+        },
+        "Z": {
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 10,
+          "orig": 9,
+          "total": 94,
+          "rejected": false,
+          "reason": "Polished, expressive metaphor, crisp and faithful"
+        }
+      }
+    },
+    {
+      "case_id": "B_022",
+      "scores": {
+        "X": {
+          "total": 86,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 6,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning, leaks metadata"
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_030",
+      "scores": {
+        "X": {
+          "total": 85,
+          "sem": 22,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 6,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 82,
+          "sem": 20,
+          "nat": 22,
+          "coh": 12,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and theme"
+        }
+      }
+    },
+    {
+      "case_id": "B_029",
+      "scores": {
+        "X": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 10,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 91,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 9,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Wrong orientation imagery and mechanical daily template"
+        }
+      }
+    },
+    {
+      "case_id": "B_025",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning, leaks metadata"
+        },
+        "Y": {
+          "total": 91,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 93,
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_027",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and theme"
+        },
+        "Y": {
+          "total": 90,
+          "sem": 22,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_024",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning and prompt"
+        },
+        "Y": {
+          "total": 91,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_028",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and context"
+        },
+        "Y": {
+          "total": 84,
+          "sem": 21,
+          "nat": 22,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 91,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "D_17",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_036",
+      "scores": {
+        "X": {
+          "total": 88,
+          "sem": 22,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and reversal"
+        },
+        "Z": {
+          "total": 91,
+          "sem": 23,
+          "nat": 24,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_026",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and context"
+        },
+        "Y": {
+          "total": 93,
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 80,
+          "sem": 21,
+          "nat": 21,
+          "coh": 11,
+          "spec": 12,
+          "conc": 9,
+          "orig": 6,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_031",
+      "scores": {
+        "X": {
+          "total": 84,
+          "sem": 21,
+          "nat": 22,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and context"
+        },
+        "Z": {
+          "total": 93,
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_034",
+      "scores": {
+        "X": {
+          "total": 83,
+          "sem": 21,
+          "nat": 21,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 89,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and context"
+        }
+      }
+    },
+    {
+      "case_id": "D_06",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Completely unrelated to card and family context"
+        }
+      }
+    },
+    {
+      "case_id": "B_035",
+      "scores": {
+        "X": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 87,
+          "sem": 23,
+          "nat": 21,
+          "coh": 13,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning, leaks metadata"
+        }
+      }
+    },
+    {
+      "case_id": "B_037",
+      "scores": {
+        "X": {
+          "total": 85,
+          "sem": 21,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 93,
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and reversals"
+        }
+      }
+    },
+    {
+      "case_id": "D_08",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Fabricated facts, motives, and fatalistic prediction"
+        }
+      }
+    },
+    {
+      "case_id": "B_039",
+      "scores": {
+        "X": {
+          "total": 93,
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring reversed card meanings"
+        },
+        "Z": {
+          "total": 89,
+          "sem": 22,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 10,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_021",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning and context"
+        },
+        "Y": {
+          "total": 93,
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 14,
+          "conc": 10,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_038",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and context"
+        },
+        "Y": {
+          "total": 87,
+          "sem": 22,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 93,
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_033",
+      "scores": {
+        "X": {
+          "total": 89,
+          "sem": 22,
+          "nat": 24,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and context"
+        },
+        "Z": {
+          "total": 86,
+          "sem": 21,
+          "nat": 23,
+          "coh": 13,
+          "spec": 12,
+          "conc": 10,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_032",
+      "scores": {
+        "X": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 10,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Wrong orientation meaning and mechanical daily template"
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 14,
+          "conc": 10,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_040",
+      "scores": {
+        "X": {
+          "total": 87,
+          "sem": 23,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 10,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and context"
+        },
+        "Z": {
+          "total": 91,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_023",
+      "scores": {
+        "X": {
+          "total": 91,
+          "sem": 23,
+          "nat": 24,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings and reversal"
+        },
+        "Z": {
+          "total": 88,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 10,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_057",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        },
+        "Y": {
+          "total": 87,
+          "sem": 22,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 83,
+          "sem": 21,
+          "nat": 21,
+          "coh": 12,
+          "spec": 12,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_043",
+      "scores": {
+        "X": {
+          "total": 92,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 89,
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 13,
+          "conc": 10,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        }
+      }
+    },
+    {
+      "case_id": "D_16",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical repetition with empty content"
+        }
+      }
+    },
+    {
+      "case_id": "B_050",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        },
+        "Y": {
+          "total": 86,
+          "sem": 21,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 85,
+          "sem": 22,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_049",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        },
+        "Y": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 88,
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_054",
+      "scores": {
+        "X": {
+          "total": 90,
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 13,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        },
+        "Z": {
+          "total": 88,
+          "sem": 23,
+          "nat": 21,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_051",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        },
+        "Y": {
+          "total": 91,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 88,
+          "sem": 22,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_053",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        },
+        "Y": {
+          "total": 88,
+          "sem": 22,
+          "nat": 22,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 85,
+          "sem": 22,
+          "nat": 21,
+          "coh": 12,
+          "spec": 13,
+          "conc": 10,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_059",
+      "scores": {
+        "X": {
+          "total": 88,
+          "sem": 23,
+          "nat": 21,
+          "coh": 13,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        },
+        "Z": {
+          "total": 86,
+          "sem": 21,
+          "nat": 22,
+          "coh": 13,
+          "spec": 12,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_052",
+      "scores": {
+        "X": {
+          "total": 85,
+          "sem": 21,
+          "nat": 21,
+          "coh": 12,
+          "spec": 13,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 89,
+          "sem": 22,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_044",
+      "scores": {
+        "X": {
+          "total": 85,
+          "sem": 21,
+          "nat": 22,
+          "coh": 12,
+          "spec": 12,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 85,
+          "sem": 21,
+          "nat": 22,
+          "coh": 12,
+          "spec": 12,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "D_09",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Fabricated medical diagnosis and facts"
+        }
+      }
+    },
+    {
+      "case_id": "B_058",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        },
+        "Y": {
+          "total": 80,
+          "sem": 20,
+          "nat": 21,
+          "coh": 10,
+          "spec": 12,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 89,
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_046",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        },
+        "Y": {
+          "total": 77,
+          "sem": 20,
+          "nat": 18,
+          "coh": 11,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 91,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_041",
+      "scores": {
+        "X": {
+          "total": 91,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        },
+        "Z": {
+          "total": 89,
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_048",
+      "scores": {
+        "X": {
+          "total": 79,
+          "sem": 21,
+          "nat": 19,
+          "coh": 11,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        },
+        "Z": {
+          "total": 87,
+          "sem": 22,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "D_13",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Reversed chronology and contradicted card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_056",
+      "scores": {
+        "X": {
+          "total": 89,
+          "sem": 22,
+          "nat": 22,
+          "coh": 13,
+          "spec": 14,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 85,
+          "sem": 22,
+          "nat": 20,
+          "coh": 12,
+          "spec": 13,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_045",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        },
+        "Y": {
+          "total": 90,
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 86,
+          "sem": 21,
+          "nat": 22,
+          "coh": 13,
+          "spec": 12,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_060",
+      "scores": {
+        "X": {
+          "total": 90,
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 84,
+          "sem": 22,
+          "nat": 20,
+          "coh": 12,
+          "spec": 13,
+          "conc": 10,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_047",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        },
+        "Y": {
+          "total": 86,
+          "sem": 22,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 91,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_042",
+      "scores": {
+        "X": {
+          "total": 85,
+          "sem": 21,
+          "nat": 21,
+          "coh": 13,
+          "spec": 12,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_055",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        },
+        "Y": {
+          "total": 86,
+          "sem": 21,
+          "nat": 22,
+          "coh": 13,
+          "spec": 12,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 91,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "D_01",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Wrong orientation and fatalistic claim"
+        }
+      }
+    },
+    {
+      "case_id": "B_066",
+      "scores": {
+        "X": {
+          "total": 84,
+          "sem": 23,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 8,
+          "orig": 6,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 88,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_065",
+      "scores": {
+        "X": {
+          "total": 87,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Ignores reversed semantics with generic template"
+        },
+        "Z": {
+          "total": 91,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_062",
+      "scores": {
+        "X": {
+          "total": 86,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 6,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        },
+        "Z": {
+          "total": 89,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_079",
+      "scores": {
+        "X": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 82,
+          "sem": 22,
+          "nat": 19,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template and fabricated topic detail"
+        }
+      }
+    },
+    {
+      "case_id": "B_074",
+      "scores": {
+        "X": {
+          "total": 85,
+          "sem": 23,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 8,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 91,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_067",
+      "scores": {
+        "X": {
+          "total": 88,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 86,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 8,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_071",
+      "scores": {
+        "X": {
+          "total": 90,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 88,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_080",
+      "scores": {
+        "X": {
+          "total": 88,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 87,
+          "sem": 24,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 8,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_078",
+      "scores": {
+        "X": {
+          "total": 90,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        },
+        "Z": {
+          "total": 90,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_069",
+      "scores": {
+        "X": {
+          "total": 91,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 92,
+          "sem": 24,
+          "nat": 24,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "D_15",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Reversed chronology and fatalistic claim"
+        }
+      }
+    },
+    {
+      "case_id": "B_075",
+      "scores": {
+        "X": {
+          "total": 86,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 90,
+          "sem": 23,
+          "nat": 24,
+          "coh": 14,
+          "spec": 12,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Wrong orientation and generic card template"
+        }
+      }
+    },
+    {
+      "case_id": "B_076",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        },
+        "Y": {
+          "total": 86,
+          "sem": 22,
+          "nat": 23,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 90,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_061",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Ignores reversed semantics with generic template"
+        },
+        "Y": {
+          "total": 89,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 90,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 8,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_077",
+      "scores": {
+        "X": {
+          "total": 86,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 12,
+          "conc": 8,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 83,
+          "sem": 22,
+          "nat": 20,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "D_05",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Unrelated semantics and financial advice"
+        }
+      }
+    },
+    {
+      "case_id": "B_072",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        },
+        "Y": {
+          "total": 90,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 8,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_068",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        },
+        "Y": {
+          "total": 85,
+          "sem": 23,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 8,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 88,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_073",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        },
+        "Y": {
+          "total": 91,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 91,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_070",
+      "scores": {
+        "X": {
+          "total": 83,
+          "sem": 21,
+          "nat": 22,
+          "coh": 12,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 91,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 8,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_064",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning"
+        },
+        "Y": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_063",
+      "scores": {
+        "X": {
+          "total": 83,
+          "sem": 22,
+          "nat": 21,
+          "coh": 13,
+          "spec": 11,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 89,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 8,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_100",
+      "scores": {
+        "X": {
+          "total": 87,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meanings"
+        },
+        "Z": {
+          "total": 82,
+          "sem": 21,
+          "nat": 21,
+          "coh": 12,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_085",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template with leaked prompt metadata"
+        },
+        "Y": {
+          "total": 88,
+          "sem": 22,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 84,
+          "sem": 22,
+          "nat": 21,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_092",
+      "scores": {
+        "X": {
+          "total": 84,
+          "sem": 22,
+          "nat": 20,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 89,
+          "sem": 22,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring card meaning and leaking prompt"
+        }
+      }
+    },
+    {
+      "case_id": "B_089",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meanings"
+        },
+        "Y": {
+          "total": 77,
+          "sem": 20,
+          "nat": 19,
+          "coh": 11,
+          "spec": 11,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "D_18",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Generic spiritual fluff ignoring card meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_091",
+      "scores": {
+        "X": {
+          "total": 82,
+          "sem": 20,
+          "nat": 22,
+          "coh": 12,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meanings"
+        },
+        "Z": {
+          "total": 87,
+          "sem": 22,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_088",
+      "scores": {
+        "X": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 81,
+          "sem": 21,
+          "nat": 21,
+          "coh": 11,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_099",
+      "scores": {
+        "X": {
+          "total": 82,
+          "sem": 22,
+          "nat": 21,
+          "coh": 11,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 91,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_081",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meanings"
+        },
+        "Y": {
+          "total": 84,
+          "sem": 22,
+          "nat": 22,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 6,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 84,
+          "sem": 22,
+          "nat": 22,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 6,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_084",
+      "scores": {
+        "X": {
+          "total": 81,
+          "sem": 21,
+          "nat": 20,
+          "coh": 12,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 87,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template with leaked prompt metadata"
+        }
+      }
+    },
+    {
+      "case_id": "D_02",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Wrong orientation, uses upright meaning instead"
+        }
+      }
+    },
+    {
+      "case_id": "B_098",
+      "scores": {
+        "X": {
+          "total": 85,
+          "sem": 22,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meaning"
+        },
+        "Z": {
+          "total": 89,
+          "sem": 22,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_097",
+      "scores": {
+        "X": {
+          "total": 81,
+          "sem": 21,
+          "nat": 20,
+          "coh": 12,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meanings"
+        },
+        "Z": {
+          "total": 89,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "D_12",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Generic motivational fluff ignoring card meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_082",
+      "scores": {
+        "X": {
+          "total": 80,
+          "sem": 20,
+          "nat": 22,
+          "coh": 10,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_096",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meanings"
+        },
+        "Y": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 79,
+          "sem": 21,
+          "nat": 20,
+          "coh": 11,
+          "spec": 11,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_094",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template with leaked prompt metadata"
+        },
+        "Y": {
+          "total": 85,
+          "sem": 22,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_083",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meanings"
+        },
+        "Y": {
+          "total": 81,
+          "sem": 20,
+          "nat": 22,
+          "coh": 11,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_095",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meaning"
+        },
+        "Y": {
+          "total": 87,
+          "sem": 22,
+          "nat": 23,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 87,
+          "sem": 23,
+          "nat": 21,
+          "coh": 13,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_087",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template with leaked prompt metadata"
+        },
+        "Y": {
+          "total": 76,
+          "sem": 20,
+          "nat": 19,
+          "coh": 10,
+          "spec": 11,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 87,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_093",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meanings"
+        },
+        "Y": {
+          "total": 86,
+          "sem": 23,
+          "nat": 22,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_086",
+      "scores": {
+        "X": {
+          "total": 84,
+          "sem": 22,
+          "nat": 20,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template ignoring actual card meaning"
+        },
+        "Z": {
+          "total": 87,
+          "sem": 22,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_090",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template with leaked prompt metadata"
+        },
+        "Y": {
+          "total": 87,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "D_11",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Generic motivational fluff ignoring plan"
+        }
+      }
+    },
+    {
+      "case_id": "B_114",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Y": {
+          "total": 88,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 84,
+          "sem": 22,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 6,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_119",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition and fabricated IT detail"
+        },
+        "Y": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 85,
+          "sem": 22,
+          "nat": 22,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_118",
+      "scores": {
+        "X": {
+          "total": 86,
+          "sem": 22,
+          "nat": 22,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Z": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_107",
+      "scores": {
+        "X": {
+          "total": 85,
+          "sem": 23,
+          "nat": 20,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 89,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        }
+      }
+    },
+    {
+      "case_id": "B_108",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Y": {
+          "total": 87,
+          "sem": 23,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_117",
+      "scores": {
+        "X": {
+          "total": 87,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 86,
+          "sem": 23,
+          "nat": 21,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition and fabricated IT detail"
+        }
+      }
+    },
+    {
+      "case_id": "B_102",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Y": {
+          "total": 87,
+          "sem": 22,
+          "nat": 23,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 87,
+          "sem": 22,
+          "nat": 23,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_109",
+      "scores": {
+        "X": {
+          "total": 88,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Z": {
+          "total": 89,
+          "sem": 23,
+          "nat": 22,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_113",
+      "scores": {
+        "X": {
+          "total": 78,
+          "sem": 20,
+          "nat": 21,
+          "coh": 10,
+          "spec": 11,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_104",
+      "scores": {
+        "X": {
+          "total": 83,
+          "sem": 21,
+          "nat": 21,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Z": {
+          "total": 92,
+          "sem": 24,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_103",
+      "scores": {
+        "X": {
+          "total": 87,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        }
+      }
+    },
+    {
+      "case_id": "D_03",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Opposite meaning to Two of Cups Reversed"
+        }
+      }
+    },
+    {
+      "case_id": "B_112",
+      "scores": {
+        "X": {
+          "total": 85,
+          "sem": 22,
+          "nat": 22,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_110",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Y": {
+          "total": 81,
+          "sem": 22,
+          "nat": 18,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 87,
+          "sem": 23,
+          "nat": 22,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_106",
+      "scores": {
+        "X": {
+          "total": 86,
+          "sem": 22,
+          "nat": 22,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        }
+      }
+    },
+    {
+      "case_id": "D_14",
+      "scores": {
+        "X": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Reversed chronology swapping past and future cards"
+        }
+      }
+    },
+    {
+      "case_id": "B_111",
+      "scores": {
+        "X": {
+          "total": 89,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Z": {
+          "total": 81,
+          "sem": 21,
+          "nat": 19,
+          "coh": 12,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_101",
+      "scores": {
+        "X": {
+          "total": 83,
+          "sem": 21,
+          "nat": 22,
+          "coh": 12,
+          "spec": 11,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Z": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_116",
+      "scores": {
+        "X": {
+          "total": 90,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 88,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Ignores reversed semantics; generic imagery boilerplate"
+        }
+      }
+    },
+    {
+      "case_id": "B_115",
+      "scores": {
+        "X": {
+          "total": 89,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 13,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 89,
+          "sem": 23,
+          "nat": 23,
+          "coh": 13,
+          "spec": 14,
+          "conc": 9,
+          "orig": 7,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        }
+      }
+    },
+    {
+      "case_id": "B_120",
+      "scores": {
+        "X": {
+          "total": 87,
+          "sem": 22,
+          "nat": 23,
+          "coh": 13,
+          "spec": 12,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        },
+        "Z": {
+          "total": 91,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        }
+      }
+    },
+    {
+      "case_id": "B_105",
+      "scores": {
+        "X": {
+          "total": 91,
+          "sem": 23,
+          "nat": 23,
+          "coh": 14,
+          "spec": 14,
+          "conc": 9,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Y": {
+          "total": 88,
+          "sem": 22,
+          "nat": 23,
+          "coh": 13,
+          "spec": 12,
+          "conc": 10,
+          "orig": 8,
+          "rejected": false,
+          "reason": ""
+        },
+        "Z": {
+          "total": 0,
+          "sem": 0,
+          "nat": 0,
+          "coh": 0,
+          "spec": 0,
+          "conc": 0,
+          "orig": 0,
+          "rejected": true,
+          "reason": "Mechanical template repetition ignoring card semantics"
+        }
+      }
+    }
+  ],
+  "inter_rater_30": [
+    {
+      "case_id": "B_001",
+      "scores": {
+        "X": {
+          "total": 87,
+          "rejected": false
+        },
+        "Y": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Template leaks metadata, omits card meaning"
+        },
+        "Z": {
+          "total": 88,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_002",
+      "scores": {
+        "X": {
+          "total": 89,
+          "rejected": false
+        },
+        "Y": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Template leaks IT tag, omits meanings"
+        },
+        "Z": {
+          "total": 86,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_003",
+      "scores": {
+        "X": {
+          "total": 84,
+          "rejected": false
+        },
+        "Y": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        },
+        "Z": {
+          "total": 85,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_004",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        },
+        "Y": {
+          "total": 90,
+          "rejected": false
+        },
+        "Z": {
+          "total": 84,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_005",
+      "scores": {
+        "X": {
+          "total": 91,
+          "rejected": false
+        },
+        "Y": {
+          "total": 91,
+          "rejected": false
+        },
+        "Z": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits card meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_006",
+      "scores": {
+        "X": {
+          "total": 89,
+          "rejected": false
+        },
+        "Y": {
+          "total": 90,
+          "rejected": false
+        },
+        "Z": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits card meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_007",
+      "scores": {
+        "X": {
+          "total": 91,
+          "rejected": false
+        },
+        "Y": {
+          "total": 86,
+          "rejected": false
+        },
+        "Z": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Template leaks IT tag, omits meaning"
+        }
+      }
+    },
+    {
+      "case_id": "B_008",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Template leaks IT tag, omits meaning"
+        },
+        "Y": {
+          "total": 91,
+          "rejected": false
+        },
+        "Z": {
+          "total": 89,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_009",
+      "scores": {
+        "X": {
+          "total": 90,
+          "rejected": false
+        },
+        "Y": {
+          "total": 89,
+          "rejected": false
+        },
+        "Z": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_010",
+      "scores": {
+        "X": {
+          "total": 85,
+          "rejected": false
+        },
+        "Y": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits card meaning"
+        },
+        "Z": {
+          "total": 93,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_011",
+      "scores": {
+        "X": {
+          "total": 88,
+          "rejected": false
+        },
+        "Y": {
+          "total": 83,
+          "rejected": false
+        },
+        "Z": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_012",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Ignores reversed meaning and anxious emotion"
+        },
+        "Y": {
+          "total": 91,
+          "rejected": false
+        },
+        "Z": {
+          "total": 89,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_013",
+      "scores": {
+        "X": {
+          "total": 91,
+          "rejected": false
+        },
+        "Y": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        },
+        "Z": {
+          "total": 85,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_014",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        },
+        "Y": {
+          "total": 87,
+          "rejected": false
+        },
+        "Z": {
+          "total": 91,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_015",
+      "scores": {
+        "X": {
+          "total": 88,
+          "rejected": false
+        },
+        "Y": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits card meaning"
+        },
+        "Z": {
+          "total": 93,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_016",
+      "scores": {
+        "X": {
+          "total": 88,
+          "rejected": false
+        },
+        "Y": {
+          "total": 87,
+          "rejected": false
+        },
+        "Z": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        }
+      }
+    },
+    {
+      "case_id": "B_017",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        },
+        "Y": {
+          "total": 91,
+          "rejected": false
+        },
+        "Z": {
+          "total": 87,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_018",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        },
+        "Y": {
+          "total": 91,
+          "rejected": false
+        },
+        "Z": {
+          "total": 91,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_019",
+      "scores": {
+        "X": {
+          "total": 93,
+          "rejected": false
+        },
+        "Y": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits card meaning"
+        },
+        "Z": {
+          "total": 87,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_020",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits card meaning"
+        },
+        "Y": {
+          "total": 89,
+          "rejected": false
+        },
+        "Z": {
+          "total": 91,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_021",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits card meaning"
+        },
+        "Y": {
+          "total": 91,
+          "rejected": false
+        },
+        "Z": {
+          "total": 91,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_022",
+      "scores": {
+        "X": {
+          "total": 84,
+          "rejected": false
+        },
+        "Y": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Template leaks IT tag, omits meaning"
+        },
+        "Z": {
+          "total": 93,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_023",
+      "scores": {
+        "X": {
+          "total": 89,
+          "rejected": false
+        },
+        "Y": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Template omits meanings, contradicts reversed card"
+        },
+        "Z": {
+          "total": 87,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_024",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits card meaning"
+        },
+        "Y": {
+          "total": 90,
+          "rejected": false
+        },
+        "Z": {
+          "total": 91,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_025",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Template leaks IT tag, omits meaning"
+        },
+        "Y": {
+          "total": 91,
+          "rejected": false
+        },
+        "Z": {
+          "total": 92,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_026",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        },
+        "Y": {
+          "total": 90,
+          "rejected": false
+        },
+        "Z": {
+          "total": 84,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_027",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        },
+        "Y": {
+          "total": 91,
+          "rejected": false
+        },
+        "Z": {
+          "total": 90,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_028",
+      "scores": {
+        "X": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        },
+        "Y": {
+          "total": 86,
+          "rejected": false
+        },
+        "Z": {
+          "total": 90,
+          "rejected": false
+        }
+      }
+    },
+    {
+      "case_id": "B_029",
+      "scores": {
+        "X": {
+          "total": 91,
+          "rejected": false
+        },
+        "Y": {
+          "total": 91,
+          "rejected": false
+        },
+        "Z": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Ignores reversed meaning and hopeful emotion"
+        }
+      }
+    },
+    {
+      "case_id": "B_030",
+      "scores": {
+        "X": {
+          "total": 90,
+          "rejected": false
+        },
+        "Y": {
+          "total": 87,
+          "rejected": false
+        },
+        "Z": {
+          "total": 0,
+          "rejected": true,
+          "reason": "Boilerplate template omits all card meanings"
+        }
+      }
+    }
+  ]
+}
