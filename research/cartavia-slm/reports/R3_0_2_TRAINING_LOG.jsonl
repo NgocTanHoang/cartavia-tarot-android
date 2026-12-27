@@ -1,0 +1,8 @@
+{"step": 1, "loss": 4.443742275238037, "lr": 0.0, "grad_norm": 12.376886367797852, "step_duration_s": 11.16, "allocated_mb": 1082.78, "reserved_mb": 3558.0, "max_allocated_mb": 3398.42, "processed_examples": 32}
+{"step": 2, "loss": 4.357151985168457, "lr": 5e-05, "grad_norm": 12.432053565979004, "step_duration_s": 5.534, "allocated_mb": 1082.67, "reserved_mb": 3572.0, "max_allocated_mb": 3398.42, "processed_examples": 32}
+{"step": 3, "loss": 4.1288933753967285, "lr": 0.0001, "grad_norm": 10.152937889099121, "step_duration_s": 12.331, "allocated_mb": 1082.79, "reserved_mb": 3572.0, "max_allocated_mb": 3427.52, "processed_examples": 32}
+{"step": 4, "loss": 3.603902816772461, "lr": 8.333333333333334e-05, "grad_norm": 7.3591766357421875, "step_duration_s": 6.67, "allocated_mb": 1082.67, "reserved_mb": 3572.0, "max_allocated_mb": 3427.52, "processed_examples": 32}
+{"step": 5, "loss": 3.429840087890625, "lr": 6.666666666666667e-05, "grad_norm": 5.381058692932129, "step_duration_s": 14.537, "allocated_mb": 1082.79, "reserved_mb": 3572.0, "max_allocated_mb": 3427.52, "processed_examples": 32}
+{"step": 6, "loss": 3.280137300491333, "lr": 5e-05, "grad_norm": 4.260940074920654, "step_duration_s": 6.912, "allocated_mb": 1082.67, "reserved_mb": 3572.0, "max_allocated_mb": 3441.89, "processed_examples": 32}
+{"step": 7, "loss": 3.2596545219421387, "lr": 3.3333333333333335e-05, "grad_norm": 3.9502296447753906, "step_duration_s": 11.63, "allocated_mb": 1082.8, "reserved_mb": 3572.0, "max_allocated_mb": 3441.89, "processed_examples": 32}
+{"step": 8, "loss": 2.998260259628296, "lr": 1.6666666666666667e-05, "grad_norm": 4.573764324188232, "step_duration_s": 6.795, "allocated_mb": 1082.67, "reserved_mb": 3572.0, "max_allocated_mb": 3441.89, "processed_examples": 32}

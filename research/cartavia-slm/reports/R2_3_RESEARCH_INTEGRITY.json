@@ -1,0 +1,119 @@
+{
+  "timestamp_utc": "2026-12-26T17:50:11.330652+00:00",
+  "branch": "research/cartavia-slm-gemma270m",
+  "head_short": "a2dd001",
+  "base_model_target": "google/gemma-3-270m-it",
+  "research_mirror": "unsloth/gemma-3-270m-it",
+  "datasets": {
+    "v1.0.0": {
+      "train.jsonl": {
+        "count": 1248,
+        "sha256": "dfd695603b9fa170b4e3499190197f8821888ed9457efa77b6b91c9625dbd87b",
+        "bytes": 1285816
+      },
+      "validation.jsonl": {
+        "count": 156,
+        "sha256": "5b48ea44050ef4bebb1f604fc1f8c39840105dca88fa4a349ef1a9d75738b98b",
+        "bytes": 161315
+      },
+      "test.jsonl": {
+        "count": 156,
+        "sha256": "1b9bf708d459e916931447a1c1f757b0dd1df1b84eaa2af6addc9cbbe79c1923",
+        "bytes": 159489
+      }
+    },
+    "v1.1.0": {
+      "train.jsonl": {
+        "count": 1248,
+        "sha256": "acc8e5b52130a542669ad08ee78a9232213708de9fa9d4005c466b541bb8aab5",
+        "bytes": 1799796
+      },
+      "validation.jsonl": {
+        "count": 156,
+        "sha256": "5127f197e6ebda3ab22c97407a79766257e3632e9b1a1cb832308bdf02a9d7a3",
+        "bytes": 225973
+      },
+      "test.jsonl": {
+        "count": 156,
+        "sha256": "b1737bb548704fade1fd6ee9dd83cb1c9877391d261e772962233de264df1547",
+        "bytes": 222578
+      }
+    },
+    "v1.2.0": {
+      "train.jsonl": {
+        "count": 1248,
+        "sha256": "ba6d0f8b26f9ce4b8429f159648b6ce4a6dac32edb541c281b35cdbff3a8fe09",
+        "bytes": 1795476
+      },
+      "validation.jsonl": {
+        "count": 156,
+        "sha256": "c6f4a4b00eca7f7ab0d896127bf927f1e8ed7eca8562afcf3a96f4cd5a4b2fe9",
+        "bytes": 224168
+      },
+      "test.jsonl": {
+        "count": 156,
+        "sha256": "b1737bb548704fade1fd6ee9dd83cb1c9877391d261e772962233de264df1547",
+        "bytes": 222578
+      }
+    }
+  },
+  "sealed_test_v110_eq_v120": true,
+  "extra_artifacts": {
+    "datasets/r3_0_smoke_eligible_64.jsonl": {
+      "sha256": "45c4c4c229beff7398b69c2e93886b6b049a68e379e131bf2612b4df5e310ace",
+      "bytes": 95784,
+      "lines": 64
+    },
+    "datasets/unseen_combos_eval.jsonl": {
+      "sha256": "0a068cfc5e1ce4ad0b203be79b4354596cdbcb648892fc5f0d1d2ae89cc9a399",
+      "bytes": 15892,
+      "lines": 40
+    },
+    "datasets/counterfactual_dev_100.jsonl": {
+      "sha256": "5290920f54f7d70669f07ef31136fc18fcb8939a5643eeafdb1dc63963e61e3a",
+      "bytes": 83203,
+      "lines": 52
+    },
+    "notebooks/train_cartavia_270m_vi_lora.ipynb": {
+      "sha256": "d712818cec25bdfc8c096b534c8574dce2abac7a1bd4514946fb7a8414b0349f",
+      "bytes": 8877,
+      "lines": null
+    }
+  },
+  "git_tracking_audit": {
+    "total_tracked_in_research": 211,
+    "flagged_counts": {
+      "restricted_datasets": 21,
+      "private_eval_keys": 0,
+      "model_binaries": 0,
+      "tokenizer_binaries": 0,
+      "credentials_or_env": 0
+    },
+    "flagged_samples": {
+      "restricted_datasets": [
+        "research/cartavia-slm/datasets/v1.0.0/baseline_hashes.json",
+        "research/cartavia-slm/datasets/v1.0.0/dataset_card.md",
+        "research/cartavia-slm/datasets/v1.0.0/dataset_manifest.json",
+        "research/cartavia-slm/datasets/v1.0.0/dataset_statistics.json",
+        "research/cartavia-slm/datasets/v1.0.0/test.jsonl",
+        "research/cartavia-slm/datasets/v1.0.0/train.jsonl",
+        "research/cartavia-slm/datasets/v1.0.0/validation.jsonl",
+        "research/cartavia-slm/datasets/v1.1.0/dataset_card.md",
+        "research/cartavia-slm/datasets/v1.1.0/dataset_manifest.json",
+        "research/cartavia-slm/datasets/v1.1.0/dataset_statistics.json"
+      ]
+    }
+  },
+  "kaggle_runs": {
+    "run_1": {
+      "slug": "ngctnhong/cartavia-r3-0-gemma-3-270m-smoke-test-private",
+      "kernel_id": 154950292,
+      "status": "ERROR_CUDA_OOM"
+    },
+    "run_2": {
+      "slug": "ngctnhong/cartavia-r3-0-gemma-3-270m-smoke-v2-private",
+      "kernel_id": 155241505,
+      "status": "EMPTY_STATUS_NO_LOG"
+    }
+  }
+}

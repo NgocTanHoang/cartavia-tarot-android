@@ -1,0 +1,78 @@
+{
+  "git_commit_sha": "17f58eae9ba05449a63d504ce8d6cf70c45f7f5c",
+  "branch": "research/cartavia-slm-gemma270m",
+  "engine_version": "enhanced-offline-2.3",
+  "knowledge_base_version": "2.3.0",
+  "kb_datasets": {
+    "card_relationships.json": {
+      "bytes": 47075,
+      "sha256": "054e12ce1e445e16d80e49ebc295034e0cdcc23971a2d98f8d9c9cbda368798f"
+    },
+    "combinations.json": {
+      "bytes": 4174,
+      "sha256": "46cfb1a0fc1a5a6c79aa525dbeb8cb3d80cebdea829615ab7620db712ed4f567"
+    },
+    "concepts.json": {
+      "bytes": 5901,
+      "sha256": "209f8a635fd65c831ffb34fc7a75c2a9ee5ef7952d1dac6c369a9f73e3c045b9"
+    },
+    "emotion_keywords_vi.json": {
+      "bytes": 950,
+      "sha256": "9463d9b6d4dad451175e176858120cc7445017c1d1f336680891c937a58e5aee"
+    },
+    "intent_keywords_vi.json": {
+      "bytes": 4572,
+      "sha256": "67b21efc949700cba493d1e5aaa15807b3bf403fbbfc65c263c7c7bf9bb39254"
+    },
+    "narrative_fragments_vi.json": {
+      "bytes": 153050,
+      "sha256": "337dfa278b802af7bc67877e840285a057b28692737144c89e255b94b76d9209"
+    },
+    "question_patterns_vi.json": {
+      "bytes": 841,
+      "sha256": "27b1ef72e54568575d05f0ccfe40e74ac7cd8fdc62ce0a95d32bb2710b34b5eb"
+    },
+    "reflection_prompts_vi.json": {
+      "bytes": 12922,
+      "sha256": "67b9f732938987e5e88e25133be83d0856fef54bf691d59382657abde2dfeeb9"
+    },
+    "scenarios.json": {
+      "bytes": 4948,
+      "sha256": "122dcb7f1be8f1d315b21231313834f3099e715612256a341a780f3a43e204a6"
+    },
+    "spreads.json": {
+      "bytes": 4317,
+      "sha256": "33361d65748200a4463f43e92ecfa3cb766ae96841ddfa0329742875d80a4948"
+    },
+    "suggested_actions_vi.json": {
+      "bytes": 15074,
+      "sha256": "afda1d39766adaf0b4c64b801ad725599a41d73b6dfa35c05def300bb4932a6f"
+    },
+    "tarot_cards_vi.json": {
+      "bytes": 558242,
+      "sha256": "401ae9f7b2b9cea59983e2631d06bbf7923472f3d216f468ed828c361cf06014"
+    },
+    "templates_vi.json": {
+      "bytes": 2786,
+      "sha256": "21c958f79a54127c07444a5fc3e7e1b3e3fa1a0c6937416798263eb30c944ee6"
+    },
+    "transitions_vi.json": {
+      "bytes": 3965,
+      "sha256": "057510187eff1668c6c2aece37fa94ce1446fcf34521f78698b9afe87c2691e5"
+    }
+  },
+  "evaluation_snapshot": {
+    "main_60_overall_mean": 4.438,
+    "holdout_12_overall_mean": 4.625,
+    "practical_action_main_60": 3.817,
+    "vietnamese_naturalness_main_60": 4.35,
+    "tarot_semantic_correctness_main_60": 4.733,
+    "narrative_coherence_main_60": 4.317
+  },
+  "release_artifacts": {
+    "app_release_unsigned_apk_bytes": 7194886,
+    "app_release_aab_bytes": 9911973,
+    "debug_tests": "98/98",
+    "release_tests": "55/55"
+  }
+}

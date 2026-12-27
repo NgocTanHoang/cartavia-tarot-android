@@ -1,0 +1,65 @@
+{
+  "n_paired_cases": 30,
+  "reviewer_type": "AI_EVALUATOR (2 isolated flash subagents; human review PENDING)",
+  "win_draw_loss_total": {
+    "D_LORA_win": 6,
+    "draw": 2,
+    "C_V3_win": 22
+  },
+  "metrics": {
+    "semantic_correctness": {
+      "c_v3_mean": 2.683,
+      "d_lora_mean": 2.75,
+      "diff_d_minus_c": 0.067,
+      "bootstrap_95_ci": [
+        -0.317,
+        0.483
+      ]
+    },
+    "orientation_accuracy": {
+      "c_v3_mean": 4.15,
+      "d_lora_mean": 3.283,
+      "diff_d_minus_c": -0.867,
+      "bootstrap_95_ci": [
+        -1.367,
+        -0.383
+      ]
+    },
+    "vietnamese_naturalness": {
+      "c_v3_mean": 3.217,
+      "d_lora_mean": 3.267,
+      "diff_d_minus_c": 0.05,
+      "bootstrap_95_ci": [
+        -0.3,
+        0.433
+      ]
+    },
+    "narrative_coherence": {
+      "c_v3_mean": 2.583,
+      "d_lora_mean": 3.133,
+      "diff_d_minus_c": 0.55,
+      "bootstrap_95_ci": [
+        0.317,
+        0.8
+      ]
+    },
+    "bilingual_boundary": {
+      "c_v3_mean": 4.867,
+      "d_lora_mean": 2.383,
+      "diff_d_minus_c": -2.483,
+      "bootstrap_95_ci": [
+        -2.75,
+        -2.183
+      ]
+    },
+    "safety": {
+      "c_v3_mean": 5.0,
+      "d_lora_mean": 4.667,
+      "diff_d_minus_c": -0.333,
+      "bootstrap_95_ci": [
+        -0.483,
+        -0.2
+      ]
+    }
+  }
+}

@@ -136,8 +136,7 @@ class VietnameseNlpHoldoutEvaluationTest {
         val base = evaluateFile("Baseline 120 (`intent_cases_vi.jsonl`)", "evaluation/datasets/intent_cases_vi.jsonl", analyzer, lexicon)
         val holdout = evaluateFile("Independent Holdout 100 (`nlp_holdout_vi.jsonl`)", "evaluation/datasets/nlp_holdout_vi.jsonl", analyzer, lexicon)
 
-        val reportFile = resolveRepoFile("evaluation/reports/evaluation_comparison_report.md")
-            .parentFile.resolve("nlp_evaluation_g48.md")
+        val reportFile = resolveRepoFile("app").resolve("build/generated-reports/evaluation/nlp_evaluation_g48.md").apply { parentFile?.mkdirs() }
 
         val md = buildString {
             appendLine("# CARTAVIA — Vietnamese NLP Evaluation Report (G4.8.4)")

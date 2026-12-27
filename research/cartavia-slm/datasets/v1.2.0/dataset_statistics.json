@@ -1,0 +1,203 @@
+{
+  "dataset_version": "cartavia-sft-vi-1.2.0",
+  "parent_baseline": "cartavia-sft-vi-1.1.0",
+  "created_at_utc": "2026-12-26T17:16:07.409677+00:00",
+  "inspected_train_val": 1404,
+  "bad_lines": 0,
+  "dispositions": {
+    "MINOR_EDIT": 928,
+    "MAJOR_REWRITE": 424,
+    "KEEP": 50,
+    "REGENERATE": 2
+  },
+  "splits": {
+    "train": 1248,
+    "validation": 156,
+    "test_sealed": 156
+  },
+  "sealed_test_sha256_match": true,
+  "full_seq_max_tokens": 387,
+  "v110_metrics": {
+    "count": 1404,
+    "exact_duplicates": 0,
+    "norm_duplicates": 0,
+    "distinct_1": 0.0289,
+    "distinct_2": 0.3112,
+    "distinct_3": 0.6101,
+    "sent_len_min": 7,
+    "sent_len_avg": 24.27,
+    "sent_len_max": 47,
+    "tok_len_min": 59,
+    "tok_len_avg": 71.92,
+    "tok_len_max": 85,
+    "tok_60_80_pct": 99.15,
+    "flagged_17_total": 36,
+    "flagged_17_by_phrase": {
+      "trong tiến trình": 1,
+      "tháo gỡ mệt mỏi": 2,
+      "sự rõ ràng": 27,
+      "kiệt sức đồng cảm": 1,
+      "rà soát nhịp độ": 4,
+      "nâng cấp kỹ năng sẽ thoáng hơn": 1
+    },
+    "issues": {},
+    "top_open3": [
+      [
+        "nỗi lo âu",
+        12
+      ],
+      [
+        "nỗi bất an",
+        9
+      ],
+      [
+        "sự mệt mỏi",
+        8
+      ],
+      [
+        "niềm hy vọng",
+        8
+      ],
+      [
+        "trong tâm thế",
+        7
+      ]
+    ],
+    "top_close4": [
+      [
+        "giúp lòng nhẹ hơn.",
+        8
+      ],
+      [
+        "óc nhẹ nhàng hơn.",
+        6
+      ],
+      [
+        "lại sự nhẹ nhõm.",
+        6
+      ],
+      [
+        "bạn vững vàng hơn.",
+        6
+      ],
+      [
+        "bạn nhẹ nhõm hơn.",
+        5
+      ]
+    ]
+  },
+  "v120_metrics": {
+    "count": 1404,
+    "exact_duplicates": 0,
+    "norm_duplicates": 0,
+    "distinct_1": 0.0249,
+    "distinct_2": 0.2753,
+    "distinct_3": 0.5628,
+    "sent_len_min": 12,
+    "sent_len_avg": 26.95,
+    "sent_len_max": 51,
+    "tok_len_min": 47,
+    "tok_len_avg": 80.12,
+    "tok_len_max": 113,
+    "tok_60_80_pct": 32.91,
+    "flagged_17_total": 0,
+    "flagged_17_by_phrase": {},
+    "issues": {
+      "safety": 3
+    },
+    "top_open3": [
+      [
+        "nỗi lo âu",
+        21
+      ],
+      [
+        "nỗi buồn và",
+        18
+      ],
+      [
+        "mệt mỏi vì",
+        15
+      ],
+      [
+        "mâu thuẫn với",
+        12
+      ],
+      [
+        "trong chuyện yêu",
+        10
+      ]
+    ],
+    "top_close4": [
+      [
+        "óc nhẹ nhàng hơn.",
+        8
+      ],
+      [
+        "cảm giác tự chủ.",
+        7
+      ],
+      [
+        "vì ngại thay đổi.",
+        6
+      ],
+      [
+        "bạn nhẹ nhõm hơn.",
+        6
+      ],
+      [
+        "bạn vững vàng hơn.",
+        6
+      ]
+    ]
+  },
+  "per_spread_assistant_tokens": {
+    "MBS": {
+      "v110_mean": 72.55,
+      "v110_min": 63,
+      "v110_max": 79,
+      "v120_mean": 89.13,
+      "v120_min": 63,
+      "v120_max": 109,
+      "target_range": [
+        65,
+        110
+      ]
+    },
+    "ONE": {
+      "v110_mean": 69.99,
+      "v110_min": 59,
+      "v110_max": 79,
+      "v120_mean": 61.93,
+      "v120_min": 47,
+      "v120_max": 77,
+      "target_range": [
+        40,
+        80
+      ]
+    },
+    "PPF": {
+      "v110_mean": 73.4,
+      "v110_min": 63,
+      "v110_max": 79,
+      "v120_mean": 95.52,
+      "v120_min": 65,
+      "v120_max": 113,
+      "target_range": [
+        65,
+        110
+      ]
+    },
+    "SCA": {
+      "v110_mean": 73.69,
+      "v110_min": 62,
+      "v110_max": 85,
+      "v120_mean": 93.69,
+      "v120_min": 69,
+      "v120_max": 113,
+      "target_range": [
+        65,
+        110
+      ]
+    }
+  }
+}

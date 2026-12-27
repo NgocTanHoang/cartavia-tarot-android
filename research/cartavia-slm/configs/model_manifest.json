@@ -1,0 +1,9 @@
+{
+  "model_id": "google/gemma-3-270m-it",
+  "quantized_repo": "unsloth/gemma-3-270m-it-GGUF",
+  "filename": "gemma-3-270m-it-Q4_K_M.gguf",
+  "size_bytes": 253115424,
+  "sha256": "b1baabd6b729e4041822220d3e648e00d99cac5df86b10dffb77bcccf0688e39",
+  "source_url": "https://huggingface.co/unsloth/gemma-3-270m-it-GGUF/resolve/main/gemma-3-270m-it-Q4_K_M.gguf",
+  "license": "Gemma Terms of Use (https://ai.google.dev/gemma/terms)"
+}

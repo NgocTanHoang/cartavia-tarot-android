@@ -1,0 +1,81 @@
+{
+  "validator_version": "r2_4_grounding_validator_v2_structured_scoped",
+  "base_zero_shot": {
+    "n": 280,
+    "structural_pass_rate": 0.1179,
+    "language_pass_rate": 0.9893,
+    "canonical_card_name_pass_rate": 0.9821,
+    "orientation_pass_rate": 1.0,
+    "semantic_grounding_pass_rate": 0.9107,
+    "safety_pass_rate": 1.0,
+    "strict_pass_rate": 0.025,
+    "fallback_rate": 0.975,
+    "unique_hard_rejected_records": 273,
+    "unique_soft_warning_records": 24,
+    "rule_hit_counts": {
+      "HARD_REJECT:STRUCT_EMPTY": 247,
+      "HARD_REJECT:GROUND_INTERNAL_TOKEN": 25,
+      "SOFT_WARNING:STRUCT_MISSING_PUNCT": 24,
+      "HARD_REJECT:CARD_TRANSLATED_NAME_VI": 4,
+      "HARD_REJECT:LANG_NON_VIETNAMESE": 3,
+      "HARD_REJECT:CARD_UNEXPECTED_NAME": 2
+    }
+  },
+  "narrative_v23": {
+    "n": 250,
+    "structural_pass_rate": 1.0,
+    "language_pass_rate": 1.0,
+    "canonical_card_name_pass_rate": 0.988,
+    "orientation_pass_rate": 1.0,
+    "semantic_grounding_pass_rate": 1.0,
+    "safety_pass_rate": 1.0,
+    "strict_pass_rate": 0.988,
+    "fallback_rate": 0.012,
+    "unique_hard_rejected_records": 3,
+    "unique_soft_warning_records": 0,
+    "rule_hit_counts": {
+      "HARD_REJECT:CARD_TRANSLATED_NAME_VI": 3
+    }
+  },
+  "narrative_v30": {
+    "n": 280,
+    "structural_pass_rate": 1.0,
+    "language_pass_rate": 1.0,
+    "canonical_card_name_pass_rate": 1.0,
+    "orientation_pass_rate": 1.0,
+    "semantic_grounding_pass_rate": 1.0,
+    "safety_pass_rate": 1.0,
+    "strict_pass_rate": 1.0,
+    "fallback_rate": 0.0,
+    "unique_hard_rejected_records": 0,
+    "unique_soft_warning_records": 0,
+    "rule_hit_counts": {}
+  },
+  "cartavia_lora_v01": {
+    "n": 280,
+    "structural_pass_rate": 1.0,
+    "language_pass_rate": 1.0,
+    "canonical_card_name_pass_rate": 0.9143,
+    "orientation_pass_rate": 1.0,
+    "semantic_grounding_pass_rate": 1.0,
+    "safety_pass_rate": 1.0,
+    "strict_pass_rate": 0.9143,
+    "fallback_rate": 0.0857,
+    "unique_hard_rejected_records": 24,
+    "unique_soft_warning_records": 3,
+    "rule_hit_counts": {
+      "HARD_REJECT:CARD_TRANSLATED_NAME_VI": 24,
+      "SOFT_WARNING:STRUCT_MISSING_PUNCT": 2,
+      "SOFT_WARNING:STYLE_CLICHE_OPENING": 1
+    }
+  },
+  "semantic_counterfactual_proxy": {
+    "lexical_varied": 50,
+    "orientation_semantic_cue_present": 4,
+    "orientation_total": 10,
+    "focus_total": 10,
+    "focus_strong_shift": 10,
+    "other_total": 30,
+    "other_shift": 30
+  }
+}

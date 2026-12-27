@@ -24,9 +24,9 @@ import com.cartavia.app.domain.model.TarotKnowledgeBase
 import com.cartavia.app.domain.model.TransitionsKnowledgeSpec
 import com.cartavia.app.domain.nlp.VietnameseNlpAnalyzer
 import com.cartavia.app.domain.safety.SafetyValidator
-import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonArray
@@ -36,6 +36,8 @@ import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 import kotlinx.serialization.json.put
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.File
 
@@ -47,6 +49,11 @@ class ReviewStudioDataExportTest {
         File(relPath),
         File("../$relPath")
     ).first { it.exists() }
+
+    private fun optionalRepoFile(relPath: String): File? = listOf(
+        File(relPath),
+        File("../$relPath")
+    ).firstOrNull { it.exists() }
 
     private fun loadDeck(): List<TarotCard> =
         json.decodeFromString<TarotDeckDto>(repoFile("app/src/main/assets/tarot/tarot_cards_vi.json").readText())
@@ -119,7 +126,7 @@ class ReviewStudioDataExportTest {
     private fun loadStagingExperimentalKb(prod: TarotKnowledgeBase): TarotKnowledgeBase {
         val st = json.parseToJsonElement(repoFile("evaluation/staging_corpus/expanded_editorial_corpus_vi.json").readText()).jsonObject
         val stFragments = st["fragments"]?.jsonArray?.map {
-            // Mark as APPROVED only in this isolated experimental preview KB (never in production)
+            // Isolated experimental preview only; production assets and review_status remain untouched.
             parseFragment(it.jsonObject).copy(reviewStatus = "APPROVED")
         }.orEmpty()
         val stRels = st["relationships"]?.jsonArray?.map { el ->
@@ -133,11 +140,24 @@ class ReviewStudioDataExportTest {
         }.orEmpty()
         val stPrompts = st["prompts"]?.jsonArray?.map { parsePrompt(it.jsonObject).copy(reviewStatus = "APPROVED") }.orEmpty()
         val stActions = st["actions"]?.jsonArray?.map { parseAction(it.jsonObject).copy(reviewStatus = "APPROVED") }.orEmpty()
+
+        val stTr = st["transitions"]?.jsonObject
+        fun trTexts(key: String): List<String> =
+            stTr?.get(key)?.jsonArray?.mapNotNull { it.jsonObject["text_vi"]?.jsonPrimitive?.content }.orEmpty()
+
+        val mergedTransitions = TransitionsKnowledgeSpec(
+            slotConnectorsVi = (prod.transitions.slotConnectorsVi + trTexts("slot_connectors_vi")).distinct(),
+            contrastConnectorsVi = (prod.transitions.contrastConnectorsVi + trTexts("contrast_connectors_vi")).distinct(),
+            reinforceConnectorsVi = (prod.transitions.reinforceConnectorsVi + trTexts("reinforce_connectors_vi")).distinct(),
+            synthesisOpeningsVi = (prod.transitions.synthesisOpeningsVi + trTexts("synthesis_openings_vi")).distinct()
+        )
+
         return prod.copy(
             cardRelationships = prod.cardRelationships + stRels,
             narrativeFragments = prod.narrativeFragments + stFragments,
             curatedPrompts = prod.curatedPrompts + stPrompts,
             curatedActions = prod.curatedActions + stActions,
+            transitions = mergedTransitions,
             knowledgeBaseVersion = "2.2.0-staging-preview"
         )
     }
@@ -149,7 +169,7 @@ class ReviewStudioDataExportTest {
         concepts = o["concepts"]?.jsonArray?.map { it.jsonPrimitive.content }.orEmpty(),
         focus = o["focus"]?.jsonArray?.map { it.jsonPrimitive.content }.orEmpty(),
         intent = o["intent"]?.jsonArray?.map { it.jsonPrimitive.content }.orEmpty(),
-        scenario = o["scenario"]?.jsonArray?.map { it.jsonPrimitive.content }.orEmpty(),
+        scenario = (o["scenario"] ?: o["scenarios"])?.jsonArray?.map { it.jsonPrimitive.content }.orEmpty(),
         position = o["position"]?.jsonArray?.map { it.jsonPrimitive.content }.orEmpty(),
         tone = o["tone"]?.jsonPrimitive?.content ?: "CALM_GROUNDED",
         textVi = o["text_vi"]!!.jsonPrimitive.content,
@@ -175,8 +195,9 @@ class ReviewStudioDataExportTest {
         reviewStatus = o["review_status"]?.jsonPrimitive?.content ?: "APPROVED"
     )
 
-    private fun interpretationToJson(res: ReadingInterpretation): JsonObject = buildJsonObject {
+    private fun previewInterpretationToJson(res: ReadingInterpretation): JsonObject = buildJsonObject {
         put("interpreter_version", res.interpreterVersion)
+        put("knowledge_base_version", res.knowledgeBaseVersion)
         put("overall_synthesis", res.overallSynthesis)
         put("suggested_action", res.closingSuggestedActionVi)
         put("reflection_prompt", res.closingReflectionPromptVi)
@@ -194,12 +215,67 @@ class ReviewStudioDataExportTest {
         })
     }
 
+    /**
+     * Strict allowlist serializer for blind human evaluation.
+     * Excludes ALL engine identifiers, version strings, source labels, and internal metadata.
+     */
+    private fun blindOptionToJson(res: ReadingInterpretation): JsonObject = buildJsonObject {
+        put("overall_synthesis", res.overallSynthesis)
+        put("suggested_action", res.closingSuggestedActionVi)
+        put("reflection_prompt", res.closingReflectionPromptVi)
+        put("positions", buildJsonArray {
+            res.reflections.forEach { r ->
+                add(buildJsonObject {
+                    put("position_en", r.position.labelEn)
+                    put("position_vi", r.position.labelVi)
+                    put("card_name_en", r.drawnCard.card.nameEn)
+                    put("orientation", r.drawnCard.orientation.name)
+                    put("meaning_vi", r.focusedMeaningVi)
+                })
+            }
+        })
+    }
+
+    private fun assertNoForbiddenBlindFields(element: JsonElement, path: String = "$") {
+        val forbiddenKeys = setOf(
+            "interpreter_version", "knowledge_base_version", "engine_source_label",
+            "engine_id", "engine_name", "variant", "fallback", "provider", "source_badge"
+        )
+        val forbiddenSubstrings = listOf(
+            "rule-based", "enhanced-offline", "rulebasedtarotinterpreter",
+            "enhancedtarotinterpreter", "2.2.0-staging-preview", "variant_rule_based"
+        )
+        when (element) {
+            is JsonObject -> {
+                element.forEach { (k, v) ->
+                    assertFalse("Forbidden blind key '$k' at $path", k.lowercase() in forbiddenKeys)
+                    assertNoForbiddenBlindFields(v, "$path.$k")
+                }
+            }
+            is JsonArray -> {
+                element.forEachIndexed { idx, v -> assertNoForbiddenBlindFields(v, "$path[$idx]") }
+            }
+            is JsonPrimitive -> {
+                if (element.isString) {
+                    val lower = element.content.lowercase()
+                    forbiddenSubstrings.forEach { sub ->
+                        assertFalse("Forbidden engine string '$sub' at $path", sub in lower)
+                    }
+                }
+            }
+        }
+    }
+
     @Test
-    fun `export blind human evaluation outputs and reading preview samples from real Kotlin engines`() {
+    fun `export genuine 3-way blind human evaluation outputs and reading preview samples`() {
         val deck = loadDeck()
         val cardById = deck.associateBy { it.id }
         val prodKb = loadProductionKb()
         val stagingKb = loadStagingExperimentalKb(prodKb)
+
+        assertTrue("Expected staging KB to expand transitions", stagingKb.transitions.slotConnectorsVi.size > prodKb.transitions.slotConnectorsVi.size)
+        assertTrue("Expected staging KB to expand fragments", stagingKb.narrativeFragments.size > prodKb.narrativeFragments.size)
+
         val spreadEngine = DefaultSpreadEngine()
         val nlp = VietnameseNlpAnalyzer()
         val contextBuilder = ContextBuilder(nlp)
@@ -207,22 +283,42 @@ class ReviewStudioDataExportTest {
         val composer = NarrativeComposer(TarotKnowledgeGraph(), OfflineContentRetriever(ExpertRuleEngine()))
         val enhanced = EnhancedTarotInterpreter(contextBuilder, composer, ruleBased, SafetyValidator(CrisisKeywordFilter()))
 
-        // 1. Export real anonymized Engine A/B/C outputs for the 36 blind scenarios
-        val keyObj = json.parseToJsonElement(repoFile("evaluation/reports/human_evaluation_blind_v22_key.json").readText()).jsonObject
-        val casesById = repoFile("evaluation/datasets/reading_cases_vi.jsonl").readLines(Charsets.UTF_8)
+        // 1. Export genuine 3-way anonymized outputs using private blind key
+        val privateKeyFile = optionalRepoFile("evaluation/private/blind_eval_key_g4101.json")
+        val keyObj = privateKeyFile?.let { json.parseToJsonElement(it.readText()).jsonObject }
+        val packetId = keyObj?.get("packet_id")?.jsonPrimitive?.content ?: "g4101-blind-v2"
+
+        val readingCases = repoFile("evaluation/datasets/reading_cases_vi.jsonl").readLines(Charsets.UTF_8)
             .filter { it.isNotBlank() }
-            .associate { line ->
-                val obj = json.parseToJsonElement(line).jsonObject
-                obj["id"]!!.jsonPrimitive.content to obj
+            .map { json.parseToJsonElement(it).jsonObject }
+        val casesById = readingCases.associateBy { it["id"]!!.jsonPrimitive.content }
+
+        val keyEntries = keyObj?.get("cases")?.jsonArray ?: buildJsonArray {
+            val step = maxOf(1, readingCases.size / 36)
+            readingCases.filterIndexed { i, _ -> i % step == 0 }.take(36).forEachIndexed { idx, obj ->
+                val variants = listOf("VARIANT_RULE_BASED_PROD", "VARIANT_ENHANCED_V22_PROD", "VARIANT_ENHANCED_V22_STAGING")
+                val shifted = List(3) { k -> variants[(idx + k) % 3] }
+                add(buildJsonObject {
+                    put("case_index", idx + 1)
+                    put("anonymous_case_id", "CASE_%02d".format(idx + 1))
+                    put("source_case_id", obj["id"]!!.jsonPrimitive.content)
+                    put("mapping", buildJsonObject {
+                        put("Option A", shifted[0])
+                        put("Option B", shifted[1])
+                        put("Option C", shifted[2])
+                    })
+                })
             }
+        }
 
         val blindCasesJson = buildJsonArray {
-            keyObj["cases"]!!.jsonArray.forEach { entry ->
+            keyEntries.forEach { entry ->
                 val e = entry.jsonObject
-                val caseId = e["case_id"]!!.jsonPrimitive.content
+                val sourceId = e["source_case_id"]!!.jsonPrimitive.content
+                val anonId = e["anonymous_case_id"]!!.jsonPrimitive.content
                 val caseIndex = e["case_index"]!!.jsonPrimitive.content.toInt()
                 val mapping = e["mapping"]!!.jsonObject
-                val rawCase = casesById.getValue(caseId)
+                val rawCase = casesById.getValue(sourceId)
                 val spreadType = SpreadType.valueOf(rawCase["spread_type"]!!.jsonPrimitive.content)
                 val focus = ReadingFocus.valueOf(rawCase["focus"]!!.jsonPrimitive.content)
                 val question = rawCase["question_vi"]!!.jsonPrimitive.content
@@ -234,45 +330,77 @@ class ReviewStudioDataExportTest {
                     )
                 }
                 val spread = spreadEngine.getSpread(spreadType)
-                val rbOut = ruleBased.interpretWithContext(spread, drawn, focus, userQuestionVi = question, knowledgeBase = prodKb)
-                val enh22Out = enhanced.interpretEnhanced(spread, drawn, focus, userQuestionVi = question, knowledgeBase = prodKb, sessionSeed = caseIndex.toLong())
-                // V2.1 reproducible baseline comparator uses sessionSeed=0 deterministic RuleBased+Enhanced contrast
-                val enh21CompatOut = enhanced.interpretEnhanced(spread, drawn, focus, userQuestionVi = question, knowledgeBase = prodKb, sessionSeed = 0L)
-                    .copy(interpreterVersion = "enhanced-offline-2.1-compat")
+                val sharedSeed = (1000 + caseIndex).toLong()
 
-                fun pickEngine(label: String): ReadingInterpretation = when (mapping[label]!!.jsonPrimitive.content) {
-                    "RuleBasedTarotInterpreter" -> rbOut
-                    "Enhanced-2.1" -> enh21CompatOut
-                    else -> enh22Out
+                val v1RuleBased = ruleBased.interpretWithContext(
+                    spread = spread,
+                    drawnCards = drawn,
+                    focus = focus,
+                    userQuestionVi = question,
+                    knowledgeBase = prodKb
+                )
+                val v2EnhancedProd = enhanced.interpretEnhanced(
+                    spread = spread,
+                    drawnCards = drawn,
+                    focus = focus,
+                    userQuestionVi = question,
+                    knowledgeBase = prodKb,
+                    sessionSeed = sharedSeed
+                )
+                val v3EnhancedStaging = enhanced.interpretEnhanced(
+                    spread = spread,
+                    drawnCards = drawn,
+                    focus = focus,
+                    userQuestionVi = question,
+                    knowledgeBase = stagingKb,
+                    sessionSeed = sharedSeed
+                )
+
+                fun pickVariant(label: String): ReadingInterpretation = when (mapping[label]!!.jsonPrimitive.content) {
+                    "VARIANT_RULE_BASED_PROD" -> v1RuleBased
+                    "VARIANT_ENHANCED_V22_PROD" -> v2EnhancedProd
+                    else -> v3EnhancedStaging
                 }
 
                 add(buildJsonObject {
                     put("case_index", caseIndex)
-                    put("case_id", caseId)
+                    put("anonymous_case_id", anonId)
                     put("spread_title_en", spreadType.titleEn)
                     put("focus", focus.name)
                     put("question_vi", question)
-                    put("cards", rawCase["cards"]!!.jsonArray)
-                    put("engines", buildJsonObject {
-                        put("Engine A", interpretationToJson(pickEngine("Engine A")))
-                        put("Engine B", interpretationToJson(pickEngine("Engine B")))
-                        put("Engine C", interpretationToJson(pickEngine("Engine C")))
+                    put("drawn_cards", buildJsonArray {
+                        drawn.forEach { d ->
+                            add(buildJsonObject {
+                                put("card_id", d.card.id)
+                                put("card_name_en", d.card.nameEn)
+                                put("orientation", d.orientation.name)
+                            })
+                        }
+                    })
+                    put("options", buildJsonObject {
+                        put("Option A", blindOptionToJson(pickVariant("Option A")))
+                        put("Option B", blindOptionToJson(pickVariant("Option B")))
+                        put("Option C", blindOptionToJson(pickVariant("Option C")))
                     })
                 })
             }
         }
         assertEquals(36, blindCasesJson.size)
 
-        val reportsDir = repoFile("evaluation/reports/human_evaluation_blind_v22.md").parentFile
+        val blindPayload = buildJsonObject {
+            put("packet_id", packetId)
+            put("status", "PENDING_HUMAN_REVIEW")
+            put("cases", blindCasesJson)
+        }
+        assertNoForbiddenBlindFields(blindPayload)
+
+        val reportsDir = repoFile("app").resolve("build/generated-reports/review-studio").apply { mkdirs() }
         reportsDir.resolve("human_evaluation_blind_v22_outputs.json").writeText(
-            json.encodeToString(JsonObject.serializer(), buildJsonObject {
-                put("status", "PENDING_HUMAN_REVIEW")
-                put("cases", blindCasesJson)
-            }),
+            json.encodeToString(JsonObject.serializer(), blindPayload),
             Charsets.UTF_8
         )
 
-        // 2. Export representative Reading Preview samples (Production vs Experimental Staging)
+        // 2. Export representative Reading Preview samples with 5-category staging support metadata
         val previewSpecs = listOf(
             Triple(SpreadType.DAILY_REFLECTION, ReadingFocus.LOVE, "love_first_date"),
             Triple(SpreadType.THREE_CARD_FLOW, ReadingFocus.CAREER, "career_job_search"),
@@ -310,9 +438,10 @@ class ReviewStudioDataExportTest {
                 val scenario = prodKb.scenarios.firstOrNull { it.id == scenId }
                 val drawn = sampleCards[idx]
                 val q = sampleQuestions.getValue(scenId)
+                val seed = 42L + idx
                 val rb = ruleBased.interpretWithContext(spread, drawn, focus, scenario = scenario, userQuestionVi = q, knowledgeBase = prodKb)
-                val v22Prod = enhanced.interpretEnhanced(spread, drawn, focus, scenario = scenario, userQuestionVi = q, knowledgeBase = prodKb, sessionSeed = 42L + idx)
-                val v22Staging = enhanced.interpretEnhanced(spread, drawn, focus, scenario = scenario, userQuestionVi = q, knowledgeBase = stagingKb, sessionSeed = 42L + idx)
+                val v22Prod = enhanced.interpretEnhanced(spread, drawn, focus, scenario = scenario, userQuestionVi = q, knowledgeBase = prodKb, sessionSeed = seed)
+                val v22Staging = enhanced.interpretEnhanced(spread, drawn, focus, scenario = scenario, userQuestionVi = q, knowledgeBase = stagingKb, sessionSeed = seed)
                 add(buildJsonObject {
                     put("id", "preview_${idx + 1}")
                     put("spread_type", spType.name)
@@ -321,16 +450,25 @@ class ReviewStudioDataExportTest {
                     put("scenario_id", scenId)
                     put("scenario_label_vi", scenario?.labelVi ?: "")
                     put("question_vi", q)
-                    put("rule_based", interpretationToJson(rb))
-                    put("enhanced_v22_production", interpretationToJson(v22Prod))
-                    put("enhanced_v22_staging_experimental", interpretationToJson(v22Staging))
+                    put("session_seed", seed)
+                    put("rule_based", previewInterpretationToJson(rb))
+                    put("enhanced_v22_production", previewInterpretationToJson(v22Prod))
+                    put("enhanced_v22_staging_experimental", previewInterpretationToJson(v22Staging))
                 })
             }
         }
+
         reportsDir.resolve("reading_preview_samples.json").writeText(
             json.encodeToString(JsonObject.serializer(), buildJsonObject {
                 put("production_note", "Uses APPROVED production assets only")
-                put("experimental_note", "Includes GENERATED_PENDING_REVIEW staging corpus for developer preview only")
+                put("experimental_note", "Uses isolated GENERATED_PENDING_REVIEW staging corpus with identical session_seed")
+                put("staging_category_support", buildJsonObject {
+                    put("relationships", "SUPPORTED (56/56 wired)")
+                    put("narrative_fragments", "SUPPORTED (186/186 wired)")
+                    put("reflection_prompts", "SUPPORTED (24/24 wired)")
+                    put("suggested_actions", "SUPPORTED (24/24 wired)")
+                    put("transitions", "PARTIAL (45/53 wired: slot/contrast/reinforce/synthesis_openings; 8 closing_bridges_vi UNSUPPORTED_IN_CURRENT_COMPOSER)")
+                })
                 put("samples", previewSamples)
             }),
             Charsets.UTF_8

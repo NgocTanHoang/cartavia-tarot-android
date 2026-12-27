@@ -1,0 +1,287 @@
+[
+  {
+    "anon_id": "CD_16",
+    "cards": [
+      {
+        "slot": "P",
+        "card_name_en": "The Hanged Man",
+        "orientation": "R"
+      },
+      {
+        "slot": "N",
+        "card_name_en": "King of Swords",
+        "orientation": "U"
+      },
+      {
+        "slot": "F",
+        "card_name_en": "Seven of Cups",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:PERSONAL_GROWTH\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:PPF\nP:The Hanged Man|R|Khi đảo ngược, Người Treo Ngược cho thấy cảm giác bị mắc kẹt trong sự chờ đợi hoặc do dự không muốn buông một thói quen đã cũ, nhắc bạn lùi lại một nhịp để quan sát.\nN:King of Swords|U|Xây dựng bộ nguyên tắc sống rõ ràng nhưng luôn sẵn sàng cập nhật khi có dữ kiện mới.\nF:Seven of C",
+    "Output_A": "Với trọng tâm phát triển bản thân, The Hanged Man (Reversed), King of Swords (Upright), Seven of Cups (Upright) cùng soi chiếu các khía cạnh khác nhau của vấn đề.",
+    "Output_B": "Khi đảo ngược, người Treo Ngược cho thấy cảm giác bị mắc kẹt trong sự chờ đợi hoặc do dự không muốn buông một thói quen đã cũ, nhắc bạn lùi lại một nhịp để quan sát. King of Swords xây dựng bộ nguyên tắc sống rõ ràng nhưng luôn sẵn sàng cập nhật khi có dữ kiện mới. Seven of Cups phân biệt giữa ước mơ truyền cảm hứng và sự né tránh hành động cụ thể, đồng thời gợi ý rằng cần cân nhắc kỹ lưỡng trước khi đưa ra quyết định."
+  },
+  {
+    "anon_id": "CD_17",
+    "cards": [
+      {
+        "slot": "S",
+        "card_name_en": "The High Priestess",
+        "orientation": "U"
+      },
+      {
+        "slot": "C",
+        "card_name_en": "King of Pentacles",
+        "orientation": "U"
+      },
+      {
+        "slot": "A",
+        "card_name_en": "Queen of Pentacles",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:PERSONAL_GROWTH\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:SCA\nS:The High Priestess|U|Trên hành trình nội tâm, Nữ Tu Tối Cao mời bạn rèn luyện sự tỉnh táo qua trực giác.\nC:King of Pentacles|U|Vững vàng từ bên trong giúp bạn quản trị tốt cả tài chính lẫn cảm xúc.\nA:Queen of Pentacles|U|Xem việc chăm sóc cơ thể và không gian sống là một phần của tôn trọng bản thân",
+    "Output_A": "Với trọng tâm phát triển bản thân, The High Priestess (Upright) phác họa tình huống hiện tại, King of Pentacles (Upright) chỉ ra điểm vướng chính cần tháo gỡ, và Queen of Pentacles (Upright) gợi mở một hướng phản ứng thiết thực.",
+    "Output_B": "Trong quá khứ, Nữ Tu Tối Cao đã mời bạn rèn luyện sự tỉnh táo qua trực giác, nhưng hiện tại, bạn đang cố gắng duy trì cân bằng giữa tài chính và cảm xúc, đồng thời xem xét những điều quan trọng hơn trong cuộc sống. Xu hướng sắp tới cho thấy khả năng cải thiện mối quan hệ với gia đình và xã hội, đồng thời mở rộng tầm nhìn về mục tiêu cá nhân."
+  },
+  {
+    "anon_id": "CD_18",
+    "cards": [
+      {
+        "slot": "DAILY",
+        "card_name_en": "The Magician",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:PERSONAL_GROWTH\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:ONE\nONE:The Magician|U|Trên hành trình nội tâm, Nhà Ảo Thuật mời bạn rèn luyện sự tỉnh táo qua chủ động.\nTHEME:Suy ngẫm phát triển bản thân\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+    "Output_A": "Trong quá khứ, nhà Ảo Thuật đã tạo ra những thử thách lớn để bạn vượt qua, nhưng hiện tại, bạn đang tiếp tục rèn luyện sự tỉnh táo và chủ động trong cuộc sống hàng ngày. Hãy nhớ rằng, dù có những khó khăn, bạn vẫn có thể đạt được mục tiêu của mình bằng cách kiên trì theo đuổi những gì mình tin tưởng.",
+    "Output_B": "Với trọng tâm phát triển bản thân, The Magician (Upright) đặt trọng tâm vào góc nhìn thực tế: Ở góc độ nội tâm, The Magician mời bạn rèn luyện sự tỉnh táo qua chủ động."
+  },
+  {
+    "anon_id": "CD_19",
+    "cards": [
+      {
+        "slot": "P",
+        "card_name_en": "Seven of Swords",
+        "orientation": "U"
+      },
+      {
+        "slot": "N",
+        "card_name_en": "Ace of Swords",
+        "orientation": "R"
+      },
+      {
+        "slot": "F",
+        "card_name_en": "The Hierophant",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:GENERAL\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:PPF\nP:Seven of Swords|U|Lá bài nhắc kiểm tra tính minh bạch và lương thiện trong cách xử lý hiện tại: bạn đang dùng chiến lược khéo léo hay đang né tránh một cuộc đối thoại thẳng thắn?\nN:Ace of Swords|R|Suy nghĩ còn rối rắm, thông tin thiếu nhất quán hoặc ngại nói rõ quan điểm khiến quyết định bị treo lơ lửng.\nF",
+    "Output_A": "Với trọng tâm tổng quan, Seven of Swords (Upright), Ace of Swords (Reversed), The Hierophant (Upright) cùng soi chiếu các khía cạnh khác nhau của vấn đề.",
+    "Output_B": "Trong tình huống này, bạn đang sử dụng chiến lược khéo lạch tiến triển của nó, nhưng vẫn còn cảm thấy khó khăn trong việc đưa ra quyết định đúng đắn. Giám hứng khởi là sự tìm kiếm những nguyên tắc nền tảng mà người đi trước đã truyền đạt, giúp bạn suy nghĩ cân bằng hơn. Hiện tại, hãy dành thời gian quan sát và lắng nghe ý kiến của những người xung quanh để hiểu rõ hơn về những gì đang xảy ra."
+  },
+  {
+    "anon_id": "CD_20",
+    "cards": [
+      {
+        "slot": "P",
+        "card_name_en": "The World",
+        "orientation": "R"
+      },
+      {
+        "slot": "N",
+        "card_name_en": "Nine of Pentacles",
+        "orientation": "R"
+      },
+      {
+        "slot": "F",
+        "card_name_en": "Knight of Swords",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:PERSONAL_GROWTH\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:PPF\nP:The World|R|Khi đảo ngược, Thế Giới cho thấy cảm giác còn một phần nhỏ chưa khép lại trọn vẹn, nhắc bạn ghi nhận những gì đã đi qua, nhắc bạn lùi lại một nhịp để quan sát.\nN:Nine of Pentacles|R|Áp lực tự gánh vác mọi thứ hoặc lo lắng về sự phụ thuộc tài chính/cảm xúc đang làm bạn căng thẳng; dựa và",
+    "Output_A": "Khi đảo ngược thế giới, hãy ghi nhận những gì đã trải qua và lùi lại một bước để tìm kiếm sự cân bằng trong tâm trí. Áp lực tự gánh vác mọi thứ có thể gây căng thẳng, nhưng hãy kết hợp trí tuệ nhanh nhạy với lòng điềm tĩnh để duy trì bản lĩnh vững vàng.",
+    "Output_B": "Với trọng tâm phát triển bản thân, The World (Reversed) cho thấy ảnh hưởng nền từ giai đoạn trước, Nine of Pentacles (Reversed) mô tả trạng thái hiện tại, còn Knight of Swords (Upright) mở ra hướng có thể hình thành nếu nhịp hiện tại tiếp diễn."
+  },
+  {
+    "anon_id": "CD_21",
+    "cards": [
+      {
+        "slot": "M",
+        "card_name_en": "The Hierophant",
+        "orientation": "U"
+      },
+      {
+        "slot": "B",
+        "card_name_en": "The Lovers",
+        "orientation": "U"
+      },
+      {
+        "slot": "SP",
+        "card_name_en": "The Devil",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:GENERAL\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:MBS\nM:The Hierophant|U|Giáo Hoàng phản ánh sự tìm về những nguyên tắc nền tảng, tinh thần học hỏi từ người đi trước hoặc cộng đồng tin cậy, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.\nB:The Lovers|U|Đôi Lứa phản ánh sự đồng điệu sâu sắc và những quyết định được đưa ra từ sự trung thực vớ",
+    "Output_A": "Trong tình huống này, sự tìm về của bạn đang diễn ra một cách lặng lẽ, nhưng vẫn có thể thấy những thói quen và mối liên hệ phức tạp đang chiếm giữ tâm trí bạn. Hãy quan sát những thói quen mà bạn đang theo đuổi, cũng như những mối quan hệ mà bạn đang xây dựng để duy trì sự gắn bó. Xu hướng sắp tới sẽ mở ra một cách bình yên hơn, nhưng vẫn còn nhiều thách thức cần vượt qua.",
+    "Output_B": "Với trọng tâm tổng quan, ở góc độ tâm trí, The Hierophant (Upright) phản ánh cách bạn đang suy nghĩ; về thói quen và trải nghiệm cơ thể hằng ngày, The Lovers (Upright) nhắc chú ý nhịp sinh hoạt vừa sức; còn The Devil (Upright) chạm tới giá trị cốt lõi bạn muốn giữ vững. Sự gắn bó dựa trên thói quen hoặc phụ thuộc cần được phân biệt rõ với lựa chọn tự nguyện lành mạnh."
+  },
+  {
+    "anon_id": "CD_22",
+    "cards": [
+      {
+        "slot": "S",
+        "card_name_en": "Ten of Pentacles",
+        "orientation": "U"
+      },
+      {
+        "slot": "C",
+        "card_name_en": "Five of Wands",
+        "orientation": "R"
+      },
+      {
+        "slot": "A",
+        "card_name_en": "Two of Pentacles",
+        "orientation": "R"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:PERSONAL_GROWTH\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:SCA\nS:Ten of Pentacles|U|Nhìn nhận mình như một phần của dòng chảy dài hạn giúp bớt vội vã trước biến động ngắn.\nC:Five of Wands|R|Xu hướng né tránh va chạm có thể giúp giữ yên tĩnh bề mặt, nhưng căng thẳng ngầm vẫn tồn tại nếu vấn đề cốt lõi chưa được đặt lên bàn.\nA:Two of Pentacles|R|Ôm đồm quá nhiều v",
+    "Output_A": "Với trọng tâm phát triển bản thân, Ten of Pentacles (Upright) phác họa tình huống hiện tại, Five of Wands (Reversed) chỉ ra điểm vướng chính cần tháo gỡ, và Two of Pentacles (Reversed) gợi mở một hướng phản ứng thiết thực.",
+    "Output_B": "Tâm trí hiện tại đang cân nhắc với những thay đổi sắp tới, nhưng cần nhớ rằng xu hướng né tránh va chạm có thể giúp giữ yên tĩnh bề mặt, nhưng căng thẳng ngầm vẫn tồn tại nếu vấn đề cốt lõi chưa được đặt lên bàn. Hãy ôm đồm quá nhiều việc cùng lúc gây ra sự mất tập trung và khiến bạn trở nên quá tải, dễ bị nhầm lẫn hoặc bỏ quên những gì quan trọng nhất."
+  },
+  {
+    "anon_id": "CD_23",
+    "cards": [
+      {
+        "slot": "ONE",
+        "card_name_en": "Ten of Cups",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:CAREER\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:ONE\nONE:Ten of Cups|U|Môi trường làm việc thân thiện, đề cao sự gắn kết và hỗ trợ lẫn nhau tạo hiệu quả bền vững.\nTHEME:Suy ngẫm sự nghiệp\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+    "Output_A": "Trong môi trường làm việc thân thiện, đề cao sự gắn kết và hỗ trợ lẫn nhau, bạn sẽ tìm thấy hiệu quả bền vững trong quá trình phát triển nghề nghiệp. Hãy lắng nghe ý kiến của đồng nghiệp và tận dụng những cơ hội mới để mở rộng tầm nhìn của mình.",
+    "Output_B": "Với trọng tâm sự nghiệp, Ten of Cups (Upright) đặt trọng tâm vào góc nhìn thực tế: Môi trường làm việc thân thiện, đề cao sự gắn kết và hỗ trợ lẫn nhau tạo hiệu quả bền vững."
+  },
+  {
+    "anon_id": "CD_24",
+    "cards": [
+      {
+        "slot": "ONE",
+        "card_name_en": "Eight of Swords",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:CAREER\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:ONE\nONE:Eight of Swords|U|Tự giới hạn khả năng của mình bằng niềm tin 'mình không làm được'; hãy kiểm chứng lại bằng một nhiệm vụ nhỏ.\nTHEME:Suy ngẫm sự nghiệp\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+    "Output_A": "Với trọng tâm sự nghiệp, Eight of Swords (Upright) đặt trọng tâm vào góc nhìn thực tế: Tự giới hạn khả năng của mình bằng niềm tin 'mình không làm được'; hãy kiểm chứng lại bằng một nhiệm vụ nhỏ.",
+    "Output_B": "Trong tình huống này, bạn đang cảm thấy quá tải với những gì mình chưa thể đạt được. Hãy kiên nhẫn tìm kiếm cơ hội để cải thiện và vượt qua thử thách. Đừng cố gắng trở thành người giỏi nhất ngay trong quá khứ, hãy tập trung vào việc thực hành và phát triển bản thân."
+  },
+  {
+    "anon_id": "CD_25",
+    "cards": [
+      {
+        "slot": "P",
+        "card_name_en": "The Fool",
+        "orientation": "U"
+      },
+      {
+        "slot": "N",
+        "card_name_en": "Knight of Swords",
+        "orientation": "U"
+      },
+      {
+        "slot": "F",
+        "card_name_en": "Four of Cups",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:GENERAL\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:PPF\nP:The Fool|U|Kẻ Khờ phản ánh một khởi đầu rộng mở với sự tò mò trong trẻo và tinh thần sẵn sàng trải nghiệm, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.\nN:Knight of Swords|U|Tốc độ xử lý thông tin và sự quyết đoán sắc bén giúp bạn cắt qua trì trệ rất nhanh, miễn là vẫn giữ nhịp tôn t",
+    "Output_A": "Với trọng tâm tổng quan, The Fool (Upright) cho thấy ảnh hưởng nền từ giai đoạn trước, Knight of Swords (Upright) mô tả trạng thái hiện tại, còn Four of Cups (Upright) mở ra hướng có thể hình thành nếu nhịp hiện tại tiếp diễn.",
+    "Output_B": "Trong quá khứ, bạn đã có sự tò mò và tinh thần sẵn sàng trải nghiệm, nhưng bây giờ, hãy nhìn nhận lại những gì đang xảy ra trong hiện tại. Hãy tập trung vào việc duy trì nhịp điệu của bản thân và lắng nghe những người xung quanh. Xu hướng sắp tới sẽ cho phép bạn tận dụng cơ hội mới mà không cần phải cố gắng hết sức."
+  },
+  {
+    "anon_id": "CD_26",
+    "cards": [
+      {
+        "slot": "ONE",
+        "card_name_en": "The Moon",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:PERSONAL_GROWTH\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:ONE\nONE:The Moon|U|Trên hành trình nội tâm, Mặt Trăng mời bạn rèn luyện sự tỉnh táo qua tiềm thức.\nTHEME:Suy ngẫm phát triển bản thân\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+    "Output_A": "Trên hành trình nội tâm, Mặt Trăng mời bạn rèn luyện sự tỉnh táo qua tiềm thức, giúp bạn nhận ra những suy nghĩ và cảm xúc của mình một cách khách quan hơn.",
+    "Output_B": "Với trọng tâm phát triển bản thân, The Moon (Upright) đặt trọng tâm vào góc nhìn thực tế: Ở góc độ nội tâm, The Moon mời bạn rèn luyện sự tỉnh táo qua tiềm thức."
+  },
+  {
+    "anon_id": "CD_27",
+    "cards": [
+      {
+        "slot": "P",
+        "card_name_en": "The Hierophant",
+        "orientation": "U"
+      },
+      {
+        "slot": "N",
+        "card_name_en": "Ten of Cups",
+        "orientation": "U"
+      },
+      {
+        "slot": "F",
+        "card_name_en": "Four of Cups",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:GENERAL\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:PPF\nP:The Hierophant|U|Giáo Hoàng phản ánh sự tìm về những nguyên tắc nền tảng, tinh thần học hỏi từ người đi trước hoặc cộng đồng tin cậy, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.\nN:Ten of Cups|U|Bầu không khí êm ấm, sự gắn kết chân thành và cảm giác được thuộc về giữa những người th",
+    "Output_A": "Trong tình huống này, hãy lắng nghe rõ ràng và nhận thức được những nguyên tắc nền tảng mà người đi trước đã đưa ra. Khi cảm thấy nhàm chán hoặc mỏi mệt, hãy tìm kiếm cơ hội mới để duy trì sự gắn kết chân thành với những người thân yêu. Xu hướng của bầu không khí vẫn còn mở rộng, nhưng hãy kiên nhẫn nhìn nhận và tận dụng lợi thế tiềm ẩn của bản thân.",
+    "Output_B": "Với trọng tâm tổng quan, The Hierophant (Upright) cho thấy ảnh hưởng nền từ giai đoạn trước, Ten of Cups (Upright) mô tả trạng thái hiện tại, còn Four of Cups (Upright) mở ra hướng có thể hình thành nếu nhịp hiện tại tiếp diễn."
+  },
+  {
+    "anon_id": "CD_28",
+    "cards": [
+      {
+        "slot": "ONE",
+        "card_name_en": "Page of Wands",
+        "orientation": "R"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:LOVE\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:ONE\nONE:Page of Wands|R|Lời hứa hẹn vội vàng hoặc giao tiếp thiếu nhất quán có thể làm đối phương băn khoăn; giữ sự chân thành giản dị sẽ tốt hơn.\nTHEME:Suy ngẫm tình cảm\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+    "Output_A": "Với trọng tâm tình cảm, Page of Wands (Reversed) đặt trọng tâm vào góc nhìn thực tế: Lời hứa hẹn vội vàng hoặc giao tiếp thiếu nhất quán có thể làm đối phương băn khoăn; giữ sự chân thành giản dị sẽ tốt hơn.",
+    "Output_B": "Trong tình huống này, lời hứa hẹn vội vàng hoặc giao tiếp thiếu nhất quán có thể khiến đối phương băn khoăn, nhưng hãy giữ sự chân thành và lòng trung thực trong mọi giao tiếp. Xu hướng tốt đẹp sắp tới, hãy tìm kiếm những cách giải quyết mà vẫn duy trì tinh thần lạc quan."
+  },
+  {
+    "anon_id": "CD_29",
+    "cards": [
+      {
+        "slot": "P",
+        "card_name_en": "Nine of Swords",
+        "orientation": "U"
+      },
+      {
+        "slot": "N",
+        "card_name_en": "King of Wands",
+        "orientation": "U"
+      },
+      {
+        "slot": "F",
+        "card_name_en": "Page of Pentacles",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:GENERAL\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:PPF\nP:Nine of Swords|U|Nỗi lo âu và thói quen tự dằn vặt dễ phóng đại vấn đề lên gấp nhiều lần trong yên lặng; tách dữ kiện thực tế khỏi kịch bản tưởng tượng sẽ giúp đầu óc nhẹ hơn.\nN:King of Wands|U|Khả năng nhìn bao quát bức tranh dài hạn kết hợp với sự quyết đoán điềm tĩnh giúp bạn dẫn dắt mục tiêu lớn đi vào",
+    "Output_A": "Trong tình huống hiện tại, bạn đang đối mặt với một lo lắng và thói quen tự dằn vớt, khiến tâm trí trở nên căng thẳng. Việc tách rời giữa dữ kiện thực tế và kịch bản tưởng tượng có thể giúp giảm bớt áp lực này. Hãy tập trung vào việc nhận diện và quản lý những gì đang xảy ra, từ đó tạo động lực để vượt qua khó khăn.",
+    "Output_B": "Với trọng tâm tổng quan, Nine of Swords (Upright) cho thấy ảnh hưởng nền từ giai đoạn trước, King of Wands (Upright) mô tả trạng thái hiện tại, còn Page of Pentacles (Upright) mở ra hướng có thể hình thành nếu nhịp hiện tại tiếp diễn."
+  },
+  {
+    "anon_id": "CD_30",
+    "cards": [
+      {
+        "slot": "ONE",
+        "card_name_en": "The Hierophant",
+        "orientation": "U"
+      }
+    ],
+    "compact_prompt_summary": "TASK:VI_SYNTHESIS\nFOCUS:CAREER\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:ONE\nONE:The Hierophant|U|Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự tìm về những nguyên tắc nền tảng, tinh thần học hỏi từ người đi trước hoặc cộng đồng tin cậy theo từng bước thực tế.\nTHEME:Suy ngẫm sự nghiệp\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/leg",
+    "Output_A": "Ở phương diện công việc, đây là tín hiệu thuận lợi để bạn tiếp tục phát triển và tìm kiếm những nguyên tắc nền tảng vững chắc, tinh thần học hỏi từ người đi trước hoặc cộng đồng tin cậy theo từng bước thực tế.",
+    "Output_B": "Với trọng tâm sự nghiệp, The Hierophant (Upright) đặt trọng tâm vào góc nhìn thực tế: Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự tìm về những nguyên tắc nền tảng, tinh thần học hỏi từ người đi trước hoặc cộng đồng tin cậy theo từng bước thực tế."
+  }
+]

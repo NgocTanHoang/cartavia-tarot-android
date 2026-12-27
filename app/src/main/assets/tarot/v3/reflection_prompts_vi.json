@@ -1,0 +1,887 @@
+{
+  "schema_version": "3.0.0",
+  "prompts": [
+    {
+      "id": "prm_beg_01",
+      "concepts": [
+        "BEGINNING",
+        "EXPLORATION"
+      ],
+      "focus": [
+        "CAREER",
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Nếu chỉ chọn một bước thử nghiệm nhỏ nhất trong tuần này, bạn muốn bắt đầu từ đâu?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_unc_01",
+      "concepts": [
+        "UNCERTAINTY",
+        "CLARITY"
+      ],
+      "focus": [
+        "CAREER",
+        "DECISION_MAKING",
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Điều gì trong tình huống này là dữ kiện có thể kiểm chứng, và điều gì chỉ là nỗi lo tự suy đoán?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_con_01",
+      "concepts": [
+        "CONNECTION",
+        "BOUNDARIES"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "scenarios": [],
+      "text_vi": "Bạn đang mong muốn điều gì được lắng nghe nhiều nhất trong mối quan hệ này?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_rec_01",
+      "concepts": [
+        "RECOVERY",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Khoảng nghỉ nhỏ nào trong ngày hôm nay có thể giúp tâm trí bạn dịu xuống đôi chút?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_stb_01",
+      "concepts": [
+        "STABILITY",
+        "PATIENCE"
+      ],
+      "focus": [
+        "CAREER",
+        "FAMILY"
+      ],
+      "scenarios": [],
+      "text_vi": "Kỹ năng hoặc thói quen nền tảng nào bạn đã xây dựng được mà bản thân đang vô tình đánh giá thấp?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_trn_01",
+      "concepts": [
+        "TRANSFORMATION",
+        "LETTING_GO"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER",
+        "LOVE"
+      ],
+      "scenarios": [],
+      "text_vi": "Kỳ vọng cũ nào đã đến lúc được đặt xuống nhẹ nhàng để bạn bước tiếp thanh thản hơn?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_car_02",
+      "concepts": [
+        "PRIORITIZATION",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "scenarios": [],
+      "text_vi": "Trong danh sách việc cần làm tuần này, đâu là một đầu việc mang lại tác động rõ ràng nhất nếu bạn tập trung hoàn thành?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_car_03",
+      "concepts": [
+        "SELF_TRUST",
+        "COURAGE"
+      ],
+      "focus": [
+        "CAREER",
+        "PERSONAL_GROWTH"
+      ],
+      "scenarios": [],
+      "text_vi": "Nếu tạm gác nỗi ngại bị đánh giá sang một bên, bước đi nghề nghiệp nào khiến bạn thấy hứng thú tìm hiểu thêm?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_car_04",
+      "concepts": [
+        "ADAPTABILITY",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "scenarios": [],
+      "text_vi": "Phản hồi hoặc sự chững lại gần đây đang gợi ý bạn cần điều chỉnh kỹ năng hay cách trình bày nào?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_car_05",
+      "concepts": [
+        "ACCOUNTABILITY",
+        "RESPONSIBILITY"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "scenarios": [],
+      "text_vi": "Phần nào trong kết quả hiện tại thuộc về lựa chọn chủ động của bạn, và phần nào nằm ngoài tầm kiểm soát?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_lov_02",
+      "concepts": [
+        "COMMUNICATION",
+        "VULNERABILITY"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "scenarios": [],
+      "text_vi": "Có cảm xúc thật nào bạn đang giữ lại vì sợ đối phương khó xử, nhưng nếu nói ra dịu dàng có thể giúp hai người hiểu nhau hơn?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_lov_03",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "SELF_COMPASSION"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "scenarios": [],
+      "text_vi": "Ranh giới nào bạn cần giữ cho riêng mình để vẫn cảm thấy bình yên ngay cả khi đồng hành cùng người khác?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_lov_04",
+      "concepts": [
+        "EXPECTATIONS",
+        "TRUST"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "scenarios": [],
+      "text_vi": "Kỳ vọng của bạn lúc này xuất phát nhiều hơn từ nhu cầu gắn kết, hay có pha lẫn nỗi lo mất kết nối và thiếu an toàn?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_lov_05",
+      "concepts": [
+        "RECONCILIATION",
+        "INTEGRITY"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY"
+      ],
+      "scenarios": [],
+      "text_vi": "Điều cơ bản nào cần có để cả hai phía cùng cảm thấy được tôn trọng khi bước tiếp?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_fam_02",
+      "concepts": [
+        "PATIENCE",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "scenarios": [],
+      "text_vi": "Khi đặt mình vào hoàn cảnh của người thân, điều gì khiến họ có phản ứng như vậy?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_fam_03",
+      "concepts": [
+        "MUTUAL_SUPPORT",
+        "BALANCE"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "scenarios": [],
+      "text_vi": "Bạn có thể chia sẻ bớt gánh nặng hoặc nhờ sự hỗ trợ từ ai trong gia đình hay người tin cậy xung quanh để không phải tự gánh một mình?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_fam_04",
+      "concepts": [
+        "RECOGNITION",
+        "CONNECTION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "scenarios": [],
+      "text_vi": "Một lời ghi nhận hoặc hỏi thăm cụ thể nào bạn muốn gửi tới người thân trong tuần này?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_grw_02",
+      "concepts": [
+        "EMOTIONAL_AWARENESS",
+        "INTROSPECTION"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Cảm xúc nào đang lặp lại nhiều nhất trong vài ngày qua, và nó đang cố bảo vệ nhu cầu gì bên trong bạn?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_grw_03",
+      "concepts": [
+        "REST",
+        "GROUNDING"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Hoạt động đời thường nào giúp bạn cảm thấy đầu óc nhẹ nhõm và có mặt ở hiện tại rõ nhất?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_grw_04",
+      "concepts": [
+        "INNER_CONFLICT",
+        "CLARITY"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER",
+        "LOVE"
+      ],
+      "scenarios": [],
+      "text_vi": "Hai hướng suy nghĩ đang giằng co trong bạn thực chất đều đang ưu tiên giữ lấy điều gì?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_grw_05",
+      "concepts": [
+        "COMPLETION",
+        "RECOGNITION"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER"
+      ],
+      "scenarios": [],
+      "text_vi": "Điều gì bạn đã vượt qua trong sáu tháng gần đây mà bạn chưa từng tự khen mình một câu tử tế?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_grw_06",
+      "concepts": [
+        "RENEWAL",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "CAREER"
+      ],
+      "scenarios": [],
+      "text_vi": "Một thói quen nhỏ nào bạn muốn làm mới trong tuần tới để nhịp sống bớt đơn điệu?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_02",
+      "concepts": [
+        "TIMING",
+        "PATIENCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "LOVE"
+      ],
+      "scenarios": [],
+      "text_vi": "Điều gì sẽ thay đổi nếu bạn cho phép quyết định này có thêm vài ngày lắng lại trước khi chốt?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_03",
+      "concepts": [
+        "PERSONAL_AGENCY",
+        "COURAGE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER",
+        "PERSONAL_GROWTH"
+      ],
+      "scenarios": [],
+      "text_vi": "Nếu coi tuần này là một phép thử nhỏ không cần hoàn hảo, bạn muốn thử hành động nào đầu tiên?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_04",
+      "concepts": [
+        "CONSISTENCY",
+        "DISCIPLINE"
+      ],
+      "focus": [
+        "GENERAL",
+        "CAREER"
+      ],
+      "scenarios": [],
+      "text_vi": "Thói quen mười lăm phút mỗi ngày nào đủ nhẹ để bạn duy trì đều đặn mà không bị áp lực?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_05",
+      "concepts": [
+        "INTEGRITY",
+        "SELF_DISCOVERY"
+      ],
+      "focus": [
+        "GENERAL",
+        "PERSONAL_GROWTH"
+      ],
+      "scenarios": [],
+      "text_vi": "Lựa chọn nào khiến bạn cảm thấy tôn trọng giá trị sống của chính mình nhất khi nhìn lại sau một năm nữa?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_con_02",
+      "concepts": [
+        "CONFLICT",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "LOVE",
+        "FAMILY",
+        "CAREER"
+      ],
+      "scenarios": [],
+      "text_vi": "Trong cuộc đối thoại sắp tới, mục tiêu của bạn là chứng minh mình đúng hay tìm giải pháp cùng đi tiếp?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_con_03",
+      "concepts": [
+        "LETTING_GO",
+        "REST"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH",
+        "LOVE"
+      ],
+      "scenarios": [],
+      "text_vi": "Nếu bớt đặt nặng việc kiểm soát phản ứng của người khác, sự chú ý và sức lực đó bạn sẽ dành lại cho việc gì của mình?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_stb_02",
+      "concepts": [
+        "GROUNDING",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL",
+        "FAMILY",
+        "CAREER"
+      ],
+      "scenarios": [],
+      "text_vi": "Nhịp sinh hoạt ăn ngủ hoặc vận động gần đây đang ảnh hưởng thế nào đến sự bình tĩnh của bạn?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_exp_02",
+      "concepts": [
+        "EXPLORATION",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "focus": [
+        "CAREER",
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Nếu một người bạn thân đang ở đúng tình huống của bạn lúc này, bạn sẽ khuyên họ điều gì đầu tiên?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_love_fd_01",
+      "concepts": [
+        "EXPLORATION",
+        "SELF_TRUST"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "scenarios": [
+        "love_first_date"
+      ],
+      "text_vi": "Khi ở cạnh người mới quen này, bạn cảm thấy mình được là chính mình ở điểm nào và có điều gì khiến bạn thấy cần gồng lên không?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_love_fd_02",
+      "concepts": [
+        "EXPECTATIONS",
+        "CLARITY"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "scenarios": [
+        "love_first_date"
+      ],
+      "text_vi": "Bạn đang tìm hiểu con người thật của đối phương hôm nay, hay đang vô thức gắn lên họ hình mẫu mà mình mong đợi?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_love_ld_01",
+      "concepts": [
+        "CONNECTION",
+        "TRUST"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "scenarios": [
+        "love_long_distance"
+      ],
+      "text_vi": "Trong khoảng cách địa lý hiện tại, cách kết nối nào khiến cả hai bạn cảm thấy gần gũi thật sự thay vì chỉ điểm danh cho đủ lệ?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_love_cf_01",
+      "concepts": [
+        "COMMUNICATION",
+        "BOUNDARIES"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "scenarios": [
+        "love_conflict"
+      ],
+      "text_vi": "Đằng sau sự bực bội trong cuộc tranh luận vừa rồi, nhu cầu tình cảm nào của bạn đang muốn được lắng nghe nhất?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_love_bk_01",
+      "concepts": [
+        "RECOVERY",
+        "LETTING_GO"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "scenarios": [
+        "love_breakup"
+      ],
+      "text_vi": "Sau khi mối quan hệ khép lại, phần năng lượng nào của chính bạn đang cần được thu hồi về để chăm sóc trước tiên?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_love_rc_01",
+      "concepts": [
+        "RECONCILIATION",
+        "CLARITY"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "scenarios": [
+        "love_reconciliation"
+      ],
+      "text_vi": "Nếu quay lại với nhau lúc này, điều cụ thể nào đã thực sự thay đổi để cả hai không lặp lại vết xước cũ?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_love_pr_01",
+      "concepts": [
+        "COMMITMENT",
+        "STABILITY"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "scenarios": [
+        "love_proposal"
+      ],
+      "text_vi": "Điều gì ở người bạn đồng hành này khiến bạn tin rằng cả hai có thể cùng đi qua những ngày bình thường lẫn lúc khó khăn?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_love_lon_01",
+      "concepts": [
+        "VULNERABILITY",
+        "CONNECTION"
+      ],
+      "focus": [
+        "LOVE"
+      ],
+      "scenarios": [
+        "love_conflict",
+        "love_long_distance"
+      ],
+      "text_vi": "Có điều gì bạn đang giữ kín vì sợ làm phiền đối phương, trong khi thực chất sự chia sẻ lại giúp hai người hiểu nhau hơn?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_car_js_01",
+      "concepts": [
+        "CLARITY",
+        "CONSISTENCY"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "scenarios": [
+        "career_job_search"
+      ],
+      "text_vi": "Trong quá trình tìm việc hiện tại, đâu là tiêu chí cốt lõi bạn cần giữ vững và đâu là điều bạn có thể linh hoạt điều chỉnh?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_car_iv_01",
+      "concepts": [
+        "SELF_TRUST",
+        "COURAGE"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "scenarios": [
+        "career_interview"
+      ],
+      "text_vi": "Giá trị thực tế nào bạn tự tin mang lại cho đội ngũ mới nếu không so sánh mình với bất kỳ ứng viên nào khác?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_car_pm_01",
+      "concepts": [
+        "RECOGNITION",
+        "RESPONSIBILITY"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "scenarios": [
+        "career_promotion"
+      ],
+      "text_vi": "Bước thăng tiến này thu hút bạn vì sự phát triển chuyên môn thực sự, hay vì áp lực phải chứng tỏ bản thân với xung quanh?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_car_cc_01",
+      "concepts": [
+        "HEALTHY_BOUNDARIES",
+        "INTEGRITY"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "scenarios": [
+        "career_colleague_conflict"
+      ],
+      "text_vi": "Làm thế nào để bạn bảo vệ ranh giới trách nhiệm công việc của mình một cách rạch ròi mà vẫn giữ được sự tôn trọng lẫn nhau?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_car_pv_01",
+      "concepts": [
+        "EXPLORATION",
+        "TRANSITION"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "scenarios": [
+        "career_pivot"
+      ],
+      "text_vi": "Nếu nỗi sợ bắt đầu lại từ đầu nhỏ đi một nửa, hướng đi nghề nghiệp nào khiến bạn thấy hào hứng muốn thử nghiệm nhất?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_car_ov_01",
+      "concepts": [
+        "PRIORITIZATION",
+        "REST"
+      ],
+      "focus": [
+        "CAREER"
+      ],
+      "scenarios": [
+        "career_promotion",
+        "career_colleague_conflict"
+      ],
+      "text_vi": "Đầu việc nào hiện tại bạn đang ôm vào mình vì thói quen cầu toàn hơn là vì thực sự chỉ có bạn mới làm được?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_fam_da_01",
+      "concepts": [
+        "BOUNDARIES",
+        "PATIENCE"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "scenarios": [
+        "family_disagreement"
+      ],
+      "text_vi": "Làm sao để bạn giữ được sự tôn trọng với người thân mà vẫn không đánh mất quyền tự quyết cho cuộc sống của chính mình?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_fam_rc_01",
+      "concepts": [
+        "RECONCILIATION",
+        "ACCEPTANCE"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "scenarios": [
+        "family_reconciliation"
+      ],
+      "text_vi": "Trong mối quan hệ gia đình này, bạn đang chờ lời xin lỗi trọn vẹn hay chỉ cần một nhịp cầu nhỏ để cả hai dễ thở hơn?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_fam_cb_01",
+      "concepts": [
+        "CONNECTION",
+        "RECOGNITION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "scenarios": [
+        "family_celebration"
+      ],
+      "text_vi": "Khoảnh khắc sum họp hôm nay nhắc bạn nhớ lại giá trị tốt đẹp nào của gia đình mà nhịp sống bận rộn đôi khi làm mờ đi?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_fam_cd_01",
+      "concepts": [
+        "MUTUAL_SUPPORT",
+        "SELF_COMPASSION"
+      ],
+      "focus": [
+        "FAMILY"
+      ],
+      "scenarios": [
+        "family_care_distance"
+      ],
+      "text_vi": "Bạn có đang tự gánh toàn bộ trách nhiệm chăm lo cho gia đình mà quên cho phép người thân khác cùng chung tay không?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_grw_sad_01",
+      "concepts": [
+        "SELF_COMPASSION",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH"
+      ],
+      "scenarios": [
+        "growth_sadness"
+      ],
+      "text_vi": "Nếu một người bạn thân đang mang nỗi buồn giống hệt bạn lúc này, bạn sẽ nói với họ câu an ủi dịu dàng nào trước tiên?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_grw_lost_01",
+      "concepts": [
+        "INTROSPECTION",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH"
+      ],
+      "scenarios": [
+        "growth_lost_direction"
+      ],
+      "text_vi": "Khi mọi kế hoạch lớn tạm chững lại, điều nhỏ bé nào trong đời sống hằng ngày vẫn mang lại cho bạn cảm giác có ý nghĩa?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_grw_ovc_01",
+      "concepts": [
+        "RECOVERY",
+        "COURAGE"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH"
+      ],
+      "scenarios": [
+        "growth_overcoming"
+      ],
+      "text_vi": "Nhìn lại biến cố vừa đi qua, bạn nhận ra sức bền nội tâm nào ở chính mình mà trước đây bạn chưa từng biết tới?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_grw_nb_01",
+      "concepts": [
+        "BEGINNING",
+        "RENEWAL"
+      ],
+      "focus": [
+        "PERSONAL_GROWTH"
+      ],
+      "scenarios": [
+        "growth_new_beginning"
+      ],
+      "text_vi": "Ở chặng khởi đầu mới này, thói quen cũ nào bạn sẵn sàng đặt xuống để bước đi nhẹ nhàng và trung thực hơn?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_01",
+      "concepts": [
+        "GROUNDING",
+        "BALANCE"
+      ],
+      "focus": [
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Giữa nhịp sống hối hả hôm nay, điều gì đang âm thầm rút cạn năng lượng của bạn và điều gì giúp bạn hồi sức nhanh nhất?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_06",
+      "concepts": [
+        "SELF_DISCOVERY",
+        "CREATIVE_SPARK"
+      ],
+      "focus": [
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Điều gì gần đây khơi lại sự tò mò tự nhiên trong bạn mà bạn chưa dành đủ thời gian để tìm hiểu thêm?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_07",
+      "concepts": [
+        "RECONCILIATION",
+        "COMMUNICATION"
+      ],
+      "focus": [
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Có cuộc trò chuyện nào bạn đã trì hoãn khá lâu chỉ vì lo ngại phản ứng của người khác hơn là sự trung thực của bản thân?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_08",
+      "concepts": [
+        "STABILITY",
+        "CONSISTENCY"
+      ],
+      "focus": [
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Một thay đổi nhỏ nào trong nhịp sinh hoạt hằng ngày có thể trở thành điểm tựa vững vàng cho bạn suốt tháng này?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_09",
+      "concepts": [
+        "UNCERTAINTY",
+        "COURAGE"
+      ],
+      "focus": [
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Khi chưa có đủ mọi mảnh ghép thông tin, bước thử nghiệm an toàn nào giúp bạn vừa học hỏi vừa giữ được sự bình an?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_10",
+      "concepts": [
+        "ACCEPTANCE",
+        "RECOGNITION"
+      ],
+      "focus": [
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Hôm nay bạn đã ghi nhận nỗ lực của bản thân ở điều gì chưa, thay vì chỉ nhìn vào những đầu việc còn dang dở?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_11",
+      "concepts": [
+        "TRANSITION",
+        "LETTING_GO"
+      ],
+      "focus": [
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Điều gì đã hoàn thành vai trò của nó trong chặng vừa qua để bạn có thể nhẹ nhàng khép lại mà không còn vướng bận?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_12",
+      "concepts": [
+        "PERSPECTIVE_SHIFT",
+        "TRUST"
+      ],
+      "focus": [
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Nếu nhìn câu chuyện hôm nay từ khoảng cách một năm sau, chi tiết nào đang làm bạn bận tâm quá mức so với giá trị thật của nó?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_13",
+      "concepts": [
+        "EMOTIONAL_AWARENESS",
+        "GROUNDING"
+      ],
+      "focus": [
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Cảm xúc nào đang hiện diện rõ nhất trong bạn ngay lúc này, và nó đang cố gắng bảo vệ hoặc nhắn nhủ bạn điều gì?",
+      "review_status": "APPROVED"
+    },
+    {
+      "id": "prm_gen_14",
+      "concepts": [
+        "ACCOUNTABILITY",
+        "PERSONAL_AGENCY"
+      ],
+      "focus": [
+        "GENERAL"
+      ],
+      "scenarios": [],
+      "text_vi": "Trong tình huống hiện tại, phần nào hoàn toàn nằm trong quyền lựa chọn của bạn để bạn bắt đầu điều chỉnh ngay hôm nay?",
+      "review_status": "APPROVED"
+    }
+  ]
+}

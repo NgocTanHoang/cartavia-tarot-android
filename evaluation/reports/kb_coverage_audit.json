@@ -11,85 +11,85 @@
     "controlled_concepts_count": 48,
     "kg_upright_cards_covered": 78,
     "kg_reversed_cards_covered": 78,
-    "explicit_card_relationships_count": 16,
+    "explicit_card_relationships_count": 72,
     "invalid_references_count": 0,
     "invalid_references": []
   },
   "corpus_counts": {
-    "spreads": 4,
+    "spreads": 5,
     "scenarios": 19,
     "intents": 7,
     "emotions": 8,
-    "narrative_fragments": 10,
-    "reflection_prompts": 6,
-    "suggested_actions": 6,
-    "transitions_total": 11,
+    "narrative_fragments": 196,
+    "reflection_prompts": 62,
+    "suggested_actions": 90,
+    "transitions_total": 56,
     "combination_rules": 4
   },
   "coverage": {
     "by_focus": {
       "GENERAL": {
-        "fragments": 8,
-        "prompts": 3,
-        "actions": 4
+        "fragments": 180,
+        "prompts": 21,
+        "actions": 18
       },
       "LOVE": {
-        "fragments": 5,
-        "prompts": 2,
-        "actions": 2
+        "fragments": 175,
+        "prompts": 18,
+        "actions": 28
       },
       "CAREER": {
-        "fragments": 7,
-        "prompts": 4,
-        "actions": 4
+        "fragments": 179,
+        "prompts": 23,
+        "actions": 30
       },
       "FAMILY": {
-        "fragments": 4,
-        "prompts": 2,
-        "actions": 2
+        "fragments": 174,
+        "prompts": 13,
+        "actions": 23
       },
       "PERSONAL_GROWTH": {
-        "fragments": 4,
-        "prompts": 2,
-        "actions": 3
+        "fragments": 176,
+        "prompts": 16,
+        "actions": 25
       }
     },
     "by_spread_position_fragments": {
-      "ADVICE": 7,
-      "CHALLENGE": 2,
-      "FUTURE": 4,
-      "PAST": 2,
-      "PRESENT": 7
+      "ADVICE": 180,
+      "CHALLENGE": 90,
+      "FUTURE": 15,
+      "PAST": 7,
+      "PRESENT": 103
     },
     "by_intent_fragments": {
-      "DECISION_MAKING": 5,
-      "CAREER_DIRECTION": 3,
-      "RELATIONSHIP_CLARITY": 1,
-      "EMOTIONAL_SUPPORT": 1,
-      "CONFLICT_RESOLUTION": 2,
-      "TIMING_EXPLORATION": 2,
-      "SELF_REFLECTION": 3
+      "DECISION_MAKING": 17,
+      "CAREER_DIRECTION": 8,
+      "RELATIONSHIP_CLARITY": 8,
+      "EMOTIONAL_SUPPORT": 11,
+      "CONFLICT_RESOLUTION": 8,
+      "TIMING_EXPLORATION": 8,
+      "SELF_REFLECTION": 13
     },
     "by_scenario_fragments": {
-      "family_celebration": 0,
+      "love_first_date": 2,
       "growth_overcoming": 0,
-      "growth_lost_direction": 1,
-      "career_colleague_conflict": 1,
-      "love_first_date": 1,
-      "love_reconciliation": 0,
-      "career_promotion": 1,
-      "love_breakup": 1,
-      "career_pivot": 0,
-      "love_proposal": 0,
+      "career_interview": 2,
       "career_job_search": 3,
-      "love_long_distance": 1,
-      "growth_sadness": 2,
-      "career_interview": 1,
-      "family_reconciliation": 0,
-      "family_disagreement": 1,
-      "love_conflict": 2,
-      "growth_new_beginning": 1,
-      "family_care_distance": 0
+      "career_colleague_conflict": 2,
+      "growth_new_beginning": 2,
+      "career_pivot": 0,
+      "family_disagreement": 2,
+      "love_proposal": 1,
+      "growth_sadness": 3,
+      "love_reconciliation": 1,
+      "love_long_distance": 2,
+      "love_breakup": 2,
+      "family_care_distance": 0,
+      "family_reconciliation": 2,
+      "career_promotion": 2,
+      "family_celebration": 0,
+      "growth_lost_direction": 2,
+      "love_conflict": 2
     },
     "by_emotion_fragments": {
       "UNCERTAINTY": 0,
@@ -116,9 +116,9 @@
     "missing_metadata_count": 0,
     "missing_metadata": [],
     "review_status_breakdown": {
-      "fragment:APPROVED": 10,
-      "prompt:APPROVED": 6,
-      "action:APPROVED": 6
+      "fragment:APPROVED": 196,
+      "prompt:APPROVED": 62,
+      "action:APPROVED": 90
     },
     "unapproved_in_production_count": 0
   },

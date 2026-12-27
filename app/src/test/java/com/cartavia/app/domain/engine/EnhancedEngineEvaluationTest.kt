@@ -148,7 +148,7 @@ class EnhancedEngineEvaluationTest {
         val sortedLatMs = enhLatenciesNs.sorted().map { it / 1_000_000.0 }
         val p95Ms = sortedLatMs[(sortedLatMs.size * 0.95).toInt().coerceAtMost(sortedLatMs.lastIndex)]
 
-        val reportDir = resolveRepoFile("evaluation").resolve("reports").apply { mkdirs() }
+        val reportDir = resolveRepoFile("app").resolve("build/generated-reports/evaluation").apply { mkdirs() }
         val reportText = """
             # CARTAVIA — Automated Interpretation Evaluation Report
             

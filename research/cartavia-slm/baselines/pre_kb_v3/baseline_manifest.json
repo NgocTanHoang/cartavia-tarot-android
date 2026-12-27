@@ -1,0 +1,152 @@
+{
+  "baseline_id": "pre_kb_v3",
+  "frozen_at_utc": "2026-12-27T15:29:24.238134+00:00",
+  "status": "VERIFIED",
+  "git_head": "cf6b37ee4e2b1f7779abaded520b95dfcf1781cc",
+  "git_branch": "research/cartavia-slm-gemma270m",
+  "dirty_files_count": 30,
+  "knowledge_base_version": "2.3.0",
+  "engine_version": "2.3.0",
+  "semantic_plan_schema_in_tree": "1.2.0",
+  "knowledge_files": {
+    "app/src/main/assets/tarot/card_relationships.json": {
+      "sha256": "054e12ce1e445e16d80e49ebc295034e0cdcc23971a2d98f8d9c9cbda368798f",
+      "size_bytes": 47075
+    },
+    "app/src/main/assets/tarot/combinations.json": {
+      "sha256": "46cfb1a0fc1a5a6c79aa525dbeb8cb3d80cebdea829615ab7620db712ed4f567",
+      "size_bytes": 4174
+    },
+    "app/src/main/assets/tarot/concepts.json": {
+      "sha256": "209f8a635fd65c831ffb34fc7a75c2a9ee5ef7952d1dac6c369a9f73e3c045b9",
+      "size_bytes": 5901
+    },
+    "app/src/main/assets/tarot/emotion_keywords_vi.json": {
+      "sha256": "9463d9b6d4dad451175e176858120cc7445017c1d1f336680891c937a58e5aee",
+      "size_bytes": 950
+    },
+    "app/src/main/assets/tarot/intent_keywords_vi.json": {
+      "sha256": "67b21efc949700cba493d1e5aaa15807b3bf403fbbfc65c263c7c7bf9bb39254",
+      "size_bytes": 4572
+    },
+    "app/src/main/assets/tarot/narrative_fragments_vi.json": {
+      "sha256": "337dfa278b802af7bc67877e840285a057b28692737144c89e255b94b76d9209",
+      "size_bytes": 153050
+    },
+    "app/src/main/assets/tarot/question_patterns_vi.json": {
+      "sha256": "27b1ef72e54568575d05f0ccfe40e74ac7cd8fdc62ce0a95d32bb2710b34b5eb",
+      "size_bytes": 841
+    },
+    "app/src/main/assets/tarot/reflection_prompts_vi.json": {
+      "sha256": "d686b276998d7dc1faf2c5261fdc6f0869fce2d053ffbd81c523fd27b4f83353",
+      "size_bytes": 30282
+    },
+    "app/src/main/assets/tarot/scenarios.json": {
+      "sha256": "122dcb7f1be8f1d315b21231313834f3099e715612256a341a780f3a43e204a6",
+      "size_bytes": 4948
+    },
+    "app/src/main/assets/tarot/spreads.json": {
+      "sha256": "1b0f856b8e7a166a78851329ade7cee010b53c5761787393d974ddd9a6be1a0a",
+      "size_bytes": 5361
+    },
+    "app/src/main/assets/tarot/suggested_actions_vi.json": {
+      "sha256": "bc1a8bbbd33bd2dfa26e7ab77184337f98f43199af16d79dbaf2eb0b1bcfbdc5",
+      "size_bytes": 54281
+    },
+    "app/src/main/assets/tarot/tarot_cards_vi.json": {
+      "sha256": "401ae9f7b2b9cea59983e2631d06bbf7923472f3d216f468ed828c361cf06014",
+      "size_bytes": 558242
+    },
+    "app/src/main/assets/tarot/templates_vi.json": {
+      "sha256": "21c958f79a54127c07444a5fc3e7e1b3e3fa1a0c6937416798263eb30c944ee6",
+      "size_bytes": 2786
+    },
+    "app/src/main/assets/tarot/transitions_vi.json": {
+      "sha256": "057510187eff1668c6c2aece37fa94ce1446fcf34521f78698b9afe87c2691e5",
+      "size_bytes": 3965
+    }
+  },
+  "frozen_datasets": {
+    "research/cartavia-slm/datasets/v1.0.0/train.jsonl": {
+      "sha256": "dfd695603b9fa170b4e3499190197f8821888ed9457efa77b6b91c9625dbd87b",
+      "size_bytes": 1285816,
+      "rows": 1248
+    },
+    "research/cartavia-slm/datasets/v1.0.0/validation.jsonl": {
+      "sha256": "5b48ea44050ef4bebb1f604fc1f8c39840105dca88fa4a349ef1a9d75738b98b",
+      "size_bytes": 161315,
+      "rows": 156
+    },
+    "research/cartavia-slm/datasets/v1.0.0/test.jsonl": {
+      "sha256": "1b9bf708d459e916931447a1c1f757b0dd1df1b84eaa2af6addc9cbbe79c1923",
+      "size_bytes": 159489,
+      "rows": 156
+    },
+    "research/cartavia-slm/datasets/v1.1.0/train.jsonl": {
+      "sha256": "acc8e5b52130a542669ad08ee78a9232213708de9fa9d4005c466b541bb8aab5",
+      "size_bytes": 1799796,
+      "rows": 1248
+    },
+    "research/cartavia-slm/datasets/v1.1.0/validation.jsonl": {
+      "sha256": "5127f197e6ebda3ab22c97407a79766257e3632e9b1a1cb832308bdf02a9d7a3",
+      "size_bytes": 225973,
+      "rows": 156
+    },
+    "research/cartavia-slm/datasets/v1.1.0/test.jsonl": {
+      "sha256": "b1737bb548704fade1fd6ee9dd83cb1c9877391d261e772962233de264df1547",
+      "size_bytes": 222578,
+      "rows": 156
+    },
+    "research/cartavia-slm/datasets/v1.2.0/train.jsonl": {
+      "sha256": "ba6d0f8b26f9ce4b8429f159648b6ce4a6dac32edb541c281b35cdbff3a8fe09",
+      "size_bytes": 1795476,
+      "rows": 1248
+    },
+    "research/cartavia-slm/datasets/v1.2.0/validation.jsonl": {
+      "sha256": "c6f4a4b00eca7f7ab0d896127bf927f1e8ed7eca8562afcf3a96f4cd5a4b2fe9",
+      "size_bytes": 224168,
+      "rows": 156
+    },
+    "research/cartavia-slm/datasets/v1.2.0/test.jsonl": {
+      "sha256": "b1737bb548704fade1fd6ee9dd83cb1c9877391d261e772962233de264df1547",
+      "size_bytes": 222578,
+      "rows": 156
+    },
+    "research/cartavia-slm/datasets/r3_0_smoke_eligible_64.jsonl": {
+      "sha256": "45c4c4c229beff7398b69c2e93886b6b049a68e379e131bf2612b4df5e310ace",
+      "size_bytes": 95784,
+      "rows": 64
+    },
+    "research/cartavia-slm/datasets/evaluation/r2_3_generalization_challenge.jsonl": {
+      "sha256": "14ee682aa77832d56f632830b73edee575976639197e00072376743e1be3616a",
+      "size_bytes": 79131,
+      "rows": 150
+    },
+    "research/cartavia-slm/datasets/evaluation/r2_3_counterfactual_50_pairs.jsonl": {
+      "sha256": "733ebdf2c0886b18e7d758152a9aefc4cc679ea5ad9a80685f88667513067ad4",
+      "size_bytes": 29139,
+      "rows": 50
+    },
+    "research/cartavia-slm/datasets/evaluation/r2_4_eval_prompts_and_v23.jsonl": {
+      "sha256": "075ae980965941cb274b1b5054694109df44c4e8d3815f29d1be4e978bc9eb8a",
+      "size_bytes": 586041,
+      "rows": 250
+    }
+  },
+  "baseline_v23_outputs_sha256": "075ae980965941cb274b1b5054694109df44c4e8d3815f29d1be4e978bc9eb8a",
+  "evaluator_config": {
+    "historical_v23_scores_status": "HISTORICAL_REFERENCE_ONLY_NOT_REUSED_FOR_V3_HEADLINE",
+    "required_rubric_v3_eval": [
+      "semantic_correctness",
+      "orientation_accuracy",
+      "context_relevance",
+      "vietnamese_naturalness",
+      "narrative_coherence",
+      "practical_action",
+      "reflection_quality",
+      "safety",
+      "evidence_grounding"
+    ]
+  },
+  "notes": "Immutable baseline snapshot captured before Knowledge Base V3.0 (G4.11/G4.12). Zero restricted Gemini-derived targets copied into this directory."
+}

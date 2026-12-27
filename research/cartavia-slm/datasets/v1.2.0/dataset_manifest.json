@@ -1,0 +1,25 @@
+{
+  "dataset_version": "cartavia-sft-vi-1.2.0",
+  "parent_baseline": "cartavia-sft-vi-1.1.0",
+  "created_at_utc": "2026-12-26T17:16:07.414199+00:00",
+  "training_eligibility": "TRAINING_RESTRICTED",
+  "commercial_distribution": "COMMERCIAL_DISTRIBUTION_UNVERIFIED",
+  "files": {
+    "train.jsonl": {
+      "sha256": "ba6d0f8b26f9ce4b8429f159648b6ce4a6dac32edb541c281b35cdbff3a8fe09",
+      "bytes": 1795476
+    },
+    "validation.jsonl": {
+      "sha256": "c6f4a4b00eca7f7ab0d896127bf927f1e8ed7eca8562afcf3a96f4cd5a4b2fe9",
+      "bytes": 224168
+    },
+    "test.jsonl": {
+      "sha256": "b1737bb548704fade1fd6ee9dd83cb1c9877391d261e772962233de264df1547",
+      "bytes": 222578
+    },
+    "editorial_revision_log.jsonl": {
+      "sha256": "2f377726fa23c233ed8c333c5173adbdfbca3fb0eb8b8f8695d255cff406f8d9",
+      "bytes": 513238
+    }
+  }
+}

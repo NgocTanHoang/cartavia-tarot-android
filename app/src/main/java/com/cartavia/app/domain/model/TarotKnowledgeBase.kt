@@ -129,6 +129,9 @@ data class CuratedPromptSpec(
     val id: String,
     val concepts: List<String> = emptyList(),
     val focus: List<String> = emptyList(),
+    val scenarios: List<String> = emptyList(),
+    val intents: List<String> = emptyList(),
+    val applicableCards: List<String> = emptyList(),
     val textVi: String,
     val version: String = "1.0.0",
     val reviewStatus: String = "APPROVED"
@@ -138,6 +141,9 @@ data class CuratedActionSpec(
     val id: String,
     val concepts: List<String> = emptyList(),
     val focus: List<String> = emptyList(),
+    val scenarios: List<String> = emptyList(),
+    val intents: List<String> = emptyList(),
+    val applicableCards: List<String> = emptyList(),
     val textVi: String,
     val version: String = "1.0.0",
     val reviewStatus: String = "APPROVED"
@@ -156,5 +162,5 @@ data class TarotKnowledgeBase(
     val curatedPrompts: List<CuratedPromptSpec> = emptyList(),
     val curatedActions: List<CuratedActionSpec> = emptyList(),
     val nlpLexicon: VietnameseNlpLexicon = VietnameseNlpLexicon(),
-    val knowledgeBaseVersion: String = "2.1.0"
+    val knowledgeBaseVersion: String = "2.3.0"
 )

@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "deck_id": "cartavia_renaissance_editorial_v1",
   "total_cards": 78,
-  "approved_count": 22,
+  "approved_count": 29,
   "prompt_ready_count": 48,
   "cards": [
     {
@@ -275,11 +275,11 @@
       "arcana": "MINOR",
       "suit": "WANDS",
       "batch": "Batch 1",
-      "status": "GENERATED_PENDING_REVIEW",
+      "status": "APPROVED",
       "prompt_path": "branding/tarot-deck/prompts/wands/wands_01.md",
       "full_asset_path": "app/src/main/assets/tarot/full/wands_01.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/wands_01.webp",
-      "sha256": "",
+      "sha256": "a3f78ab2cb7345e9e76b0aea90368158b5dc412451cffd03270523233d27ffab",
       "draft_path": "branding/tarot-deck/drafts/wands_01.png"
     },
     {
@@ -420,11 +420,11 @@
       "arcana": "MINOR",
       "suit": "WANDS",
       "batch": "Batch 2",
-      "status": "GENERATED_PENDING_REVIEW",
+      "status": "APPROVED",
       "prompt_path": "branding/tarot-deck/prompts/wands/wands_13.md",
       "full_asset_path": "app/src/main/assets/tarot/full/wands_13.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/wands_13.webp",
-      "sha256": "",
+      "sha256": "87193f7decf2506580ad7d71e57be98f82423e3e5c732b4fd02ca34eaa429ca9",
       "draft_path": "branding/tarot-deck/drafts/wands_13.png"
     },
     {
@@ -445,11 +445,11 @@
       "arcana": "MINOR",
       "suit": "CUPS",
       "batch": "Batch 1",
-      "status": "GENERATED_PENDING_REVIEW",
+      "status": "APPROVED",
       "prompt_path": "branding/tarot-deck/prompts/cups/cups_01.md",
       "full_asset_path": "app/src/main/assets/tarot/full/cups_01.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/cups_01.webp",
-      "sha256": "",
+      "sha256": "a42c16aaac1df5f91d3d426f4bd848e20445517e5b7e16e4d090c9afca7dedbd",
       "draft_path": "branding/tarot-deck/drafts/cups_01.png"
     },
     {
@@ -590,11 +590,11 @@
       "arcana": "MINOR",
       "suit": "CUPS",
       "batch": "Batch 2",
-      "status": "GENERATED_PENDING_REVIEW",
+      "status": "APPROVED",
       "prompt_path": "branding/tarot-deck/prompts/cups/cups_13.md",
       "full_asset_path": "app/src/main/assets/tarot/full/cups_13.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/cups_13.webp",
-      "sha256": "",
+      "sha256": "6ecc69adb103be068376f80a418e04fdc768736fb845777c2229b783e1f32287",
       "draft_path": "branding/tarot-deck/drafts/cups_13.png"
     },
     {
@@ -615,11 +615,11 @@
       "arcana": "MINOR",
       "suit": "SWORDS",
       "batch": "Batch 1",
-      "status": "GENERATED_PENDING_REVIEW",
+      "status": "APPROVED",
       "prompt_path": "branding/tarot-deck/prompts/swords/swords_01.md",
       "full_asset_path": "app/src/main/assets/tarot/full/swords_01.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/swords_01.webp",
-      "sha256": "",
+      "sha256": "006338ad2d884c5a6073f502dec6438205847bdf6068bc9cb8d0ec3e30e72125",
       "draft_path": "branding/tarot-deck/drafts/swords_01.png"
     },
     {
@@ -760,12 +760,13 @@
       "arcana": "MINOR",
       "suit": "SWORDS",
       "batch": "Batch 2",
-      "status": "GENERATED_PENDING_REVIEW",
+      "status": "NEEDS_REVISION",
       "prompt_path": "branding/tarot-deck/prompts/swords/swords_13.md",
       "full_asset_path": "app/src/main/assets/tarot/full/swords_13.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/swords_13.webp",
       "sha256": "",
-      "draft_path": "branding/tarot-deck/drafts/swords_13.png"
+      "draft_path": "branding/tarot-deck/drafts/swords_13.png",
+      "review_note": "G4.10.2 AI Visual QA 89/100: sharp rectangular tonal cutout margin visible on Obsidian/Vellum; crop/feather before promotion."
     },
     {
       "card_id": "swords_14",
@@ -785,11 +786,11 @@
       "arcana": "MINOR",
       "suit": "PENTACLES",
       "batch": "Batch 1",
-      "status": "GENERATED_PENDING_REVIEW",
+      "status": "APPROVED",
       "prompt_path": "branding/tarot-deck/prompts/pentacles/pentacles_01.md",
       "full_asset_path": "app/src/main/assets/tarot/full/pentacles_01.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/pentacles_01.webp",
-      "sha256": "",
+      "sha256": "a035be59c56090de238832402fe8d2e301327370ee1464340e6972304f68f11a",
       "draft_path": "branding/tarot-deck/drafts/pentacles_01.png"
     },
     {
@@ -930,11 +931,11 @@
       "arcana": "MINOR",
       "suit": "PENTACLES",
       "batch": "Batch 2",
-      "status": "GENERATED_PENDING_REVIEW",
+      "status": "APPROVED",
       "prompt_path": "branding/tarot-deck/prompts/pentacles/pentacles_13.md",
       "full_asset_path": "app/src/main/assets/tarot/full/pentacles_13.webp",
       "thumb_asset_path": "app/src/main/assets/tarot/thumbnails/pentacles_13.webp",
-      "sha256": "",
+      "sha256": "d4e49b17bafa32bd1fd385fcbf2592d3b4bae454a956e78dd8679394b6bbb18c",
       "draft_path": "branding/tarot-deck/drafts/pentacles_13.png"
     },
     {
@@ -950,5 +951,6 @@
       "sha256": ""
     }
   ],
-  "generated_pending_review_count": 8
+  "generated_pending_review_count": 0,
+  "needs_revision_count": 1
 }

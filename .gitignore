@@ -26,10 +26,25 @@ branding/tarot-deck/approved/
 *.litertlm
 *.gguf
 *.safetensors
-*.onnx
+*.bin
+*.pt
+*.pth
 models_cache/
+research/cartavia-slm/models/
+research/cartavia-slm/build/
+research/cartavia-slm/llama.cpp/
+research/cartavia-slm/training_outputs/
+checkpoints/
+training_outputs/
 
 # Local Review Studio & Procedural PoC dependencies / temporary signed bench APKs
 **/node_modules/
 node_modules/
 app-release-bench-signed.apk
+
+# Private blind evaluation answer keys, generated test outputs & Python caches
+evaluation/private/
+research/cartavia-slm/evaluation/private/
+research/cartavia-slm/generated/
+**/__pycache__/
+*.pyc

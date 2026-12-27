@@ -1,0 +1,165 @@
+{
+  "schema_version": "3.0.0",
+  "relationships": [
+    {
+      "relationship_id": "REL_V3_TOWER_STAR_UU",
+      "source_card_id": "major_16",
+      "target_card_id": "major_17",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "TRANSFORMATION",
+        "RECOVERY",
+        "TRUST"
+      ],
+      "synthesis_hint": "Sự xáo trộn từ The Tower tạo khoảng trống cần thiết để The Star gợi mở hướng hồi phục thực tế.",
+      "exclusions": [],
+      "priority": 95
+    },
+    {
+      "relationship_id": "REL_V3_3SWORDS_STAR_UU",
+      "source_card_id": "swords_03",
+      "target_card_id": "major_17",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "ACCEPTANCE",
+        "RECOVERY",
+        "SELF_COMPASSION"
+      ],
+      "synthesis_hint": "Three of Swords thừa nhận nỗi buồn trung thực, trong khi The Star giữ điểm tựa hy vọng để hồi phục dần.",
+      "exclusions": [],
+      "priority": 92
+    },
+    {
+      "relationship_id": "REL_V3_2CUPS_QSWORDS_UU",
+      "source_card_id": "cups_02",
+      "target_card_id": "swords_13",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "BALANCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "GENERAL"
+      ],
+      "supporting_concepts": [
+        "CONNECTION",
+        "BOUNDARIES",
+        "COMMUNICATION"
+      ],
+      "synthesis_hint": "Two of Cups mang lại thiện chí gắn kết, còn Queen of Swords giúp giữ sự minh bạch và ranh giới công bằng.",
+      "exclusions": [],
+      "priority": 88
+    },
+    {
+      "relationship_id": "REL_V3_5CUPS_8CUPS_UU",
+      "source_card_id": "cups_05",
+      "target_card_id": "cups_08",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE"
+      ],
+      "applicable_focus": [
+        "LOVE",
+        "CAREER",
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "supporting_concepts": [
+        "ACCEPTANCE",
+        "LETTING_GO",
+        "TRANSITION"
+      ],
+      "synthesis_hint": "Five of Cups đi qua nỗi tiếc nuối còn Eight of Cups gợi mở bước chuyển sang điều phù hợp hơn.",
+      "exclusions": [],
+      "priority": 90
+    },
+    {
+      "relationship_id": "REL_V3_10WANDS_4SWORDS_UU",
+      "source_card_id": "wands_10",
+      "target_card_id": "swords_04",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "BALANCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "supporting_concepts": [
+        "RESPONSIBILITY",
+        "REST",
+        "BALANCE"
+      ],
+      "synthesis_hint": "Ten of Wands phản ánh áp lực ôm đồm, còn Four of Swords nhắc ưu tiên nghỉ ngơi để giữ sức bền.",
+      "exclusions": [],
+      "priority": 91
+    },
+    {
+      "relationship_id": "REL_V3_8PENT_7PENT_UU",
+      "source_card_id": "pentacles_08",
+      "target_card_id": "pentacles_07",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE"
+      ],
+      "applicable_focus": [
+        "CAREER",
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "supporting_concepts": [
+        "DISCIPLINE",
+        "PATIENCE",
+        "CONSISTENCY"
+      ],
+      "synthesis_hint": "Eight of Pentacles chú trọng rèn kỹ năng mỗi ngày, còn Seven of Pentacles gợi ý dừng lại đánh giá kết quả thực tế.",
+      "exclusions": [],
+      "priority": 89
+    }
+  ]
+}

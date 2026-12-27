@@ -1,0 +1,41 @@
+{
+  "gate": "R3.0.1",
+  "status": "SUBMITTED_AWAITING_KAGGLE_GPU_OUTPUT",
+  "notebook_url": "https://www.kaggle.com/code/ngctnhong/cartavia-r3-0-1-gemma-270m-smoke-private",
+  "slug": "ngctnhong/cartavia-r3-0-1-gemma-270m-smoke-private",
+  "kernel_id": 155248741,
+  "version_number": 1,
+  "is_private": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "model_id": "unsloth/gemma-3-270m-it",
+  "intended_base_model": "google/gemma-3-270m-it",
+  "dataset_source": "r3_0_smoke_eligible_64.jsonl",
+  "dataset_sha256": "45c4c4c229beff7398b69c2e93886b6b049a68e379e131bf2612b4df5e310ace",
+  "training_eligibility": "VERIFIED_PERMITTED (clean-room Kotlin NarrativeComposer V2.3; zero Gemini rows)",
+  "stale_sessions_cancelled": [
+    388545659,
+    388549408
+  ],
+  "gpu_quota_snapshot": {
+    "total_time_allowed": "108000s",
+    "time_used": "0s",
+    "time_reserved": "0s"
+  },
+  "mcp_poll_result": {
+    "get_notebook_session_status": {},
+    "list_notebook_session_output_log": ""
+  },
+  "t4_safe_configuration": {
+    "cuda_visible_devices": "0",
+    "pytorch_cuda_alloc_conf": "expandable_segments:True",
+    "dtype": "torch.float16",
+    "attn_implementation": "eager",
+    "use_cache": false,
+    "gradient_checkpointing": true,
+    "profile_a": "bs=2, grad_accum=16 (eff_bs=32)",
+    "fallback_b": "bs=1, grad_accum=32 (eff_bs=32)",
+    "max_seq_len": 512,
+    "max_steps": 8
+  },
+  "honesty_note": "No step loss, VRAM peak, or timing metrics are fabricated. Kaggle MCP returned empty status/log after submission."
+}

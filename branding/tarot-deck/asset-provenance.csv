@@ -21,7 +21,7 @@ major_18,The Moon,Mặt Trăng,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork
 major_19,The Sun,Mặt Trời,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,5bc2b563d8fe6ec77aa3b7acf35d4cc535d8673253e8d601e63e99e9c793abbe
 major_20,Judgement,Phán Xét,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,27ac25fc1997c072846a5c71ae80b8ff72f72e36978d57f453a430b57dfff361
 major_21,The World,Thế Giới,MAJOR,NONE,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,true,2026-11-28,APPROVED,720x1200,240x400,fea92701e5d33a3dafe0c5958867c5d5dee70778ab8d2a733114ea0a7567aca6
-wands_01,Ace of Wands,Át Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
+wands_01,Ace of Wands,Át Gậy,MINOR,WANDS,CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved),Proprietary-CARTAVIA,true,2026-12-24,APPROVED,720x1200,240x400,a3f78ab2cb7345e9e76b0aea90368158b5dc412451cffd03270523233d27ffab
 wands_02,Two of Wands,Hai Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 wands_03,Three of Wands,Ba Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 wands_04,Four of Wands,Bốn Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
@@ -33,9 +33,9 @@ wands_09,Nine of Wands,Chín Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Ar
 wands_10,Ten of Wands,Mười Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 wands_11,Page of Wands,Tiểu Đồng Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 wands_12,Knight of Wands,Hiệp Sĩ Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-wands_13,Queen of Wands,Hoàng Hậu Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
+wands_13,Queen of Wands,Hoàng Hậu Gậy,MINOR,WANDS,CARTAVIA AI Art Draft (Owner + G4.10.2 AI Visual QA Approved),Proprietary-CARTAVIA,true,2026-12-24,APPROVED,720x1200,240x400,87193f7decf2506580ad7d71e57be98f82423e3e5c732b4fd02ca34eaa429ca9
 wands_14,King of Wands,Quốc Vương Gậy,MINOR,WANDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-cups_01,Ace of Cups,Át Cốc,MINOR,CUPS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
+cups_01,Ace of Cups,Át Cốc,MINOR,CUPS,CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved),Proprietary-CARTAVIA,true,2026-12-24,APPROVED,720x1200,240x400,a42c16aaac1df5f91d3d426f4bd848e20445517e5b7e16e4d090c9afca7dedbd
 cups_02,Two of Cups,Hai Cốc,MINOR,CUPS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 cups_03,Three of Cups,Ba Cốc,MINOR,CUPS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 cups_04,Four of Cups,Bốn Cốc,MINOR,CUPS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
@@ -47,9 +47,9 @@ cups_09,Nine of Cups,Chín Cốc,MINOR,CUPS,CARTAVIA Art Pipeline (Pending Artwo
 cups_10,Ten of Cups,Mười Cốc,MINOR,CUPS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 cups_11,Page of Cups,Tiểu Đồng Cốc,MINOR,CUPS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 cups_12,Knight of Cups,Hiệp Sĩ Cốc,MINOR,CUPS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-cups_13,Queen of Cups,Hoàng Hậu Cốc,MINOR,CUPS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
+cups_13,Queen of Cups,Hoàng Hậu Cốc,MINOR,CUPS,CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved),Proprietary-CARTAVIA,true,2026-12-24,APPROVED,720x1200,240x400,6ecc69adb103be068376f80a418e04fdc768736fb845777c2229b783e1f32287
 cups_14,King of Cups,Quốc Vương Cốc,MINOR,CUPS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-swords_01,Ace of Swords,Át Kiếm,MINOR,SWORDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
+swords_01,Ace of Swords,Át Kiếm,MINOR,SWORDS,CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved),Proprietary-CARTAVIA,true,2026-12-24,APPROVED,720x1200,240x400,006338ad2d884c5a6073f502dec6438205847bdf6068bc9cb8d0ec3e30e72125
 swords_02,Two of Swords,Hai Kiếm,MINOR,SWORDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 swords_03,Three of Swords,Ba Kiếm,MINOR,SWORDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 swords_04,Four of Swords,Bốn Kiếm,MINOR,SWORDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
@@ -63,7 +63,7 @@ swords_11,Page of Swords,Tiểu Đồng Kiếm,MINOR,SWORDS,CARTAVIA Art Pipelin
 swords_12,Knight of Swords,Hiệp Sĩ Kiếm,MINOR,SWORDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 swords_13,Queen of Swords,Hoàng Hậu Kiếm,MINOR,SWORDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 swords_14,King of Swords,Quốc Vương Kiếm,MINOR,SWORDS,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-pentacles_01,Ace of Pentacles,Át Tiền,MINOR,PENTACLES,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
+pentacles_01,Ace of Pentacles,Át Tiền,MINOR,PENTACLES,CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved),Proprietary-CARTAVIA,true,2026-12-24,APPROVED,720x1200,240x400,a035be59c56090de238832402fe8d2e301327370ee1464340e6972304f68f11a
 pentacles_02,Two of Pentacles,Hai Tiền,MINOR,PENTACLES,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 pentacles_03,Three of Pentacles,Ba Tiền,MINOR,PENTACLES,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 pentacles_04,Four of Pentacles,Bốn Tiền,MINOR,PENTACLES,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
@@ -75,5 +75,5 @@ pentacles_09,Nine of Pentacles,Chín Tiền,MINOR,PENTACLES,CARTAVIA Art Pipelin
 pentacles_10,Ten of Pentacles,Mười Tiền,MINOR,PENTACLES,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 pentacles_11,Page of Pentacles,Tiểu Đồng Tiền,MINOR,PENTACLES,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
 pentacles_12,Knight of Pentacles,Hiệp Sĩ Tiền,MINOR,PENTACLES,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
-pentacles_13,Queen of Pentacles,Hoàng Hậu Tiền,MINOR,PENTACLES,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,
+pentacles_13,Queen of Pentacles,Hoàng Hậu Tiền,MINOR,PENTACLES,CARTAVIA AI Art Draft (G4.10.2 AI Visual QA Approved),Proprietary-CARTAVIA,true,2026-12-24,APPROVED,720x1200,240x400,d4e49b17bafa32bd1fd385fcbf2592d3b4bae454a956e78dd8679394b6bbb18c
 pentacles_14,King of Pentacles,Quốc Vương Tiền,MINOR,PENTACLES,CARTAVIA Art Pipeline (Pending Artwork),Proprietary-CARTAVIA,false,,PENDING_BATCH,,,

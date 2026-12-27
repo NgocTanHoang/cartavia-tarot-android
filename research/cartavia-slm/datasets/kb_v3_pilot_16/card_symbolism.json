@@ -1,0 +1,389 @@
+{
+  "schema_version": "3.0.0",
+  "symbolism": [
+    {
+      "symbol_id": "sym_major_00_cliff",
+      "card_id": "major_00",
+      "visual_description": "Nhân vật trẻ đứng bên rìa vách đá với tay nải gọn nhẹ và ánh mắt hướng lên.",
+      "symbolic_meaning": "Tinh thần cởi mở trước điều chưa biết nhưng vẫn cần ý thức về bước chân thực tế.",
+      "applicable_concepts": [
+        "BEGINNING",
+        "EXPLORATION"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_00_rose",
+      "card_id": "major_00",
+      "visual_description": "Đóa hoa hồng trắng trên tay nhân vật trẻ.",
+      "symbolic_meaning": "Ý định trong sáng và sự khởi đầu chưa bị vướng bận bởi định kiến cũ.",
+      "applicable_concepts": [
+        "BEGINNING",
+        "EXPLORATION"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_09_lantern",
+      "card_id": "major_09",
+      "visual_description": "Chiếc đèn lồng giơ cao tỏa ánh sáng nhỏ trong đêm tối.",
+      "symbolic_meaning": "Sự soi chiếu từng bước vừa đủ thay vì cố nhìn thấu toàn bộ tương lai xa.",
+      "applicable_concepts": [
+        "INTROSPECTION",
+        "CLARITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_09_staff",
+      "card_id": "major_09",
+      "visual_description": "Cây gậy chống bằng gỗ mộc trên tay người lữ hành.",
+      "symbolic_meaning": "Điểm tựa nội tại được tích lũy từ kinh nghiệm và sự điềm tĩnh.",
+      "applicable_concepts": [
+        "INTROSPECTION",
+        "CLARITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_16_lightning",
+      "card_id": "major_16",
+      "visual_description": "Tia chớp đánh thẳng vào đỉnh tháp đá cao trên vách núi.",
+      "symbolic_meaning": "Sự thật hoặc biến chuyển bất ngờ làm lộ rõ nền móng không còn bền vững.",
+      "applicable_concepts": [
+        "TRANSFORMATION",
+        "CLARITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_16_foundation",
+      "card_id": "major_16",
+      "visual_description": "Những viên gạch rơi khỏi cấu trúc cao khi mặt đất đá vẫn còn nguyên.",
+      "symbolic_meaning": "Điều sụp đổ là lớp vỏ cũ kỹ, không phải toàn bộ khả năng xây dựng lại.",
+      "applicable_concepts": [
+        "TRANSFORMATION",
+        "CLARITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_17_waters",
+      "card_id": "major_17",
+      "visual_description": "Nhân vật đổ nước đều đặn xuống cả mặt hồ và nền đất.",
+      "symbolic_meaning": "Sự cân bằng giữa nuôi dưỡng cảm xúc và giữ hành động thực tế.",
+      "applicable_concepts": [
+        "RECOVERY",
+        "TRUST"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_17_stars",
+      "card_id": "major_17",
+      "visual_description": "Bầu trời đêm với ngôi sao lớn sáng rõ ở trung tâm.",
+      "symbolic_meaning": "Điểm định hướng dịu dàng xuất hiện sau giai đoạn mịt mù hoặc căng thẳng.",
+      "applicable_concepts": [
+        "RECOVERY",
+        "TRUST"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_wands_01_branch",
+      "card_id": "wands_01",
+      "visual_description": "Nhánh gỗ nảy chồi xanh vươn lên giữa ánh sáng ấm.",
+      "symbolic_meaning": "Nguồn hứng khởi sáng tạo mới cần được chăm sóc để thành hình.",
+      "applicable_concepts": [
+        "CREATIVE_SPARK",
+        "BEGINNING"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_wands_01_hand",
+      "card_id": "wands_01",
+      "visual_description": "Bàn tay nắm chắc thanh gậy giữa khoảng trời rộng.",
+      "symbolic_meaning": "Sự chủ động nắm bắt cơ hội thử nghiệm ban đầu.",
+      "applicable_concepts": [
+        "CREATIVE_SPARK",
+        "BEGINNING"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_wands_08_flight",
+      "card_id": "wands_08",
+      "visual_description": "Tám thanh gậy bay song song chéo qua bầu trời quang đãng.",
+      "symbolic_meaning": "Chuyển động nhanh và dòng thông tin dồn dập khi vật cản tạm lùi lại.",
+      "applicable_concepts": [
+        "ADAPTABILITY",
+        "PRIORITIZATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_08_sky",
+      "card_id": "wands_08",
+      "visual_description": "Nền trời thoáng mở phía trên vùng đất xanh.",
+      "symbolic_meaning": "Sự hanh thông cần đi kèm kiểm soát hướng rơi của từng việc.",
+      "applicable_concepts": [
+        "ADAPTABILITY",
+        "PRIORITIZATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_10_bundle",
+      "card_id": "wands_10",
+      "visual_description": "Người mang bó mười thanh gậy nặng che khuất tầm nhìn phía trước.",
+      "symbolic_meaning": "Ôm đồm quá nhiều trách nhiệm dễ làm mờ đi hướng đi cốt lõi.",
+      "applicable_concepts": [
+        "RESPONSIBILITY",
+        "PRIORITIZATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_10_town",
+      "card_id": "wands_10",
+      "visual_description": "Mái nhà ở cuối con đường phía xa.",
+      "symbolic_meaning": "Mục tiêu đã gần nhưng cần phân bổ sức bền hợp lý để về tới nơi.",
+      "applicable_concepts": [
+        "RESPONSIBILITY",
+        "PRIORITIZATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_02_chalices",
+      "card_id": "cups_02",
+      "visual_description": "Hai chiếc cốc hướng về nhau ở vị trí ngang bằng.",
+      "symbolic_meaning": "Sự tôn trọng lẫn nhau và trao đổi có đi có lại.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_02_staff",
+      "card_id": "cups_02",
+      "visual_description": "Cây trượng có đôi cánh vươn lên giữa hai nhân vật.",
+      "symbolic_meaning": "Sự đồng điệu được nuôi dưỡng trên nền tảng thiện chí và bình đẳng.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_05_spilled",
+      "card_id": "cups_05",
+      "visual_description": "Ba chiếc cốc đổ phía trước mặt nhân vật.",
+      "symbolic_meaning": "Nỗi buồn và sự tiếc nuối chính đáng trước điều không diễn ra như kỳ vọng.",
+      "applicable_concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_05_standing",
+      "card_id": "cups_05",
+      "visual_description": "Hai chiếc cốc vẫn đứng nguyên phía sau lưng cùng cây cầu xa.",
+      "symbolic_meaning": "Những nguồn lực và điểm tựa vẫn còn hiện hữu khi bạn sẵn sàng quay lại nhìn.",
+      "applicable_concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_08_stacked",
+      "card_id": "cups_08",
+      "visual_description": "Tám chiếc cốc xếp gọn nhưng để lại một khoảng trống.",
+      "symbolic_meaning": "Cảm giác đã đầu tư nhiều nhưng bên trong vẫn còn điều chưa trọn vẹn.",
+      "applicable_concepts": [
+        "TRANSITION",
+        "LETTING_GO"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_08_path",
+      "card_id": "cups_08",
+      "visual_description": "Nhân vật rời đi về phía dãy núi cao dưới ánh trăng.",
+      "symbolic_meaning": "Quyết định tìm ý nghĩa chân thật hơn dù đường phía trước chưa rõ hết.",
+      "applicable_concepts": [
+        "TRANSITION",
+        "LETTING_GO"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_03_heart",
+      "card_id": "swords_03",
+      "visual_description": "Ba thanh kiếm xuyên qua biểu tượng trái tim giữa màn mưa.",
+      "symbolic_meaning": "Cảm giác tổn thương rõ rệt khi sự thật hoặc lời nói chạm vào điều nhạy cảm.",
+      "applicable_concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_03_rain",
+      "card_id": "swords_03",
+      "visual_description": "Những đám mây xám và cơn mưa đều phía sau.",
+      "symbolic_meaning": "Cơn buồn cần được giải tỏa tự nhiên trước khi trời sáng dần.",
+      "applicable_concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_09_swords",
+      "card_id": "swords_09",
+      "visual_description": "Chín thanh kiếm xếp song song trên nền tường tối.",
+      "symbolic_meaning": "Vòng lặp suy nghĩ dồn dập khiến nỗi lo trở nên lớn hơn thực tế.",
+      "applicable_concepts": [
+        "UNCERTAINTY",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_09_blanket",
+      "card_id": "swords_09",
+      "visual_description": "Tấm chăn nhiều họa tiết ấm áp phủ quanh người ngồi.",
+      "symbolic_meaning": "Cơ thể vẫn đang ở trong không gian có thể nương tựa dù tâm trí bất an.",
+      "applicable_concepts": [
+        "UNCERTAINTY",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_13_sword",
+      "card_id": "swords_13",
+      "visual_description": "Thanh kiếm thẳng đứng giơ cao giữa nền trời sáng.",
+      "symbolic_meaning": "Khả năng suy xét mạch lạc và giữ nguyên tắc công bằng.",
+      "applicable_concepts": [
+        "CLARITY",
+        "BOUNDARIES"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_13_hand",
+      "card_id": "swords_13",
+      "visual_description": "Bàn tay còn lại mở ra như mời đối thoại.",
+      "symbolic_meaning": "Sự thẳng thắn vẫn đi kèm tinh thần lắng nghe khi có ranh giới rõ ràng.",
+      "applicable_concepts": [
+        "CLARITY",
+        "BOUNDARIES"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_05_snow",
+      "card_id": "pentacles_05",
+      "visual_description": "Hai người đi giữa trời tuyết lạnh bên ngoài bức tường đá.",
+      "symbolic_meaning": "Cảm giác thiếu thốn hoặc cô lập tạm thời trong giai đoạn khó khăn.",
+      "applicable_concepts": [
+        "MUTUAL_SUPPORT",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_05_window",
+      "card_id": "pentacles_05",
+      "visual_description": "Khung cửa kính sáng ấm phía trên cao.",
+      "symbolic_meaning": "Sự hỗ trợ vẫn tồn tại gần hơn bạn nghĩ nếu chịu ngẩng lên tìm kiếm.",
+      "applicable_concepts": [
+        "MUTUAL_SUPPORT",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_08_craft",
+      "card_id": "pentacles_08",
+      "visual_description": "Người thợ cúi đầu chăm chú chạm khắc từng đồng tiền đều đặn.",
+      "symbolic_meaning": "Sự tiến bộ bền bỉ qua thực hành có chủ đích từng chi tiết nhỏ.",
+      "applicable_concepts": [
+        "DISCIPLINE",
+        "CONSISTENCY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_08_wall",
+      "card_id": "pentacles_08",
+      "visual_description": "Các đồng tiền đã hoàn thiện treo gọn trên vách đá phía sau.",
+      "symbolic_meaning": "Kết quả tích lũy dần trở thành bằng chứng cụ thể cho năng lực.",
+      "applicable_concepts": [
+        "DISCIPLINE",
+        "CONSISTENCY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_09_garden",
+      "card_id": "pentacles_09",
+      "visual_description": "Khu vườn trĩu quả được chăm chút kỹ lưỡng quanh nhân vật.",
+      "symbolic_meaning": "Thành quả độc lập được gây dựng qua thời gian và sự kỷ luật.",
+      "applicable_concepts": [
+        "INDEPENDENCE",
+        "RECOGNITION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_09_bird",
+      "card_id": "pentacles_09",
+      "visual_description": "Chú chim đậu điềm tĩnh trên bàn tay có găng bảo vệ.",
+      "symbolic_meaning": "Sự tự chủ đi đôi với khả năng tận hưởng bình yên một cách vững chãi.",
+      "applicable_concepts": [
+        "INDEPENDENCE",
+        "RECOGNITION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    }
+  ]
+}

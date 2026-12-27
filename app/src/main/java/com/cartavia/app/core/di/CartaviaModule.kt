@@ -12,6 +12,7 @@ import com.cartavia.app.core.database.JournalDao
 import com.cartavia.app.core.database.LegalConsentDao
 import com.cartavia.app.data.local.slm.LocalSlmRuntime
 import com.cartavia.app.data.local.slm.SlmRuntimeGateway
+import com.cartavia.app.data.local.v3.KnowledgeBaseV3Loader
 import com.cartavia.app.data.remote.CartaviaAiBackendClient
 import com.cartavia.app.data.remote.CartaviaBackendGateway
 import com.cartavia.app.data.remote.DefaultNetworkConnectivityChecker
@@ -116,6 +117,11 @@ object CartaviaProvidersModule {
         ignoreUnknownKeys = true
         isLenient = false
     }
+
+    @Provides
+    @Singleton
+    fun provideKnowledgeBaseV3Loader(json: Json): KnowledgeBaseV3Loader =
+        KnowledgeBaseV3Loader(json)
 
     @Provides
     @Singleton

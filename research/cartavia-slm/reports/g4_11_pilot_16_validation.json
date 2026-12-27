@@ -1,0 +1,30 @@
+{
+  "label": "pilot",
+  "kb_dir": "app\\src\\main\\assets\\tarot\\v3\\pilot_16",
+  "schema_version": "3.0.0",
+  "card_count": 16,
+  "semantics_count": 32,
+  "contextual_count": 160,
+  "symbolism_count": 32,
+  "concepts_count": 48,
+  "relationships_count": 6,
+  "scenarios_count": 21,
+  "error_count": 0,
+  "warning_count": 1,
+  "cliche_counts": {
+    "CLICHE:kiên nhẫn lắng nghe": 1
+  },
+  "controls": {
+    "negative_total": 24,
+    "negative_detected": 24,
+    "negative_detection_rate": 1.0,
+    "negative_misses": [],
+    "positive_total": 20,
+    "positive_false_rejections": 0,
+    "positive_false_rejection_rate": 0.0,
+    "positive_fps": [],
+    "controls_passed": true
+  },
+  "errors": [],
+  "passed": true
+}

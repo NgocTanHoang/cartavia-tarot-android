@@ -75,20 +75,24 @@
     <section id="tab-preview" class="panel">
       <div class="toolbar">
         <select id="prev-sample-select"></select>
-        <span class="badge">Backed by Kotlin RuleBasedTarotInterpreter &amp; EnhancedTarotInterpreter V2.2</span>
+        <span id="prev-support-badge" class="badge">Backed by Kotlin RuleBasedTarotInterpreter &amp; EnhancedTarotInterpreter V2.2</span>
       </div>
+      <div id="preview-support-box" class="ed-card" style="margin-bottom:12px"></div>
       <div id="preview-container" class="preview-grid"></div>
     </section>
 
     <!-- TAB 4: BLIND HUMAN EVALUATION -->
     <section id="tab-humaneval" class="panel">
       <div class="toolbar">
-        <input id="he-reviewer" type="text" value="reviewer_1" placeholder="Reviewer ID" />
+        <input id="he-reviewer" type="text" value="" placeholder="Reviewer ID (optional)" />
+        <button class="btn secondary" id="he-prev-btn">← Previous</button>
         <select id="he-case-select"></select>
+        <button class="btn secondary" id="he-next-btn">Next →</button>
         <a class="btn secondary" href="/api/human-eval/export?format=json" download="human_eval_submissions.json">Export JSON</a>
         <a class="btn secondary" href="/api/human-eval/export?format=csv" download="human_eval_submissions.csv">Export CSV</a>
         <span id="he-stats" class="badge"></span>
       </div>
+      <div class="progress-wrap"><div id="he-progress-bar" class="progress-fill"></div></div>
       <div id="humaneval-container"></div>
     </section>
   </main>

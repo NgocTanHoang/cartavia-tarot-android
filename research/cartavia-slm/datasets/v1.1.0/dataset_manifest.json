@@ -1,0 +1,26 @@
+{
+  "dataset_version": "cartavia-sft-vi-1.1.0",
+  "parent_baseline": "cartavia-sft-vi-1.0.0",
+  "schema_version": "1.1.0",
+  "created_at_utc": "2026-12-25T15:36:02.243258+00:00",
+  "provenance_status": "PROVENANCE_UNVERIFIED",
+  "files": {
+    "train.jsonl": {
+      "count": 1248,
+      "sha256": "acc8e5b52130a542669ad08ee78a9232213708de9fa9d4005c466b541bb8aab5",
+      "bytes": 1799796
+    },
+    "validation.jsonl": {
+      "count": 156,
+      "sha256": "5127f197e6ebda3ab22c97407a79766257e3632e9b1a1cb832308bdf02a9d7a3",
+      "bytes": 225973
+    },
+    "test.jsonl": {
+      "count": 156,
+      "sha256": "b1737bb548704fade1fd6ee9dd83cb1c9877391d261e772962233de264df1547",
+      "bytes": 222578
+    }
+  },
+  "repair_log_count": 0,
+  "repair_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

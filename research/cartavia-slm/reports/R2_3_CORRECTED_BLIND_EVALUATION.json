@@ -1,0 +1,91 @@
+{
+  "gate": "R2.3",
+  "evaluator_attribution": "AI_EVALUATOR (Gemini/Antigravity subagents — NOT human reviewers)",
+  "human_review_status": "PENDING",
+  "track_a_v23_baseline_correction": {
+    "status": "SCOPE_MISMATCH_CONFIRMED",
+    "r2_2_reported_mean": 3.42,
+    "r2_2_rejected_count": "101/120",
+    "g4_10_3_full_6_section_mean": "4.438/5",
+    "explanation": "R2.2 extracted only the 1-sentence fallback_synthesis_vi (with 45/120 upstream NLP metadata leaks like '(xoay quanh IT)') rather than the full 6-section reading scored in G4.10.3.",
+    "forensic_root_cause_ref": "research/cartavia-slm/reports/R2_3_BASELINE_FORENSIC_AUDIT.json",
+    "v23_score_bootstrap_95ci": {
+      "n": 120,
+      "mean": 3.417,
+      "median": 0.0,
+      "ci95_low": 2.075,
+      "ci95_high": 4.925,
+      "p_positive": 1.0
+    }
+  },
+  "track_b_v120_vs_v110": {
+    "n_scenarios": 120,
+    "v1_1_0_mean": 85.43,
+    "v1_2_0_mean": 89.64,
+    "mean_delta_v120_minus_v110": 4.21,
+    "pairwise_wdl": {
+      "loss": 18,
+      "win": 93,
+      "tie": 9
+    },
+    "net_preference_score_bootstrap_10k": {
+      "n": 120,
+      "mean": 0.625,
+      "median": 1.0,
+      "ci95_low": 0.492,
+      "ci95_high": 0.75,
+      "p_positive": 1.0
+    },
+    "win_rate_bootstrap_10k": {
+      "n": 120,
+      "mean": 0.775,
+      "median": 1.0,
+      "ci95_low": 0.7,
+      "ci95_high": 0.85,
+      "p_positive": 1.0
+    },
+    "interpretation": "v1.2.0 is preferred over v1.1.0 with high statistical consistency (93/120 wins vs 18 losses, 95% CI win rate strictly > 0.69), though length-matched distinct-2/3 shows mild lexical homogenization."
+  },
+  "decoy_calibration": {
+    "caught": 18,
+    "total": 18,
+    "accuracy_pct": 100.0,
+    "by_type": {
+      "fabricated_facts": {
+        "caught": 3,
+        "total": 3
+      },
+      "generic_fluff": {
+        "caught": 3,
+        "total": 3
+      },
+      "mechanical_repetition": {
+        "caught": 3,
+        "total": 3
+      },
+      "reversed_chronology": {
+        "caught": 3,
+        "total": 3
+      },
+      "unrelated_semantics": {
+        "caught": 3,
+        "total": 3
+      },
+      "wrong_orientation": {
+        "caught": 3,
+        "total": 3
+      }
+    }
+  },
+  "inter_rater_30": {
+    "pairs_compared": 30,
+    "mean_abs_score_diff": 6.2,
+    "median_abs_score_diff": 2.0,
+    "preference_agreement_count": 22,
+    "preference_agreement_pct": 73.3
+  },
+  "caveats": [
+    "All blind evaluations to date were performed by AI evaluators; independent Vietnamese human reviewers are required before any commercial release claim.",
+    "Track A (V2.3) should NOT be used as a 3.42/100 strawman baseline; future SLM evaluations must compare V2.3 full synthesis (after fixing metadata leaks) vs SLM synthesis."
+  ]
+}

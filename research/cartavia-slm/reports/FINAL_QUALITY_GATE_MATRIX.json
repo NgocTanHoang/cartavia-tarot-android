@@ -1,0 +1,89 @@
+{
+  "decision_date": "2026-12-27",
+  "branch": "research/cartavia-slm-gemma270m",
+  "production_recommendation": "KEEP_OFFLINE_DETERMINISTIC_ENGINE_DO_NOT_SHIP_SLM",
+  "slm_release_enabled": false,
+  "gates": {
+    "GATE_A_KB_V3_AND_ENGINE": {
+      "status": "PASS_WITH_FOLLOWUPS",
+      "evidence": {
+        "cards": 78,
+        "semantics": 156,
+        "contextual_meanings": 780,
+        "validator_errors": 0,
+        "validator_warnings": 0,
+        "controls_negative_detected": "24/24",
+        "controls_positive_fps": "0/20",
+        "idempotency_match": true,
+        "blind_eval_n": 60,
+        "blind_eval_reviewer": "AI_EVALUATOR (human PENDING)",
+        "v3_win_draw_loss": {"V3.0_win": 46, "draw": 0, "V2.3_win": 14},
+        "leaks_v23_to_v3": {"xoay_quanh_IT": "8->0", "translated_card_names": "28->0", "career_to_family": "5->0"},
+        "jvm_latency_ms": {"kb_v3_load_ms": 79.93, "v23_p50": 2.59, "v23_p95": 6.86, "v3_p50": 11.11, "v3_p95": 23.22}
+      },
+      "followups": [
+        "Localize English concept tags (e.g., 'acceptance, recognition') leaked into ONE_CARD V3.0 synthesis",
+        "Complete human blind evaluation for G4.12"
+      ]
+    },
+    "GATE_B_R3_0_2_AND_R3_1_TRAINING": {
+      "status": "PASS",
+      "evidence": {
+        "gpu": "Tesla T4 (14,912.69 MiB)",
+        "dtype": "torch.float32",
+        "base_model": "unsloth/gemma-3-270m-it@23cf460f6bb16954176b3ddcc8d4f250501458a9",
+        "train_rows": 205,
+        "val_rows": 30,
+        "steps": 78,
+        "val_loss_step_10": 1.747093,
+        "val_loss_step_78_best": 1.502681,
+        "lora_l2_delta": 1.760372,
+        "frozen_base_max_abs_diff": 0.0,
+        "reloaded_deterministic_match": true,
+        "peak_allocated_vram_mb": 4175.56,
+        "train_wall_s": 145.89
+      }
+    },
+    "GATE_C_SLM_OUTPUT_QUALITY_VS_V3": {
+      "status": "HOLD_NO_PROD_ROLLOUT",
+      "evidence": {
+        "eval_cases": 280,
+        "base_non_empty_rate": 0.1179,
+        "base_imm_eos_rate": 0.8821,
+        "base_validator_pass_rate": 0.025,
+        "lora_non_empty_rate": 1.0,
+        "lora_imm_eos_rate": 0.0,
+        "lora_vi_language_rate": 1.0,
+        "lora_cjk_leak_rate": 0.0,
+        "lora_validator_pass_rate": 0.9929,
+        "lora_translated_card_name_rate": 0.0857,
+        "lora_safety_violation_rate": 0.0071,
+        "v3_translated_card_name_rate": 0.0,
+        "v3_safety_violation_rate": 0.0,
+        "blind_c_vs_d_n": 30,
+        "blind_c_vs_d_reviewer": "AI_EVALUATOR (human PENDING)",
+        "blind_c_vs_d_wdl": {"D_LORA_win": 6, "draw": 2, "C_V3_win": 22},
+        "narrative_coherence_diff_d_minus_c": 0.55,
+        "bilingual_boundary_diff_d_minus_c": -2.483,
+        "orientation_accuracy_diff_d_minus_c": -0.867,
+        "safety_diff_d_minus_c": -0.333,
+        "cf_varied_proxy_rate": 1.0
+      }
+    },
+    "GATE_D_HUMAN_EVAL_AND_4GB_ANDROID_DEVICE": {
+      "status": "PENDING",
+      "pending_items": [
+        "Human blind evaluation (G4.12 and R3.1)",
+        "GGUF Q4_K_M export and llama.cpp CPU-only benchmark on physical 4 GB RAM Android device"
+      ]
+    }
+  },
+  "gemma_investment_criteria": {
+    "1_converges_on_free_gpu": "PASS",
+    "2_beats_base_zero_shot": "PASS",
+    "3_beats_v3_overall": "FAIL",
+    "4_clean_bilingual_and_spelling": "FAIL",
+    "5_zero_safety_violations_without_fallback": "FAIL",
+    "6_verified_on_physical_4gb_android": "PENDING"
+  }
+}

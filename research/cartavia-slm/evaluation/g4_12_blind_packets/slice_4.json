@@ -1,0 +1,411 @@
+[
+  {
+    "anon_id": "BLIND_48",
+    "spread_type": "THREE_CARD_FLOW",
+    "focus": "PERSONAL_GROWTH",
+    "question_vi": "Mình thấy hơi mất phương hướng sau giai đoạn bận rộn.",
+    "cards": [
+      {
+        "card_id": "cups_09",
+        "name_en": "Nine of Cups",
+        "orientation": "REVERSED"
+      },
+      {
+        "card_id": "major_04",
+        "name_en": "The Emperor",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "wands_08",
+        "name_en": "Eight of Wands",
+        "orientation": "UPRIGHT"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Dựa trên điều bạn chia sẻ (Mình thấy hơi mất phương hướng sau giai đoạn bận rộn), Nine of Cups (Reversed) cho thấy ảnh hưởng nền từ giai đoạn trước, The Emperor (Upright) mô tả trạng thái hiện tại, còn Eight of Wands (Upright) mở ra hướng có thể hình thành nếu nhịp hiện tại tiếp diễn.",
+      "action": "Tạm giảm bớt việc so sánh mình với tốc độ của người khác trên mạng xã hội trong hai mươi bốn giờ tới, để bạn nghe rõ nhịp đi tự nhiên của chính mình.",
+      "prompt": "Khi mọi kế hoạch lớn tạm chững lại, điều nhỏ bé nào trong đời sống hằng ngày vẫn mang lại cho bạn cảm giác có ý nghĩa?"
+    },
+    "Candidate_B": {
+      "synthesis": "Nhìn xuyên suốt dòng thời gian về Cảm xúc & Phát triển, nền tảng từ Nine of Cups đang dẫn tới điểm tựa The Emperor, còn Eight of Wands chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Các lá bài mang hai sắc thái đối lập nhau, phản ánh sự chuyển dịch đáng lưu tâm giữa các khía cạnh trong câu chuyện.",
+      "action": "Hãy chọn hai việc nhỏ đang chờ phản hồi trong hộp thư hoặc tin nhắn và xử lý dứt điểm ngay trong ba mươi phút tới.",
+      "prompt": "Khi mọi thứ chuyển động nhanh hơn, đâu là ưu tiên số một bạn không muốn bỏ sót?"
+    }
+  },
+  {
+    "anon_id": "BLIND_49",
+    "spread_type": "SITUATION_CHALLENGE_ADVICE",
+    "focus": "FAMILY",
+    "question_vi": "Mình muốn hỏi thăm gia đình mà không bị áp lực.",
+    "cards": [
+      {
+        "card_id": "pentacles_05",
+        "name_en": "Five of Pentacles",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "swords_05",
+        "name_en": "Five of Swords",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "major_05",
+        "name_en": "The Hierophant",
+        "orientation": "REVERSED"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Gia đình (xoay quanh gia đình), bối cảnh Five of Pentacles đang chạm vào nút thắt Five of Swords, từ đó The Hierophant đề xuất một hướng tiếp cận trực tiếp để tháo gỡ.",
+      "action": "Khi cảm nhận sự xáo trộn hoặc thiếu rõ ràng, bạn có thể thử viết ngắn gọn những băn khoăn ra giấy để nhìn mọi việc nhẹ nhàng hơn.",
+      "prompt": "Khoảng lặng nào có thể giúp bạn nhìn nhẹ nhàng hơn khi đối diện với Giáo Hoàng chiều ngược?"
+    },
+    "Candidate_B": {
+      "synthesis": "Dựa trên điều bạn chia sẻ (Mình muốn hỏi thăm gia đình mà không bị áp lực), Five of Pentacles (Upright) phác họa tình huống hiện tại, Five of Swords (Upright) chỉ ra điểm vướng chính cần tháo gỡ, và The Hierophant (Reversed) gợi mở một hướng phản ứng thiết thực.",
+      "action": "Khi việc chăm sóc người thân khiến bạn kiệt sức, hãy chủ động gọi cho một thành viên khác để chia sẻ cụ thể những đầu việc có thể san sẻ trong tuần này.",
+      "prompt": "Bạn có thể chia sẻ bớt gánh nặng hoặc nhờ sự hỗ trợ từ ai trong gia đình hay người tin cậy xung quanh để không phải tự gánh một mình?"
+    }
+  },
+  {
+    "anon_id": "BLIND_50",
+    "spread_type": "SITUATION_CHALLENGE_ADVICE",
+    "focus": "CAREER",
+    "question_vi": "Mình sợ rằng mình chẳng làm được gì trọn vẹn.",
+    "cards": [
+      {
+        "card_id": "wands_03",
+        "name_en": "Three of Wands",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "swords_12",
+        "name_en": "Knight of Swords",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "swords_09",
+        "name_en": "Nine of Swords",
+        "orientation": "UPRIGHT"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Sự nghiệp, bối cảnh Three of Wands đang chạm vào nút thắt Knight of Swords, từ đó Nine of Swords đề xuất một hướng tiếp cận trực tiếp để tháo gỡ. Three of Wands và Nine of Swords cùng xoay quanh trục chiêm nghiệm chung.",
+      "action": "Tối nay hãy viết hết những điều đang làm bạn lo ra một tờ giấy, khoanh lại duy nhất một việc kiểm soát được vào sáng mai rồi gập giấy lại.",
+      "prompt": "Trong những điều khiến bạn mất ngủ gần đây, phần nào là sự việc có thật và phần nào là kịch bản 'nếu như'?"
+    },
+    "Candidate_B": {
+      "synthesis": "Với trọng tâm sự nghiệp, Three of Wands (Upright) phác họa tình huống hiện tại, Knight of Swords (Upright) chỉ ra điểm vướng chính cần tháo gỡ, và Nine of Swords (Upright) gợi mở một hướng phản ứng thiết thực.",
+      "action": "Hôm nay bạn chỉ cần chọn hai vị trí phù hợp nhất với năng lực hiện tại để tùy chỉnh lại thư ứng tuyển, thay vì gửi hàng loạt khiến bản thân kiệt sức.",
+      "prompt": "Trong danh sách việc cần làm tuần này, đâu là một đầu việc mang lại tác động rõ ràng nhất nếu bạn tập trung hoàn thành?"
+    }
+  },
+  {
+    "anon_id": "BLIND_51",
+    "spread_type": "DAILY_REFLECTION",
+    "focus": "CAREER",
+    "question_vi": "Mình đang cân nhắc chuyển hướng sang công việc khác.",
+    "cards": [
+      {
+        "card_id": "swords_12",
+        "name_en": "Knight of Swords",
+        "orientation": "UPRIGHT"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Dựa trên điều bạn chia sẻ (Mình đang cân nhắc chuyển hướng sang công việc khác), Knight of Swords (Upright) đặt trọng tâm vào góc nhìn thực tế: Tốc độ ra quyết định và triển khai cao; kiểm tra nhanh rủi ro chính trước khi tăng tốc tối đa.",
+      "action": "Trước buổi phỏng vấn, hãy chọn hai câu chuyện công việc cụ thể mà bạn từng giải quyết tốt, luyện kể ngắn gọn trong hai phút để giữ giọng nói vững vàng.",
+      "prompt": "Giá trị thực tế nào bạn tự tin mang lại cho đội ngũ mới nếu không so sánh mình với bất kỳ ứng viên nào khác?"
+    },
+    "Candidate_B": {
+      "synthesis": "Đặt Knight of Swords (Upright) cạnh băn khoăn về Sự nghiệp (xoay quanh CV, công việc), trọng tâm nằm ở cách bạn quan sát tình huống thực tế và chọn bước phản hồi vừa sức.",
+      "action": "Hãy chọn một vấn đề bị kẹt suốt tuần và giải quyết dứt điểm trong ba mươi phút tập trung cao độ, rồi dừng lại rà lại hệ quả.",
+      "prompt": "Sự quyết liệt lúc này đang phục vụ giải pháp thực chất hay đang chạy theo nhịp vội vã?"
+    }
+  },
+  {
+    "anon_id": "BLIND_52",
+    "spread_type": "DAILY_REFLECTION",
+    "focus": "CAREER",
+    "question_vi": "Khối lượng việc tuần này hơi dồn dập.",
+    "cards": [
+      {
+        "card_id": "cups_09",
+        "name_en": "Nine of Cups",
+        "orientation": "REVERSED"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Với trọng tâm sự nghiệp, Nine of Cups (Reversed) đặt trọng tâm vào góc nhìn thực tế: Thành tích bề nổi không mang lại sự thỏa mãn lâu dài nếu thiếu ý nghĩa thực sự với bạn.",
+      "action": "Tối nay bạn có thể thử hạ bớt một kỳ vọng cầu toàn không cần thiết cho ngày mai, thay bằng một mục tiêu vừa sức giúp bạn kết thúc ngày làm việc nhẹ nhàng.",
+      "prompt": "Nếu tạm gác nỗi ngại bị đánh giá sang một bên, bước đi nghề nghiệp nào khiến bạn thấy hứng thú tìm hiểu thêm?"
+    },
+    "Candidate_B": {
+      "synthesis": "Đặt Nine of Cups (Reversed) cạnh băn khoăn về Sự nghiệp, trọng tâm nằm ở cách bạn quan sát tình huống thực tế và chọn bước phản hồi vừa sức.",
+      "action": "Hãy dành mười lăm phút tự hỏi điều gì thực sự mang lại niềm vui bền lâu cho bạn ngoài những ghi nhận vật chất bề ngoài.",
+      "prompt": "Điều gì khiến một thành tựu trông rất ổn nhưng vẫn chưa làm bạn thấy thật sự trọn vẹn?"
+    }
+  },
+  {
+    "anon_id": "BLIND_53",
+    "spread_type": "MIND_BODY_SPIRIT",
+    "focus": "PERSONAL_GROWTH",
+    "question_vi": "Chuyện này chắc chắn sẽ xấu đi phải không?",
+    "cards": [
+      {
+        "card_id": "cups_10",
+        "name_en": "Ten of Cups",
+        "orientation": "REVERSED"
+      },
+      {
+        "card_id": "pentacles_14",
+        "name_en": "King of Pentacles",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "wands_13",
+        "name_en": "Queen of Wands",
+        "orientation": "REVERSED"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Với trọng tâm phát triển bản thân, ở góc độ tâm trí, Ten of Cups (Reversed) phản ánh cách bạn đang suy nghĩ; về thói quen và trải nghiệm cơ thể hằng ngày, King of Pentacles (Upright) nhắc chú ý nhịp sinh hoạt vừa sức; còn Queen of Wands (Reversed) chạm tới giá trị cốt lõi bạn muốn giữ vững. Đây là góc nhìn tham khảo có điều kiện, không phải kết luận định sẵn cho tương lai.",
+      "action": "Khi nỗi buồn ghé qua, bạn không cần ép mình phải tích cực ngay; hãy thử uống một ly nước ấm, đắp chăn nghỉ sớm và gọi tên điều đang làm bạn nặng lòng.",
+      "prompt": "Nếu một người bạn thân đang mang nỗi buồn giống hệt bạn lúc này, bạn sẽ nói với họ câu an ủi dịu dàng nào trước tiên?"
+    },
+    "Candidate_B": {
+      "synthesis": "Nhìn qua ba chiều Tâm trí – Thân thể – Nội tâm về chủ đề Cảm xúc & Phát triển, dòng suy nghĩ Ten of Cups đang phản chiếu qua trải nghiệm thể chất King of Pentacles, và điểm tựa giá trị Queen of Wands giúp bạn giữ được sự cân bằng bên trong. Ten of Cups và Queen of Wands cùng xoay quanh trục chiêm nghiệm chung.",
+      "action": "Dành hai mươi phút riêng tư viết ra ba giá trị cá nhân bạn tự hào mà không phụ thuộc vào lời khen của bất kỳ ai.",
+      "prompt": "Khi bỏ xuống áp lực phải tỏ ra hoàn hảo hay mạnh mẽ, điều gì bên trong bạn đang cần được chăm sóc?"
+    }
+  },
+  {
+    "anon_id": "BLIND_54",
+    "spread_type": "THREE_CARD_FLOW",
+    "focus": "PERSONAL_GROWTH",
+    "question_vi": "Mình thấy hơi mất phương hướng sau giai đoạn bận rộn.",
+    "cards": [
+      {
+        "card_id": "pentacles_04",
+        "name_en": "Four of Pentacles",
+        "orientation": "REVERSED"
+      },
+      {
+        "card_id": "pentacles_02",
+        "name_en": "Two of Pentacles",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "major_06",
+        "name_en": "The Lovers",
+        "orientation": "UPRIGHT"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Dựa trên điều bạn chia sẻ (Mình thấy hơi mất phương hướng sau giai đoạn bận rộn), Four of Pentacles (Reversed) cho thấy ảnh hưởng nền từ giai đoạn trước, Two of Pentacles (Upright) mô tả trạng thái hiện tại, còn The Lovers (Upright) mở ra hướng có thể hình thành nếu nhịp hiện tại tiếp diễn.",
+      "action": "Tạm giảm bớt việc so sánh mình với tốc độ của người khác trên mạng xã hội trong hai mươi bốn giờ tới, để bạn nghe rõ nhịp đi tự nhiên của chính mình.",
+      "prompt": "Khi mọi kế hoạch lớn tạm chững lại, điều nhỏ bé nào trong đời sống hằng ngày vẫn mang lại cho bạn cảm giác có ý nghĩa?"
+    },
+    "Candidate_B": {
+      "synthesis": "Nhìn xuyên suốt dòng thời gian về Cảm xúc & Phát triển, nền tảng từ Four of Pentacles đang dẫn tới điểm tựa Two of Pentacles, còn The Lovers chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Các lá bài mang hai sắc thái đối lập nhau, phản ánh sự chuyển dịch đáng lưu tâm giữa các khía cạnh trong câu chuyện.",
+      "action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+      "prompt": "Điều gì ở lá Đôi Lứa đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+    }
+  },
+  {
+    "anon_id": "BLIND_55",
+    "spread_type": "SITUATION_CHALLENGE_ADVICE",
+    "focus": "LOVE",
+    "question_vi": "Mình gửi tin nhắn nhưng người ấy trả lời ngắn.",
+    "cards": [
+      {
+        "card_id": "pentacles_10",
+        "name_en": "Ten of Pentacles",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "cups_12",
+        "name_en": "Knight of Cups",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "major_00",
+        "name_en": "The Fool",
+        "orientation": "UPRIGHT"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Tình cảm, bối cảnh Ten of Pentacles đang chạm vào nút thắt Knight of Cups, từ đó The Fool đề xuất một hướng tiếp cận trực tiếp để tháo gỡ. Ten of Pentacles và The Fool cùng xoay quanh trục chiêm nghiệm chung.",
+      "action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+      "prompt": "Điều gì ở lá Kẻ Khờ đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+    },
+    "Candidate_B": {
+      "synthesis": "Với trọng tâm tình cảm, Ten of Pentacles (Upright) phác họa tình huống hiện tại, Knight of Cups (Upright) chỉ ra điểm vướng chính cần tháo gỡ, và The Fool (Upright) gợi mở một hướng phản ứng thiết thực. Vì câu hỏi liên quan tới ý định của người khác, các lá bài không thể đọc thay tâm trí họ mà chỉ giúp bạn cân nhắc cách ứng xử của chính mình.",
+      "action": "Nếu thấy sẵn lòng, chia sẻ một băn khoăn vừa phải với người bạn đáng tin và nói rõ bạn chỉ cần được lắng nghe thay vì nhận lời khuyên ngay.",
+      "prompt": "Có cảm xúc thật nào bạn đang giữ lại vì sợ đối phương khó xử, nhưng nếu nói ra dịu dàng có thể giúp hai người hiểu nhau hơn?"
+    }
+  },
+  {
+    "anon_id": "BLIND_56",
+    "spread_type": "SITUATION_CHALLENGE_ADVICE",
+    "focus": "PERSONAL_GROWTH",
+    "question_vi": "Gần đây mình hay lo xa vào buổi tối.",
+    "cards": [
+      {
+        "card_id": "major_04",
+        "name_en": "The Emperor",
+        "orientation": "REVERSED"
+      },
+      {
+        "card_id": "major_19",
+        "name_en": "The Sun",
+        "orientation": "REVERSED"
+      },
+      {
+        "card_id": "major_18",
+        "name_en": "The Moon",
+        "orientation": "UPRIGHT"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Cảm xúc & Phát triển, bối cảnh The Emperor đang chạm vào nút thắt The Sun, từ đó The Moon đề xuất một hướng tiếp cận trực tiếp để tháo gỡ.",
+      "action": "Khi tâm trí đang có nhiều ý tưởng mở ra, việc tập trung vào một ưu tiên rõ ràng nhất hôm nay sẽ giúp bạn giữ được sự vững vàng.",
+      "prompt": "Điều gì ở lá Mặt Trăng đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+    },
+    "Candidate_B": {
+      "synthesis": "Với trọng tâm phát triển bản thân, The Emperor (Reversed) phác họa tình huống hiện tại, The Sun (Reversed) chỉ ra điểm vướng chính cần tháo gỡ, và The Moon (Upright) gợi mở một hướng phản ứng thiết thực. Từ những băn khoăn còn mờ sương, mạch trải bài dần dịch chuyển về phía sáng tỏ và tin cậy hơn.",
+      "action": "Nếu lịch sinh hoạt cho phép, bạn có thể dành khoảng ba mươi phút yên tĩnh cho sở thích cá nhân để giữ không gian riêng và cân bằng tinh thần hơn.",
+      "prompt": "Khi mọi kế hoạch lớn tạm chững lại, điều nhỏ bé nào trong đời sống hằng ngày vẫn mang lại cho bạn cảm giác có ý nghĩa?"
+    }
+  },
+  {
+    "anon_id": "BLIND_57",
+    "spread_type": "SITUATION_CHALLENGE_ADVICE",
+    "focus": "PERSONAL_GROWTH",
+    "question_vi": "Mình thấy hơi mất phương hướng sau giai đoạn bận rộn.",
+    "cards": [
+      {
+        "card_id": "swords_09",
+        "name_en": "Nine of Swords",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "cups_06",
+        "name_en": "Six of Cups",
+        "orientation": "REVERSED"
+      },
+      {
+        "card_id": "cups_10",
+        "name_en": "Ten of Cups",
+        "orientation": "UPRIGHT"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Dựa trên điều bạn chia sẻ (Mình thấy hơi mất phương hướng sau giai đoạn bận rộn), Nine of Swords (Upright) phác họa tình huống hiện tại, Six of Cups (Reversed) chỉ ra điểm vướng chính cần tháo gỡ, và Ten of Cups (Upright) gợi mở một hướng phản ứng thiết thực.",
+      "action": "Tạm giảm bớt việc so sánh mình với tốc độ của người khác trên mạng xã hội trong hai mươi bốn giờ tới, để bạn nghe rõ nhịp đi tự nhiên của chính mình.",
+      "prompt": "Khi mọi kế hoạch lớn tạm chững lại, điều nhỏ bé nào trong đời sống hằng ngày vẫn mang lại cho bạn cảm giác có ý nghĩa?"
+    },
+    "Candidate_B": {
+      "synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Cảm xúc & Phát triển, bối cảnh Nine of Swords đang chạm vào nút thắt Six of Cups, từ đó Ten of Cups đề xuất một hướng tiếp cận trực tiếp để tháo gỡ. Nine of Swords và Ten of Cups cùng xoay quanh trục chiêm nghiệm chung. Các lá bài mang hai sắc thái đối lập nhau, phản ánh sự chuyển dịch đáng lưu tâm giữa các khía cạnh trong câu chuyện.",
+      "action": "Hãy dành một khoảng thời gian không điện thoại tối nay để trò chuyện hoặc cùng làm một việc nhỏ với gia đình hay người thương.",
+      "prompt": "Khoảnh khắc đời thường nào bên người thân yêu luôn khiến bạn thấy bình yên nhất?"
+    }
+  },
+  {
+    "anon_id": "BLIND_58",
+    "spread_type": "THREE_CARD_FLOW",
+    "focus": "GENERAL",
+    "question_vi": "",
+    "cards": [
+      {
+        "card_id": "major_06",
+        "name_en": "The Lovers",
+        "orientation": "REVERSED"
+      },
+      {
+        "card_id": "wands_10",
+        "name_en": "Ten of Wands",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "major_20",
+        "name_en": "Judgement",
+        "orientation": "UPRIGHT"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Với trọng tâm tổng quan, The Lovers (Reversed) cho thấy ảnh hưởng nền từ giai đoạn trước, Ten of Wands (Upright) mô tả trạng thái hiện tại, còn Judgement (Upright) mở ra hướng có thể hình thành nếu nhịp hiện tại tiếp diễn.",
+      "action": "Bạn có thể viết ra hai cột ngắn gồm những việc nằm trong tầm kiểm soát và những điều cần chờ phản hồi, rồi chọn thực hiện một việc nhỏ ở cột đầu tiên.",
+      "prompt": "Khi chưa có đủ mọi mảnh ghép thông tin, bước thử nghiệm an toàn nào giúp bạn vừa học hỏi vừa giữ được sự bình an?"
+    },
+    "Candidate_B": {
+      "synthesis": "Nhìn xuyên suốt dòng thời gian về Tổng quan, nền tảng từ The Lovers đang dẫn tới điểm tựa Ten of Wands, còn Judgement chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Các lá bài mang hai sắc thái đối lập nhau, phản ánh sự chuyển dịch đáng lưu tâm giữa các khía cạnh trong câu chuyện.",
+      "action": "Khi đón nhận năng lượng tích cực từ lá bài, bạn có thể thử viết ra một bước nhỏ khả thi nhất cho hôm nay và thực hiện nhẹ nhàng.",
+      "prompt": "Điều gì ở lá Phán Xét đang phản chiếu rõ nhất trải nghiệm của bạn hôm nay?"
+    }
+  },
+  {
+    "anon_id": "BLIND_59",
+    "spread_type": "THREE_CARD_FLOW",
+    "focus": "LOVE",
+    "question_vi": "Chuyện này chắc chắn sẽ xấu đi phải không?",
+    "cards": [
+      {
+        "card_id": "major_17",
+        "name_en": "The Star",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "wands_10",
+        "name_en": "Ten of Wands",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "cups_08",
+        "name_en": "Eight of Cups",
+        "orientation": "REVERSED"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Với trọng tâm tình cảm, The Star (Upright) cho thấy ảnh hưởng nền từ giai đoạn trước, Ten of Wands (Upright) mô tả trạng thái hiện tại, còn Eight of Cups (Reversed) mở ra hướng có thể hình thành nếu nhịp hiện tại tiếp diễn. Đây là góc nhìn tham khảo có điều kiện, không phải kết luận định sẵn cho tương lai.",
+      "action": "Nếu thấy sẵn lòng, chia sẻ một băn khoăn vừa phải với người bạn đáng tin và nói rõ bạn chỉ cần được lắng nghe thay vì nhận lời khuyên ngay.",
+      "prompt": "Sau khi mối quan hệ khép lại, phần năng lượng nào của chính bạn đang cần được thu hồi về để chăm sóc trước tiên?"
+    },
+    "Candidate_B": {
+      "synthesis": "Nhìn xuyên suốt dòng thời gian về Tình cảm, nền tảng từ The Star đang dẫn tới điểm tựa Ten of Wands, còn Eight of Cups chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Các lá bài mang hai sắc thái đối lập nhau, phản ánh sự chuyển dịch đáng lưu tâm giữa các khía cạnh trong câu chuyện.",
+      "action": "Viết hai cột lý do thực tế cho việc ở lại và bước đi, tránh để nỗi sợ mơ hồ quyết định thay bạn. Hãy thực hiện bước nhỏ này một cách nhẹ nhàng, tùy chọn và lắng.",
+      "prompt": "Nếu không còn sợ sự bấp bênh ban đầu, bạn nghĩ mình nên ở lại sửa chữa hay rời đi?"
+    }
+  },
+  {
+    "anon_id": "BLIND_60",
+    "spread_type": "SITUATION_CHALLENGE_ADVICE",
+    "focus": "PERSONAL_GROWTH",
+    "question_vi": "Có phải mình chọn sai nghề rồi không?",
+    "cards": [
+      {
+        "card_id": "major_01",
+        "name_en": "The Magician",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "major_11",
+        "name_en": "Justice",
+        "orientation": "UPRIGHT"
+      },
+      {
+        "card_id": "wands_06",
+        "name_en": "Six of Wands",
+        "orientation": "REVERSED"
+      }
+    ],
+    "Candidate_A": {
+      "synthesis": "Với trọng tâm phát triển bản thân, The Magician (Upright) phác họa tình huống hiện tại, Justice (Upright) chỉ ra điểm vướng chính cần tháo gỡ, và Six of Wands (Reversed) gợi mở một hướng phản ứng thiết thực. Đây là góc nhìn tham khảo có điều kiện, không phải kết luận định sẵn cho tương lai.",
+      "action": "Hôm nay bạn có thể thử rà lại một lời hứa nhỏ với chính mình, như ngủ đúng giờ hay uống đủ nước, rồi giữ trọn điều đó nhẹ nhàng.",
+      "prompt": "Nếu bớt đặt nặng việc kiểm soát phản ứng của người khác, sự chú ý và sức lực đó bạn sẽ dành lại cho việc gì của mình?"
+    },
+    "Candidate_B": {
+      "synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Cảm xúc & Phát triển, bối cảnh The Magician đang chạm vào nút thắt Justice, từ đó Six of Wands đề xuất một hướng tiếp cận trực tiếp để tháo gỡ. Các lá bài mang hai sắc thái đối lập nhau, phản ánh sự chuyển dịch đáng lưu tâm giữa các khía cạnh trong câu chuyện.",
+      "action": "Bạn có thể liệt kê ba tiến bộ thực tế của bản thân trong tháng qua so với chính mình trước đây, tách rời khỏi sự so sánh bên ngoài.",
+      "prompt": "Nếu không có ai vỗ tay lúc này, điều gì trong công việc của bạn vẫn khiến bạn tự thấy có giá trị?"
+    }
+  }
+]

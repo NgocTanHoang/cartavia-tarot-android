@@ -47,7 +47,7 @@ class TarotKnowledgeBaseTest {
     @Test
     fun `spreads, scenarios, combinations, and templates_vi json deserialize cleanly`() {
         val spreads = json.decodeFromString<SpreadsCatalogDto>(assetFile("spreads.json").readText(Charsets.UTF_8))
-        assertEquals(4, spreads.spreads.size)
+        assertEquals(5, spreads.spreads.size)
         val futureSlot = spreads.spreads.flatMap { it.slots }.first { it.slotRole == "future" && it.labelEn == "Future" }
         assertFalse(futureSlot.psychologicalRoleVi.contains("chắc chắn", ignoreCase = true))
 

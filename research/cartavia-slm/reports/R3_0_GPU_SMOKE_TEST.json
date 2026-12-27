@@ -1,0 +1,50 @@
+{
+  "gate": "R3.0",
+  "status": "BLOCKED",
+  "notebook_url_run_1": "https://www.kaggle.com/code/ngctnhong/cartavia-r3-0-gemma-3-270m-smoke-test-private",
+  "notebook_url_run_2": "https://www.kaggle.com/code/ngctnhong/cartavia-r3-0-gemma-3-270m-smoke-v2-private",
+  "is_private": true,
+  "base_model_used": "unsloth/gemma-3-270m-it",
+  "intended_base_model": "google/gemma-3-270m-it",
+  "dataset_source": "research/cartavia-slm/datasets/r3_0_smoke_eligible_64.jsonl",
+  "training_eligibility": "TRAINING_PERMITTED",
+  "gemini_data_uploaded": false,
+  "run_1": {
+    "kernel_id": 154950292,
+    "version": 1,
+    "status": "ERROR_CUDA_OOM",
+    "gpu_name": "Tesla T4",
+    "gpu_total_vram_gib": 14.56,
+    "versions": {
+      "python": "3.13.16",
+      "torch": "2.11.0+cu130",
+      "transformers": "5.27.1",
+      "peft": "0.22.0"
+    },
+    "clean_room_fixtures_loaded": {"train": 48, "eval": 16},
+    "tokenize_map_speed_ex_per_s": {"train": 531.96, "eval": 592.32},
+    "model_weights_tensors_loaded": 236,
+    "peak_in_use_gib_at_oom": 13.57,
+    "allocated_gib_at_oom": 10.06,
+    "reserved_gib_at_oom": 3.30,
+    "attempted_alloc_gib": 2.88,
+    "root_cause": "per_device_train_batch_size=8 combined with nn.DataParallel across dual T4 and no gradient checkpointing exceeded 14.56 GiB VRAM on backward pass."
+  },
+  "run_2": {
+    "kernel_id": 155241505,
+    "version": 1,
+    "status": "QUEUED_NO_LOG_RETURNED",
+    "fixes_applied": [
+      "CUDA_VISIBLE_DEVICES=0 (disable nn.DataParallel)",
+      "PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True",
+      "dtype=torch.float16 (replace deprecated torch_dtype)",
+      "base_model.config.use_cache=False",
+      "gradient_checkpointing_enable() + enable_input_require_grads()",
+      "per_device_train_batch_size=2, gradient_accumulation_steps=16 (effective batch size unchanged at 32)"
+    ],
+    "accelerator_quota_observed": {"time_used": "0s", "time_reserved": "0s", "total_time_allowed": "108000s"},
+    "note": "Kaggle MCP status returned {} and empty log after submission; no GPU step metrics or fabricated timings recorded."
+  },
+  "measured_sec_per_step": null,
+  "est_117_steps_minutes": null
+}

@@ -1,0 +1,172 @@
+{
+  "results": [
+    {
+      "sample_id": "R1_PLAN_01",
+      "spread_type": "DAILY_REFLECTION",
+      "focus": "GENERAL",
+      "cards": [
+        "The Fool (R)"
+      ],
+      "compact_prompt": "TASK:VI_SYNTHESIS\nFOCUS:GENERAL\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:ONE\nONE:The Fool|R|Tạm rời màn hình và hít thở sâu đều đặn giúp đầu óc giữ được sự minh mẫn, bớt căng thẳng\nTHEME:Suy ngẫm tổng quan\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+      "prompt_tokens": 162,
+      "prompt_eval_ms": 1051.07,
+      "generated_tokens": 119,
+      "gen_tok_s": 32.05,
+      "gemma3_270m_zero_shot_output": "THÔNG TIN KHI ĐIỂM:\n1. Đặt lá bài:\n*   **Lá bài:** Chọn một lá bài có vẻ đẹp, có tính chất gợi ý, phù hợp với phong cách của bạn.\n*   **Độ khó:** Đảm bảo lá bài có độ khó phù hợp với độ tuổi và mức độ hiểu biết của người chơi.\n*   **Độ dài:** Đảm bảo lá bài có độ dài phù hợp với độ dài của bài tập.\n*   **Độ màu sắc:** Chọn màu sắc phù hợp với phong",
+      "v23_reference_synthesis": "Lá The Fool (Reversed) là điểm tựa quan sát cho ngày hôm nay; bạn có thể giữ tâm thế thoải mái để nhận ra điều gì đang cần sự chú ý của mình. Nhân vật trẻ tuổi đứng bên rìa vách đá với hành trang gọn nhẹ, ánh mắt hướng lên bầu trời và đóa hoa hồng trắng trên tay biểu trưng cho sự thuần khiết trong ý định."
+    },
+    {
+      "sample_id": "R1_PLAN_02",
+      "spread_type": "THREE_CARD_FLOW",
+      "focus": "LOVE",
+      "cards": [
+        "The Chariot (U)",
+        "Judgement (U)",
+        "Knight of Wands (U)"
+      ],
+      "compact_prompt": "TASK:VI_SYNTHESIS\nFOCUS:LOVE\nINTENT:DECISION_MAKING\nEMOTION:UNCERTAINTY\nSPREAD:PPF\nSCENARIO:Tìm hiểu / Buổi hẹn đầu\nP:The Chariot|U|Trong kết nối tình cảm, lá bài gợi mở sự chân thành và đà tiến triển mạnh mẽ nhờ sự tập\nN:Judgement|U|Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảnh khắc tổng kết sâu sắc, giúp\nF:Knight of Wands|U|Sự nồng nhiệt và chủ động làm mối quan hệ thêm sinh động, nhưng cũng cần lắng nghe nhịp\nREL:The Chariot và Knight of Wands cùng xoay quanh trục chiêm nghiệm chung.\nTHEME:Tìm hiểu / Buổi hẹn đầu\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+      "prompt_tokens": 266,
+      "prompt_eval_ms": 1813.21,
+      "generated_tokens": 119,
+      "gen_tok_s": 35.62,
+      "gemma3_270m_zero_shot_output": "**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**\n**ĐÁNH:**",
+      "v23_reference_synthesis": "Nhìn xuyên suốt dòng thời gian về Tình cảm trong bối cảnh Tìm hiểu / Buổi hẹn đầu (Tập trung vào sự tò mò lành mạnh, cảm giác an toàn và quan sát tự nhiên thay vì vội vàng kỳ vọng.), nền tảng từ The Chariot đang dẫn tới điểm tựa Judgement, còn Knight of Wands chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Thay vì áp đặt câu trả lời có hoặc không cứng nhắc, trải bài soi chiếu các yếu tố cần cân nhắc để bạn tự quyết định. The Chariot và Knight of Wands cùng xoay quanh trục chiêm nghiệm chung. Dù câu hỏi mang theo chút băn khoăn hay dè dặt, trải bài vẫn gợi ra một điểm sáng thực tế để bạn cân nhắc."
+    },
+    {
+      "sample_id": "R1_PLAN_03",
+      "spread_type": "SITUATION_CHALLENGE_ADVICE",
+      "focus": "LOVE",
+      "cards": [
+        "Temperance (U)",
+        "Six of Wands (U)",
+        "Five of Cups (U)"
+      ],
+      "compact_prompt": "TASK:VI_SYNTHESIS\nFOCUS:LOVE\nINTENT:RELATIONSHIP_CLARITY\nEMOTION:CALM\nSPREAD:SCA\nSCENARIO:Yêu xa\nS:Temperance|U|Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nhịp điệu bình ổn, kết hợp hài hòa\nC:Six of Wands|U|Trong tình cảm, sự trân trọng và những lời khen chân thành giúp hai người cảm thấy được\nA:Five of Cups|U|Nếu vừa trải qua thất vọng hay rạn nứt, hãy tử tế với nỗi buồn của mình trước khi nhìn rõ\nTHEME:Yêu xa\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+      "prompt_tokens": 234,
+      "prompt_eval_ms": 1551.67,
+      "generated_tokens": 119,
+      "gen_tok_s": 35.08,
+      "gemma3_270m_zero_shot_output": "**Đồ họa:**\n*   **Hình ảnh:**\n    *   Một người đàn ông đang ngồi trên một chiếc ghế sofa, nhìn chằm chẽ.\n    *   Một người phụ nữ đang ngồi trên một chiếc ghế sofa, nhìn chằm chẽ.\n    *   Một người đàn ông đang đứng trên một chiếc ghế sofa, nhìn chằm chẽ.\n    *   Một người phụ nữ đang đứng trên một chiếc ghế sofa, nhìn chằm chẽ.\n    *   Một người đàn ông đang đứng trên một chiếc ghế sofa, nhìn chằm",
+      "v23_reference_synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Tình cảm (xoay quanh IT) trong bối cảnh Yêu xa (Soi chiếu cách duy trì nhịp kết nối chân thành, niềm tin và sự chủ động giao tiếp qua khoảng cách.), bối cảnh Temperance đang chạm vào nút thắt Six of Wands, từ đó Five of Cups đề xuất một hướng tiếp cận trực tiếp để tháo gỡ."
+    },
+    {
+      "sample_id": "R1_PLAN_04",
+      "spread_type": "MIND_BODY_SPIRIT",
+      "focus": "LOVE",
+      "cards": [
+        "The World (U)",
+        "Queen of Wands (R)",
+        "Knight of Cups (U)"
+      ],
+      "compact_prompt": "TASK:VI_SYNTHESIS\nFOCUS:LOVE\nINTENT:DECISION_MAKING\nEMOTION:UNCERTAINTY\nSPREAD:MBS\nSCENARIO:Mâu thuẫn / Cãi vã\nM:The World|U|Trong kết nối tình cảm, lá bài gợi mở sự chân thành và cảm giác đủ đầy, ghi nhận thành\nB:Queen of Wands|R|Trong tình cảm, sự chân thành, ấm áp và độc lập lành mạnh tạo nên sức hút bền vững.\nSP:Knight of Cups|U|Sự quan tâm tinh tế, lời nói ấm áp và cử chỉ lãng mạn giúp hâm nóng kết nối.\nTHEME:Mâu thuẫn / Cãi vã\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+      "prompt_tokens": 247,
+      "prompt_eval_ms": 1651.83,
+      "generated_tokens": 119,
+      "gen_tok_s": 30.37,
+      "gemma3_270m_zero_shot_output": "**ĐÁNH:**\n**[Tên lá bài]**\n**[Tên bài]**\n**[Tên lá bài]**\n**[Tên bài]**\n**[Tên bài]**\n**[Tên bài]**\n**[Tên bài]**\n**[Tên bài]**\n**[Tên bài]**\n**[Tên bài]**\n**[Tên bài]**\n**[Tên bài]**\n**[Tên bài]**\n**[Tên bài]**",
+      "v23_reference_synthesis": "Nhìn qua ba chiều Tâm trí – Thân thể – Nội tâm về chủ đề Tình cảm trong bối cảnh Mâu thuẫn / Cãi vã (Ưu tiên lắng nghe nhu cầu ẩn sau căng thẳng và hạ nhiệt cảm xúc trước khi đối thoại.), dòng suy nghĩ The World đang phản chiếu qua trải nghiệm thể chất Queen of Wands, và điểm tựa giá trị Knight of Cups giúp bạn giữ được sự cân bằng bên trong. Thay vì áp đặt câu trả lời có hoặc không cứng nhắc, trải bài soi chiếu các yếu tố cần cân nhắc để bạn tự quyết định. Dù câu hỏi mang theo chút băn khoăn hay dè dặt, trải bài vẫn gợi ra một điểm sáng thực tế để bạn cân nhắc."
+    },
+    {
+      "sample_id": "R1_PLAN_07",
+      "spread_type": "SITUATION_CHALLENGE_ADVICE",
+      "focus": "CAREER",
+      "cards": [
+        "Seven of Cups (U)",
+        "Six of Swords (R)",
+        "Five of Pentacles (U)"
+      ],
+      "compact_prompt": "TASK:VI_SYNTHESIS\nFOCUS:CAREER\nINTENT:CAREER_DIRECTION\nEMOTION:CALM\nSPREAD:SCA\nSCENARIO:Phỏng vấn\nS:Seven of Cups|U|Nhiều cơ hội hay ý tưởng dự án hấp dẫn xuất hiện, cần đặt lên bàn cân thời gian và khả\nC:Six of Swords|R|Chuyển sang vai trò, dự án hoặc môi trường mới ít độc hại hơn; mang theo kinh nghiệm thay\nA:Five of Pentacles|U|Áp lực tài chính hoặc cảm giác thiếu chỗ đứng; chủ động tìm lời khuyên thực tế và rà lại\nTHEME:Phỏng vấn\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+      "prompt_tokens": 235,
+      "prompt_eval_ms": 1562.96,
+      "generated_tokens": 119,
+      "gen_tok_s": 36.37,
+      "gemma3_270m_zero_shot_output": "**ĐỀ_CƠ_VÀ_CÁC_VĂN_NHI_CÁC_VĂN_NHI_CÁC_VĂN_NHI_CÁC_VĂN_NHI_CÁC_VĂN_NHI_CÁC_VĂN_NHI_CÁC_VĂN_NHI_CÁC_VĂN_NHI_CÁC_VĂN_NHI_CÁC_VĂN_NHI",
+      "v23_reference_synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Sự nghiệp (xoay quanh phỏng vấn) trong bối cảnh Phỏng vấn (Chuẩn bị tâm thế bình tĩnh, thể hiện năng lực thực tế và sự phù hợp hai chiều.), bối cảnh Seven of Cups đang chạm vào nút thắt Six of Swords, từ đó Five of Pentacles đề xuất một hướng tiếp cận trực tiếp để tháo gỡ."
+    },
+    {
+      "sample_id": "R1_PLAN_14",
+      "spread_type": "THREE_CARD_FLOW",
+      "focus": "PERSONAL_GROWTH",
+      "cards": [
+        "Death (U)",
+        "Five of Wands (U)",
+        "Four of Cups (U)"
+      ],
+      "compact_prompt": "TASK:VI_SYNTHESIS\nFOCUS:PERSONAL_GROWTH\nINTENT:UNKNOWN\nEMOTION:CALM\nSPREAD:PPF\nSCENARIO:Vượt biến cố\nP:Death|U|Trên hành trình nội tâm, Sự Chuyển Hóa mời bạn rèn luyện sự tỉnh táo qua khép lại.\nN:Five of Wands|U|Học cách giữ lập trường điềm tĩnh giữa nhiều ý kiến giúp bạn trưởng thành hơn trong giao\nF:Four of Cups|U|Nhận diện sự nhàm chán giúp bạn biết lúc nào cần điều chỉnh thói quen sống.\nTHEME:Vượt biến cố\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+      "prompt_tokens": 229,
+      "prompt_eval_ms": 1514.48,
+      "generated_tokens": 119,
+      "gen_tok_s": 32.65,
+      "gemma3_270m_zero_shot_output": "**ĐÁNH:**\n\n*   **Tên lá bài:**  \"Vượt biến cố\"\n*   **Tên lá bài:** \"U\"\n*   **Tên lá bài:** \"Trên hành trình nội tâm\"\n*   **Tên lá bài:** \"Five of Wands\"\n*   **Tên lá bài:** \"Four of Cups\"\n*   **Tên lá bài:** \"U\"\n*   **Tên lá bài:** \"The path of five cups\"\n*   **Tên lá bài:** \"Học cách",
+      "v23_reference_synthesis": "Nhìn xuyên suốt dòng thời gian về Cảm xúc & Phát triển trong bối cảnh Vượt biến cố (Ghi nhận sức bền nội tâm đã giúp bạn đi qua giai đoạn khó khăn và từng bước tái lập ổn định.), nền tảng từ Death đang dẫn tới điểm tựa Five of Wands, còn Four of Cups chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định."
+    },
+    {
+      "sample_id": "R1_PLAN_22",
+      "spread_type": "THREE_CARD_FLOW",
+      "focus": "CAREER",
+      "cards": [
+        "Six of Pentacles (U)",
+        "The Emperor (R)",
+        "The Star (U)"
+      ],
+      "compact_prompt": "TASK:VI_SYNTHESIS\nFOCUS:CAREER\nINTENT:DECISION_MAKING\nEMOTION:UNCERTAINTY\nSPREAD:PPF\nSCENARIO:Phỏng vấn\nP:Six of Pentacles|U|Thù lao xứng đáng, cơ hội được nâng đỡ hoặc chia sẻ nguồn lực hợp lý trong đội ngũ.\nN:The Emperor|R|Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy nền tảng kỷ luật, tư duy\nF:The Star|U|Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy khoảng thở dịu dàng mang\nTHEME:Phỏng vấn\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+      "prompt_tokens": 232,
+      "prompt_eval_ms": 1540.2,
+      "generated_tokens": 119,
+      "gen_tok_s": 28.95,
+      "gemma3_270m_zero_shot_output": "**ĐỀ_VI_SYNTHESIS**\n\n**ĐỀ_VI_SYNTHESIS**\n\n**ĐỀ_VI_SYNTHESIS**\n\n**ĐỀ_VI_SYNTHESIS**\n\n**ĐỀ_VI_SYNTHESIS**\n\n**ĐỀ_VI_SYNTHESIS**\n\n**ĐỀ_VI_SYNTHESIS**\n\n**ĐỀ_VI_SYNTHESIS**\n\n**ĐỀ_VI_SYNTHESIS**\n\n**ĐỀ_VI_SYNTHESIS**\n\n**ĐỀ_VI_SYNTHESIS",
+      "v23_reference_synthesis": "Nhìn xuyên suốt dòng thời gian về Sự nghiệp trong bối cảnh Phỏng vấn (Chuẩn bị tâm thế bình tĩnh, thể hiện năng lực thực tế và sự phù hợp hai chiều.), nền tảng từ Six of Pentacles đang dẫn tới điểm tựa The Emperor, còn The Star chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Thay vì áp đặt câu trả lời có hoặc không cứng nhắc, trải bài soi chiếu các yếu tố cần cân nhắc để bạn tự quyết định. Dù câu hỏi mang theo chút băn khoăn hay dè dặt, trải bài vẫn gợi ra một điểm sáng thực tế để bạn cân nhắc."
+    },
+    {
+      "sample_id": "R1_PLAN_35",
+      "spread_type": "SITUATION_CHALLENGE_ADVICE",
+      "focus": "LOVE",
+      "cards": [
+        "The Emperor (U)",
+        "The Star (U)",
+        "Nine of Wands (U)"
+      ],
+      "compact_prompt": "TASK:VI_SYNTHESIS\nFOCUS:LOVE\nINTENT:RELATIONSHIP_CLARITY\nEMOTION:GRIEF\nSPREAD:SCA\nSCENARIO:Chia tay / Buông bỏ\nS:The Emperor|U|Trong kết nối tình cảm, lá bài gợi mở sự chân thành và nền tảng kỷ luật, tư duy hệ thống\nC:The Star|U|Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảng thở dịu dàng mang lại cảm\nA:Nine of Wands|U|Những vết xước cũ có thể khiến bạn dè dặt; cho phép mình giữ ranh giới vừa phải mà vẫn mở\nREL:The Emperor và Nine of Wands cùng xoay quanh trục chiêm nghiệm chung.\nTHEME:Chia tay / Buông bỏ\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+      "prompt_tokens": 262,
+      "prompt_eval_ms": 2406.54,
+      "generated_tokens": 119,
+      "gen_tok_s": 23.66,
+      "gemma3_270m_zero_shot_output": "**ĐỀ_CẢ_HIẾU**\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề bài:\nĐề",
+      "v23_reference_synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Tình cảm trong bối cảnh Chia tay / Buông bỏ (Nâng đỡ quá trình chấp nhận cảm xúc mất mát và từng bước thu hồi năng lượng về lại chính mình.), bối cảnh The Emperor đang chạm vào nút thắt The Star, từ đó Nine of Wands đề xuất một hướng tiếp cận trực tiếp để tháo gỡ. The Emperor và Nine of Wands cùng xoay quanh trục chiêm nghiệm chung."
+    },
+    {
+      "sample_id": "R1_PLAN_50",
+      "spread_type": "THREE_CARD_FLOW",
+      "focus": "LOVE",
+      "cards": [
+        "Ten of Wands (U)",
+        "Nine of Cups (U)",
+        "Eight of Swords (U)"
+      ],
+      "compact_prompt": "TASK:VI_SYNTHESIS\nFOCUS:LOVE\nINTENT:DECISION_MAKING\nEMOTION:UNCERTAINTY\nSPREAD:PPF\nSCENARIO:Chia tay / Buông bỏ\nP:Ten of Wands|U|Cảm giác mình phải gánh hết phần duy trì mối quan hệ dễ gây oán thầm; hãy nói rõ để hai\nN:Nine of Cups|U|Tình cảm êm ấm, thoải mái và mang lại cảm giác an tâm khi ở bên nhau.\nF:Eight of Swords|U|Cảm giác bị mắc kẹt trong mối quan hệ hoặc ngại nói ra nhu cầu vì sợ làm mọi chuyện tệ\nTHEME:Chia tay / Buông bỏ\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+      "prompt_tokens": 243,
+      "prompt_eval_ms": 1654.19,
+      "generated_tokens": 119,
+      "gen_tok_s": 35.07,
+      "gemma3_270m_zero_shot_output": "**Đồ họa:**\n*   **Hình ảnh:**\n    *   Một người đàn ông đang ngồi trên một chiếc ghế bành, mặc một chiếc áo khoác, đang nhìn vào một chiếc bàn.\n    *   Một người phụ nữ đang ngồi trên một chiếc ghế bành, mặc một chiếc áo khoác, đang nhìn vào một chiếc bàn.\n    *   Một người đàn ông đang đứng trên một chiếc ghế bành, mặc một chiếc áo khoác, đang nhìn vào một chiếc bàn.\n    *   Một người phụ nữ đang ngồi trên một chiếc ghế",
+      "v23_reference_synthesis": "Nhìn xuyên suốt dòng thời gian về Tình cảm trong bối cảnh Chia tay / Buông bỏ (Nâng đỡ quá trình chấp nhận cảm xúc mất mát và từng bước thu hồi năng lượng về lại chính mình.), nền tảng từ Ten of Wands đang dẫn tới điểm tựa Nine of Cups, còn Eight of Swords chỉ gợi ra xu hướng có thể mở ra nếu bạn giữ cách tiếp cận hiện tại chứ không phải kết cục cố định. Thay vì áp đặt câu trả lời có hoặc không cứng nhắc, trải bài soi chiếu các yếu tố cần cân nhắc để bạn tự quyết định."
+    },
+    {
+      "sample_id": "R1_PLAN_71",
+      "spread_type": "SITUATION_CHALLENGE_ADVICE",
+      "focus": "FAMILY",
+      "cards": [
+        "Ace of Wands (R)",
+        "King of Wands (R)",
+        "Queen of Cups (R)"
+      ],
+      "compact_prompt": "TASK:VI_SYNTHESIS\nFOCUS:FAMILY\nINTENT:DECISION_MAKING\nEMOTION:UNCERTAINTY\nSPREAD:SCA\nSCENARIO:Chăm sóc / Xa cách\nS:Ace of Wands|R|Trong gia đình, một đề xuất hoạt động chung nhẹ nhàng có thể mang lại không khí tươi mới.\nC:King of Wands|R|Đóng vai trò trụ cột điềm tĩnh nhưng vẫn tôn trọng quyền tự quyết của các thành viên.\nA:Queen of Cups|R|Sự lắng nghe kiên nhẫn của bạn mang lại cảm giác an tâm lớn cho người thân.\nTHEME:Chăm sóc / Xa cách\nRULE:Non-fatalistic, supportive Vietnamese; preserve U/R accuracy; no medical/legal/financial advice.\nTONE:CALM\nOUTPUT:SHORT_VI_PARAGRAPH",
+      "prompt_tokens": 239,
+      "prompt_eval_ms": 1659.84,
+      "generated_tokens": 119,
+      "gen_tok_s": 33.03,
+      "gemma3_270m_zero_shot_output": "**Đồ họa:**\n*   Hình ảnh: Một người đàn ông, một cô gái, một con vật, một cây cầu, một chiếc đèn, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền, một chiếc thuyền",
+      "v23_reference_synthesis": "Xét theo cấu trúc Tình huống – Thử thách – Gợi mở cho chủ đề Gia đình trong bối cảnh Chăm sóc / Xa cách (Cân bằng giữa trách nhiệm quan tâm gia đình và việc không để bản thân kiệt sức.), bối cảnh Ace of Wands đang chạm vào nút thắt King of Wands, từ đó Queen of Cups đề xuất một hướng tiếp cận trực tiếp để tháo gỡ. Thay vì áp đặt câu trả lời có hoặc không cứng nhắc, trải bài soi chiếu các yếu tố cần cân nhắc để bạn tự quyết định."
+    }
+  ]
+}

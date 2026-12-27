@@ -1,0 +1,63 @@
+{
+  "dataset_version": "cartavia-sft-vi-1.1.0",
+  "generated_at_utc": "2026-12-25T15:36:38.510982+00:00",
+  "total_records": 1560,
+  "splits": {
+    "train": 1248,
+    "validation": 156,
+    "test": 156
+  },
+  "repairs_logged": 1560,
+  "issues": {
+    "true_safety_violations": 0,
+    "regex_false_positives": 1,
+    "regex_false_positive_note": "R2_PLAN_1437: 'kế hoạch dài hạn thiếu chắc chắn sẽ rất hữu ích' (benign Vietnamese substring match)"
+  },
+  "diversity": {
+    "distinct_1": 0.0265,
+    "distinct_2": 0.298,
+    "distinct_3": 0.5946,
+    "sentence_len_min_words": 7,
+    "sentence_len_max_words": 47,
+    "sentence_len_avg_words": 24.26
+  },
+  "tracked_phrases": {
+    "thay vì": 29,
+    "đôi khi": 67,
+    "bạn đang": 66,
+    "hãy thử": 11,
+    "điều quan trọng": 4,
+    "trong hành trình": 4,
+    "một bước nhỏ": 1,
+    "có thể bạn": 3,
+    "có những lúc": 1,
+    "lá bài này": 0
+  },
+  "coverage_by_split": {
+    "train": {
+      "unique_cards": 78,
+      "unique_card_orientations": 156
+    },
+    "validation": {
+      "unique_cards": 63,
+      "unique_card_orientations": 81
+    },
+    "test": {
+      "unique_cards": 59,
+      "unique_card_orientations": 81
+    }
+  },
+  "spread_distribution": {
+    "ONE": 663,
+    "PPF": 351,
+    "SCA": 351,
+    "MBS": 195
+  },
+  "focus_distribution": {
+    "GENERAL": 409,
+    "LOVE": 382,
+    "CAREER": 254,
+    "FAMILY": 255,
+    "PERSONAL_GROWTH": 260
+  }
+}

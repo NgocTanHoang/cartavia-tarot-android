@@ -1,0 +1,1877 @@
+{
+  "schema_version": "3.0.0",
+  "symbolism": [
+    {
+      "symbol_id": "sym_major_00_cliff",
+      "card_id": "major_00",
+      "visual_description": "Nhân vật trẻ đứng bên rìa vách đá với tay nải gọn nhẹ và ánh mắt hướng lên.",
+      "symbolic_meaning": "Tinh thần cởi mở trước điều chưa biết nhưng vẫn cần ý thức về bước chân thực tế.",
+      "applicable_concepts": [
+        "BEGINNING",
+        "EXPLORATION"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_00_rose",
+      "card_id": "major_00",
+      "visual_description": "Đóa hoa hồng trắng trên tay nhân vật trẻ.",
+      "symbolic_meaning": "Ý định trong sáng và sự khởi đầu chưa bị vướng bận bởi định kiến cũ.",
+      "applicable_concepts": [
+        "BEGINNING",
+        "EXPLORATION"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_01_1",
+      "card_id": "major_01",
+      "visual_description": "The Magician đứng bên bàn đá hội tụ đủ bốn biểu tượng nguyên tố.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Magician gợi nhắc đến ranh giới lành mạnh, quản trị nguồn lực.",
+      "applicable_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_01_2",
+      "card_id": "major_01",
+      "visual_description": "Một tay hướng lên trời và một tay chỉ xuống đất như cầu nối giữa ý tưởng và hành động.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Magician gợi nhắc đến ranh giới lành mạnh, quản trị nguồn lực.",
+      "applicable_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_02_1",
+      "card_id": "major_02",
+      "visual_description": "Nữ Tu ngồi điềm tĩnh giữa hai cột trụ sáng tối.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The High Priestess gợi nhắc đến tự vấn nội tâm, niềm tin thực tế.",
+      "applicable_concepts": [
+        "INTROSPECTION",
+        "TRUST"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_02_2",
+      "card_id": "major_02",
+      "visual_description": "Tay giữ cuộn giấy kín trước tấm màn che tri thức thầm lặng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The High Priestess gợi nhắc đến tự vấn nội tâm, niềm tin thực tế.",
+      "applicable_concepts": [
+        "INTROSPECTION",
+        "TRUST"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_03_1",
+      "card_id": "major_03",
+      "visual_description": "The Empress ngồi giữa khu vườn xanh mát với vương miện mười hai ngôi sao.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Empress gợi nhắc đến hồi phục, kiên nhẫn.",
+      "applicable_concepts": [
+        "RECOVERY",
+        "PATIENCE"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_03_2",
+      "card_id": "major_03",
+      "visual_description": "Biểu trưng cho sự sinh sôi.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Empress gợi nhắc đến hồi phục, kiên nhẫn.",
+      "applicable_concepts": [
+        "RECOVERY",
+        "PATIENCE"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_04_1",
+      "card_id": "major_04",
+      "visual_description": "The Emperor ngồi trên ngai đá vững chãi.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Emperor gợi nhắc đến ranh giới lành mạnh, trách nhiệm.",
+      "applicable_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "RESPONSIBILITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_04_2",
+      "card_id": "major_04",
+      "visual_description": "Tay cầm quyền trượng tượng trưng cho trật tự.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Emperor gợi nhắc đến ranh giới lành mạnh, trách nhiệm.",
+      "applicable_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "RESPONSIBILITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_05_1",
+      "card_id": "major_05",
+      "visual_description": "Vị The Hierophant truyền đạt tri thức giữa hai cột trụ cổ điển.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Hierophant gợi nhắc đến nền tảng vững vàng, niềm tin thực tế.",
+      "applicable_concepts": [
+        "STABILITY",
+        "TRUST"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_05_2",
+      "card_id": "major_05",
+      "visual_description": "Gợi nhắc về sự kế thừa kinh nghiệm và những giá trị bền vững.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Hierophant gợi nhắc đến nền tảng vững vàng, niềm tin thực tế.",
+      "applicable_concepts": [
+        "STABILITY",
+        "TRUST"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_06_1",
+      "card_id": "major_06",
+      "visual_description": "Hai nhân vật đứng dưới ánh mặt trời ấm áp.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Lovers gợi nhắc đến kết nối, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_06_2",
+      "card_id": "major_06",
+      "visual_description": "Biểu trưng cho sự gặp gỡ của hai tâm hồn và lựa chọn xuất phát từ giá trị chân thật.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Lovers gợi nhắc đến kết nối, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_07_1",
+      "card_id": "major_07",
+      "visual_description": "Người đánh xe giữ vững dây cương điều phối hai nhân sư đen trắng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Chariot gợi nhắc đến ranh giới lành mạnh, nhận diện cảm xúc.",
+      "applicable_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_07_2",
+      "card_id": "major_07",
+      "visual_description": "Tượng trưng cho nghệ thuật cân bằng các lực đối lập để tiến về phía trước.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Chariot gợi nhắc đến ranh giới lành mạnh, nhận diện cảm xúc.",
+      "applicable_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_08_1",
+      "card_id": "major_08",
+      "visual_description": "Nhân vật nhẹ nhàng vuốt ve sư tử bằng sự điềm tĩnh.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Strength gợi nhắc đến hồi phục, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_08_2",
+      "card_id": "major_08",
+      "visual_description": "Khẳng định sức mạnh bền bỉ nhất đến từ lòng trắc ẩn và sự tự chủ.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Strength gợi nhắc đến hồi phục, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_09_lantern",
+      "card_id": "major_09",
+      "visual_description": "Chiếc đèn lồng giơ cao tỏa ánh sáng nhỏ trong đêm tối.",
+      "symbolic_meaning": "Sự soi chiếu từng bước vừa đủ thay vì cố nhìn thấu toàn bộ tương lai xa.",
+      "applicable_concepts": [
+        "INTROSPECTION",
+        "CLARITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_09_staff",
+      "card_id": "major_09",
+      "visual_description": "Cây gậy chống bằng gỗ mộc trên tay người lữ hành.",
+      "symbolic_meaning": "Điểm tựa nội tại được tích lũy từ kinh nghiệm và sự điềm tĩnh.",
+      "applicable_concepts": [
+        "INTROSPECTION",
+        "CLARITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_10_1",
+      "card_id": "major_10",
+      "visual_description": "Bánh xe chuyển động không ngừng giữa bốn góc biểu tượng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Wheel of Fortune gợi nhắc đến khởi đầu mới, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "BEGINNING",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_10_2",
+      "card_id": "major_10",
+      "visual_description": "Nhắc rằng mọi giai đoạn đều mang tính chu kỳ và luôn vận động.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Wheel of Fortune gợi nhắc đến khởi đầu mới, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "BEGINNING",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_11_1",
+      "card_id": "major_11",
+      "visual_description": "Nhân vật cầm cán cân và thanh kiếm thẳng đứng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Justice gợi nhắc đến sự sáng tỏ, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_11_2",
+      "card_id": "major_11",
+      "visual_description": "Biểu trưng cho sự sáng suốt.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Justice gợi nhắc đến sự sáng tỏ, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_12_1",
+      "card_id": "major_12",
+      "visual_description": "Nhân vật treo ngược bình thản với vầng sáng quanh đầu.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Hanged Man gợi nhắc đến nghỉ ngơi phục hồi, đổi góc nhìn.",
+      "applicable_concepts": [
+        "REST",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_12_2",
+      "card_id": "major_12",
+      "visual_description": "Biểu trưng cho sự chấp nhận tạm dừng để nhìn thế giới từ chiều kích khác.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Hanged Man gợi nhắc đến nghỉ ngơi phục hồi, đổi góc nhìn.",
+      "applicable_concepts": [
+        "REST",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_13_1",
+      "card_id": "major_13",
+      "visual_description": "Bình minh ló rạng nơi chân trời phía xa khi một chu kỳ cũ khép lại.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Death gợi nhắc đến chuyển hóa, buông bớt gánh nặng.",
+      "applicable_concepts": [
+        "TRANSFORMATION",
+        "LETTING_GO"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_13_2",
+      "card_id": "major_13",
+      "visual_description": "Nhường chỗ cho mảnh đất mới sẵn sàng nảy mầm.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Death gợi nhắc đến chuyển hóa, buông bớt gánh nặng.",
+      "applicable_concepts": [
+        "TRANSFORMATION",
+        "LETTING_GO"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_14_1",
+      "card_id": "major_14",
+      "visual_description": "Thiên sứ rót dòng nước qua lại giữa hai chiếc cốc.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Temperance gợi nhắc đến hồi phục, sự sáng tỏ.",
+      "applicable_concepts": [
+        "RECOVERY",
+        "CLARITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_14_2",
+      "card_id": "major_14",
+      "visual_description": "Biểu trưng cho sự pha trộn nhịp nhàng và nghệ thuật giữ thăng bằng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Temperance gợi nhắc đến hồi phục, sự sáng tỏ.",
+      "applicable_concepts": [
+        "RECOVERY",
+        "CLARITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_15_1",
+      "card_id": "major_15",
+      "visual_description": "Hai nhân vật đứng bên sợi xích lỏng lẻo.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Devil gợi nhắc đến ranh giới lành mạnh, buông bớt gánh nặng.",
+      "applicable_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "LETTING_GO"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_15_2",
+      "card_id": "major_15",
+      "visual_description": "Nhắc nhở rằng nhiều giới hạn thực chất đến từ thói quen và nỗi sợ bên trong.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Devil gợi nhắc đến ranh giới lành mạnh, buông bớt gánh nặng.",
+      "applicable_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "LETTING_GO"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_16_lightning",
+      "card_id": "major_16",
+      "visual_description": "Tia chớp đánh thẳng vào đỉnh tháp đá cao trên vách núi.",
+      "symbolic_meaning": "Sự thật hoặc biến chuyển bất ngờ làm lộ rõ nền móng không còn bền vững.",
+      "applicable_concepts": [
+        "TRANSFORMATION",
+        "CLARITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_16_foundation",
+      "card_id": "major_16",
+      "visual_description": "Những viên gạch rơi khỏi cấu trúc cao khi mặt đất đá vẫn còn nguyên.",
+      "symbolic_meaning": "Điều sụp đổ là lớp vỏ cũ kỹ, không phải toàn bộ khả năng xây dựng lại.",
+      "applicable_concepts": [
+        "TRANSFORMATION",
+        "CLARITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_17_waters",
+      "card_id": "major_17",
+      "visual_description": "Nhân vật đổ nước đều đặn xuống cả mặt hồ và nền đất.",
+      "symbolic_meaning": "Sự cân bằng giữa nuôi dưỡng cảm xúc và giữ hành động thực tế.",
+      "applicable_concepts": [
+        "RECOVERY",
+        "TRUST"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_17_stars",
+      "card_id": "major_17",
+      "visual_description": "Bầu trời đêm với ngôi sao lớn sáng rõ ở trung tâm.",
+      "symbolic_meaning": "Điểm định hướng dịu dàng xuất hiện sau giai đoạn mịt mù hoặc căng thẳng.",
+      "applicable_concepts": [
+        "RECOVERY",
+        "TRUST"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_18_1",
+      "card_id": "major_18",
+      "visual_description": "Ánh trăng dịu chiếu xuống con đường uốn lượn giữa hai ngọn tháp.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Moon gợi nhắc đến tự vấn nội tâm, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_18_2",
+      "card_id": "major_18",
+      "visual_description": "Gợi nhắc về những vùng cảm xúc chưa hoàn toàn rõ nét.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Moon gợi nhắc đến tự vấn nội tâm, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_19_1",
+      "card_id": "major_19",
+      "visual_description": "Mặt trời tỏa nắng ấm trên bức tường đá và những đóa hướng dương.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Sun gợi nhắc đến sự sáng tỏ, hiểu chính mình.",
+      "applicable_concepts": [
+        "CLARITY",
+        "SELF_DISCOVERY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_19_2",
+      "card_id": "major_19",
+      "visual_description": "Biểu trưng cho sự minh bạch.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The Sun gợi nhắc đến sự sáng tỏ, hiểu chính mình.",
+      "applicable_concepts": [
+        "CLARITY",
+        "SELF_DISCOVERY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_20_1",
+      "card_id": "major_20",
+      "visual_description": "Âm vang đánh thức những giá trị ngủ quên.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Judgement gợi nhắc đến chuyển hóa, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "TRANSFORMATION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_20_2",
+      "card_id": "major_20",
+      "visual_description": "Mời gọi sự nhìn lại chặng đường đã qua với lòng bao dung và sự sẵn sàng đổi mới.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Judgement gợi nhắc đến chuyển hóa, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "TRANSFORMATION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_21_1",
+      "card_id": "major_21",
+      "visual_description": "Vòng nguyệt quế khép kín bao quanh nhân vật đang chuyển động nhịp nhàng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The World gợi nhắc đến khép lại trọn vẹn, cân bằng.",
+      "applicable_concepts": [
+        "COMPLETION",
+        "BALANCE"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_major_21_2",
+      "card_id": "major_21",
+      "visual_description": "Biểu trưng cho sự hoàn tất một hành trình trọn vẹn.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của The World gợi nhắc đến khép lại trọn vẹn, cân bằng.",
+      "applicable_concepts": [
+        "COMPLETION",
+        "BALANCE"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_wands_01_branch",
+      "card_id": "wands_01",
+      "visual_description": "Nhánh gỗ nảy chồi xanh vươn lên giữa ánh sáng ấm.",
+      "symbolic_meaning": "Nguồn hứng khởi sáng tạo mới cần được chăm sóc để thành hình.",
+      "applicable_concepts": [
+        "CREATIVE_SPARK",
+        "BEGINNING"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_wands_01_hand",
+      "card_id": "wands_01",
+      "visual_description": "Bàn tay nắm chắc thanh gậy giữa khoảng trời rộng.",
+      "symbolic_meaning": "Sự chủ động nắm bắt cơ hội thử nghiệm ban đầu.",
+      "applicable_concepts": [
+        "CREATIVE_SPARK",
+        "BEGINNING"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_wands_02_1",
+      "card_id": "wands_02",
+      "visual_description": "Tầm nhìn xa.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Two of Wands gợi nhắc đến khám phá, chọn điều trọng tâm.",
+      "applicable_concepts": [
+        "EXPLORATION",
+        "PRIORITIZATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_02_2",
+      "card_id": "wands_02",
+      "visual_description": "Bản đồ kế hoạch.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Two of Wands gợi nhắc đến khám phá, chọn điều trọng tâm.",
+      "applicable_concepts": [
+        "EXPLORATION",
+        "PRIORITIZATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_03_1",
+      "card_id": "wands_03",
+      "visual_description": "Bến cảng mở rộng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Three of Wands gợi nhắc đến khám phá, quản trị nguồn lực.",
+      "applicable_concepts": [
+        "EXPLORATION",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_03_2",
+      "card_id": "wands_03",
+      "visual_description": "Tầm nhìn xa.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Three of Wands gợi nhắc đến khám phá, quản trị nguồn lực.",
+      "applicable_concepts": [
+        "EXPLORATION",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_04_1",
+      "card_id": "wands_04",
+      "visual_description": "Cổng hoa ô-liu.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Four of Wands gợi nhắc đến nền tảng vững vàng, kết nối.",
+      "applicable_concepts": [
+        "STABILITY",
+        "CONNECTION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_04_2",
+      "card_id": "wands_04",
+      "visual_description": "Sân đá ấm áp.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Four of Wands gợi nhắc đến nền tảng vững vàng, kết nối.",
+      "applicable_concepts": [
+        "STABILITY",
+        "CONNECTION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_05_1",
+      "card_id": "wands_05",
+      "visual_description": "Five of Wands đan chéo.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Five of Wands gợi nhắc đến cọ xát, đối thoại rõ ràng.",
+      "applicable_concepts": [
+        "CONFLICT",
+        "COMMUNICATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_05_2",
+      "card_id": "wands_05",
+      "visual_description": "Nhiều tiếng nói cạnh tranh.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Five of Wands gợi nhắc đến cọ xát, đối thoại rõ ràng.",
+      "applicable_concepts": [
+        "CONFLICT",
+        "COMMUNICATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_06_1",
+      "card_id": "wands_06",
+      "visual_description": "Vòng nguyệt quế.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Six of Wands gợi nhắc đến ghi nhận thành quả, tin vào bản thân.",
+      "applicable_concepts": [
+        "RECOGNITION",
+        "SELF_TRUST"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_06_2",
+      "card_id": "wands_06",
+      "visual_description": "Sự ghi nhận.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Six of Wands gợi nhắc đến ghi nhận thành quả, tin vào bản thân.",
+      "applicable_concepts": [
+        "RECOGNITION",
+        "SELF_TRUST"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_07_1",
+      "card_id": "wands_07",
+      "visual_description": "Vị thế trên cao.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Seven of Wands gợi nhắc đến can đảm bước tới, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "COURAGE",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_07_2",
+      "card_id": "wands_07",
+      "visual_description": "Giữ vững cành gậy.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Seven of Wands gợi nhắc đến can đảm bước tới, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "COURAGE",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_08_flight",
+      "card_id": "wands_08",
+      "visual_description": "Tám thanh gậy bay song song chéo qua bầu trời quang đãng.",
+      "symbolic_meaning": "Chuyển động nhanh và dòng thông tin dồn dập khi vật cản tạm lùi lại.",
+      "applicable_concepts": [
+        "ADAPTABILITY",
+        "PRIORITIZATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_08_sky",
+      "card_id": "wands_08",
+      "visual_description": "Nền trời thoáng mở phía trên vùng đất xanh.",
+      "symbolic_meaning": "Sự hanh thông cần đi kèm kiểm soát hướng rơi của từng việc.",
+      "applicable_concepts": [
+        "ADAPTABILITY",
+        "PRIORITIZATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_09_1",
+      "card_id": "wands_09",
+      "visual_description": "Hàng rào gậy.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Nine of Wands gợi nhắc đến kiên nhẫn, hồi phục.",
+      "applicable_concepts": [
+        "PATIENCE",
+        "RECOVERY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_09_2",
+      "card_id": "wands_09",
+      "visual_description": "Dải băng thử thách.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Nine of Wands gợi nhắc đến kiên nhẫn, hồi phục.",
+      "applicable_concepts": [
+        "PATIENCE",
+        "RECOVERY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_10_bundle",
+      "card_id": "wands_10",
+      "visual_description": "Người mang bó mười thanh gậy nặng che khuất tầm nhìn phía trước.",
+      "symbolic_meaning": "Ôm đồm quá nhiều trách nhiệm dễ làm mờ đi hướng đi cốt lõi.",
+      "applicable_concepts": [
+        "RESPONSIBILITY",
+        "PRIORITIZATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_10_town",
+      "card_id": "wands_10",
+      "visual_description": "Mái nhà ở cuối con đường phía xa.",
+      "symbolic_meaning": "Mục tiêu đã gần nhưng cần phân bổ sức bền hợp lý để về tới nơi.",
+      "applicable_concepts": [
+        "RESPONSIBILITY",
+        "PRIORITIZATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_11_1",
+      "card_id": "wands_11",
+      "visual_description": "Chồi lá non.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Page of Wands gợi nhắc đến khám phá, tia sáng ý tưởng.",
+      "applicable_concepts": [
+        "EXPLORATION",
+        "CREATIVE_SPARK"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_11_2",
+      "card_id": "wands_11",
+      "visual_description": "Ánh nhìn tò mò.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Page of Wands gợi nhắc đến khám phá, tia sáng ý tưởng.",
+      "applicable_concepts": [
+        "EXPLORATION",
+        "CREATIVE_SPARK"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_12_1",
+      "card_id": "wands_12",
+      "visual_description": "Ngựa phi nước đại.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Knight of Wands gợi nhắc đến can đảm bước tới, quyền chủ động.",
+      "applicable_concepts": [
+        "COURAGE",
+        "PERSONAL_AGENCY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_12_2",
+      "card_id": "wands_12",
+      "visual_description": "Áo choàng đỏ thẫm.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Knight of Wands gợi nhắc đến can đảm bước tới, quyền chủ động.",
+      "applicable_concepts": [
+        "COURAGE",
+        "PERSONAL_AGENCY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_13_1",
+      "card_id": "wands_13",
+      "visual_description": "Ngai đá vững vàng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Queen of Wands gợi nhắc đến tin vào bản thân, can đảm bước tới.",
+      "applicable_concepts": [
+        "SELF_TRUST",
+        "COURAGE"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_wands_13_2",
+      "card_id": "wands_13",
+      "visual_description": "Áo choàng đỏ thẫm.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Queen of Wands gợi nhắc đến tin vào bản thân, can đảm bước tới.",
+      "applicable_concepts": [
+        "SELF_TRUST",
+        "COURAGE"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_wands_14_1",
+      "card_id": "wands_14",
+      "visual_description": "Ngai đá uy nghiêm.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của King of Wands gợi nhắc đến trách nhiệm, quyền chủ động.",
+      "applicable_concepts": [
+        "RESPONSIBILITY",
+        "PERSONAL_AGENCY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_wands_14_2",
+      "card_id": "wands_14",
+      "visual_description": "Cành gậy trưởng thành.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của King of Wands gợi nhắc đến trách nhiệm, quyền chủ động.",
+      "applicable_concepts": [
+        "RESPONSIBILITY",
+        "PERSONAL_AGENCY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_01_1",
+      "card_id": "cups_01",
+      "visual_description": "Chén thánh tràn đầy.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ace of Cups gợi nhắc đến khởi đầu mới, kết nối.",
+      "applicable_concepts": [
+        "BEGINNING",
+        "CONNECTION"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_cups_01_2",
+      "card_id": "cups_01",
+      "visual_description": "Dòng nước trong.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ace of Cups gợi nhắc đến khởi đầu mới, kết nối.",
+      "applicable_concepts": [
+        "BEGINNING",
+        "CONNECTION"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_cups_02_chalices",
+      "card_id": "cups_02",
+      "visual_description": "Hai chiếc cốc hướng về nhau ở vị trí ngang bằng.",
+      "symbolic_meaning": "Sự tôn trọng lẫn nhau và trao đổi có đi có lại.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_02_staff",
+      "card_id": "cups_02",
+      "visual_description": "Cây trượng có đôi cánh vươn lên giữa hai nhân vật.",
+      "symbolic_meaning": "Sự đồng điệu được nuôi dưỡng trên nền tảng thiện chí và bình đẳng.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_03_1",
+      "card_id": "cups_03",
+      "visual_description": "Ba chiếc cốc nâng cao.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Three of Cups gợi nhắc đến kết nối, nâng đỡ hai chiều.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_03_2",
+      "card_id": "cups_03",
+      "visual_description": "Mùa gặt chung vui.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Three of Cups gợi nhắc đến kết nối, nâng đỡ hai chiều.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_04_1",
+      "card_id": "cups_04",
+      "visual_description": "Three of Cups trước mặt.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Four of Cups gợi nhắc đến tự vấn nội tâm, kỳ vọng thực tế.",
+      "applicable_concepts": [
+        "INTROSPECTION",
+        "EXPECTATIONS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_04_2",
+      "card_id": "cups_04",
+      "visual_description": "Cốc thứ tư bị bỏ lỡ.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Four of Cups gợi nhắc đến tự vấn nội tâm, kỳ vọng thực tế.",
+      "applicable_concepts": [
+        "INTROSPECTION",
+        "EXPECTATIONS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_05_spilled",
+      "card_id": "cups_05",
+      "visual_description": "Ba chiếc cốc đổ phía trước mặt nhân vật.",
+      "symbolic_meaning": "Nỗi buồn và sự tiếc nuối chính đáng trước điều không diễn ra như kỳ vọng.",
+      "applicable_concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_05_standing",
+      "card_id": "cups_05",
+      "visual_description": "Hai chiếc cốc vẫn đứng nguyên phía sau lưng cùng cây cầu xa.",
+      "symbolic_meaning": "Những nguồn lực và điểm tựa vẫn còn hiện hữu khi bạn sẵn sàng quay lại nhìn.",
+      "applicable_concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_06_1",
+      "card_id": "cups_06",
+      "visual_description": "Hoa trắng trong cốc.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Six of Cups gợi nhắc đến kết nối, niềm tin thực tế.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "TRUST"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_06_2",
+      "card_id": "cups_06",
+      "visual_description": "Khoảng sân cũ.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Six of Cups gợi nhắc đến kết nối, niềm tin thực tế.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "TRUST"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_07_1",
+      "card_id": "cups_07",
+      "visual_description": "Bảy chiếc cốc trên mây.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Seven of Cups gợi nhắc đến bất định, kỳ vọng thực tế.",
+      "applicable_concepts": [
+        "UNCERTAINTY",
+        "EXPECTATIONS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_07_2",
+      "card_id": "cups_07",
+      "visual_description": "Nhiều viễn cảnh hấp dẫn.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Seven of Cups gợi nhắc đến bất định, kỳ vọng thực tế.",
+      "applicable_concepts": [
+        "UNCERTAINTY",
+        "EXPECTATIONS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_08_stacked",
+      "card_id": "cups_08",
+      "visual_description": "Tám chiếc cốc xếp gọn nhưng để lại một khoảng trống.",
+      "symbolic_meaning": "Cảm giác đã đầu tư nhiều nhưng bên trong vẫn còn điều chưa trọn vẹn.",
+      "applicable_concepts": [
+        "TRANSITION",
+        "LETTING_GO"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_08_path",
+      "card_id": "cups_08",
+      "visual_description": "Nhân vật rời đi về phía dãy núi cao dưới ánh trăng.",
+      "symbolic_meaning": "Quyết định tìm ý nghĩa chân thật hơn dù đường phía trước chưa rõ hết.",
+      "applicable_concepts": [
+        "TRANSITION",
+        "LETTING_GO"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_09_1",
+      "card_id": "cups_09",
+      "visual_description": "Chín chiếc cốc xếp đều.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Nine of Cups gợi nhắc đến chấp nhận dịu dàng, ghi nhận thành quả.",
+      "applicable_concepts": [
+        "ACCEPTANCE",
+        "RECOGNITION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_09_2",
+      "card_id": "cups_09",
+      "visual_description": "Tư thế thư thái.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Nine of Cups gợi nhắc đến chấp nhận dịu dàng, ghi nhận thành quả.",
+      "applicable_concepts": [
+        "ACCEPTANCE",
+        "RECOGNITION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_10_1",
+      "card_id": "cups_10",
+      "visual_description": "Vòng cung Ten of Cups.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ten of Cups gợi nhắc đến kết nối, nâng đỡ hai chiều.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_10_2",
+      "card_id": "cups_10",
+      "visual_description": "Mái ấm bên sông.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ten of Cups gợi nhắc đến kết nối, nâng đỡ hai chiều.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_11_1",
+      "card_id": "cups_11",
+      "visual_description": "Chén cầm tay.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Page of Cups gợi nhắc đến nhận diện cảm xúc, tia sáng ý tưởng.",
+      "applicable_concepts": [
+        "EMOTIONAL_AWARENESS",
+        "CREATIVE_SPARK"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_11_2",
+      "card_id": "cups_11",
+      "visual_description": "Nét mặt tò mò dịu dàng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Page of Cups gợi nhắc đến nhận diện cảm xúc, tia sáng ý tưởng.",
+      "applicable_concepts": [
+        "EMOTIONAL_AWARENESS",
+        "CREATIVE_SPARK"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_12_1",
+      "card_id": "cups_12",
+      "visual_description": "Ngựa trắng bước chậm.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Knight of Cups gợi nhắc đến kết nối, mở lòng chân thật.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "VULNERABILITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_12_2",
+      "card_id": "cups_12",
+      "visual_description": "Áo choàng thanh nhã.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Knight of Cups gợi nhắc đến kết nối, mở lòng chân thật.",
+      "applicable_concepts": [
+        "CONNECTION",
+        "VULNERABILITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_13_1",
+      "card_id": "cups_13",
+      "visual_description": "Chén bạc tinh xảo.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Queen of Cups gợi nhắc đến nhận diện cảm xúc, kết nối.",
+      "applicable_concepts": [
+        "EMOTIONAL_AWARENESS",
+        "CONNECTION"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_cups_13_2",
+      "card_id": "cups_13",
+      "visual_description": "Hồ nước tĩnh.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Queen of Cups gợi nhắc đến nhận diện cảm xúc, kết nối.",
+      "applicable_concepts": [
+        "EMOTIONAL_AWARENESS",
+        "CONNECTION"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_cups_14_1",
+      "card_id": "cups_14",
+      "visual_description": "Ngai vững trên mặt nước.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của King of Cups gợi nhắc đến nhận diện cảm xúc, nền tảng vững vàng.",
+      "applicable_concepts": [
+        "EMOTIONAL_AWARENESS",
+        "STABILITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_cups_14_2",
+      "card_id": "cups_14",
+      "visual_description": "Chén giữ thăng bằng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của King of Cups gợi nhắc đến nhận diện cảm xúc, nền tảng vững vàng.",
+      "applicable_concepts": [
+        "EMOTIONAL_AWARENESS",
+        "STABILITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_01_1",
+      "card_id": "swords_01",
+      "visual_description": "Lưỡi kiếm thẳng đứng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ace of Swords gợi nhắc đến sự sáng tỏ, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_swords_01_2",
+      "card_id": "swords_01",
+      "visual_description": "Vòng nguyệt quế.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ace of Swords gợi nhắc đến sự sáng tỏ, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_swords_02_1",
+      "card_id": "swords_02",
+      "visual_description": "Two of Swords bắt chéo.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Two of Swords gợi nhắc đến bất định, giằng co nội tâm.",
+      "applicable_concepts": [
+        "UNCERTAINTY",
+        "INNER_CONFLICT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_02_2",
+      "card_id": "swords_02",
+      "visual_description": "Dải băng che mắt.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Two of Swords gợi nhắc đến bất định, giằng co nội tâm.",
+      "applicable_concepts": [
+        "UNCERTAINTY",
+        "INNER_CONFLICT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_03_heart",
+      "card_id": "swords_03",
+      "visual_description": "Ba thanh kiếm xuyên qua biểu tượng trái tim giữa màn mưa.",
+      "symbolic_meaning": "Cảm giác tổn thương rõ rệt khi sự thật hoặc lời nói chạm vào điều nhạy cảm.",
+      "applicable_concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_03_rain",
+      "card_id": "swords_03",
+      "visual_description": "Những đám mây xám và cơn mưa đều phía sau.",
+      "symbolic_meaning": "Cơn buồn cần được giải tỏa tự nhiên trước khi trời sáng dần.",
+      "applicable_concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_04_1",
+      "card_id": "swords_04",
+      "visual_description": "Nhà nguyện tĩnh lặng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Four of Swords gợi nhắc đến nghỉ ngơi phục hồi, hồi phục.",
+      "applicable_concepts": [
+        "REST",
+        "RECOVERY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_04_2",
+      "card_id": "swords_04",
+      "visual_description": "Tư thế nghỉ ngơi.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Four of Swords gợi nhắc đến nghỉ ngơi phục hồi, hồi phục.",
+      "applicable_concepts": [
+        "REST",
+        "RECOVERY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_05_1",
+      "card_id": "swords_05",
+      "visual_description": "Kiếm thu về.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Five of Swords gợi nhắc đến cọ xát, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "CONFLICT",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_05_2",
+      "card_id": "swords_05",
+      "visual_description": "Người quay lưng đi.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Five of Swords gợi nhắc đến cọ xát, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "CONFLICT",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_06_1",
+      "card_id": "swords_06",
+      "visual_description": "Con thuyền qua sông.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Six of Swords gợi nhắc đến ngưỡng chuyển tiếp, hồi phục.",
+      "applicable_concepts": [
+        "TRANSITION",
+        "RECOVERY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_06_2",
+      "card_id": "swords_06",
+      "visual_description": "Sóng lặng phía trước.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Six of Swords gợi nhắc đến ngưỡng chuyển tiếp, hồi phục.",
+      "applicable_concepts": [
+        "TRANSITION",
+        "RECOVERY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_07_1",
+      "card_id": "swords_07",
+      "visual_description": "Five of Swords mang đi.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Seven of Swords gợi nhắc đến nhất quán giá trị, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "INTEGRITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_07_2",
+      "card_id": "swords_07",
+      "visual_description": "Bước chân lén lút.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Seven of Swords gợi nhắc đến nhất quán giá trị, ranh giới lành mạnh.",
+      "applicable_concepts": [
+        "INTEGRITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_08_1",
+      "card_id": "swords_08",
+      "visual_description": "Vòng kiếm hở.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Eight of Swords gợi nhắc đến bất định, giằng co nội tâm.",
+      "applicable_concepts": [
+        "UNCERTAINTY",
+        "INNER_CONFLICT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_08_2",
+      "card_id": "swords_08",
+      "visual_description": "Dải băng che mắt.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Eight of Swords gợi nhắc đến bất định, giằng co nội tâm.",
+      "applicable_concepts": [
+        "UNCERTAINTY",
+        "INNER_CONFLICT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_09_swords",
+      "card_id": "swords_09",
+      "visual_description": "Chín thanh kiếm xếp song song trên nền tường tối.",
+      "symbolic_meaning": "Vòng lặp suy nghĩ dồn dập khiến nỗi lo trở nên lớn hơn thực tế.",
+      "applicable_concepts": [
+        "UNCERTAINTY",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_09_blanket",
+      "card_id": "swords_09",
+      "visual_description": "Tấm chăn nhiều họa tiết ấm áp phủ quanh người ngồi.",
+      "symbolic_meaning": "Cơ thể vẫn đang ở trong không gian có thể nương tựa dù tâm trí bất an.",
+      "applicable_concepts": [
+        "UNCERTAINTY",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_10_1",
+      "card_id": "swords_10",
+      "visual_description": "Điểm kết thúc.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ten of Swords gợi nhắc đến khép lại trọn vẹn, hồi phục.",
+      "applicable_concepts": [
+        "COMPLETION",
+        "RECOVERY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_10_2",
+      "card_id": "swords_10",
+      "visual_description": "Đường chân trời hửng sáng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ten of Swords gợi nhắc đến khép lại trọn vẹn, hồi phục.",
+      "applicable_concepts": [
+        "COMPLETION",
+        "RECOVERY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_11_1",
+      "card_id": "swords_11",
+      "visual_description": "Gò đất gió thổi.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Page of Swords gợi nhắc đến sự sáng tỏ, khám phá.",
+      "applicable_concepts": [
+        "CLARITY",
+        "EXPLORATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_11_2",
+      "card_id": "swords_11",
+      "visual_description": "Kiếm hướng cao.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Page of Swords gợi nhắc đến sự sáng tỏ, khám phá.",
+      "applicable_concepts": [
+        "CLARITY",
+        "EXPLORATION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_12_1",
+      "card_id": "swords_12",
+      "visual_description": "Ngựa lao giữa gió.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Knight of Swords gợi nhắc đến can đảm bước tới, sự sáng tỏ.",
+      "applicable_concepts": [
+        "COURAGE",
+        "CLARITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_12_2",
+      "card_id": "swords_12",
+      "visual_description": "Kiếm hướng thẳng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Knight of Swords gợi nhắc đến can đảm bước tới, sự sáng tỏ.",
+      "applicable_concepts": [
+        "COURAGE",
+        "CLARITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_13_sword",
+      "card_id": "swords_13",
+      "visual_description": "Thanh kiếm thẳng đứng giơ cao giữa nền trời sáng.",
+      "symbolic_meaning": "Khả năng suy xét mạch lạc và giữ nguyên tắc công bằng.",
+      "applicable_concepts": [
+        "CLARITY",
+        "BOUNDARIES"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_13_hand",
+      "card_id": "swords_13",
+      "visual_description": "Bàn tay còn lại mở ra như mời đối thoại.",
+      "symbolic_meaning": "Sự thẳng thắn vẫn đi kèm tinh thần lắng nghe khi có ranh giới rõ ràng.",
+      "applicable_concepts": [
+        "CLARITY",
+        "BOUNDARIES"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_14_1",
+      "card_id": "swords_14",
+      "visual_description": "Ngai đá uy nghiêm.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của King of Swords gợi nhắc đến sự sáng tỏ, nhất quán giá trị.",
+      "applicable_concepts": [
+        "CLARITY",
+        "INTEGRITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_swords_14_2",
+      "card_id": "swords_14",
+      "visual_description": "Thanh kiếm công tâm.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của King of Swords gợi nhắc đến sự sáng tỏ, nhất quán giá trị.",
+      "applicable_concepts": [
+        "CLARITY",
+        "INTEGRITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_01_1",
+      "card_id": "pentacles_01",
+      "visual_description": "Đồng tiền chạm khắc.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ace of Pentacles gợi nhắc đến khởi đầu mới, nền tảng vững vàng.",
+      "applicable_concepts": [
+        "BEGINNING",
+        "STABILITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_pentacles_01_2",
+      "card_id": "pentacles_01",
+      "visual_description": "Khu vườn tường đá.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ace of Pentacles gợi nhắc đến khởi đầu mới, nền tảng vững vàng.",
+      "applicable_concepts": [
+        "BEGINNING",
+        "STABILITY"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_pentacles_02_1",
+      "card_id": "pentacles_02",
+      "visual_description": "Hai đồng tiền cân đối.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Two of Pentacles gợi nhắc đến cân bằng, linh hoạt thích nghi.",
+      "applicable_concepts": [
+        "BALANCE",
+        "ADAPTABILITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_02_2",
+      "card_id": "pentacles_02",
+      "visual_description": "Dải băng vô cực.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Two of Pentacles gợi nhắc đến cân bằng, linh hoạt thích nghi.",
+      "applicable_concepts": [
+        "BALANCE",
+        "ADAPTABILITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_03_1",
+      "card_id": "pentacles_03",
+      "visual_description": "Ba người cộng tác.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Three of Pentacles gợi nhắc đến nâng đỡ hai chiều, nhịp đều đặn.",
+      "applicable_concepts": [
+        "MUTUAL_SUPPORT",
+        "CONSISTENCY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_03_2",
+      "card_id": "pentacles_03",
+      "visual_description": "Mái vòm chạm khắc.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Three of Pentacles gợi nhắc đến nâng đỡ hai chiều, nhịp đều đặn.",
+      "applicable_concepts": [
+        "MUTUAL_SUPPORT",
+        "CONSISTENCY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_04_1",
+      "card_id": "pentacles_04",
+      "visual_description": "Bốn đồng tiền giữ chặt.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Four of Pentacles gợi nhắc đến nền tảng vững vàng, quản trị nguồn lực.",
+      "applicable_concepts": [
+        "STABILITY",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_04_2",
+      "card_id": "pentacles_04",
+      "visual_description": "Tư thế khép kín.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Four of Pentacles gợi nhắc đến nền tảng vững vàng, quản trị nguồn lực.",
+      "applicable_concepts": [
+        "STABILITY",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_05_snow",
+      "card_id": "pentacles_05",
+      "visual_description": "Hai người đi giữa trời tuyết lạnh bên ngoài bức tường đá.",
+      "symbolic_meaning": "Cảm giác thiếu thốn hoặc cô lập tạm thời trong giai đoạn khó khăn.",
+      "applicable_concepts": [
+        "MUTUAL_SUPPORT",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_05_window",
+      "card_id": "pentacles_05",
+      "visual_description": "Khung cửa kính sáng ấm phía trên cao.",
+      "symbolic_meaning": "Sự hỗ trợ vẫn tồn tại gần hơn bạn nghĩ nếu chịu ngẩng lên tìm kiếm.",
+      "applicable_concepts": [
+        "MUTUAL_SUPPORT",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_06_1",
+      "card_id": "pentacles_06",
+      "visual_description": "Chiếc cân đồng.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Six of Pentacles gợi nhắc đến nâng đỡ hai chiều, cân bằng.",
+      "applicable_concepts": [
+        "MUTUAL_SUPPORT",
+        "BALANCE"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_06_2",
+      "card_id": "pentacles_06",
+      "visual_description": "Bàn tay chia sẻ.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Six of Pentacles gợi nhắc đến nâng đỡ hai chiều, cân bằng.",
+      "applicable_concepts": [
+        "MUTUAL_SUPPORT",
+        "BALANCE"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_07_1",
+      "card_id": "pentacles_07",
+      "visual_description": "Giàn cây Seven of Pentacles.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Seven of Pentacles gợi nhắc đến kiên nhẫn, đổi góc nhìn.",
+      "applicable_concepts": [
+        "PATIENCE",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_07_2",
+      "card_id": "pentacles_07",
+      "visual_description": "Khoảng dừng đánh giá.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Seven of Pentacles gợi nhắc đến kiên nhẫn, đổi góc nhìn.",
+      "applicable_concepts": [
+        "PATIENCE",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_08_craft",
+      "card_id": "pentacles_08",
+      "visual_description": "Người thợ cúi đầu chăm chú chạm khắc từng đồng tiền đều đặn.",
+      "symbolic_meaning": "Sự tiến bộ bền bỉ qua thực hành có chủ đích từng chi tiết nhỏ.",
+      "applicable_concepts": [
+        "DISCIPLINE",
+        "CONSISTENCY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_08_wall",
+      "card_id": "pentacles_08",
+      "visual_description": "Các đồng tiền đã hoàn thiện treo gọn trên vách đá phía sau.",
+      "symbolic_meaning": "Kết quả tích lũy dần trở thành bằng chứng cụ thể cho năng lực.",
+      "applicable_concepts": [
+        "DISCIPLINE",
+        "CONSISTENCY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_09_garden",
+      "card_id": "pentacles_09",
+      "visual_description": "Khu vườn trĩu quả được chăm chút kỹ lưỡng quanh nhân vật.",
+      "symbolic_meaning": "Thành quả độc lập được gây dựng qua thời gian và sự kỷ luật.",
+      "applicable_concepts": [
+        "INDEPENDENCE",
+        "RECOGNITION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_09_bird",
+      "card_id": "pentacles_09",
+      "visual_description": "Chú chim đậu điềm tĩnh trên bàn tay có găng bảo vệ.",
+      "symbolic_meaning": "Sự tự chủ đi đôi với khả năng tận hưởng bình yên một cách vững chãi.",
+      "applicable_concepts": [
+        "INDEPENDENCE",
+        "RECOGNITION"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_10_1",
+      "card_id": "pentacles_10",
+      "visual_description": "Cổng vòm gia tộc.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ten of Pentacles gợi nhắc đến nền tảng vững vàng, trách nhiệm.",
+      "applicable_concepts": [
+        "STABILITY",
+        "RESPONSIBILITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_10_2",
+      "card_id": "pentacles_10",
+      "visual_description": "Mười đồng tiền.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Ten of Pentacles gợi nhắc đến nền tảng vững vàng, trách nhiệm.",
+      "applicable_concepts": [
+        "STABILITY",
+        "RESPONSIBILITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_11_1",
+      "card_id": "pentacles_11",
+      "visual_description": "Đồng tiền trên tay.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Page of Pentacles gợi nhắc đến khám phá, kỷ luật nhẹ nhàng.",
+      "applicable_concepts": [
+        "EXPLORATION",
+        "DISCIPLINE"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_11_2",
+      "card_id": "pentacles_11",
+      "visual_description": "Cánh đồng xanh.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Page of Pentacles gợi nhắc đến khám phá, kỷ luật nhẹ nhàng.",
+      "applicable_concepts": [
+        "EXPLORATION",
+        "DISCIPLINE"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_12_1",
+      "card_id": "pentacles_12",
+      "visual_description": "Ngựa đứng vững.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Knight of Pentacles gợi nhắc đến nhịp đều đặn, kỷ luật nhẹ nhàng.",
+      "applicable_concepts": [
+        "CONSISTENCY",
+        "DISCIPLINE"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_12_2",
+      "card_id": "pentacles_12",
+      "visual_description": "Ruộng cày thẳng tắp.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Knight of Pentacles gợi nhắc đến nhịp đều đặn, kỷ luật nhẹ nhàng.",
+      "applicable_concepts": [
+        "CONSISTENCY",
+        "DISCIPLINE"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_13_1",
+      "card_id": "pentacles_13",
+      "visual_description": "Tán ô-liu sai quả.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Queen of Pentacles gợi nhắc đến nâng đỡ hai chiều, neo giữ thực tế.",
+      "applicable_concepts": [
+        "MUTUAL_SUPPORT",
+        "GROUNDING"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_pentacles_13_2",
+      "card_id": "pentacles_13",
+      "visual_description": "Hai tay nâng đồng tiền.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của Queen of Pentacles gợi nhắc đến nâng đỡ hai chiều, neo giữ thực tế.",
+      "applicable_concepts": [
+        "MUTUAL_SUPPORT",
+        "GROUNDING"
+      ],
+      "source_reference": "CARTAVIA Renaissance Deck V1 (Approved)",
+      "artwork_version": "APPROVED_CARTAVIA_ARTWORK_V1"
+    },
+    {
+      "symbol_id": "sym_pentacles_14_1",
+      "card_id": "pentacles_14",
+      "visual_description": "Ngai đá vững chãi.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của King of Pentacles gợi nhắc đến nền tảng vững vàng, trách nhiệm.",
+      "applicable_concepts": [
+        "STABILITY",
+        "RESPONSIBILITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    },
+    {
+      "symbol_id": "sym_pentacles_14_2",
+      "card_id": "pentacles_14",
+      "visual_description": "Vườn nho sum suê.",
+      "symbolic_meaning": "Hình ảnh biểu tượng của King of Pentacles gợi nhắc đến nền tảng vững vàng, trách nhiệm.",
+      "applicable_concepts": [
+        "STABILITY",
+        "RESPONSIBILITY"
+      ],
+      "source_reference": "Traditional Rider-Waite-Smith Symbolic Reference (Artwork Pending)",
+      "artwork_version": "TRADITIONAL_RWS_REFERENCE"
+    }
+  ]
+}

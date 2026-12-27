@@ -6,37 +6,37 @@
 - **Upright variants:** 78/78 | **Reversed variants:** 78/78
 - **Controlled Concepts:** 48
 - **Knowledge Graph Upright / Reversed:** 78/78 | 78/78
-- **Explicit Card Relationships:** 16
-- **Spreads:** 4 | **Scenarios:** 19 | **Intents:** 7 | **Emotions:** 8
-- **Narrative Fragments:** 10
-- **Reflection Prompts:** 6
-- **Suggested Actions:** 6
-- **Transitions:** 11
+- **Explicit Card Relationships:** 72
+- **Spreads:** 5 | **Scenarios:** 19 | **Intents:** 7 | **Emotions:** 8
+- **Narrative Fragments:** 196
+- **Reflection Prompts:** 62
+- **Suggested Actions:** 90
+- **Transitions:** 56
 
 ## 2. Coverage theo ReadingFocus
 
 | ReadingFocus | Fragments | Reflection Prompts | Suggested Actions |
 |---|---:|---:|---:|
-| `GENERAL` | 8 | 3 | 4 |
-| `LOVE` | 5 | 2 | 2 |
-| `CAREER` | 7 | 4 | 4 |
-| `FAMILY` | 4 | 2 | 2 |
-| `PERSONAL_GROWTH` | 4 | 2 | 3 |
+| `GENERAL` | 180 | 21 | 18 |
+| `LOVE` | 175 | 18 | 28 |
+| `CAREER` | 179 | 23 | 30 |
+| `FAMILY` | 174 | 13 | 23 |
+| `PERSONAL_GROWTH` | 176 | 16 | 25 |
 
 ## 3. Coverage theo Spread Position (Fragments)
 
 | Position | Fragments |
 |---|---:|
-| `ADVICE` | 7 |
-| `CHALLENGE` | 2 |
-| `FUTURE` | 4 |
-| `PAST` | 2 |
-| `PRESENT` | 7 |
+| `ADVICE` | 180 |
+| `CHALLENGE` | 90 |
+| `FUTURE` | 15 |
+| `PAST` | 7 |
+| `PRESENT` | 103 |
 
 ## 4. Coverage theo Intent & Scenario (Fragments)
 
 - **Intents có fragment trực tiếp:** 7/7
-- **Scenarios có fragment trực tiếp:** 12/19
+- **Scenarios có fragment trực tiếp:** 15/19
 - **Emotions có fragment trực tiếp:** 0/8
 
 ## 5. Kiểm tra Chất lượng & Trùng lặp

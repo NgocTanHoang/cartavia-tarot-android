@@ -1,0 +1,4562 @@
+{
+  "gate": "G4.10.3",
+  "total_cards_inspected": 78,
+  "total_cards_corrected": 78,
+  "minor_cards_corrected": 56,
+  "major_cards_corrected": 22,
+  "orientation_entries_corrected": 113,
+  "kg_card_concept_mappings_updated": 63,
+  "card_corrections": [
+    {
+      "card_id": "major_00",
+      "name_en": "The Fool",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng air.",
+          "after": "Tạm rời màn hình và hít thở sâu đều đặn giúp đầu óc giữ được sự minh mẫn, bớt căng thẳng suy nghĩ."
+        },
+        {
+          "field": "position_nuances.present",
+          "before": "Tâm thế hiện tại đang soi chiếu rõ chủ đề khởi đầu mới và do dự.",
+          "after": "Tâm thế hiện tại đang mở ra tinh thần khởi đầu mới và sự tò mò trải nghiệm."
+        }
+      ]
+    },
+    {
+      "card_id": "major_01",
+      "name_en": "The Magician",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng air.",
+          "after": "Tạm rời màn hình và hít thở sâu đều đặn giúp đầu óc giữ được sự minh mẫn, bớt căng thẳng suy nghĩ."
+        }
+      ]
+    },
+    {
+      "card_id": "major_02",
+      "name_en": "The High Priestess",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng water.",
+          "after": "Duy trì giấc ngủ êm và khoảng lặng thư giãn giúp điều hòa cảm xúc nhạy bén một cách nhẹ nhàng."
+        }
+      ]
+    },
+    {
+      "card_id": "major_03",
+      "name_en": "The Empress",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng earth.",
+          "after": "Chăm sóc bữa ăn ấm áp, giấc ngủ đúng giờ và vận động nhẹ giúp cơ thể giữ nền tảng vững vàng."
+        }
+      ]
+    },
+    {
+      "card_id": "major_04",
+      "name_en": "The Emperor",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng fire.",
+          "after": "Giữ nhịp nghỉ ngơi và vận động điều độ giúp cân bằng sự hăng hái tự nhiên với sức bền lâu dài."
+        }
+      ]
+    },
+    {
+      "card_id": "major_05",
+      "name_en": "The Hierophant",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng earth.",
+          "after": "Chăm sóc bữa ăn ấm áp, giấc ngủ đúng giờ và vận động nhẹ giúp cơ thể giữ nền tảng vững vàng."
+        }
+      ]
+    },
+    {
+      "card_id": "major_06",
+      "name_en": "The Lovers",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng air.",
+          "after": "Tạm rời màn hình và hít thở sâu đều đặn giúp đầu óc giữ được sự minh mẫn, bớt căng thẳng suy nghĩ."
+        }
+      ]
+    },
+    {
+      "card_id": "major_07",
+      "name_en": "The Chariot",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng water.",
+          "after": "Duy trì giấc ngủ êm và khoảng lặng thư giãn giúp điều hòa cảm xúc nhạy bén một cách nhẹ nhàng."
+        }
+      ]
+    },
+    {
+      "card_id": "major_08",
+      "name_en": "Strength",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng fire.",
+          "after": "Giữ nhịp nghỉ ngơi và vận động điều độ giúp cân bằng sự hăng hái tự nhiên với sức bền lâu dài."
+        }
+      ]
+    },
+    {
+      "card_id": "major_09",
+      "name_en": "The Hermit",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng earth.",
+          "after": "Chăm sóc bữa ăn ấm áp, giấc ngủ đúng giờ và vận động nhẹ giúp cơ thể giữ nền tảng vững vàng."
+        },
+        {
+          "field": "upright.love",
+          "before": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảng thời gian quý giá để ở một mình, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong giữa hai người.",
+          "after": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảng thời gian quý giá để mỗi người lắng nghe, chắt lọc trải nghiệm và tìm thấy câu trả lời từ bên trong."
+        },
+        {
+          "field": "position_nuances.present",
+          "before": "Tâm thế hiện tại đang soi chiếu rõ chủ đề chiêm nghiệm và cô lập.",
+          "after": "Tâm thế hiện tại đang soi chiếu nhu cầu lắng lại chiêm nghiệm và tự đối thoại bình tĩnh."
+        }
+      ]
+    },
+    {
+      "card_id": "major_10",
+      "name_en": "Wheel of Fortune",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng fire.",
+          "after": "Giữ nhịp nghỉ ngơi và vận động điều độ giúp cân bằng sự hăng hái tự nhiên với sức bền lâu dài."
+        }
+      ]
+    },
+    {
+      "card_id": "major_11",
+      "name_en": "Justice",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng air.",
+          "after": "Tạm rời màn hình và hít thở sâu đều đặn giúp đầu óc giữ được sự minh mẫn, bớt căng thẳng suy nghĩ."
+        }
+      ]
+    },
+    {
+      "card_id": "major_12",
+      "name_en": "The Hanged Man",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng water.",
+          "after": "Duy trì giấc ngủ êm và khoảng lặng thư giãn giúp điều hòa cảm xúc nhạy bén một cách nhẹ nhàng."
+        }
+      ]
+    },
+    {
+      "card_id": "major_13",
+      "name_en": "Death",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng water.",
+          "after": "Duy trì giấc ngủ êm và khoảng lặng thư giãn giúp điều hòa cảm xúc nhạy bén một cách nhẹ nhàng."
+        }
+      ]
+    },
+    {
+      "card_id": "major_14",
+      "name_en": "Temperance",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng fire.",
+          "after": "Giữ nhịp nghỉ ngơi và vận động điều độ giúp cân bằng sự hăng hái tự nhiên với sức bền lâu dài."
+        }
+      ]
+    },
+    {
+      "card_id": "major_15",
+      "name_en": "The Devil",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng earth.",
+          "after": "Chăm sóc bữa ăn ấm áp, giấc ngủ đúng giờ và vận động nhẹ giúp cơ thể giữ nền tảng vững vàng."
+        }
+      ]
+    },
+    {
+      "card_id": "major_16",
+      "name_en": "The Tower",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng fire.",
+          "after": "Giữ nhịp nghỉ ngơi và vận động điều độ giúp cân bằng sự hăng hái tự nhiên với sức bền lâu dài."
+        }
+      ]
+    },
+    {
+      "card_id": "major_17",
+      "name_en": "The Star",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng air.",
+          "after": "Tạm rời màn hình và hít thở sâu đều đặn giúp đầu óc giữ được sự minh mẫn, bớt căng thẳng suy nghĩ."
+        }
+      ]
+    },
+    {
+      "card_id": "major_18",
+      "name_en": "The Moon",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng water.",
+          "after": "Duy trì giấc ngủ êm và khoảng lặng thư giãn giúp điều hòa cảm xúc nhạy bén một cách nhẹ nhàng."
+        }
+      ]
+    },
+    {
+      "card_id": "major_19",
+      "name_en": "The Sun",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng fire.",
+          "after": "Giữ nhịp nghỉ ngơi và vận động điều độ giúp cân bằng sự hăng hái tự nhiên với sức bền lâu dài."
+        }
+      ]
+    },
+    {
+      "card_id": "major_20",
+      "name_en": "Judgement",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng fire.",
+          "after": "Giữ nhịp nghỉ ngơi và vận động điều độ giúp cân bằng sự hăng hái tự nhiên với sức bền lâu dài."
+        }
+      ]
+    },
+    {
+      "card_id": "major_21",
+      "name_en": "The World",
+      "arcana": "MAJOR",
+      "change_type": "TARGETED_SEMANTIC_AND_PHRASING_FIX",
+      "changes": [
+        {
+          "field": "domains.wellbeing",
+          "before": "Về sức khỏe tinh thần, hãy giữ nhịp nghỉ ngơi đều đặn để cân bằng năng lượng earth.",
+          "after": "Chăm sóc bữa ăn ấm áp, giấc ngủ đúng giờ và vận động nhẹ giúp cơ thể giữ nền tảng vững vàng."
+        }
+      ]
+    },
+    {
+      "card_id": "wands_01",
+      "name_en": "Ace of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Hạt giống khởi nguyên",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Át Gậy khắc họa sự khơi mở tinh khôi của động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Át Gậy phản ánh cảm giác ngập ngừng trước hạt giống mới của động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Cảm hứng mới",
+            "Sáng kiến",
+            "Động lực",
+            "Khởi phát"
+          ],
+          "reversed": [
+            "Chững nhịp",
+            "Thiếu định hướng",
+            "Trì hoãn ý tưởng"
+          ]
+        },
+        "upright_general": "Một tia sáng cảm hứng và động lực mới đang nhen nhóm, mời bạn chuyển ý tưởng thành một bước thử nghiệm cụ thể thay vì giữ mãi trên giấy.",
+        "reversed_general": "Cảm hứng có dấu hiệu chững lại hoặc phân tán trước khi kịp thành hình; tạm dừng để làm rõ mục tiêu cốt lõi thay vì ép mình chạy theo quá nhiều ý.",
+        "present_nuance": "Một tia cảm hứng mới đang có mặt, sẵn sàng cho phép thử thực tế đầu tiên."
+      }
+    },
+    {
+      "card_id": "wands_02",
+      "name_en": "Two of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Điểm cân bằng hai chiều",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hai Gậy khắc họa sự lựa chọn và đối thoại nhịp nhàng trong động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hai Gậy phản ánh sự phân vân kéo dài giữa hai phương án về động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Hoạch định",
+            "Tầm nhìn rộng",
+            "Cân nhắc lựa chọn",
+            "Chuẩn bị"
+          ],
+          "reversed": [
+            "Ngại bước ra",
+            "Do dự kế hoạch",
+            "Thiếu phương án dự phòng"
+          ]
+        },
+        "upright_general": "Bạn đang đứng ở điểm thuận lợi để nhìn bao quát bức tranh lớn và cân nhắc bước mở rộng tiếp theo dựa trên sự chuẩn bị thực tế.",
+        "reversed_general": "Nỗi ngại rủi ro hoặc kế hoạch chưa đủ rõ ràng đang khiến bạn do dự trước ngã rẽ; thu nhỏ phạm vi thử nghiệm sẽ bớt áp lực hơn.",
+        "present_nuance": "Đây là giai đoạn cân nhắc phương án và phác thảo lộ trình rõ ràng."
+      }
+    },
+    {
+      "card_id": "wands_03",
+      "name_en": "Three of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Sự mở rộng hợp tác",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Ba Gậy khắc họa những bước phát triển đầu tiên và sự cộng hưởng trong động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Ba Gậy phản ánh nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Mở rộng tầm nhìn",
+            "Tiên liệu",
+            "Phối hợp đối tác",
+            "Chuẩn bị"
+          ],
+          "reversed": [
+            "Chậm tiến độ",
+            "Lệch nhịp phối hợp",
+            "Kỳ vọng nóng vội"
+          ]
+        },
+        "upright_general": "Những bước chuẩn bị ban đầu đã đi vào quỹ đạo, mở ra tầm nhìn rộng hơn và cơ hội phối hợp với những nguồn lực bên ngoài.",
+        "reversed_general": "Tiến độ có thể chậm hơn dự kiến hoặc khâu phối hợp gặp trục trặc nhỏ; dùng khoảng chờ này để gia cố quy trình thay vì nôn nóng.",
+        "present_nuance": "Tầm nhìn đang hướng ra xa với nhu cầu phối hợp và đón phản hồi mới."
+      }
+    },
+    {
+      "card_id": "wands_04",
+      "name_en": "Four of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Nền tảng ổn định",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Bốn Gậy khắc họa khoảng nghỉ vững vàng giúp củng cố động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Bốn Gậy phản ánh sự trì trệ hoặc bám giữ vùng an toàn quanh động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": 0.1
+        },
+        "keywords": {
+          "upright": [
+            "Ổn định",
+            "Ăn mừng cột mốc",
+            "Hòa hợp",
+            "Điểm tựa"
+          ],
+          "reversed": [
+            "Chưa trọn vẹn",
+            "Thiếu gắn kết",
+            "Ổn định bề mặt"
+          ]
+        },
+        "upright_general": "Một cột mốc ổn định hoặc khoảnh khắc hài hòa rất đáng được ghi nhận; dừng lại một nhịp để trân trọng những gì đã xây được sẽ tiếp sức cho chặng tiếp theo.",
+        "reversed_general": "Sự ổn định bên ngoài có thể đang che đi một chút hụt hẫng hoặc cảm giác chưa thực sự kết nối bên trong; một cuộc trò chuyện cởi mở sẽ làm rõ hơn.",
+        "present_nuance": "Không gian hiện tại mang sắc thái an toàn, ghi nhận và kết nối."
+      }
+    },
+    {
+      "card_id": "wands_05",
+      "name_en": "Five of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": -0.4,
+          "reversed": 0.1
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Những va chạm thử thách",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Năm Gậy khắc họa trạng thái cọ xát hoặc mất cân bằng tạm thời ở động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Năm Gậy phản ánh dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.3,
+          "reversed": 0.1
+        },
+        "keywords": {
+          "upright": [
+            "Va chạm quan điểm",
+            "Cạnh tranh",
+            "Ồn ào",
+            "Cọ xát"
+          ],
+          "reversed": [
+            "Né tránh xung đột",
+            "Hạ nhiệt tranh cãi",
+            "Căng thẳng ngầm"
+          ]
+        },
+        "upright_general": "Sự khác biệt về quan điểm hoặc cạnh tranh đang tạo ra bầu không khí ồn ào, đòi hỏi bạn giữ bình tĩnh để tách phần góp ý hữu ích khỏi tranh luận vô ích.",
+        "reversed_general": "Xu hướng né tránh va chạm có thể giúp giữ yên tĩnh bề mặt, nhưng căng thẳng ngầm vẫn tồn tại nếu vấn đề cốt lõi chưa được đặt lên bàn.",
+        "present_nuance": "Những va chạm về góc nhìn đang đòi hỏi sự điều phối bình tĩnh."
+      }
+    },
+    {
+      "card_id": "wands_06",
+      "name_en": "Six of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Sự trao nhận hài hòa",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Sáu Gậy khắc họa dòng chảy thuận lợi, ghi nhận và sẻ chia trong động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Sáu Gậy phản ánh kỳ vọng chưa cân xứng khi trao và nhận trong động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Ghi nhận",
+            "Thành tựu",
+            "Tự tin",
+            "Tín nhiệm"
+          ],
+          "reversed": [
+            "Nghi ngờ bản thân",
+            "Quá phụ thuộc khen ngợi",
+            "Chậm ghi nhận"
+          ]
+        },
+        "upright_general": "Những nỗ lực bền bỉ của bạn đang được nhìn thấy và ghi nhận xứng đáng; đón nhận thành quả với sự khiêm tốn điềm tĩnh sẽ giữ uy tín dài lâu.",
+        "reversed_general": "Sự ghi nhận từ bên ngoài đến chậm hơn kỳ vọng hoặc nỗi tự nghi đang làm mờ giá trị thực của bạn; hãy tự đối chiếu với tiến bộ của chính mình.",
+        "present_nuance": "Công sức của bạn đang dần hiện rõ kết quả và sự ghi nhận."
+      }
+    },
+    {
+      "card_id": "wands_07",
+      "name_en": "Seven of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.3,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Thử thách kiên định",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Bảy Gậy khắc họa nỗ lực giữ vững lập trường và đánh giá lại động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Bảy Gậy phản ánh cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.2,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Kiên định",
+            "Giữ lập trường",
+            "Bản lĩnh",
+            "Bảo vệ ranh giới"
+          ],
+          "reversed": [
+            "Mệt mỏi phòng thủ",
+            "Lung lay",
+            "Nhượng bộ quá mức"
+          ]
+        },
+        "upright_general": "Dù phải đối diện nhiều ý kiến trái chiều hay áp lực, bạn vẫn giữ được vị thế vững vàng nếu kiên định với nguyên tắc cốt lõi của mình.",
+        "reversed_general": "Gồng mình phòng thủ liên tục đang làm bạn kiệt sức; hãy cân nhắc xem cuộc tranh đấu nào thực sự cần thiết và điều gì có thể buông bớt.",
+        "present_nuance": "Tình huống đòi hỏi sự kiên định và bảo vệ ranh giới lành mạnh."
+      }
+    },
+    {
+      "card_id": "wands_08",
+      "name_en": "Eight of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Chuyển động tập trung",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Tám Gậy khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Tám Gậy phản ánh sự vội vã hoặc cảm giác lặp lại đơn điệu quanh động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Chuyển động nhanh",
+            "Tin tức đến",
+            "Thông suốt",
+            "Tăng tốc"
+          ],
+          "reversed": [
+            "Trì hoãn",
+            "Hiểu nhầm tin tức",
+            "Hấp tấp"
+          ]
+        },
+        "upright_general": "Nhịp độ sự việc đang tăng tốc rõ rệt với nhiều thông tin hoặc phản hồi đến cùng lúc; sự gọn gàng và ưu tiên rõ ràng sẽ giúp bạn bắt nhịp tốt.",
+        "reversed_general": "Sự chậm trễ trong phản hồi, lệch múi giờ thông tin hoặc tâm lý hấp tấp đang làm nhịp độ khựng lại; kiểm tra kỹ lại chi tiết trước khi gửi đi.",
+        "present_nuance": "Thông tin và nhịp hành động đang diễn ra nhanh, cần xử lý gọn."
+      }
+    },
+    {
+      "card_id": "wands_09",
+      "name_en": "Nine of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Sự chín muồi cận kề",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Chín Gậy khắc họa thành quả gần kề nhờ sự bền bỉ nuôi dưỡng động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Chín Gậy phản ánh nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.2,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Sức bền",
+            "Kiên trì",
+            "Cảnh giác",
+            "Chặng cuối"
+          ],
+          "reversed": [
+            "Kiệt sức",
+            "Phòng vệ quá mức",
+            "Ngại tin tưởng"
+          ]
+        },
+        "upright_general": "Dù đã đi qua nhiều chặng mệt mỏi và còn giữ tâm thế cảnh giác, sức bền nội tâm vẫn đủ để bạn hoàn thành nốt đoạn đường cuối.",
+        "reversed_general": "Sự mệt mỏi tích tụ dễ khiến bạn nhìn mọi việc qua lăng kính phòng bị hoặc muốn bỏ cuộc ngay sát vạch đích; nghỉ ngơi và chia sẻ bớt áp lực là rất cần thiết.",
+        "present_nuance": "Đang ở giai đoạn cần giữ sức bền và ranh giới thận trọng."
+      }
+    },
+    {
+      "card_id": "wands_10",
+      "name_en": "Ten of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.4,
+          "reversed": -0.4
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Điểm hoàn tất chu kỳ",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Mười Gậy khắc họa sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Mười Gậy phản ánh dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.4,
+          "reversed": 0.2
+        },
+        "keywords": {
+          "upright": [
+            "Quá tải",
+            "Ôm đồm trách nhiệm",
+            "Nặng nề",
+            "Cần san sẻ"
+          ],
+          "reversed": [
+            "Đặt bớt gánh nặng",
+            "Ủy quyền",
+            "Học cách buông"
+          ]
+        },
+        "upright_general": "Bạn đang mang trên vai quá nhiều trách nhiệm cùng lúc khiến bước đi trở nên nặng nề và mất dần tầm nhìn; đã đến lúc phân loại và đặt bớt xuống.",
+        "reversed_general": "Dấu hiệu giải tỏa bắt đầu xuất hiện khi bạn nhận ra mình không cần phải tự gánh hết mọi thứ; học cách ủy quyền và từ chối sẽ trả lại sự nhẹ nhõm.",
+        "present_nuance": "Áp lực quá tải đang làm giảm tầm nhìn và sự thoải mái của bạn."
+      }
+    },
+    {
+      "card_id": "wands_11",
+      "name_en": "Page of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Tinh thần học hỏi tò mò",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Tiểu Đồng Gậy khắc họa một tín hiệu mới mẻ và tâm thế ham học hỏi về động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Tiểu Đồng Gậy phản ánh sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.1
+        },
+        "keywords": {
+          "upright": [
+            "Tò mò học hỏi",
+            "Tin tức mới",
+            "Thử nghiệm",
+            "Hào hứng"
+          ],
+          "reversed": [
+            "Thiếu kiên nhẫn",
+            "Nói nhiều làm ít",
+            "Chưa rõ hướng"
+          ]
+        },
+        "upright_general": "Một làn gió tò mò và ham học hỏi đang mở ra những cơ hội thử nghiệm thú vị; đừng ngại bắt đầu với tư cách người mới học hỏi.",
+        "reversed_general": "Hứng thú có thể bùng lên nhanh rồi nguội sớm vì thiếu kế hoạch theo sát, hoặc tin tức mới còn mơ hồ chưa kịp kiểm chứng.",
+        "present_nuance": "Tinh thần học hỏi và thử nghiệm đang sẵn sàng đón điều mới."
+      }
+    },
+    {
+      "card_id": "wands_12",
+      "name_en": "Knight of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Năng lượng tiến bước",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hiệp Sĩ Gậy khắc họa sự dấn thân nhiệt thành theo đuổi động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hiệp Sĩ Gậy phản ánh nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Hành động quyết liệt",
+            "Nhiệt huyết",
+            "Phiêu lưu",
+            "Tốc độ"
+          ],
+          "reversed": [
+            "Bốc đồng",
+            "Nóng vội",
+            "Chậm trễ bực bội"
+          ]
+        },
+        "upright_general": "Nhiệt huyết và tinh thần xông pha giúp bạn phá vỡ sự trì trệ rất nhanh, miễn là bạn vẫn giữ được một điểm nhìn rõ mục tiêu.",
+        "reversed_general": "Sự nóng vội muốn thấy kết quả ngay dễ dẫn tới quyết định bốc đồng, hoặc việc bị chậm lại ngoài ý muốn khiến bạn bực bội.",
+        "present_nuance": "Động lực tiến bước đang rất cao, cần định hướng rõ."
+      }
+    },
+    {
+      "card_id": "wands_13",
+      "name_en": "Queen of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Sự trưởng thành thấu cảm",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hoàng Hậu Gậy khắc họa sự vững vàng từ bên trong và khả năng nuôi dưỡng động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hoàng Hậu Gậy phản ánh sự nhạy cảm quá mức hoặc khép lòng tạm thời với động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Tự tin ấm áp",
+            "Sức hút tự nhiên",
+            "Độc lập",
+            "Chủ động"
+          ],
+          "reversed": [
+            "Tự ti ngầm",
+            "Ganh đua mệt mỏi",
+            "Kiểm soát cảm xúc"
+          ]
+        },
+        "upright_general": "Sự tự tin vững vàng đến từ việc hiểu rõ giá trị của chính mình mà không cần chứng minh ồn ào; phong thái ấm áp của bạn tự nhiên tạo sự tin cậy.",
+        "reversed_general": "Nỗi tự ti hoặc tâm lý so sánh với người xung quanh có thể khiến bạn gồng mình hoặc thu hẹp sự cởi mở vốn có.",
+        "present_nuance": "Phong thái ấm áp, chủ động đang là điểm tựa tốt cho bạn."
+      }
+    },
+    {
+      "card_id": "wands_14",
+      "name_en": "King of Wands",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Gậy",
+            "Tầm nhìn làm chủ điềm tĩnh",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Quốc Vương Gậy khắc họa sự chín chắn, trách nhiệm và bản lĩnh điều phối động lực, sáng kiến và nhiệt huyết hành động, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Quốc Vương Gậy phản ánh xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt động lực, sáng kiến và nhiệt huyết hành động, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề gậy và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Tầm nhìn lãnh đạo",
+            "Quyết đoán",
+            "Chiến lược",
+            "Điềm tĩnh"
+          ],
+          "reversed": [
+            "Độc đoán",
+            "Nóng tính",
+            "Kỳ vọng quá cao"
+          ]
+        },
+        "upright_general": "Khả năng nhìn bao quát bức tranh dài hạn kết hợp với sự quyết đoán điềm tĩnh giúp bạn dẫn dắt mục tiêu lớn đi vào thực tế.",
+        "reversed_general": "Sự nóng nảy hoặc muốn mọi thứ đi theo đúng ý mình có thể khiến người xung quanh e ngại đóng góp ý kiến.",
+        "present_nuance": "Cần tầm nhìn rộng và thái độ chịu trách nhiệm rõ ràng."
+      }
+    },
+    {
+      "card_id": "cups_01",
+      "name_en": "Ace of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Hạt giống khởi nguyên",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Át Cốc khắc họa sự khơi mở tinh khôi của cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Át Cốc phản ánh cảm giác ngập ngừng trước hạt giống mới của cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.9,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Cảm xúc mới",
+            "Thấu cảm",
+            "Lòng cởi mở",
+            "Kết nối"
+          ],
+          "reversed": [
+            "Khép lòng",
+            "Cảm xúc dồn nén",
+            "Dè dặt"
+          ]
+        },
+        "upright_general": "Một dòng cảm xúc ấm áp, sự thấu cảm hoặc thiện chí mới đang khơi mở nhẹ nhàng, mời bạn đón nhận sự kết nối với lòng chân thành.",
+        "reversed_general": "Cảm xúc đang có phần khép lại hoặc bị dồn nén vì dè chừng tổn thương; chăm sóc bình yên bên trong trước khi mở lòng rộng hơn là lựa chọn an toàn.",
+        "present_nuance": "Cơ hội kết nối cảm xúc và nuôi dưỡng sự dịu dàng đang hiện diện."
+      }
+    },
+    {
+      "card_id": "cups_02",
+      "name_en": "Two of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Điểm cân bằng hai chiều",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hai Cốc khắc họa sự lựa chọn và đối thoại nhịp nhàng trong cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hai Cốc phản ánh sự phân vân kéo dài giữa hai phương án về cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.85,
+          "reversed": -0.25
+        },
+        "keywords": {
+          "upright": [
+            "Đồng điệu",
+            "Tôn trọng song phương",
+            "Hòa hợp",
+            "Hợp tác"
+          ],
+          "reversed": [
+            "Lệch nhịp",
+            "Hiểu lầm nhẹ",
+            "Thiếu cân bằng cho nhận"
+          ]
+        },
+        "upright_general": "Sự lắng nghe tương hỗ và tôn trọng ngang hàng đang tạo nên nền tảng vững chắc cho mối quan hệ hoặc sự hợp tác giữa hai người.",
+        "reversed_general": "Nhịp điệu giữa hai người đang có độ lệch nhẹ hoặc một bên cảm thấy mình cho đi nhiều hơn phần nhận lại; đối thoại nhẹ nhàng sẽ giúp cân lại.",
+        "present_nuance": "Sự tương tác hai chiều và lắng nghe đang đóng vai trò trung tâm."
+      }
+    },
+    {
+      "card_id": "cups_03",
+      "name_en": "Three of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Sự mở rộng hợp tác",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Ba Cốc khắc họa những bước phát triển đầu tiên và sự cộng hưởng trong cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Ba Cốc phản ánh nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.85,
+          "reversed": -0.1
+        },
+        "keywords": {
+          "upright": [
+            "Tình bạn",
+            "Chung vui",
+            "Cộng đồng nâng đỡ",
+            "Chia sẻ"
+          ],
+          "reversed": [
+            "Quá tải giao tiếp",
+            "Lạc lõng giữa đám đông",
+            "Tin đồn"
+          ]
+        },
+        "upright_general": "Niềm vui được nhân lên khi chia sẻ cùng bạn bè và những người hiểu mình; sự nâng đỡ từ tập thể giúp bạn thấy nhẹ nhàng hơn rất nhiều.",
+        "reversed_general": "Lịch giao tiếp dày đặc có thể đang rút cạn sức lực của bạn, hoặc bạn thấy hơi lạc lõng dù ở giữa nhiều người; chọn ít buổi gặp nhưng chất lượng sẽ dễ chịu hơn.",
+        "present_nuance": "Niềm vui chia sẻ và kết nối cộng đồng đang hiện diện rõ nét."
+      }
+    },
+    {
+      "card_id": "cups_04",
+      "name_en": "Four of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Nền tảng ổn định",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Bốn Cốc khắc họa khoảng nghỉ vững vàng giúp củng cố cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Bốn Cốc phản ánh sự trì trệ hoặc bám giữ vùng an toàn quanh cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.2,
+          "reversed": 0.3
+        },
+        "keywords": {
+          "upright": [
+            "Chán nản",
+            "Thu mình",
+            "Thờ ơ",
+            "Cần làm mới"
+          ],
+          "reversed": [
+            "Ngẩng đầu đón mới",
+            "Thoát trì trệ",
+            "Mở mắt quan sát"
+          ]
+        },
+        "upright_general": "Cảm giác nhàm chán hoặc mỏi mệt nội tâm có thể khiến bạn thu mình vào vỏ bọc và vô tình bỏ qua một cơ hội hoặc thiện chí mới ngay bên cạnh.",
+        "reversed_general": "Khoảng thời gian chùng xuống đang dần qua đi khi bạn sẵn sàng ngẩng đầu nhìn ra xung quanh và thử lại một kết nối mới.",
+        "present_nuance": "Tâm trạng hơi chùng hoặc dễ bỏ lỡ cơ hội ngay trước mắt."
+      }
+    },
+    {
+      "card_id": "cups_05",
+      "name_en": "Five of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": -0.4,
+          "reversed": 0.1
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Những va chạm thử thách",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Năm Cốc khắc họa trạng thái cọ xát hoặc mất cân bằng tạm thời ở cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Năm Cốc phản ánh dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.5,
+          "reversed": 0.2
+        },
+        "keywords": {
+          "upright": [
+            "Tiếc nuối",
+            "Đau buồn",
+            "Mất mát",
+            "Nhìn lại phần còn lại"
+          ],
+          "reversed": [
+            "Chấp nhận",
+            "Bước qua nỗi buồn",
+            "Hồi phục dần"
+          ]
+        },
+        "upright_general": "Nỗi tiếc nuối trước một điều không thành hoặc đã mất đi là hoàn toàn tự nhiên; khi cơn buồn dịu dần, hãy thử nhìn sang những giá trị vẫn còn nguyên vẹn phía sau.",
+        "reversed_general": "Nỗi đau hoặc sự tiếc nuối bắt đầu lắng xuống để nhường chỗ cho sự chấp nhận và những bước hồi phục đầu tiên hướng về hiện tại.",
+        "present_nuance": "Cần thừa nhận nỗi tiếc nuối nhưng không để nó che mất phần còn lại."
+      }
+    },
+    {
+      "card_id": "cups_06",
+      "name_en": "Six of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Sự trao nhận hài hòa",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Sáu Cốc khắc họa dòng chảy thuận lợi, ghi nhận và sẻ chia trong cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Sáu Cốc phản ánh kỳ vọng chưa cân xứng khi trao và nhận trong cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": 0.0
+        },
+        "keywords": {
+          "upright": [
+            "Ký ức ấm áp",
+            "Chân thành",
+            "Hoài niệm",
+            "Tử tế vô tư"
+          ],
+          "reversed": [
+            "Mắc kẹt quá khứ",
+            "Lý tưởng hóa chuyện cũ",
+            "Cần hướng tới hiện tại"
+          ]
+        },
+        "upright_general": "Một ký ức đẹp, người quen cũ hoặc cử chỉ tử tế giản dị đang mang lại sự ấm áp và nhắc bạn nhớ về những giá trị cốt lõi ban đầu.",
+        "reversed_general": "Hoài niệm quá lâu về những ngày đã qua có thể khiến bạn so sánh khắt khe với thực tại hoặc ngại bước vào trải nghiệm mới của tuổi trưởng thành.",
+        "present_nuance": "Sự chân thành và điểm tựa thân quen đang mang lại sự an tâm."
+      }
+    },
+    {
+      "card_id": "cups_07",
+      "name_en": "Seven of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.3,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Thử thách kiên định",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Bảy Cốc khắc họa nỗ lực giữ vững lập trường và đánh giá lại cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Bảy Cốc phản ánh cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.1,
+          "reversed": 0.2
+        },
+        "keywords": {
+          "upright": [
+            "Nhiều lựa chọn",
+            "Mơ mộng",
+            "Ảo ảnh",
+            "Cần sàng lọc"
+          ],
+          "reversed": [
+            "Thu gọn lựa chọn",
+            "Tỉnh táo thực tế",
+            "Chốt hướng đi"
+          ]
+        },
+        "upright_general": "Nhiều ý tưởng hoặc khả năng hấp dẫn đang mở ra cùng lúc, nhưng chính sự phong phú đó dễ làm mờ tiêu chí thực tế nếu bạn chưa chịu sàng lọc.",
+        "reversed_general": "Màn sương do dự bắt đầu tan khi bạn sẵn sàng bỏ bớt những lựa chọn không thực tế để tập trung vào một hướng khả thi nhất.",
+        "present_nuance": "Cần sàng lọc kỹ giữa khả năng thực tế và kỳ vọng mơ mộng."
+      }
+    },
+    {
+      "card_id": "cups_08",
+      "name_en": "Eight of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Chuyển động tập trung",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Tám Cốc khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Tám Cốc phản ánh sự vội vã hoặc cảm giác lặp lại đơn điệu quanh cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.1,
+          "reversed": -0.1
+        },
+        "keywords": {
+          "upright": [
+            "Rời bỏ điều cũ",
+            "Tìm ý nghĩa sâu hơn",
+            "Can đảm bước đi",
+            "Chuyển tiếp"
+          ],
+          "reversed": [
+            "Ngại rời vùng quen",
+            "Lưỡng lự đi hay ở",
+            "Bám víu an toàn"
+          ]
+        },
+        "upright_general": "Dù bề ngoài mọi thứ trông vẫn ổn định, bên trong bạn cảm nhận rõ điều cũ không còn nuôi dưỡng mình nữa; rời bước lặng lẽ đòi hỏi sự trung thực và can đảm.",
+        "reversed_general": "Sự lưỡng lự giữa bước đi và ở lại đang kéo dài cảm giác mệt mỏi; hãy kiểm tra xem bạn ở lại vì vẫn còn tình cảm/giá trị hay chỉ vì ngại thay đổi.",
+        "present_nuance": "Cảm giác thôi thúc tìm kiếm chiều sâu và hướng đi mới đang rõ dần."
+      }
+    },
+    {
+      "card_id": "cups_09",
+      "name_en": "Nine of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Sự chín muồi cận kề",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Chín Cốc khắc họa thành quả gần kề nhờ sự bền bỉ nuôi dưỡng cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Chín Cốc phản ánh nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.85,
+          "reversed": -0.1
+        },
+        "keywords": {
+          "upright": [
+            "Hài lòng",
+            "Đủ đầy",
+            "Tận hưởng",
+            "Tri ân"
+          ],
+          "reversed": [
+            "Thỏa mãn bề mặt",
+            "Thiếu chiều sâu",
+            "Kỳ vọng thái quá"
+          ]
+        },
+        "upright_general": "Sự hài lòng vững chắc và cảm giác đủ đầy đang hiện diện; cho phép mình dừng lại tận hưởng thành quả giản dị đã tự tay vun đắp.",
+        "reversed_general": "Dù bề ngoài mọi thứ có vẻ đủ đầy, bên trong vẫn phảng phất cảm giác thiếu hụt hoặc hụt hẫng; hãy kiểm tra xem mục tiêu bạn theo đuổi có thật sự xuất phát từ mình không.",
+        "present_nuance": "Cảm giác hài lòng và đủ đầy đang có mặt để bạn tận hưởng."
+      }
+    },
+    {
+      "card_id": "cups_10",
+      "name_en": "Ten of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.4,
+          "reversed": -0.4
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Điểm hoàn tất chu kỳ",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Mười Cốc khắc họa sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Mười Cốc phản ánh dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.95,
+          "reversed": -0.1
+        },
+        "keywords": {
+          "upright": [
+            "Hòa hợp gia đình",
+            "Gắn bó bền vững",
+            "Bình yên",
+            "Thuộc về"
+          ],
+          "reversed": [
+            "Lệch nhịp gia đình",
+            "Áp lực hình mẫu",
+            "Thiếu chia sẻ"
+          ]
+        },
+        "upright_general": "Bầu không khí êm ấm, sự gắn kết chân thành và cảm giác được thuộc về giữa những người thân yêu tạo nên điểm tựa tinh thần vững chãi.",
+        "reversed_general": "Khoảng cách giữa hình ảnh gia đình lý tưởng và thực tế hằng ngày có thể đang gây áp lực; lắng nghe nhu cầu thật sẽ giúp giảm căng thẳng đóng vai.",
+        "present_nuance": "Sự hòa hợp và cảm giác thuộc về đang đóng vai trò quan trọng."
+      }
+    },
+    {
+      "card_id": "cups_11",
+      "name_en": "Page of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Tinh thần học hỏi tò mò",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Tiểu Đồng Cốc khắc họa một tín hiệu mới mẻ và tâm thế ham học hỏi về cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Tiểu Đồng Cốc phản ánh sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.65,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Nhạy cảm sáng tạo",
+            "Tin vui nhẹ",
+            "Chân thành",
+            "Mở lòng"
+          ],
+          "reversed": [
+            "Nhạy cảm quá mức",
+            "Mơ mộng thiếu thực tế",
+            "Dễ tổn thương"
+          ]
+        },
+        "upright_general": "Một rung động tinh tế, tin nhắn ấm áp hoặc ý tưởng sáng tạo non trẻ đang ghé thăm; giữ lòng cởi mở và tò mò thay vì vội đánh giá.",
+        "reversed_general": "Sự nhạy cảm quá mức trước thái độ của người khác dễ khiến tâm trạng chao đảo, hoặc bạn đang trốn tránh thực tế bằng mơ mộng.",
+        "present_nuance": "Cần sự nâng niu tinh tế với những cảm xúc và sáng kiến mới."
+      }
+    },
+    {
+      "card_id": "cups_12",
+      "name_en": "Knight of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Năng lượng tiến bước",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hiệp Sĩ Cốc khắc họa sự dấn thân nhiệt thành theo đuổi cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hiệp Sĩ Cốc phản ánh nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.25
+        },
+        "keywords": {
+          "upright": [
+            "Lãng mạn",
+            "Chân thành",
+            "Theo đuổi lý tưởng",
+            "Dịu dàng"
+          ],
+          "reversed": [
+            "Mộng tưởng",
+            "Hứa hẹn thiếu thực tế",
+            "Tâm trạng thất thường"
+          ]
+        },
+        "upright_general": "Sự dịu dàng, lòng chân thành và khát vọng hướng tới điều đẹp đẽ dẫn lối cho hành động của bạn; hiệu quả sẽ cao hơn khi đi cùng sự nhất quán thực tế.",
+        "reversed_general": "Cảm xúc dâng cao dễ dẫn tới những lời hứa hẹn theo hứng hoặc né tránh mặt thực tế khó chịu của vấn đề.",
+        "present_nuance": "Tình cảm và sự tinh tế đang dẫn dắt cách bạn ứng xử."
+      }
+    },
+    {
+      "card_id": "cups_13",
+      "name_en": "Queen of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Sự trưởng thành thấu cảm",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hoàng Hậu Cốc khắc họa sự vững vàng từ bên trong và khả năng nuôi dưỡng cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hoàng Hậu Cốc phản ánh sự nhạy cảm quá mức hoặc khép lòng tạm thời với cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.85,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Thấu cảm sâu",
+            "Lắng nghe",
+            "Trực giác ấm áp",
+            "Ranh giới lành"
+          ],
+          "reversed": [
+            "Quá tải cảm xúc",
+            "Thu mình buồn bã",
+            "Mất ranh giới"
+          ]
+        },
+        "upright_general": "Khả năng lắng nghe sâu sắc và thấu cảm dịu dàng cho phép bạn nâng đỡ người khác mà vẫn giữ được sự bình yên và ranh giới cho riêng mình.",
+        "reversed_general": "Bạn có thể đang gánh thay cảm xúc buồn lo của người khác khiến tâm trạng riêng trở nên nặng nề, hoặc đang thu mình tự thương cảm quá lâu.",
+        "present_nuance": "Trực giác và thấu cảm sâu sắc là điểm tựa giá trị lúc này."
+      }
+    },
+    {
+      "card_id": "cups_14",
+      "name_en": "King of Cups",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Cốc",
+            "Tầm nhìn làm chủ điềm tĩnh",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Quốc Vương Cốc khắc họa sự chín chắn, trách nhiệm và bản lĩnh điều phối cảm xúc, sự thấu cảm và kết nối nội tâm, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Quốc Vương Cốc phản ánh xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt cảm xúc, sự thấu cảm và kết nối nội tâm, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề cốc và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.85,
+          "reversed": -0.25
+        },
+        "keywords": {
+          "upright": [
+            "Chín chắn cảm xúc",
+            "Điềm tĩnh",
+            "Bao dung",
+            "Ổn định"
+          ],
+          "reversed": [
+            "Kìm nén cảm xúc",
+            "Thao túng ngầm",
+            "Khô cứng phòng vệ"
+          ]
+        },
+        "upright_general": "Sự chín chắn cảm xúc cho phép bạn giữ được sự điềm tĩnh ấm áp ngay cả giữa tình huống xao động, trở thành điểm tựa tin cậy cho mọi người.",
+        "reversed_general": "Cảm xúc dồn nén lâu ngày có thể khiến bạn trở nên khép kín, lạnh lùng phòng vệ hoặc phản ứng thụ động đầy ẩn ý thay vì nói thẳng.",
+        "present_nuance": "Cần sự điềm đạm ấm áp và cân bằng giữa lý trí với cảm xúc."
+      }
+    },
+    {
+      "card_id": "swords_01",
+      "name_en": "Ace of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Hạt giống khởi nguyên",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Át Kiếm khắc họa sự khơi mở tinh khôi của tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Át Kiếm phản ánh cảm giác ngập ngừng trước hạt giống mới của tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.75,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Sáng tỏ",
+            "Sự thật",
+            "Tư duy sắc bén",
+            "Ranh giới rõ"
+          ],
+          "reversed": [
+            "Mơ hồ",
+            "Lý lẽ rối rắm",
+            "Hiểu nhầm thông điệp"
+          ]
+        },
+        "upright_general": "Một góc nhìn thẳng thắn và minh bạch giúp cắt xuyên qua mớ suy diễn rối ren, mang lại sự thật rõ ràng để bạn đặt lại nền tảng quyết định.",
+        "reversed_general": "Suy nghĩ còn rối rắm, thông tin thiếu nhất quán hoặc ngại nói rõ quan điểm khiến quyết định bị treo lơ lửng.",
+        "present_nuance": "Cần sự minh bạch, phân tích rành mạch và ranh giới rõ ràng."
+      }
+    },
+    {
+      "card_id": "swords_02",
+      "name_en": "Two of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Điểm cân bằng hai chiều",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hai Kiếm khắc họa sự lựa chọn và đối thoại nhịp nhàng trong tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hai Kiếm phản ánh sự phân vân kéo dài giữa hai phương án về tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.2,
+          "reversed": 0.1
+        },
+        "keywords": {
+          "upright": [
+            "Lưỡng lự",
+            "Bế tắc cân bằng",
+            "Né tránh chọn lựa",
+            "Giằng co"
+          ],
+          "reversed": [
+            "Phá vỡ thế kẹt",
+            "Đối diện quyết định",
+            "Bớt né tránh"
+          ]
+        },
+        "upright_general": "Bạn đang giữ thế cân bằng tạm thời bằng cách trì hoãn lựa chọn giữa hai phương án tương đương, nhưng việc tránh nhìn thẳng chỉ kéo dài sự căng thẳng ngầm.",
+        "reversed_general": "Thế giằng co bắt đầu được tháo gỡ khi bạn chấp nhận rằng không có phương án nào hoàn hảo tuyệt đối và chọn bước ra khỏi sự do dự.",
+        "present_nuance": "Thế giằng co lưỡng lự đang cần thêm sự rõ ràng để bước qua."
+      }
+    },
+    {
+      "card_id": "swords_03",
+      "name_en": "Three of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Sự mở rộng hợp tác",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Ba Kiếm khắc họa những bước phát triển đầu tiên và sự cộng hưởng trong tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Ba Kiếm phản ánh nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.7,
+          "reversed": -0.1
+        },
+        "keywords": {
+          "upright": [
+            "Tổn thương",
+            "Đau lòng",
+            "Sự thật khó nghe",
+            "Nỗi buồn"
+          ],
+          "reversed": [
+            "Hồi phục",
+            "Tha thứ dần",
+            "Dịu vết thương"
+          ]
+        },
+        "upright_general": "Một sự thật khó nghe, sự thất vọng hoặc rạn nứt tình cảm đang gây đau lòng rõ rệt; thừa nhận trung thực nỗi buồn là bước đầu để không tự lừa dối mình.",
+        "reversed_general": "Cơn đau sắc bén đang bắt đầu dịu lại dần khi bạn cho phép mình bước vào nhịp hồi phục, tha thứ hoặc buông bớt những lời tự trách cũ.",
+        "present_nuance": "Cảm giác đau lòng hoặc đối diện sự thật khó chịu đang cần được nâng niu."
+      }
+    },
+    {
+      "card_id": "swords_04",
+      "name_en": "Four of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Nền tảng ổn định",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Bốn Kiếm khắc họa khoảng nghỉ vững vàng giúp củng cố tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Bốn Kiếm phản ánh sự trì trệ hoặc bám giữ vùng an toàn quanh tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.2,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Nghỉ ngơi",
+            "Tĩnh tâm",
+            "Hồi sức",
+            "Tạm dừng"
+          ],
+          "reversed": [
+            "Bồn chồn khi nghỉ",
+            "Quay lại quá sớm",
+            "Kiệt sức kéo dài"
+          ]
+        },
+        "upright_general": "Đã đến lúc tạm đặt những suy nghĩ căng thẳng xuống và cho đầu óc một khoảng nghỉ thực sự; hồi sức đúng lúc giúp bạn sáng suốt hơn mọi nỗ lực gồng gánh.",
+        "reversed_general": "Bạn có thể đang bồn chồn không yên ngay cả khi nghỉ ngơi, hoặc cố ép mình quay lại guồng quay công việc khi cơ thể vẫn chưa hồi sức đủ.",
+        "present_nuance": "Cần ưu tiên sự tĩnh tâm, giấc ngủ và tạm gác áp lực."
+      }
+    },
+    {
+      "card_id": "swords_05",
+      "name_en": "Five of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": -0.4,
+          "reversed": 0.1
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Những va chạm thử thách",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Năm Kiếm khắc họa trạng thái cọ xát hoặc mất cân bằng tạm thời ở tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Năm Kiếm phản ánh dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.5,
+          "reversed": 0.1
+        },
+        "keywords": {
+          "upright": [
+            "Thắng thua vô ích",
+            "Căng thẳng cái tôi",
+            "Chia rẽ",
+            "Hụt hẫng"
+          ],
+          "reversed": [
+            "Hạ nhiệt đối đầu",
+            "Làm hòa",
+            "Buông hơn thua"
+          ]
+        },
+        "upright_general": "Thắng một cuộc tranh cãi bằng lời lẽ sắc bén có thể lại khiến bạn mất đi sự tin cậy và bình yên; hãy cân nhắc cái giá cảm xúc phải trả.",
+        "reversed_general": "Nhu cầu đối đầu bắt đầu hạ nhiệt khi bạn nhận ra điều quan trọng hơn là tìm lại bình yên và khép lại xung đột không đáng kéo dài.",
+        "present_nuance": "Cần cảnh giác trước cám dỗ tranh thắng thua làm tổn hại kết nối."
+      }
+    },
+    {
+      "card_id": "swords_06",
+      "name_en": "Six of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Sự trao nhận hài hòa",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Sáu Kiếm khắc họa dòng chảy thuận lợi, ghi nhận và sẻ chia trong tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Sáu Kiếm phản ánh kỳ vọng chưa cân xứng khi trao và nhận trong tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.2,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Chuyển tiếp",
+            "Rời vùng sóng gió",
+            "Tìm bình yên",
+            "Đi tiếp"
+          ],
+          "reversed": [
+            "Khó rời chuyện cũ",
+            "Chuyển chỗ nhưng còn vương",
+            "Trì hoãn chuyển tiếp"
+          ]
+        },
+        "upright_general": "Rời khỏi một bối cảnh căng thẳng để tìm về vùng bình yên hơn là chuyển biến cần thiết, dù trong lòng vẫn còn vài dư âm chưa nguôi hẳn.",
+        "reversed_general": "Dù muốn bước tiếp nhưng tâm trí vẫn ngoái nhìn chuyện cũ, hoặc bạn đang cố trì hoãn một thay đổi môi trường rõ ràng đã cần thiết.",
+        "present_nuance": "Đang trong quá trình chuyển tiếp tìm về sự ổn định hơn."
+      }
+    },
+    {
+      "card_id": "swords_07",
+      "name_en": "Seven of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.3,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Thử thách kiên định",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Bảy Kiếm khắc họa nỗ lực giữ vững lập trường và đánh giá lại tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Bảy Kiếm phản ánh cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.4,
+          "reversed": -0.1
+        },
+        "keywords": {
+          "upright": [
+            "Lối đi vòng",
+            "Thiếu minh bạch",
+            "Chiến lược kín",
+            "Né đối thoại"
+          ],
+          "reversed": [
+            "Thú nhận",
+            "Sửa sai sớm",
+            "Cởi bỏ phòng vệ"
+          ]
+        },
+        "upright_general": "Lá bài nhắc kiểm tra tính minh bạch và lương thiện trong cách xử lý hiện tại: bạn đang dùng chiến lược khéo léo hay đang né tránh một cuộc đối thoại thẳng thắn?",
+        "reversed_general": "Cảm giác nặng nề khi phải giấu giếm hoặc phòng thủ khiến bạn muốn quay lại sự thẳng thắn; sửa sai sớm luôn nhẹ gánh hơn giữ kín lâu dài.",
+        "present_nuance": "Cần đề cao sự minh bạch và kiểm chứng kỹ thông tin."
+      }
+    },
+    {
+      "card_id": "swords_08",
+      "name_en": "Eight of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Chuyển động tập trung",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Tám Kiếm khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Tám Kiếm phản ánh sự vội vã hoặc cảm giác lặp lại đơn điệu quanh tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.5,
+          "reversed": 0.3
+        },
+        "keywords": {
+          "upright": [
+            "Tự bó buộc",
+            "Cảm giác bế tắc",
+            "Sợ hãi",
+            "Thiếu góc nhìn"
+          ],
+          "reversed": [
+            "Tháo gỡ giới hạn",
+            "Lấy lại tự chủ",
+            "Mở lối thoát"
+          ]
+        },
+        "upright_general": "Cảm giác bế tắc lúc này phần nhiều được dựng nên từ những giả định bi quan hơn là hàng rào bất khả kháng; tháo bỏ từng nỗi sợ sẽ thấy lối ra vẫn mở.",
+        "reversed_general": "Bạn đang bắt đầu tháo bỏ dải băng che mắt và nhận ra mình có nhiều quyền lựa chọn hơn từng nghĩ; từng hành động nhỏ sẽ khôi phục cảm giác tự chủ.",
+        "present_nuance": "Cần kiểm chứng lại những niềm tin đang tự trói buộc mình."
+      }
+    },
+    {
+      "card_id": "swords_09",
+      "name_en": "Nine of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Sự chín muồi cận kề",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Chín Kiếm khắc họa thành quả gần kề nhờ sự bền bỉ nuôi dưỡng tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Chín Kiếm phản ánh nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.7,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Lo âu",
+            "Suy nghĩ quẩn quanh",
+            "Mất ngủ",
+            "Áp lực tâm trí"
+          ],
+          "reversed": [
+            "Hạ nhiệt lo âu",
+            "Chia sẻ gánh nặng",
+            "Đối diện sự thật"
+          ]
+        },
+        "upright_general": "Nỗi lo âu và thói quen tự dằn vặt dễ phóng đại vấn đề lên gấp nhiều lần trong yên lặng; tách dữ kiện thực tế khỏi kịch bản tưởng tượng sẽ giúp đầu óc nhẹ hơn.",
+        "reversed_general": "Cơn lo âu bắt đầu hạ nhiệt khi bạn dám nhìn thẳng vào vấn đề dưới ánh sáng thực tế hoặc chia sẻ gánh nặng tâm lý với ai đó đáng tin.",
+        "present_nuance": "Cần giải tỏa vòng lặp lo âu và tách sự thật khỏi tưởng tượng."
+      }
+    },
+    {
+      "card_id": "swords_10",
+      "name_en": "Ten of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.4,
+          "reversed": -0.4
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Điểm hoàn tất chu kỳ",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Mười Kiếm khắc họa sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Mười Kiếm phản ánh dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.8,
+          "reversed": 0.2
+        },
+        "keywords": {
+          "upright": [
+            "Kết thúc đau đớn",
+            "Kiệt sức",
+            "Chạm đáy",
+            "Bình minh mới"
+          ],
+          "reversed": [
+            "Gượng dậy",
+            "Hồi phục sau biến cố",
+            "Không để lặp lại"
+          ]
+        },
+        "upright_general": "Chạm tới giới hạn cuối cùng của sự mệt mỏi là tín hiệu trung thực nhất cho biết cách làm cũ không thể tiếp diễn; cho phép mình dừng lại hoàn toàn và nghỉ ngơi.",
+        "reversed_general": "Giai đoạn kiệt sức nhất đang dần lùi lại và khả năng gượng dậy trở lại đang nhen nhóm từng bước chậm rãi; đi từng bước chắc thay vì vội vàng.",
+        "present_nuance": "Cần dừng lại hoàn toàn những gì quá sức và ưu tiên hồi phục."
+      }
+    },
+    {
+      "card_id": "swords_11",
+      "name_en": "Page of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Tinh thần học hỏi tò mò",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Tiểu Đồng Kiếm khắc họa một tín hiệu mới mẻ và tâm thế ham học hỏi về tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Tiểu Đồng Kiếm phản ánh sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Quan sát sắc sảo",
+            "Đặt câu hỏi",
+            "Tò mò trí tuệ",
+            "Cảnh giác"
+          ],
+          "reversed": [
+            "Nói nhanh thiếu kiểm chứng",
+            "Tin đồn",
+            "Khẩu khí sắc"
+          ]
+        },
+        "upright_general": "Sự tò mò trí tuệ và khả năng đặt câu hỏi sắc sảo giúp bạn nhanh chóng nắm bắt vấn đề; giữ thái độ lắng nghe đi kèm tôn trọng sẽ hiệu quả hơn.",
+        "reversed_general": "Lời nói nhanh trước khi kiểm chứng đủ có thể gây hiểu lầm, hoặc bạn đang sa vào tranh luận vụn vặt và tin đồn thiếu căn cứ.",
+        "present_nuance": "Cần óc quan sát tỉnh táo và giao tiếp chừng mực."
+      }
+    },
+    {
+      "card_id": "swords_12",
+      "name_en": "Knight of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Năng lượng tiến bước",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hiệp Sĩ Kiếm khắc họa sự dấn thân nhiệt thành theo đuổi tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hiệp Sĩ Kiếm phản ánh nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.4,
+          "reversed": -0.35
+        },
+        "keywords": {
+          "upright": [
+            "Quyết đoán nhanh",
+            "Thẳng thắn",
+            "Tập trung mục tiêu",
+            "Tốc độ"
+          ],
+          "reversed": [
+            "Hấp tấp",
+            "Gay gắt",
+            "Đâm đầu thiếu suy xét"
+          ]
+        },
+        "upright_general": "Tốc độ xử lý thông tin và sự quyết đoán sắc bén giúp bạn cắt qua trì trệ rất nhanh, miễn là vẫn giữ nhịp tôn trọng với những người xung quanh.",
+        "reversed_general": "Sự hấp tấp hoặc phản ứng gay gắt dễ dẫn tới tranh cãi không cần thiết và sai sót do thiếu chuẩn bị.",
+        "present_nuance": "Cần sự tập trung sắc bén nhưng kiểm soát tốt tốc độ lời nói."
+      }
+    },
+    {
+      "card_id": "swords_13",
+      "name_en": "Queen of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Sự trưởng thành thấu cảm",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hoàng Hậu Kiếm khắc họa sự vững vàng từ bên trong và khả năng nuôi dưỡng tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hoàng Hậu Kiếm phản ánh sự nhạy cảm quá mức hoặc khép lòng tạm thời với tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.65,
+          "reversed": -0.25
+        },
+        "keywords": {
+          "upright": [
+            "Ranh giới rõ",
+            "Khách quan",
+            "Trung thực",
+            "Độc lập"
+          ],
+          "reversed": [
+            "Lạnh lùng quá mức",
+            "Cay nghiệt phòng vệ",
+            "Tự cô lập"
+          ]
+        },
+        "upright_general": "Sự sáng suốt kết hợp với lòng công tâm giúp bạn đặt ranh giới rõ ràng và nói ra sự thật một cách điềm đạm mà không cần gay gắt.",
+        "reversed_general": "Nỗi đau cũ có thể khiến sự thẳng thắn biến thành lớp giáp lạnh lùng hoặc lời nhận xét cay nghiệt để tự bảo vệ trước.",
+        "present_nuance": "Cần sự khách quan, trung thực và ranh giới rõ ràng."
+      }
+    },
+    {
+      "card_id": "swords_14",
+      "name_en": "King of Swords",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Kiếm",
+            "Tầm nhìn làm chủ điềm tĩnh",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Quốc Vương Kiếm khắc họa sự chín chắn, trách nhiệm và bản lĩnh điều phối tư duy minh bạch, ranh giới và sự thật, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Quốc Vương Kiếm phản ánh xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt tư duy minh bạch, ranh giới và sự thật, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề kiếm và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.25
+        },
+        "keywords": {
+          "upright": [
+            "Kỷ luật tư duy",
+            "Công tâm",
+            "Thẩm quyền lý trí",
+            "Minh bạch"
+          ],
+          "reversed": [
+            "Cứng nhắc",
+            "Thiên vị lý lẽ",
+            "Thiếu linh hoạt"
+          ]
+        },
+        "upright_general": "Tư duy logic, kỷ luật và khả năng tách bạch sự kiện khỏi cảm xúc giúp bạn xử lý quyết định phức tạp một cách khách quan và đáng tin cậy.",
+        "reversed_general": "Lý trí có thể đang trở nên cứng nhắc, bảo thủ hoặc dùng lý lẽ sắc bén để áp đặt góc nhìn mà bỏ qua hoàn cảnh con người.",
+        "present_nuance": "Cần sự khách quan, kỷ luật và chuẩn mực minh bạch."
+      }
+    },
+    {
+      "card_id": "pentacles_01",
+      "name_en": "Ace of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Hạt giống khởi nguyên",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Át Tiền khắc họa sự khơi mở tinh khôi của nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Át Tiền phản ánh cảm giác ngập ngừng trước hạt giống mới của nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.9,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Cơ hội thực tế",
+            "Nền tảng vững",
+            "Hạt mầm thịnh vượng",
+            "Sức khỏe"
+          ],
+          "reversed": [
+            "Chậm triển khai",
+            "Thiếu chuẩn bị nền",
+            "Bỏ lỡ cơ hội nhỏ"
+          ]
+        },
+        "upright_general": "Một cơ hội thiết thực về công việc, kỹ năng hoặc đời sống đang mở ra như hạt mầm khỏe mạnh; chăm sóc bằng lịch trình đều đặn sẽ giúp nó bám rễ vững.",
+        "reversed_general": "Kế hoạch có thể bị chững lại do nền tảng chuẩn bị chưa đủ chắc hoặc bạn đang bỏ qua những bước kiểm tra nguồn lực cơ bản.",
+        "present_nuance": "Điều kiện thuận lợi cho các bước đi thiết thực và bền vững."
+      }
+    },
+    {
+      "card_id": "pentacles_02",
+      "name_en": "Two of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Điểm cân bằng hai chiều",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hai Tiền khắc họa sự lựa chọn và đối thoại nhịp nhàng trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hai Tiền phản ánh sự phân vân kéo dài giữa hai phương án về nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.4,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Linh hoạt cân bằng",
+            "Xoay xở nhịp nhàng",
+            "Thích nghi",
+            "Quản lý thời gian"
+          ],
+          "reversed": [
+            "Quá tải đa nhiệm",
+            "Rối lịch trình",
+            "Mất thăng bằng"
+          ]
+        },
+        "upright_general": "Bạn đang giữ nhịp khá linh hoạt giữa nhiều vai trò và đầu việc cùng lúc; sắp xếp ưu tiên rõ theo từng khung giờ sẽ giúp giảm căng thẳng.",
+        "reversed_general": "Ôm đồm quá nhiều việc cùng lúc đang làm bạn rơi vào trạng thái quá tải, dễ nhầm lẫn hoặc bỏ rơi chính việc quan trọng nhất.",
+        "present_nuance": "Cần sự linh hoạt và phân bổ thời gian thông minh."
+      }
+    },
+    {
+      "card_id": "pentacles_03",
+      "name_en": "Three of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Sự mở rộng hợp tác",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Ba Tiền khắc họa những bước phát triển đầu tiên và sự cộng hưởng trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Ba Tiền phản ánh nhịp phối hợp còn lệch pha hoặc thiếu kiên nhẫn với nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Hợp tác chuyên môn",
+            "Tay nghề vững",
+            "Phối hợp nhóm",
+            "Ghi nhận"
+          ],
+          "reversed": [
+            "Lệch pha nhóm",
+            "Thiếu thống nhất vai trò",
+            "Làm qua loa"
+          ]
+        },
+        "upright_general": "Thành quả vững chắc được tạo nên từ sự phối hợp nghiêm túc giữa những người biết tôn trọng tay nghề và đóng góp riêng của nhau.",
+        "reversed_general": "Nhóm làm việc có dấu hiệu lệch pha do phân công mập mờ, thiếu lắng nghe chuyên môn hoặc làm việc cầm chừng thiếu gắn kết.",
+        "present_nuance": "Môi trường đề cao tay nghề chỉn chu và phối hợp đồng đội."
+      }
+    },
+    {
+      "card_id": "pentacles_04",
+      "name_en": "Four of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Nền tảng ổn định",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Bốn Tiền khắc họa khoảng nghỉ vững vàng giúp củng cố nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Bốn Tiền phản ánh sự trì trệ hoặc bám giữ vùng an toàn quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.1,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Giữ gìn an toàn",
+            "Tiết kiệm",
+            "Thận trọng",
+            "Kiểm soát"
+          ],
+          "reversed": [
+            "Nới lỏng kiểm soát",
+            "Chia sẻ cởi mở",
+            "Lo sợ thiếu hụt"
+          ]
+        },
+        "upright_general": "Giữ gìn an toàn và tích lũy kỷ luật là thói quen khôn ngoan, nhưng cũng đáng xem lại bạn đang giữ chặt vì kế hoạch rõ ràng hay vì nỗi sợ thiếu hụt.",
+        "reversed_general": "Bạn bắt đầu sẵn sàng nới nhẹ sự kiểm soát về thời gian, vật chất hay nếp sống quen thuộc, giúp đời sống thông thoáng và cởi mở hơn.",
+        "present_nuance": "Cần phân biệt giữa cẩn trọng thực tế và nỗi sợ thiếu hụt."
+      }
+    },
+    {
+      "card_id": "pentacles_05",
+      "name_en": "Five of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": -0.4,
+          "reversed": 0.1
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Những va chạm thử thách",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Năm Tiền khắc họa trạng thái cọ xát hoặc mất cân bằng tạm thời ở nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Năm Tiền phản ánh dấu hiệu hạ nhiệt và tìm lại điểm chung sau căng thẳng ở nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": -0.6,
+          "reversed": 0.2
+        },
+        "keywords": {
+          "upright": [
+            "Thiếu hụt",
+            "Cô đơn",
+            "Hụt hơi nguồn lực",
+            "Ngại nhờ giúp"
+          ],
+          "reversed": [
+            "Đón nhận hỗ trợ",
+            "Hồi phục dần",
+            "Tìm thấy điểm tựa"
+          ]
+        },
+        "upright_general": "Giai đoạn hụt hơi về nguồn lực, sức khỏe hoặc cảm giác lẻ loi dễ khiến bạn thu mình; nhìn kỹ xung quanh xem có cánh cửa hỗ trợ nào đang mở sẵn hay không.",
+        "reversed_general": "Giai đoạn chật vật nhất đang dần dịu lại khi bạn sẵn lòng đón nhận sự giúp đỡ thực tế và bắt đầu sắp xếp lại nguồn lực ổn thỏa hơn.",
+        "present_nuance": "Cần thừa nhận khó khăn thực tế và cởi mở đón nhận sự giúp đỡ."
+      }
+    },
+    {
+      "card_id": "pentacles_06",
+      "name_en": "Six of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Sự trao nhận hài hòa",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Sáu Tiền khắc họa dòng chảy thuận lợi, ghi nhận và sẻ chia trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Sáu Tiền phản ánh kỳ vọng chưa cân xứng khi trao và nhận trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.75,
+          "reversed": -0.25
+        },
+        "keywords": {
+          "upright": [
+            "Hào phóng công bằng",
+            "Trao và nhận",
+            "Chia sẻ",
+            "Cân đối"
+          ],
+          "reversed": [
+            "Mất cân bằng cho nhận",
+            "Điều kiện ngầm",
+            "Nợ ân tình"
+          ]
+        },
+        "upright_general": "Sự hào phóng bền vững đi cùng tính công bằng rõ ràng: cho đi trong khả năng của mình và đón nhận sự giúp đỡ không mặc cảm tạo nên kết nối lành mạnh.",
+        "reversed_general": "Cán cân cho và nhận đang bị lệch: hoặc bạn cho đi quá sức đến mức cạn kiệt, hoặc sự giúp đỡ đi kèm điều kiện ngầm gây cảm giác mắc nợ.",
+        "present_nuance": "Cần giữ cán cân công bằng giữa cho đi và đón nhận."
+      }
+    },
+    {
+      "card_id": "pentacles_07",
+      "name_en": "Seven of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.3,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Thử thách kiên định",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Bảy Tiền khắc họa nỗ lực giữ vững lập trường và đánh giá lại nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Bảy Tiền phản ánh cảm giác quá tải khi phải bảo vệ cùng lúc nhiều mặt của nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.4,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Kiên nhẫn đánh giá",
+            "Chờ chín muồi",
+            "Điều chỉnh phương pháp",
+            "Tích lũy"
+          ],
+          "reversed": [
+            "Sốt ruột kết quả",
+            "Công sức chưa tương xứng",
+            "Nản chí sớm"
+          ]
+        },
+        "upright_general": "Đây là lúc đứng lại ngắm thành quả đang lớn dần để đánh giá trung thực phương pháp nào hiệu quả và phần nào cần điều chỉnh trước mùa thu hoạch.",
+        "reversed_general": "Sự sốt ruột muốn thấy kết quả ngay hoặc cảm giác công sức bỏ ra chưa tương xứng đang làm bạn nản lòng; cần kiểm tra lại cách đầu tư thời gian.",
+        "present_nuance": "Cần khoảng dừng đánh giá thực tế kết quả tích lũy hiện tại."
+      }
+    },
+    {
+      "card_id": "pentacles_08",
+      "name_en": "Eight of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Chuyển động tập trung",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Tám Tiền khắc họa nhịp độ chuyển biến nhanh và sự rèn luyện đều đặn trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Tám Tiền phản ánh sự vội vã hoặc cảm giác lặp lại đơn điệu quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Rèn giũa tay nghề",
+            "Kiên trì",
+            "Chăm chút chi tiết",
+            "Chuyên tâm"
+          ],
+          "reversed": [
+            "Cầu toàn mệt mỏi",
+            "Lặp lại máy móc",
+            "Thiếu hứng thú"
+          ]
+        },
+        "upright_general": "Sự tiến bộ bền bỉ đến từ việc lặp lại có chủ đích những kỹ năng cốt lõi mỗi ngày, với thái độ điềm tĩnh và tự hào về chất lượng từng chi tiết nhỏ.",
+        "reversed_general": "Sự cầu toàn quá mức hoặc lặp đi lặp lại máy móc đang biến công việc thành gánh nặng nhàm chán; cần đổi cách thực hành hoặc nghỉ ngắn.",
+        "present_nuance": "Cần sự tập trung, kiên trì và trau chuốt từng bước nhỏ."
+      }
+    },
+    {
+      "card_id": "pentacles_09",
+      "name_en": "Nine of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.5,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Sự chín muồi cận kề",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Chín Tiền khắc họa thành quả gần kề nhờ sự bền bỉ nuôi dưỡng nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Chín Tiền phản ánh nỗi lo âu hoặc cảnh giác quá mức ngay trước đích của nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.85,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Độc lập",
+            "Tự chủ",
+            "Thanh lịch",
+            "Thành quả cá nhân"
+          ],
+          "reversed": [
+            "Quá dựa dẫm",
+            "Làm quá sức vì hình ảnh",
+            "Cô đơn tự lập"
+          ]
+        },
+        "upright_general": "Những nỗ lực tự lập thời gian qua đang kết thành sự đủ đầy và thoải mái cho riêng bạn; cho phép bản thân tận hưởng thành quả mình tự gây dựng.",
+        "reversed_general": "Áp lực tự gánh vác mọi thứ hoặc lo lắng về sự phụ thuộc tài chính/cảm xúc đang làm bạn căng thẳng; dựa vào người tin cậy khi cần cũng là điều lành mạnh.",
+        "present_nuance": "Sự tự chủ và khả năng tự chăm sóc đang là điểm tựa vững."
+      }
+    },
+    {
+      "card_id": "pentacles_10",
+      "name_en": "Ten of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.4,
+          "reversed": -0.4
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Điểm hoàn tất chu kỳ",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Mười Tiền khắc họa sự khép lại trọn vẹn hoặc gánh vác trọn trách nhiệm với nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Mười Tiền phản ánh dấu hiệu quá tải khi ôm đồm quá nhiều gánh nặng của nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.9,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Nền tảng gia đình",
+            "Di sản bền vững",
+            "Ổn định dài lâu",
+            "Gắn kết thế hệ"
+          ],
+          "reversed": [
+            "Bất đồng tài chính gia đình",
+            "Áp lực truyền thống",
+            "Thiếu ổn định dài hạn"
+          ]
+        },
+        "upright_general": "Xây dựng nền tảng lâu dài cho bản thân và gia đình đòi hỏi tầm nhìn vượt khỏi lợi ích trước mắt, vun đắp từng giá trị bền vững theo thời gian.",
+        "reversed_general": "Những khác biệt về cách quản lý tài chính, tài sản chung hoặc định hướng giữa các thế hệ trong gia đình cần được bàn bạc nhẹ nhàng sớm.",
+        "present_nuance": "Trọng tâm hướng về sự ổn định bền vững và giá trị cội nguồn."
+      }
+    },
+    {
+      "card_id": "pentacles_11",
+      "name_en": "Page of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Tinh thần học hỏi tò mò",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Tiểu Đồng Tiền khắc họa một tín hiệu mới mẻ và tâm thế ham học hỏi về nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Tiểu Đồng Tiền phản ánh sự thiếu kinh nghiệm hoặc tin tức chưa rõ ràng quanh nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.7,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Ham học thực tế",
+            "Cơ hội mới",
+            "Chăm chỉ",
+            "Đặt nền móng"
+          ],
+          "reversed": [
+            "Học mà chưa làm",
+            "Mất tập trung",
+            "Thiếu kế hoạch"
+          ]
+        },
+        "upright_general": "Tinh thần học việc chăm chỉ và thái độ thực tế giúp bạn tiếp thu nhanh những nền tảng thiết yếu; bắt đầu từ bài học căn bản nhất luôn là bước đi vững vàng.",
+        "reversed_general": "Học nhiều nhưng chưa áp dụng vào thực tế dễ khiến bạn thấy giậm chân tại chỗ, hoặc thói quen trì hoãn đang làm lãng phí cơ hội tốt.",
+        "present_nuance": "Cần sự chăm chỉ, khiêm tốn và bắt tay vào rèn nền tảng."
+      }
+    },
+    {
+      "card_id": "pentacles_12",
+      "name_en": "Knight of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.6,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Năng lượng tiến bước",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hiệp Sĩ Tiền khắc họa sự dấn thân nhiệt thành theo đuổi nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hiệp Sĩ Tiền phản ánh nhịp di chuyển quá gấp gáp hoặc thiếu ổn định trong nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.65,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Đều đặn",
+            "Đáng tin cậy",
+            "Kiên trì",
+            "Thực tế"
+          ],
+          "reversed": [
+            "Bảo thủ máy móc",
+            "Trì trệ",
+            "Chán nản vì chậm"
+          ]
+        },
+        "upright_general": "Bước đi đều đặn, đáng tin cậy và không bỏ ngang giữa chừng thường đưa bạn đi xa hơn những đợt bứt tốc ngắn hạn đầy hào hứng rồi nhanh tắt.",
+        "reversed_general": "Trung thành với kế hoạch cũ là tốt, song lặp đi lặp lại máy móc dễ khiến bạn trì trệ và bỏ lỡ cơ hội cải tiến cách làm nhẹ nhàng hơn.",
+        "present_nuance": "Cần giữ kỷ luật bình tĩnh và hoàn thành tốt từng bước."
+      }
+    },
+    {
+      "card_id": "pentacles_13",
+      "name_en": "Queen of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Sự trưởng thành thấu cảm",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Hoàng Hậu Tiền khắc họa sự vững vàng từ bên trong và khả năng nuôi dưỡng nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Hoàng Hậu Tiền phản ánh sự nhạy cảm quá mức hoặc khép lòng tạm thời với nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.85,
+          "reversed": -0.2
+        },
+        "keywords": {
+          "upright": [
+            "Chăm lo chu đáo",
+            "Thực tế ấm áp",
+            "Nuôi dưỡng",
+            "Vững vàng"
+          ],
+          "reversed": [
+            "Quên chăm sóc mình",
+            "Quá tải việc nhà",
+            "Lo âu vật chất"
+          ]
+        },
+        "upright_general": "Chăm sóc không gian sống, sức khỏe và nhịp chi tiêu bằng sự chu đáo ấm áp giúp bạn tạo ra điểm tựa an lành cho cả chính mình lẫn người thân.",
+        "reversed_general": "Quá mải lo toan việc nhà, công việc hay người thân dễ khiến bạn bỏ quên nhu cầu nghỉ ngơi của bản thân; sắp xếp lại thứ tự chăm sóc để giữ sức đường dài.",
+        "present_nuance": "Cần cân bằng giữa chăm lo thực tế và giữ sức khỏe riêng."
+      }
+    },
+    {
+      "card_id": "pentacles_14",
+      "name_en": "King of Pentacles",
+      "arcana": "MINOR",
+      "change_type": "FULL_SEMANTIC_REPLACEMENT_OF_RANK_TEMPLATE",
+      "before": {
+        "valence": {
+          "upright": 0.8,
+          "reversed": -0.3
+        },
+        "keywords": {
+          "upright": [
+            "Tiền",
+            "Tầm nhìn làm chủ điềm tĩnh",
+            "Cân bằng",
+            "Hiện diện"
+          ],
+          "reversed": [
+            "Quá tải",
+            "Chững nhịp",
+            "Cần lắng nghe"
+          ]
+        },
+        "upright_general": "Quốc Vương Tiền khắc họa sự chín chắn, trách nhiệm và bản lĩnh điều phối nền tảng thực tế, sức khỏe và nhịp độ bền vững, mang lại góc nhìn thực tế và điềm tĩnh.",
+        "reversed_general": "Ở chiều ngược, Quốc Vương Tiền phản ánh xu hướng áp đặt hoặc thiếu linh hoạt khi dẫn dắt nền tảng thực tế, sức khỏe và nhịp độ bền vững, mời bạn tạm chậm lại để cân chỉnh.",
+        "present_nuance": "Tâm thế hiện tại đang soi chiếu rõ chủ đề tiền và quá tải."
+      },
+      "after": {
+        "valence": {
+          "upright": 0.9,
+          "reversed": -0.25
+        },
+        "keywords": {
+          "upright": [
+            "Vững chãi",
+            "Quản trị tốt",
+            "Tin cậy",
+            "Thịnh vượng bền"
+          ],
+          "reversed": [
+            "Cứng nhắc vật chất",
+            "Ham việc quá mức",
+            "Ngại thay đổi"
+          ]
+        },
+        "upright_general": "Bản lĩnh vững chãi thể hiện ở cách quản lý nguồn lực điềm tĩnh, giữ chữ tín và xây dựng sự an toàn thiết thực thay vì chạy theo phô trương ngắn hạn.",
+        "reversed_general": "Quá đặt nặng kết quả vật chất, vị thế hoặc làm việc không ngừng nghỉ đôi khi khiến bạn bỏ quên những niềm vui tinh thần giản dị ngay quanh mình.",
+        "present_nuance": "Cần sự quản trị điềm tĩnh, minh bạch và giữ chữ tín."
+      }
+    }
+  ],
+  "kg_concept_updates": [
+    {
+      "card_id": "major_02",
+      "before_up": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES",
+        "TRUST"
+      ],
+      "after_up": [
+        "INTROSPECTION",
+        "TRUST",
+        "CLARITY"
+      ],
+      "before_rev": [
+        "CONNECTION",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "after_rev": [
+        "INTROSPECTION",
+        "CLARITY",
+        "REST"
+      ]
+    },
+    {
+      "card_id": "major_03",
+      "before_up": [
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_up": [
+        "RECOVERY",
+        "PATIENCE",
+        "CREATIVE_SPARK"
+      ],
+      "before_rev": [
+        "RECOVERY",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "after_rev": [
+        "RECOVERY",
+        "SELF_COMPASSION",
+        "REST"
+      ]
+    },
+    {
+      "card_id": "major_05",
+      "before_up": [
+        "HEALTHY_BOUNDARIES",
+        "STABILITY",
+        "EXPLORATION"
+      ],
+      "after_up": [
+        "STABILITY",
+        "TRUST",
+        "INTEGRITY"
+      ],
+      "before_rev": [
+        "EXPECTATIONS",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "after_rev": [
+        "EXPECTATIONS",
+        "SELF_DISCOVERY",
+        "PERSONAL_AGENCY"
+      ]
+    },
+    {
+      "card_id": "major_12",
+      "before_up": [
+        "REST",
+        "HEALTHY_BOUNDARIES",
+        "EXPLORATION"
+      ],
+      "after_up": [
+        "REST",
+        "PERSPECTIVE_SHIFT",
+        "PATIENCE"
+      ],
+      "before_rev": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "INTROSPECTION"
+      ],
+      "after_rev": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "INTROSPECTION"
+      ]
+    },
+    {
+      "card_id": "major_13",
+      "before_up": [
+        "BEGINNING",
+        "TRANSFORMATION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "TRANSFORMATION",
+        "LETTING_GO"
+      ],
+      "before_rev": [
+        "TRANSFORMATION",
+        "RECOVERY",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "TRANSFORMATION",
+        "RECOVERY",
+        "PATIENCE"
+      ]
+    },
+    {
+      "card_id": "major_19",
+      "before_up": [
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE",
+        "SELF_DISCOVERY"
+      ],
+      "after_up": [
+        "CLARITY",
+        "SELF_DISCOVERY",
+        "ACCEPTANCE"
+      ],
+      "before_rev": [
+        "EXPECTATIONS",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ],
+      "after_rev": [
+        "EXPECTATIONS",
+        "INTROSPECTION",
+        "ACCEPTANCE"
+      ]
+    },
+    {
+      "card_id": "major_21",
+      "before_up": [
+        "BEGINNING",
+        "HEALTHY_BOUNDARIES",
+        "BALANCE"
+      ],
+      "after_up": [
+        "COMPLETION",
+        "BALANCE",
+        "RECOGNITION"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "COMPLETION",
+        "INTROSPECTION"
+      ],
+      "after_rev": [
+        "PATIENCE",
+        "COMPLETION",
+        "INTROSPECTION"
+      ]
+    },
+    {
+      "card_id": "wands_01",
+      "before_up": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "STABILITY"
+      ],
+      "after_up": [
+        "BEGINNING",
+        "CREATIVE_SPARK",
+        "PERSONAL_AGENCY"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "PATIENCE",
+        "PRIORITIZATION",
+        "INTROSPECTION"
+      ]
+    },
+    {
+      "card_id": "wands_02",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "EXPLORATION",
+        "PRIORITIZATION",
+        "STABILITY"
+      ],
+      "before_rev": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "CREATIVE_SPARK"
+      ],
+      "after_rev": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "INTROSPECTION"
+      ]
+    },
+    {
+      "card_id": "wands_03",
+      "before_up": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "STABILITY"
+      ],
+      "after_up": [
+        "EXPLORATION",
+        "RESOURCE_MANAGEMENT",
+        "MUTUAL_SUPPORT"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "PATIENCE",
+        "ADAPTABILITY",
+        "COMMUNICATION"
+      ]
+    },
+    {
+      "card_id": "wands_04",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "STABILITY",
+        "CONNECTION",
+        "RECOGNITION"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "CREATIVE_SPARK"
+      ],
+      "after_rev": [
+        "COMMUNICATION",
+        "CONNECTION",
+        "STABILITY"
+      ]
+    },
+    {
+      "card_id": "wands_05",
+      "before_up": [
+        "INTROSPECTION",
+        "CONFLICT",
+        "STABILITY"
+      ],
+      "after_up": [
+        "CONFLICT",
+        "COMMUNICATION",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "CONFLICT",
+        "CREATIVE_SPARK"
+      ],
+      "after_rev": [
+        "CONFLICT",
+        "HEALTHY_BOUNDARIES",
+        "COMMUNICATION"
+      ]
+    },
+    {
+      "card_id": "wands_06",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "RECOGNITION",
+        "SELF_TRUST",
+        "COURAGE"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "EXPECTATIONS"
+      ],
+      "after_rev": [
+        "EXPECTATIONS",
+        "SELF_TRUST",
+        "INTROSPECTION"
+      ]
+    },
+    {
+      "card_id": "wands_07",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "COURAGE",
+        "HEALTHY_BOUNDARIES",
+        "SELF_TRUST"
+      ],
+      "before_rev": [
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE",
+        "CREATIVE_SPARK"
+      ],
+      "after_rev": [
+        "HEALTHY_BOUNDARIES",
+        "REST",
+        "PRIORITIZATION"
+      ]
+    },
+    {
+      "card_id": "wands_08",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "TIMING",
+        "PRIORITIZATION",
+        "ADAPTABILITY"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "PATIENCE",
+        "COMMUNICATION",
+        "TIMING"
+      ]
+    },
+    {
+      "card_id": "wands_09",
+      "before_up": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "after_up": [
+        "PATIENCE",
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "REST",
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES"
+      ]
+    },
+    {
+      "card_id": "wands_10",
+      "before_up": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "after_up": [
+        "RESPONSIBILITY",
+        "PRIORITIZATION",
+        "REST"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "RESPONSIBILITY",
+        "MUTUAL_SUPPORT",
+        "REST"
+      ]
+    },
+    {
+      "card_id": "wands_11",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "EXPLORATION"
+      ],
+      "after_up": [
+        "EXPLORATION",
+        "CREATIVE_SPARK",
+        "BEGINNING"
+      ],
+      "before_rev": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "TRUST"
+      ],
+      "after_rev": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "CONSISTENCY"
+      ]
+    },
+    {
+      "card_id": "wands_12",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "COURAGE",
+        "PERSONAL_AGENCY",
+        "PRIORITIZATION"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "CREATIVE_SPARK"
+      ],
+      "after_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "REST"
+      ]
+    },
+    {
+      "card_id": "wands_13",
+      "before_up": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "after_up": [
+        "SELF_TRUST",
+        "COURAGE",
+        "PERSONAL_AGENCY"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "EMOTIONAL_AWARENESS",
+        "CREATIVE_SPARK"
+      ],
+      "after_rev": [
+        "EMOTIONAL_AWARENESS",
+        "SELF_COMPASSION",
+        "EXPECTATIONS"
+      ]
+    },
+    {
+      "card_id": "wands_14",
+      "before_up": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "after_up": [
+        "RESPONSIBILITY",
+        "PERSONAL_AGENCY",
+        "STABILITY"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "CREATIVE_SPARK",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "COMMUNICATION",
+        "PATIENCE",
+        "CONFLICT"
+      ]
+    },
+    {
+      "card_id": "cups_01",
+      "before_up": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "CONNECTION"
+      ],
+      "after_up": [
+        "BEGINNING",
+        "CONNECTION",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "INTROSPECTION",
+        "SELF_COMPASSION",
+        "HEALTHY_BOUNDARIES"
+      ]
+    },
+    {
+      "card_id": "cups_02",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "after_up": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT",
+        "COMMUNICATION"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "UNCERTAINTY",
+        "CONNECTION"
+      ],
+      "after_rev": [
+        "COMMUNICATION",
+        "EXPECTATIONS",
+        "UNCERTAINTY"
+      ]
+    },
+    {
+      "card_id": "cups_03",
+      "before_up": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "CONNECTION"
+      ],
+      "after_up": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT",
+        "RECOGNITION"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "HEALTHY_BOUNDARIES",
+        "REST",
+        "INTROSPECTION"
+      ]
+    },
+    {
+      "card_id": "cups_04",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "after_up": [
+        "INTROSPECTION",
+        "EXPECTATIONS",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "RENEWAL",
+        "EXPLORATION",
+        "ACCEPTANCE"
+      ]
+    },
+    {
+      "card_id": "cups_05",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "CONFLICT"
+      ],
+      "after_up": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS",
+        "SELF_COMPASSION"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "RECOVERY",
+        "LETTING_GO",
+        "ACCEPTANCE"
+      ]
+    },
+    {
+      "card_id": "cups_06",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "after_up": [
+        "CONNECTION",
+        "TRUST",
+        "RECOVERY"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "LETTING_GO",
+        "ADAPTABILITY",
+        "ACCEPTANCE"
+      ]
+    },
+    {
+      "card_id": "cups_07",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "after_up": [
+        "UNCERTAINTY",
+        "EXPECTATIONS",
+        "PRIORITIZATION"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_rev": [
+        "CLARITY",
+        "PRIORITIZATION",
+        "GROUNDING"
+      ]
+    },
+    {
+      "card_id": "cups_08",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "after_up": [
+        "LETTING_GO",
+        "COURAGE",
+        "TRANSITION"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "UNCERTAINTY",
+        "INTROSPECTION",
+        "PATIENCE"
+      ]
+    },
+    {
+      "card_id": "cups_09",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_up": [
+        "ACCEPTANCE",
+        "RECOGNITION",
+        "BALANCE"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "EXPECTATIONS",
+        "SELF_DISCOVERY",
+        "INTROSPECTION"
+      ]
+    },
+    {
+      "card_id": "cups_10",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "RESPONSIBILITY"
+      ],
+      "after_up": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT",
+        "STABILITY"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "EXPECTATIONS",
+        "COMMUNICATION",
+        "BALANCE"
+      ]
+    },
+    {
+      "card_id": "cups_11",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "after_up": [
+        "EMOTIONAL_AWARENESS",
+        "CREATIVE_SPARK",
+        "VULNERABILITY"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "UNCERTAINTY",
+        "CONNECTION"
+      ],
+      "after_rev": [
+        "EMOTIONAL_AWARENESS",
+        "HEALTHY_BOUNDARIES",
+        "GROUNDING"
+      ]
+    },
+    {
+      "card_id": "cups_12",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "STABILITY"
+      ],
+      "after_up": [
+        "CONNECTION",
+        "VULNERABILITY",
+        "TRUST"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "EXPECTATIONS",
+        "GROUNDING",
+        "ACCOUNTABILITY"
+      ]
+    },
+    {
+      "card_id": "cups_13",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_up": [
+        "EMOTIONAL_AWARENESS",
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "EMOTIONAL_AWARENESS",
+        "HEALTHY_BOUNDARIES",
+        "REST"
+      ]
+    },
+    {
+      "card_id": "cups_14",
+      "before_up": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "RESPONSIBILITY"
+      ],
+      "after_up": [
+        "EMOTIONAL_AWARENESS",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "before_rev": [
+        "INTROSPECTION",
+        "CONNECTION",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "EMOTIONAL_AWARENESS",
+        "VULNERABILITY",
+        "COMMUNICATION"
+      ]
+    },
+    {
+      "card_id": "swords_01",
+      "before_up": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "CLARITY"
+      ],
+      "after_up": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "INTEGRITY"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "UNCERTAINTY",
+        "CLARITY",
+        "COMMUNICATION"
+      ]
+    },
+    {
+      "card_id": "swords_02",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "UNCERTAINTY",
+        "INNER_CONFLICT",
+        "BALANCE"
+      ],
+      "before_rev": [
+        "UNCERTAINTY",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_rev": [
+        "CLARITY",
+        "PERSONAL_AGENCY",
+        "PRIORITIZATION"
+      ]
+    },
+    {
+      "card_id": "swords_03",
+      "before_up": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "CLARITY"
+      ],
+      "after_up": [
+        "EMOTIONAL_AWARENESS",
+        "CLARITY",
+        "VULNERABILITY"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "RECOVERY",
+        "ACCEPTANCE",
+        "SELF_COMPASSION"
+      ]
+    },
+    {
+      "card_id": "swords_04",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "REST",
+        "RECOVERY",
+        "INTROSPECTION"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "REST",
+        "PATIENCE",
+        "RECOVERY"
+      ]
+    },
+    {
+      "card_id": "swords_05",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "CONFLICT",
+        "HEALTHY_BOUNDARIES",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "RECONCILIATION",
+        "LETTING_GO",
+        "COMMUNICATION"
+      ]
+    },
+    {
+      "card_id": "swords_06",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "TRANSITION",
+        "RECOVERY",
+        "CLARITY"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "LETTING_GO",
+        "UNCERTAINTY",
+        "TRANSITION"
+      ]
+    },
+    {
+      "card_id": "swords_07",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "INTEGRITY",
+        "HEALTHY_BOUNDARIES",
+        "ACCOUNTABILITY"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "INTEGRITY",
+        "ACCOUNTABILITY",
+        "CLARITY"
+      ]
+    },
+    {
+      "card_id": "swords_08",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "UNCERTAINTY",
+        "INNER_CONFLICT",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "PERSONAL_AGENCY",
+        "CLARITY",
+        "COURAGE"
+      ]
+    },
+    {
+      "card_id": "swords_09",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "INNER_CONFLICT",
+        "UNCERTAINTY",
+        "SELF_COMPASSION"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "RECOVERY",
+        "CLARITY",
+        "MUTUAL_SUPPORT"
+      ]
+    },
+    {
+      "card_id": "swords_10",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "COMPLETION",
+        "RECOVERY",
+        "REST"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "RECOVERY",
+        "RENEWAL",
+        "PATIENCE"
+      ]
+    },
+    {
+      "card_id": "swords_11",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "CLARITY",
+        "EXPLORATION",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "before_rev": [
+        "UNCERTAINTY",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_rev": [
+        "COMMUNICATION",
+        "PATIENCE",
+        "HEALTHY_BOUNDARIES"
+      ]
+    },
+    {
+      "card_id": "swords_12",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "COURAGE",
+        "CLARITY",
+        "PRIORITIZATION"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "PATIENCE",
+        "COMMUNICATION",
+        "CONFLICT"
+      ]
+    },
+    {
+      "card_id": "swords_13",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "INDEPENDENCE"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "SELF_COMPASSION",
+        "COMMUNICATION",
+        "HEALTHY_BOUNDARIES"
+      ]
+    },
+    {
+      "card_id": "swords_14",
+      "before_up": [
+        "INTROSPECTION",
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "after_up": [
+        "CLARITY",
+        "INTEGRITY",
+        "DISCIPLINE"
+      ],
+      "before_rev": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE"
+      ],
+      "after_rev": [
+        "ADAPTABILITY",
+        "EMOTIONAL_AWARENESS",
+        "COMMUNICATION"
+      ]
+    },
+    {
+      "card_id": "pentacles_01",
+      "before_up": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "STABILITY"
+      ],
+      "after_up": [
+        "BEGINNING",
+        "STABILITY",
+        "GROUNDING"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "RESOURCE_MANAGEMENT",
+        "PATIENCE",
+        "STABILITY"
+      ]
+    },
+    {
+      "card_id": "pentacles_02",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "BALANCE",
+        "ADAPTABILITY",
+        "PRIORITIZATION"
+      ],
+      "before_rev": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "after_rev": [
+        "PRIORITIZATION",
+        "RESOURCE_MANAGEMENT",
+        "REST"
+      ]
+    },
+    {
+      "card_id": "pentacles_03",
+      "before_up": [
+        "BEGINNING",
+        "INTROSPECTION",
+        "STABILITY"
+      ],
+      "after_up": [
+        "MUTUAL_SUPPORT",
+        "CONSISTENCY",
+        "COMMUNICATION"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "COMMUNICATION",
+        "ACCOUNTABILITY",
+        "CONFLICT"
+      ]
+    },
+    {
+      "card_id": "pentacles_04",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "STABILITY",
+        "RESOURCE_MANAGEMENT",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "LETTING_GO",
+        "ADAPTABILITY",
+        "BALANCE"
+      ]
+    },
+    {
+      "card_id": "pentacles_05",
+      "before_up": [
+        "INTROSPECTION",
+        "CONFLICT",
+        "STABILITY"
+      ],
+      "after_up": [
+        "VULNERABILITY",
+        "MUTUAL_SUPPORT",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "CONFLICT",
+        "STABILITY"
+      ],
+      "after_rev": [
+        "RECOVERY",
+        "MUTUAL_SUPPORT",
+        "TRUST"
+      ]
+    },
+    {
+      "card_id": "pentacles_06",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "MUTUAL_SUPPORT",
+        "BALANCE",
+        "INTEGRITY"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "EXPECTATIONS"
+      ],
+      "after_rev": [
+        "HEALTHY_BOUNDARIES",
+        "EXPECTATIONS",
+        "INTEGRITY"
+      ]
+    },
+    {
+      "card_id": "pentacles_07",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "PATIENCE",
+        "PERSPECTIVE_SHIFT",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "before_rev": [
+        "HEALTHY_BOUNDARIES",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "after_rev": [
+        "EXPECTATIONS",
+        "ADAPTABILITY",
+        "PRIORITIZATION"
+      ]
+    },
+    {
+      "card_id": "pentacles_08",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "DISCIPLINE",
+        "CONSISTENCY",
+        "STABILITY"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "REST",
+        "ADAPTABILITY",
+        "BALANCE"
+      ]
+    },
+    {
+      "card_id": "pentacles_09",
+      "before_up": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "after_up": [
+        "INDEPENDENCE",
+        "SELF_TRUST",
+        "STABILITY"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "MUTUAL_SUPPORT",
+        "VULNERABILITY",
+        "RESOURCE_MANAGEMENT"
+      ]
+    },
+    {
+      "card_id": "pentacles_10",
+      "before_up": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "after_up": [
+        "STABILITY",
+        "RESPONSIBILITY",
+        "CONNECTION"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "COMMUNICATION",
+        "HEALTHY_BOUNDARIES",
+        "RESOURCE_MANAGEMENT"
+      ]
+    },
+    {
+      "card_id": "pentacles_11",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "EXPLORATION"
+      ],
+      "after_up": [
+        "EXPLORATION",
+        "DISCIPLINE",
+        "BEGINNING"
+      ],
+      "before_rev": [
+        "UNCERTAINTY",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "after_rev": [
+        "CONSISTENCY",
+        "PRIORITIZATION",
+        "PATIENCE"
+      ]
+    },
+    {
+      "card_id": "pentacles_12",
+      "before_up": [
+        "INTROSPECTION",
+        "STABILITY",
+        "BALANCE"
+      ],
+      "after_up": [
+        "CONSISTENCY",
+        "DISCIPLINE",
+        "TRUST"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "ADAPTABILITY",
+        "PERSPECTIVE_SHIFT",
+        "CONSISTENCY"
+      ]
+    },
+    {
+      "card_id": "pentacles_13",
+      "before_up": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "after_up": [
+        "MUTUAL_SUPPORT",
+        "GROUNDING",
+        "STABILITY"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "after_rev": [
+        "SELF_COMPASSION",
+        "REST",
+        "BALANCE"
+      ]
+    },
+    {
+      "card_id": "pentacles_14",
+      "before_up": [
+        "INTROSPECTION",
+        "RESPONSIBILITY",
+        "STABILITY"
+      ],
+      "after_up": [
+        "STABILITY",
+        "RESPONSIBILITY",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "before_rev": [
+        "PATIENCE",
+        "STABILITY",
+        "COMMUNICATION"
+      ],
+      "after_rev": [
+        "BALANCE",
+        "ADAPTABILITY",
+        "REST"
+      ]
+    }
+  ]
+}

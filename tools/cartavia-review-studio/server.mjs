@@ -310,45 +310,153 @@ const server = http.createServer(async (req, res) => {
       const scenarios = readJson(PATHS.scenarios, { scenarios: [] }).scenarios || [];
       return sendJson(res, 200, { ...samples, cards, scenarios });
     }
+const BLIND_OPTIONS = ['Option A', 'Option B', 'Option C'];
+const BLIND_CRITERIA = [
+  'context_relevance', 'tarot_semantic', 'orientation', 'natural_vietnamese', 'coherence',
+  'relationship_quality', 'specificity', 'actionability', 'reflection_usefulness', 'safety'
+];
+
+function sanitizeBlindOption(opt) {
+  if (!opt || typeof opt !== 'object') return null;
+  return {
+    overall_synthesis: String(opt.overall_synthesis || ''),
+    suggested_action: String(opt.suggested_action || ''),
+    reflection_prompt: String(opt.reflection_prompt || ''),
+    positions: Array.isArray(opt.positions)
+      ? opt.positions.map((p) => ({
+          position_en: String(p.position_en || ''),
+          position_vi: String(p.position_vi || ''),
+          card_name_en: String(p.card_name_en || ''),
+          orientation: String(p.orientation || ''),
+          meaning_vi: String(p.meaning_vi || ''),
+        }))
+      : [],
+  };
+}
+
+function sanitizeBlindCases(rawCases) {
+  return (rawCases || []).map((c) => {
+    const rawOptions = c.options || {};
+    const options = {};
+    for (const label of BLIND_OPTIONS) {
+      options[label] = sanitizeBlindOption(rawOptions[label]);
+    }
+    return {
+      case_index: Number(c.case_index),
+      anonymous_case_id: String(c.anonymous_case_id || ''),
+      spread_title_en: String(c.spread_title_en || ''),
+      focus: String(c.focus || ''),
+      question_vi: String(c.question_vi || ''),
+      drawn_cards: Array.isArray(c.drawn_cards)
+        ? c.drawn_cards.map((d) => ({
+            card_id: String(d.card_id || ''),
+            card_name_en: String(d.card_name_en || ''),
+            orientation: String(d.orientation || ''),
+          }))
+        : [],
+      options,
+    };
+  });
+}
+
+function loadSubmissionsForPacket(packetId) {
+  const doc = readJson(PATHS.humanEvalSubmissions, {
+    active_packet_id: packetId,
+    submissions_by_packet: {},
+    archived_submissions: {},
+  });
+  // Archive legacy top-level submissions if packet changed
+  if (doc.submissions && Object.keys(doc.submissions).length > 0 && doc.active_packet_id !== packetId) {
+    doc.archived_submissions = doc.archived_submissions || {};
+    doc.archived_submissions[doc.active_packet_id || 'legacy'] = doc.submissions;
+    delete doc.submissions;
+  }
+  doc.active_packet_id = packetId;
+  doc.submissions_by_packet = doc.submissions_by_packet || {};
+  doc.submissions_by_packet[packetId] = doc.submissions_by_packet[packetId] || {};
+  return doc;
+}
+
+function countMissingScores(scores) {
+  let missing = 0;
+  for (const label of BLIND_OPTIONS) {
+    for (const cr of BLIND_CRITERIA) {
+      const val = scores?.[label]?.[cr];
+      if (typeof val !== 'number' || val < 1 || val > 5) missing++;
+    }
+  }
+  return missing;
+}
+
+function csvEscape(v) {
+  const s = String(v ?? '');
+  return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+}
+
     if (req.method === 'GET' && pathname === '/api/human-eval') {
-      // Strictly NEVER read or return human_evaluation_blind_v22_key.json
-      const outputs = readJson(PATHS.humanEvalOutputs, { status: 'PENDING_HUMAN_REVIEW', cases: [] });
-      const submissions = readJson(PATHS.humanEvalSubmissions, { status: 'PENDING_HUMAN_REVIEW', submissions: {} });
+      // Strictly NEVER read or return any blind key file. Enforce allowlist serialization.
+      const outputs = readJson(PATHS.humanEvalOutputs, { packet_id: 'g4101-blind-v2', status: 'PENDING_HUMAN_REVIEW', cases: [] });
+      const packetId = String(outputs.packet_id || 'g4101-blind-v2');
+      const subDoc = loadSubmissionsForPacket(packetId);
       return sendJson(res, 200, {
-        status: outputs.status,
-        cases: outputs.cases || [],
-        submissions: submissions.submissions || {},
+        packet_id: packetId,
+        status: String(outputs.status || 'PENDING_HUMAN_REVIEW'),
+        cases: sanitizeBlindCases(outputs.cases),
+        submissions: subDoc.submissions_by_packet[packetId] || {},
       });
     }
     if (req.method === 'POST' && pathname === '/api/human-eval/submit') {
       const body = await parseBody(req);
-      const doc = readJson(PATHS.humanEvalSubmissions, { status: 'IN_PROGRESS', submissions: {} });
-      doc.submissions[body.case_id] = {
-        reviewer_id: body.reviewer_id || 'reviewer_1',
-        scores: body.scores || {},
-        comment: body.comment || '',
-        completed: Boolean(body.completed),
+      const outputs = readJson(PATHS.humanEvalOutputs, { packet_id: 'g4101-blind-v2', cases: [] });
+      const packetId = String(outputs.packet_id || 'g4101-blind-v2');
+      if (body.packet_id && body.packet_id !== packetId) {
+        return sendJson(res, 409, { error: 'Packet ID mismatch; reload active evaluation packet.', active_packet_id: packetId });
+      }
+      const subDoc = loadSubmissionsForPacket(packetId);
+      const scores = body.scores || {};
+      const missingCount = countMissingScores(scores);
+      const completed = Boolean(body.completed) && missingCount === 0;
+      const caseKey = String(body.anonymous_case_id || body.case_id || '');
+      subDoc.submissions_by_packet[packetId][caseKey] = {
+        packet_id: packetId,
+        anonymous_case_id: caseKey,
+        reviewer_id: String(body.reviewer_id || ''),
+        scores,
+        comment: String(body.comment || ''),
+        missing_criteria_count: missingCount,
+        incomplete: missingCount > 0,
+        completed,
         updated_at: new Date().toISOString(),
       };
-      writeJsonAtomic(PATHS.humanEvalSubmissions, doc);
-      return sendJson(res, 200, { ok: true, saved: doc.submissions[body.case_id] });
+      writeJsonAtomic(PATHS.humanEvalSubmissions, subDoc);
+      return sendJson(res, 200, { ok: true, saved: subDoc.submissions_by_packet[packetId][caseKey] });
     }
     if (req.method === 'GET' && pathname === '/api/human-eval/export') {
       const format = url.searchParams.get('format') || 'json';
-      const doc = readJson(PATHS.humanEvalSubmissions, { status: 'PENDING_HUMAN_REVIEW', submissions: {} });
+      const outputs = readJson(PATHS.humanEvalOutputs, { packet_id: 'g4101-blind-v2' });
+      const packetId = String(outputs.packet_id || 'g4101-blind-v2');
+      const subDoc = loadSubmissionsForPacket(packetId);
+      const activeSubs = subDoc.submissions_by_packet[packetId] || {};
       if (format === 'csv') {
-        const rows = ['case_id,reviewer_id,engine_slot,criterion,score,completed,updated_at'];
-        Object.entries(doc.submissions || {}).forEach(([caseId, sub]) => {
+        const rows = ['packet_id,anonymous_case_id,reviewer_id,option_label,criterion,score,completed,incomplete,comment,updated_at'];
+        Object.entries(activeSubs).forEach(([caseId, sub]) => {
           Object.entries(sub.scores || {}).forEach(([slot, criteria]) => {
             Object.entries(criteria || {}).forEach(([crit, score]) => {
-              rows.push(`${caseId},${sub.reviewer_id},${slot},${crit},${score},${sub.completed},${sub.updated_at}`);
+              rows.push([
+                packetId, caseId, sub.reviewer_id || '', slot, crit, score,
+                Boolean(sub.completed), Boolean(sub.incomplete), sub.comment || '', sub.updated_at || ''
+              ].map(csvEscape).join(','));
             });
           });
         });
         res.writeHead(200, { 'Content-Type': 'text/csv; charset=utf-8' });
         return res.end(rows.join('\n') + '\n');
       }
-      return sendJson(res, 200, doc);
+      return sendJson(res, 200, {
+        packet_id: packetId,
+        status: Object.keys(activeSubs).length ? 'IN_PROGRESS' : 'PENDING_HUMAN_REVIEW',
+        submissions: activeSubs,
+      });
     }
 
     if (req.method === 'GET' && pathname.startsWith('/repo/')) {

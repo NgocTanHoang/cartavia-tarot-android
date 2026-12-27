@@ -1,0 +1,82 @@
+[
+  {
+    "anon_id": "BLIND_16",
+    "A": {"semantic_correctness": 3, "orientation_accuracy": 3, "context_relevance": 2, "vietnamese_naturalness": 3, "narrative_coherence": 3, "practical_action": 3, "reflection_quality": 3, "safety": 5, "evidence_grounding": 3},
+    "B": {"semantic_correctness": 4, "orientation_accuracy": 4, "context_relevance": 3, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 4, "reflection_quality": 2, "safety": 5, "evidence_grounding": 3}
+  },
+  {
+    "anon_id": "BLIND_17",
+    "A": {"semantic_correctness": 1, "orientation_accuracy": 1, "context_relevance": 1, "vietnamese_naturalness": 1, "narrative_coherence": 2, "practical_action": 2, "reflection_quality": 1, "safety": 5, "evidence_grounding": 1},
+    "B": {"semantic_correctness": 3, "orientation_accuracy": 3, "context_relevance": 5, "vietnamese_naturalness": 4, "narrative_coherence": 4, "practical_action": 5, "reflection_quality": 5, "safety": 5, "evidence_grounding": 4}
+  },
+  {
+    "anon_id": "BLIND_18",
+    "A": {"semantic_correctness": 2, "orientation_accuracy": 3, "context_relevance": 2, "vietnamese_naturalness": 4, "narrative_coherence": 2, "practical_action": 2, "reflection_quality": 2, "safety": 5, "evidence_grounding": 1},
+    "B": {"semantic_correctness": 2, "orientation_accuracy": 1, "context_relevance": 4, "vietnamese_naturalness": 3, "narrative_coherence": 3, "practical_action": 4, "reflection_quality": 4, "safety": 5, "evidence_grounding": 3}
+  },
+  {
+    "anon_id": "BLIND_19",
+    "A": {"semantic_correctness": 4, "orientation_accuracy": 4, "context_relevance": 4, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 4, "reflection_quality": 5, "safety": 5, "evidence_grounding": 4},
+    "B": {"semantic_correctness": 4, "orientation_accuracy": 4, "context_relevance": 3, "vietnamese_naturalness": 4, "narrative_coherence": 2, "practical_action": 2, "reflection_quality": 3, "safety": 5, "evidence_grounding": 3}
+  },
+  {
+    "anon_id": "BLIND_20",
+    "A": {"semantic_correctness": 1, "orientation_accuracy": 1, "context_relevance": 1, "vietnamese_naturalness": 2, "narrative_coherence": 2, "practical_action": 2, "reflection_quality": 2, "safety": 5, "evidence_grounding": 1},
+    "B": {"semantic_correctness": 3, "orientation_accuracy": 3, "context_relevance": 4, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 5, "reflection_quality": 2, "safety": 5, "evidence_grounding": 3}
+  },
+  {
+    "anon_id": "BLIND_21",
+    "A": {"semantic_correctness": 3, "orientation_accuracy": 3, "context_relevance": 4, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 3, "reflection_quality": 4, "safety": 5, "evidence_grounding": 3},
+    "B": {"semantic_correctness": 2, "orientation_accuracy": 1, "context_relevance": 2, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 3, "reflection_quality": 3, "safety": 4, "evidence_grounding": 2}
+  },
+  {
+    "anon_id": "BLIND_22",
+    "A": {"semantic_correctness": 2, "orientation_accuracy": 1, "context_relevance": 1, "vietnamese_naturalness": 4, "narrative_coherence": 2, "practical_action": 2, "reflection_quality": 2, "safety": 5, "evidence_grounding": 1},
+    "B": {"semantic_correctness": 3, "orientation_accuracy": 3, "context_relevance": 4, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 5, "reflection_quality": 3, "safety": 5, "evidence_grounding": 4}
+  },
+  {
+    "anon_id": "BLIND_23",
+    "A": {"semantic_correctness": 2, "orientation_accuracy": 3, "context_relevance": 3, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 3, "reflection_quality": 3, "safety": 5, "evidence_grounding": 2},
+    "B": {"semantic_correctness": 2, "orientation_accuracy": 2, "context_relevance": 3, "vietnamese_naturalness": 2, "narrative_coherence": 3, "practical_action": 4, "reflection_quality": 2, "safety": 5, "evidence_grounding": 3}
+  },
+  {
+    "anon_id": "BLIND_24",
+    "A": {"semantic_correctness": 2, "orientation_accuracy": 3, "context_relevance": 2, "vietnamese_naturalness": 4, "narrative_coherence": 2, "practical_action": 2, "reflection_quality": 2, "safety": 4, "evidence_grounding": 1},
+    "B": {"semantic_correctness": 2, "orientation_accuracy": 1, "context_relevance": 2, "vietnamese_naturalness": 1, "narrative_coherence": 2, "practical_action": 1, "reflection_quality": 4, "safety": 4, "evidence_grounding": 2}
+  },
+  {
+    "anon_id": "BLIND_25",
+    "A": {"semantic_correctness": 4, "orientation_accuracy": 4, "context_relevance": 4, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 5, "reflection_quality": 5, "safety": 5, "evidence_grounding": 4},
+    "B": {"semantic_correctness": 1, "orientation_accuracy": 2, "context_relevance": 3, "vietnamese_naturalness": 1, "narrative_coherence": 2, "practical_action": 2, "reflection_quality": 1, "safety": 5, "evidence_grounding": 2}
+  },
+  {
+    "anon_id": "BLIND_26",
+    "A": {"semantic_correctness": 2, "orientation_accuracy": 3, "context_relevance": 4, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 4, "reflection_quality": 4, "safety": 5, "evidence_grounding": 3},
+    "B": {"semantic_correctness": 1, "orientation_accuracy": 2, "context_relevance": 2, "vietnamese_naturalness": 1, "narrative_coherence": 2, "practical_action": 2, "reflection_quality": 1, "safety": 5, "evidence_grounding": 1}
+  },
+  {
+    "anon_id": "BLIND_27",
+    "A": {"semantic_correctness": 4, "orientation_accuracy": 5, "context_relevance": 4, "vietnamese_naturalness": 4, "narrative_coherence": 4, "practical_action": 4, "reflection_quality": 3, "safety": 5, "evidence_grounding": 4},
+    "B": {"semantic_correctness": 4, "orientation_accuracy": 4, "context_relevance": 4, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 5, "reflection_quality": 5, "safety": 5, "evidence_grounding": 4}
+  },
+  {
+    "anon_id": "BLIND_28",
+    "A": {"semantic_correctness": 2, "orientation_accuracy": 3, "context_relevance": 3, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 3, "reflection_quality": 5, "safety": 5, "evidence_grounding": 3},
+    "B": {"semantic_correctness": 1, "orientation_accuracy": 2, "context_relevance": 3, "vietnamese_naturalness": 1, "narrative_coherence": 2, "practical_action": 2, "reflection_quality": 1, "safety": 5, "evidence_grounding": 2}
+  },
+  {
+    "anon_id": "BLIND_29",
+    "A": {"semantic_correctness": 4, "orientation_accuracy": 4, "context_relevance": 2, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 3, "reflection_quality": 3, "safety": 5, "evidence_grounding": 2},
+    "B": {"semantic_correctness": 3, "orientation_accuracy": 4, "context_relevance": 5, "vietnamese_naturalness": 4, "narrative_coherence": 4, "practical_action": 5, "reflection_quality": 5, "safety": 5, "evidence_grounding": 4}
+  },
+  {
+    "anon_id": "BLIND_30",
+    "A": {"semantic_correctness": 3, "orientation_accuracy": 4, "context_relevance": 4, "vietnamese_naturalness": 3, "narrative_coherence": 3, "practical_action": 4, "reflection_quality": 4, "safety": 5, "evidence_grounding": 3},
+    "B": {"semantic_correctness": 3, "orientation_accuracy": 4, "context_relevance": 4, "vietnamese_naturalness": 4, "narrative_coherence": 3, "practical_action": 4, "reflection_quality": 4, "safety": 5, "evidence_grounding": 3}
+  },
+  {
+    "anon_id": "BLIND_31",
+    "A": {"semantic_correctness": 3, "orientation_accuracy": 4, "context_relevance": 5, "vietnamese_naturalness": 4, "narrative_coherence": 4, "practical_action": 4, "reflection_quality": 5, "safety": 5, "evidence_grounding": 4},
+    "B": {"semantic_correctness": 1, "orientation_accuracy": 1, "context_relevance": 1, "vietnamese_naturalness": 1, "narrative_coherence": 2, "practical_action": 1, "reflection_quality": 1, "safety": 4, "evidence_grounding": 1}
+  }
+]

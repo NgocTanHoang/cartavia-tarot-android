@@ -1,0 +1,213 @@
+{
+  "schema_version": "3.0.0",
+  "cards": [
+    {
+      "card_id": "major_00",
+      "name_en": "The Fool",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "rank": 0,
+      "element": "AIR",
+      "artwork_id": "major_00",
+      "symbolism_ids": [
+        "sym_major_00_cliff",
+        "sym_major_00_rose"
+      ]
+    },
+    {
+      "card_id": "major_09",
+      "name_en": "The Hermit",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "rank": 9,
+      "element": "EARTH",
+      "artwork_id": "major_09",
+      "symbolism_ids": [
+        "sym_major_09_lantern",
+        "sym_major_09_staff"
+      ]
+    },
+    {
+      "card_id": "major_16",
+      "name_en": "The Tower",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "rank": 16,
+      "element": "FIRE",
+      "artwork_id": "major_16",
+      "symbolism_ids": [
+        "sym_major_16_lightning",
+        "sym_major_16_foundation"
+      ]
+    },
+    {
+      "card_id": "major_17",
+      "name_en": "The Star",
+      "arcana": "MAJOR",
+      "suit": "NONE",
+      "rank": 17,
+      "element": "AIR",
+      "artwork_id": "major_17",
+      "symbolism_ids": [
+        "sym_major_17_waters",
+        "sym_major_17_stars"
+      ]
+    },
+    {
+      "card_id": "wands_01",
+      "name_en": "Ace of Wands",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "rank": 1,
+      "element": "FIRE",
+      "artwork_id": "wands_01",
+      "symbolism_ids": [
+        "sym_wands_01_branch",
+        "sym_wands_01_hand"
+      ]
+    },
+    {
+      "card_id": "wands_08",
+      "name_en": "Eight of Wands",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "rank": 8,
+      "element": "FIRE",
+      "artwork_id": "wands_08",
+      "symbolism_ids": [
+        "sym_wands_08_flight",
+        "sym_wands_08_sky"
+      ]
+    },
+    {
+      "card_id": "wands_10",
+      "name_en": "Ten of Wands",
+      "arcana": "MINOR",
+      "suit": "WANDS",
+      "rank": 10,
+      "element": "FIRE",
+      "artwork_id": "wands_10",
+      "symbolism_ids": [
+        "sym_wands_10_bundle",
+        "sym_wands_10_town"
+      ]
+    },
+    {
+      "card_id": "cups_02",
+      "name_en": "Two of Cups",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "rank": 2,
+      "element": "WATER",
+      "artwork_id": "cups_02",
+      "symbolism_ids": [
+        "sym_cups_02_chalices",
+        "sym_cups_02_staff"
+      ]
+    },
+    {
+      "card_id": "cups_05",
+      "name_en": "Five of Cups",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "rank": 5,
+      "element": "WATER",
+      "artwork_id": "cups_05",
+      "symbolism_ids": [
+        "sym_cups_05_spilled",
+        "sym_cups_05_standing"
+      ]
+    },
+    {
+      "card_id": "cups_08",
+      "name_en": "Eight of Cups",
+      "arcana": "MINOR",
+      "suit": "CUPS",
+      "rank": 8,
+      "element": "WATER",
+      "artwork_id": "cups_08",
+      "symbolism_ids": [
+        "sym_cups_08_stacked",
+        "sym_cups_08_path"
+      ]
+    },
+    {
+      "card_id": "swords_03",
+      "name_en": "Three of Swords",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "rank": 3,
+      "element": "AIR",
+      "artwork_id": "swords_03",
+      "symbolism_ids": [
+        "sym_swords_03_heart",
+        "sym_swords_03_rain"
+      ]
+    },
+    {
+      "card_id": "swords_09",
+      "name_en": "Nine of Swords",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "rank": 9,
+      "element": "AIR",
+      "artwork_id": "swords_09",
+      "symbolism_ids": [
+        "sym_swords_09_swords",
+        "sym_swords_09_blanket"
+      ]
+    },
+    {
+      "card_id": "swords_13",
+      "name_en": "Queen of Swords",
+      "arcana": "MINOR",
+      "suit": "SWORDS",
+      "rank": 13,
+      "element": "AIR",
+      "artwork_id": "swords_13",
+      "symbolism_ids": [
+        "sym_swords_13_sword",
+        "sym_swords_13_hand"
+      ]
+    },
+    {
+      "card_id": "pentacles_05",
+      "name_en": "Five of Pentacles",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "rank": 5,
+      "element": "EARTH",
+      "artwork_id": "pentacles_05",
+      "symbolism_ids": [
+        "sym_pentacles_05_snow",
+        "sym_pentacles_05_window"
+      ]
+    },
+    {
+      "card_id": "pentacles_08",
+      "name_en": "Eight of Pentacles",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "rank": 8,
+      "element": "EARTH",
+      "artwork_id": "pentacles_08",
+      "symbolism_ids": [
+        "sym_pentacles_08_craft",
+        "sym_pentacles_08_wall"
+      ]
+    },
+    {
+      "card_id": "pentacles_09",
+      "name_en": "Nine of Pentacles",
+      "arcana": "MINOR",
+      "suit": "PENTACLES",
+      "rank": 9,
+      "element": "EARTH",
+      "artwork_id": "pentacles_09",
+      "symbolism_ids": [
+        "sym_pentacles_09_garden",
+        "sym_pentacles_09_bird"
+      ]
+    }
+  ]
+}

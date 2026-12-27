@@ -1,0 +1,167 @@
+{
+  "gate": "R2.3",
+  "dataset_version": "cartavia-sft-vi-1.2.0",
+  "split_sizes": {
+    "train": 1248,
+    "validation": 156,
+    "test": 156
+  },
+  "twelve_key_overlap_matrix": {
+    "k01_exact_prompt": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0,
+      "unique_train": 1245,
+      "unique_val": 156,
+      "unique_test": 155
+    },
+    "k02_norm_prompt": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0,
+      "unique_train": 1245,
+      "unique_val": 156,
+      "unique_test": 155
+    },
+    "k03_exact_target": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0,
+      "unique_train": 1248,
+      "unique_val": 156,
+      "unique_test": 156
+    },
+    "k04_norm_target": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0,
+      "unique_train": 1248,
+      "unique_val": 156,
+      "unique_test": 156
+    },
+    "k05_card_names_unordered": {
+      "train_val": 105,
+      "train_test": 98,
+      "val_test": 65,
+      "unique_train": 156,
+      "unique_val": 105,
+      "unique_test": 98
+    },
+    "k06_card_ori_unordered": {
+      "train_val": 123,
+      "train_test": 118,
+      "val_test": 53,
+      "unique_train": 343,
+      "unique_val": 126,
+      "unique_test": 126
+    },
+    "k07_card_ori_ordered": {
+      "train_val": 123,
+      "train_test": 118,
+      "val_test": 53,
+      "unique_train": 343,
+      "unique_val": 126,
+      "unique_test": 126
+    },
+    "k08_card_slot_ori": {
+      "train_val": 108,
+      "train_test": 111,
+      "val_test": 36,
+      "unique_train": 566,
+      "unique_val": 135,
+      "unique_test": 137
+    },
+    "k09_card_ori_plus_focus": {
+      "train_val": 66,
+      "train_test": 63,
+      "val_test": 10,
+      "unique_train": 932,
+      "unique_val": 147,
+      "unique_test": 145
+    },
+    "k10_card_ori_plus_scenario": {
+      "train_val": 32,
+      "train_test": 35,
+      "val_test": 6,
+      "unique_train": 1085,
+      "unique_val": 150,
+      "unique_test": 148
+    },
+    "k11_spread_focus_intent_emotion": {
+      "train_val": 82,
+      "train_test": 86,
+      "val_test": 47,
+      "unique_train": 162,
+      "unique_val": 82,
+      "unique_test": 86
+    },
+    "k12_target_opening_5gram": {
+      "train_val": 25,
+      "train_test": 18,
+      "val_test": 4,
+      "unique_train": 1054,
+      "unique_val": 154,
+      "unique_test": 153
+    }
+  },
+  "tfidf_cosine_target_similarity": {
+    "train_validation": {
+      "max_cosine": 0.5817,
+      "mean_max_cosine": 0.3389,
+      "ge_0_70": 0,
+      "ge_0_80": 0,
+      "ge_0_90": 0,
+      "n_eval": 156
+    },
+    "train_test": {
+      "max_cosine": 0.5546,
+      "mean_max_cosine": 0.3098,
+      "ge_0_70": 0,
+      "ge_0_80": 0,
+      "ge_0_90": 0,
+      "n_eval": 156
+    },
+    "validation_test": {
+      "max_cosine": 0.5356,
+      "mean_max_cosine": 0.2102,
+      "ge_0_70": 0,
+      "ge_0_80": 0,
+      "ge_0_90": 0,
+      "n_eval": 156
+    }
+  },
+  "jaccard_word_target_overlap": {
+    "train_validation": {
+      "max_jaccard": 0.5938,
+      "mean_max_jaccard": 0.3602,
+      "ge_0_60": 0,
+      "ge_0_70": 0,
+      "ge_0_80": 0
+    },
+    "train_test": {
+      "max_jaccard": 0.5156,
+      "mean_max_jaccard": 0.3223,
+      "ge_0_60": 0,
+      "ge_0_70": 0,
+      "ge_0_80": 0
+    },
+    "validation_test": {
+      "max_jaccard": 0.507,
+      "mean_max_jaccard": 0.2531,
+      "ge_0_60": 0,
+      "ge_0_70": 0,
+      "ge_0_80": 0
+    }
+  },
+  "external_eval_overlap": {
+    "unseen_combos_eval_total": 40,
+    "unseen_combos_eval_combo_overlap_with_v120": 0,
+    "counterfactual_dev_100_total": 52,
+    "counterfactual_dev_100_prompt_overlap_with_v120": 40
+  },
+  "notes": [
+    "Single-card spreads naturally share k05/k06/k07 card keys across splits when different focuses/scenarios are paired.",
+    "k01/k02/k03/k04 exact & normalized prompt/target overlaps measure true duplicate leakage.",
+    "k12 target_opening_5gram tracks template-prefix convergence across splits."
+  ]
+}

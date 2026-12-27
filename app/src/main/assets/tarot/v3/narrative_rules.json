@@ -1,0 +1,58 @@
+{
+  "schema_version": "3.0.0",
+  "rules": [
+    {
+      "rule_id": "RULE_V3_DAILY",
+      "spread_type": "DAILY_REFLECTION",
+      "description_vi": "Tập trung một quan sát thực tế gọn nhẹ trong ngày hoặc nối trực tiếp tới băn khoăn hiện tại.",
+      "position_guidance": {
+        "present": "Điểm quan sát trọng tâm."
+      },
+      "avoid_phrases": [
+        "Trên hành trình nội tâm",
+        "những điều đang chín muồi"
+      ]
+    },
+    {
+      "rule_id": "RULE_V3_PPF",
+      "spread_type": "THREE_CARD_FLOW",
+      "description_vi": "Nối mạch ảnh hưởng quá khứ, hoàn cảnh hiện tại và xu hướng có thể mở ra.",
+      "position_guidance": {
+        "past": "Ảnh hưởng nền",
+        "present": "Hoàn cảnh hiện tại",
+        "future": "Xu hướng mở (không định mệnh)"
+      },
+      "avoid_phrases": [
+        "chắc chắn sẽ xảy ra"
+      ]
+    },
+    {
+      "rule_id": "RULE_V3_SCA",
+      "spread_type": "SITUATION_CHALLENGE_ADVICE",
+      "description_vi": "Tách rõ tình huống, trở ngại chính và hướng phản ứng thực tế — không dùng logic thời gian.",
+      "position_guidance": {
+        "present": "Tình huống",
+        "challenge": "Trở ngại chính",
+        "advice": "Hướng phản ứng thực tế"
+      },
+      "avoid_phrases": [
+        "Trong quá khứ",
+        "Trong tương lai"
+      ]
+    },
+    {
+      "rule_id": "RULE_V3_MBS",
+      "spread_type": "MIND_BODY_SPIRIT",
+      "description_vi": "Phản ánh suy nghĩ, thói quen/trải nghiệm thể chất đời thường và giá trị cá nhân — không chẩn đoán y tế.",
+      "position_guidance": {
+        "present": "Tâm trí",
+        "challenge": "Trải nghiệm cơ thể & thói quen",
+        "advice": "Giá trị nội tâm"
+      },
+      "avoid_phrases": [
+        "chẩn đoán",
+        "bệnh lý"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1616 @@
+{
+  "migration_summary": {
+    "mode": "apply",
+    "card_count": 78,
+    "semantics_count": 156,
+    "contextual_meanings_count": 780,
+    "symbolism_count": 156,
+    "concepts_count": 48,
+    "relationships_count": 75,
+    "hashes_sha256_prefix": {
+      "cards.json": "2a352c468472",
+      "card_semantics.json": "d795c4c67edc",
+      "card_symbolism.json": "430f35d1f5d8",
+      "contextual_meanings.json": "81a08098cf57",
+      "concepts.json": "1cadff510bdf",
+      "relationships.json": "14ed166746b3",
+      "scenarios.json": "b6fffa5e4e3c",
+      "spreads.json": "8bd9d7bc7a8b",
+      "narrative_rules.json": "54abab3f4695",
+      "suggested_actions_vi.json": "f0ed53c526be",
+      "reflection_prompts_vi.json": "29d3ab06aa5c",
+      "transitions_vi.json": "94e45d5ff329"
+    },
+    "written_to": "app\\src\\main\\assets\\tarot\\v3"
+  },
+  "records": [
+    {
+      "old_record_id": "major_00",
+      "new_record_id": "major_00",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "22d8331625811aea6ae3d000185f695f117064ef83efd07bcbe3713f1ea6fa79"
+    },
+    {
+      "old_record_id": "major_01",
+      "new_record_id": "major_01",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "d4f01d429c7fae0a30c2b0498bc8eb2e7473198afb8bb9ad651ac327cda6021c"
+    },
+    {
+      "old_record_id": "major_02",
+      "new_record_id": "major_02",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "1cad4478f362e724199e3e15ea09ef8fd5dacc45c9bd63defdc94f0beb9284da"
+    },
+    {
+      "old_record_id": "major_03",
+      "new_record_id": "major_03",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "855a10dcd4b2622bc2ceb27ea80554dede878689bb798ef68286dc71df001d31"
+    },
+    {
+      "old_record_id": "major_04",
+      "new_record_id": "major_04",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "e4a7ff42d8b017d310685f43ce273726c871eded1cd66c3028279e980c600201"
+    },
+    {
+      "old_record_id": "major_05",
+      "new_record_id": "major_05",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "41a103f034560a0922f5528edf80f7b41d064f010f953b40eee19ec674b28048"
+    },
+    {
+      "old_record_id": "major_06",
+      "new_record_id": "major_06",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "161756876f73af5688c22cb97e4c6baf65140a58cf314225d5bb162e8062ab5b"
+    },
+    {
+      "old_record_id": "major_07",
+      "new_record_id": "major_07",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "01bb8603d0c90026d47aada8ea7cfd44af36a4defa47f678a619fc38ef763f36"
+    },
+    {
+      "old_record_id": "major_08",
+      "new_record_id": "major_08",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "9637c49788ee251f486b3e4fb62c2397a406ed47835ac29e01aaf9cdae32bc38"
+    },
+    {
+      "old_record_id": "major_09",
+      "new_record_id": "major_09",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "a3d1b1803b7c203aacd8d2e185b7f63e91bcf629ef530b85be7056e9a4aca94c"
+    },
+    {
+      "old_record_id": "major_10",
+      "new_record_id": "major_10",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "6a3a48aab51d643c61d7ae2660b4167f466b042852da70a6e6f023fb0bee7a07"
+    },
+    {
+      "old_record_id": "major_11",
+      "new_record_id": "major_11",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "002d738cd2326d3e39f6e7181c20bc8fb8940e06ddad4cf5dbf978182f3147c4"
+    },
+    {
+      "old_record_id": "major_12",
+      "new_record_id": "major_12",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "ae435b9b79008876b894ae3297accf6ffd6e4ceed0741c27b81d2e21245f26bb"
+    },
+    {
+      "old_record_id": "major_13",
+      "new_record_id": "major_13",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "b366d6d1072bbad9943ca531e7c49425741b96ba9da1e31a2eec363b587e132a"
+    },
+    {
+      "old_record_id": "major_14",
+      "new_record_id": "major_14",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "393d4ed12ef231368ef724b5e8b2b9e64be217488d9ccf30f1038edf7239c3e6"
+    },
+    {
+      "old_record_id": "major_15",
+      "new_record_id": "major_15",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "c87596c5209c4f7983d0274fe8739273f10b233504b652a82fa5fd6ea9e7398f"
+    },
+    {
+      "old_record_id": "major_16",
+      "new_record_id": "major_16",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "037011a838fc4a4479500701158003ae53d3bd9438cdcbd6e82365dfadfece13"
+    },
+    {
+      "old_record_id": "major_17",
+      "new_record_id": "major_17",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "e9aa3052e987b6930d9458df6a34af26cb7743cb33a95a7c6c0c43c974f3e2c2"
+    },
+    {
+      "old_record_id": "major_18",
+      "new_record_id": "major_18",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "9431cea263e162fbd3c8f03094a91682255339e40289d3d46036dfe8e3eb6b9e"
+    },
+    {
+      "old_record_id": "major_19",
+      "new_record_id": "major_19",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "66c4d7d42fef8e3b7e9c9588726c7483b2d1f09966deb272ef036d28869245d9"
+    },
+    {
+      "old_record_id": "major_20",
+      "new_record_id": "major_20",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "6f975825f6bdc3ac16c75f0aea260753448ccda70eb331b5fa948c2fa8a9e514"
+    },
+    {
+      "old_record_id": "major_21",
+      "new_record_id": "major_21",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "0e1d7812cda239ee34c388c140a50292ed2bbfeae3f36c218d9bdb8f78c73774"
+    },
+    {
+      "old_record_id": "wands_01",
+      "new_record_id": "wands_01",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "8bc98c91198eeef83d9a298a8983cbce35dd2e1d8b72aae556c31712b569c55a"
+    },
+    {
+      "old_record_id": "wands_02",
+      "new_record_id": "wands_02",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "76c075b71978131654ffb7888bfaebd79558968e26b1d0ad8feb405fb49cdb58"
+    },
+    {
+      "old_record_id": "wands_03",
+      "new_record_id": "wands_03",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "ee72001d323bd918b535c461222b4b249ea02b07aaa288a663017dcd037a650e"
+    },
+    {
+      "old_record_id": "wands_04",
+      "new_record_id": "wands_04",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "2de62f089ae781904b444e6b11186e5b703a90389dc78ce38963329ba9c28213"
+    },
+    {
+      "old_record_id": "wands_05",
+      "new_record_id": "wands_05",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "f63feafdd8ee882e332c6ee639a2209d7d321b9c8d68f57df51346372259f016"
+    },
+    {
+      "old_record_id": "wands_06",
+      "new_record_id": "wands_06",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "aba44ae9bbc8692864fc768266aad74001981a3ce7a3bb0de7832ca3e2d56c27"
+    },
+    {
+      "old_record_id": "wands_07",
+      "new_record_id": "wands_07",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "7847fe0090e46261675b183b74a6a0eda29f70957d7d454e92a0474e688467a4"
+    },
+    {
+      "old_record_id": "wands_08",
+      "new_record_id": "wands_08",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "4ebd8860f044639293d37d64c9c2e32aaa79e30c50232e3e1b3209a1ad15d6fe"
+    },
+    {
+      "old_record_id": "wands_09",
+      "new_record_id": "wands_09",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "bc3469ffc2dea86f3f816a5fc49916a1e85ae0708cba2e3cc82a3e51e027a3c2"
+    },
+    {
+      "old_record_id": "wands_10",
+      "new_record_id": "wands_10",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "e132632a2ab11ea668eab9ac4ce63747c07caebe4299589d193fa525c8022f94"
+    },
+    {
+      "old_record_id": "wands_11",
+      "new_record_id": "wands_11",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "f86db89f3ba2b436cdbff381aa7826a7c671093b0aa69462f8f64c42f45a02f3"
+    },
+    {
+      "old_record_id": "wands_12",
+      "new_record_id": "wands_12",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "3b7ef31c4b2ced2b787fad930cbb1b1208e7d443bd2a711da8d203338419cd65"
+    },
+    {
+      "old_record_id": "wands_13",
+      "new_record_id": "wands_13",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "dc6c859fdceb741660a97757c76b6f03b8d8f667a92678c5a0042ac44040414e"
+    },
+    {
+      "old_record_id": "wands_14",
+      "new_record_id": "wands_14",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "45fd286ff5e7cd0a1223e4d1ad45b1d7de6d873b52c613da51dcf4295e8330e5"
+    },
+    {
+      "old_record_id": "cups_01",
+      "new_record_id": "cups_01",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "3dd218aebaa3029a4fb7986dc2436874cb5fca7adfd005ec364e12e431538b9a"
+    },
+    {
+      "old_record_id": "cups_02",
+      "new_record_id": "cups_02",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "459f7e62420fcf4e0aac1b30c501daaa77123e628570a47282551648bdc6ca83"
+    },
+    {
+      "old_record_id": "cups_03",
+      "new_record_id": "cups_03",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "061da1b56dcc60764bd3223f4d391796ddaf8840f2a3bd5394dbd2e1389addf6"
+    },
+    {
+      "old_record_id": "cups_04",
+      "new_record_id": "cups_04",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "e0a6bfd090d9afde56c159a28bddec276555647abf2466b3bdbe41fbd9642a55"
+    },
+    {
+      "old_record_id": "cups_05",
+      "new_record_id": "cups_05",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "441ef759f3fa3fbff8fc467ac3fd55a16eb5ea4653ef1be568660e358748c7b0"
+    },
+    {
+      "old_record_id": "cups_06",
+      "new_record_id": "cups_06",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "eec20f25877bfe83d90fb52dfd346f328a7b87cfdf6d146793ef6a352f1550a6"
+    },
+    {
+      "old_record_id": "cups_07",
+      "new_record_id": "cups_07",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "e02ca8c002bf77ab3e610277f8c20e39b2b8c3cf13b455280ebca8a16a4ed07f"
+    },
+    {
+      "old_record_id": "cups_08",
+      "new_record_id": "cups_08",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "211965824093fcd2c52b40033039f67aa7788108ac1c9ead6913f98f0e085538"
+    },
+    {
+      "old_record_id": "cups_09",
+      "new_record_id": "cups_09",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "cf1681cfa9572a62cb79f67894c4708b8e9a8f8e5733b443b38a7fd9116ac2da"
+    },
+    {
+      "old_record_id": "cups_10",
+      "new_record_id": "cups_10",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "49cdbab1e008a4ee78b428afdbab6ddd197d0d8d07dbd9fd3862a7430353cb8c"
+    },
+    {
+      "old_record_id": "cups_11",
+      "new_record_id": "cups_11",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "f41e9c3f8df8a204fc82b12cfbc56f798da2255fff3abef013cf66879e3f560e"
+    },
+    {
+      "old_record_id": "cups_12",
+      "new_record_id": "cups_12",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "9bc8f01eeb51cfca7e7078402bdde37ca05eb9225382d731c1239ac3518ec47f"
+    },
+    {
+      "old_record_id": "cups_13",
+      "new_record_id": "cups_13",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "9e20d99e523cbc05ea6b5f488ff927aea4f0e374609d132394287e7bfb965645"
+    },
+    {
+      "old_record_id": "cups_14",
+      "new_record_id": "cups_14",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "f52d0a60051c34ee4f4228bc2be3332eb6cbbfb92eb75d1dce0475d583cb945e"
+    },
+    {
+      "old_record_id": "swords_01",
+      "new_record_id": "swords_01",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "892ae01c44eb481b248afe25db78e37bf12cea5a04bec4f905007029736025f4"
+    },
+    {
+      "old_record_id": "swords_02",
+      "new_record_id": "swords_02",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "3884938ea18ed04a17d5735f075f9463cc076554dfc34c5bbf7a13afdaf181b0"
+    },
+    {
+      "old_record_id": "swords_03",
+      "new_record_id": "swords_03",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "ed685187363a2322880b8a73419fd69abfe3a91294b25f491d8c7d80459ebf7a"
+    },
+    {
+      "old_record_id": "swords_04",
+      "new_record_id": "swords_04",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "affa60e8cffaa70a32c02ff2f3e78540e76d7d2f610942008194b070f8370ce7"
+    },
+    {
+      "old_record_id": "swords_05",
+      "new_record_id": "swords_05",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "8734c5cb98650c384222f3014a25e387c2b6ff426d3ede1a704b5c566ff6798b"
+    },
+    {
+      "old_record_id": "swords_06",
+      "new_record_id": "swords_06",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "522d4686683049b232de18e6287e4c9e565563f4d71f0e29ea5e2d54c5629bef"
+    },
+    {
+      "old_record_id": "swords_07",
+      "new_record_id": "swords_07",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "87220e72e360855dc64c5923e7143ecb26332a561565b36a7dd23ec424bde349"
+    },
+    {
+      "old_record_id": "swords_08",
+      "new_record_id": "swords_08",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "584c2951b29ba0e663af426aca0a581eca0b4f1f4dae9dd9202df4384eedfcd9"
+    },
+    {
+      "old_record_id": "swords_09",
+      "new_record_id": "swords_09",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "cb1efb18fc3104130ce82517e298cca0e0c3c928402fff8842e349767cb9abb5"
+    },
+    {
+      "old_record_id": "swords_10",
+      "new_record_id": "swords_10",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "f905ca72e852e242df6f5cf841c8ba457c07d7ae0c20b12a0e0421eb7952fa15"
+    },
+    {
+      "old_record_id": "swords_11",
+      "new_record_id": "swords_11",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "2444163866812bca5d6cd17b7666470d45542cd65410b02df32c10428e5cd417"
+    },
+    {
+      "old_record_id": "swords_12",
+      "new_record_id": "swords_12",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "90279c526af225dd73f23f68b2cad5cc9b475fa2ef58a9fed3dc314a1df83ea4"
+    },
+    {
+      "old_record_id": "swords_13",
+      "new_record_id": "swords_13",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "4531564f8cd18237842b58318f1486e60fb8a5cde410d474884ce0e74c06ab04"
+    },
+    {
+      "old_record_id": "swords_14",
+      "new_record_id": "swords_14",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "9c2a4de703c592a0ecd27f99b4b87aefdf9313114787bc8984d3b3a498e0a93e"
+    },
+    {
+      "old_record_id": "pentacles_01",
+      "new_record_id": "pentacles_01",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "8e2727d59dc4a1ab5b77158f9085a776398e2388ee995fbdeb94908329990f1b"
+    },
+    {
+      "old_record_id": "pentacles_02",
+      "new_record_id": "pentacles_02",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "fdd70ff915b2d49a8e58096f7fdda819283cf1254f43135a9131cad1e468d45b"
+    },
+    {
+      "old_record_id": "pentacles_03",
+      "new_record_id": "pentacles_03",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "7b3ede21382038fb9cb1c126e032561b7a24bf1a4a0a8e2b2b73906394a59e35"
+    },
+    {
+      "old_record_id": "pentacles_04",
+      "new_record_id": "pentacles_04",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "a908bdc9d4fd4ed636ecc7c77a733529b2a4a0dc3de028dc58094f829aaacc6f"
+    },
+    {
+      "old_record_id": "pentacles_05",
+      "new_record_id": "pentacles_05",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "f905ecc82197662859b7eff963bde71ee8a83c0c153a51ee121378f67dc64a42"
+    },
+    {
+      "old_record_id": "pentacles_06",
+      "new_record_id": "pentacles_06",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "02879d7642596d61c1a9a194428cf742ba376bffaa7bbf522592b47b4e1e1b1d"
+    },
+    {
+      "old_record_id": "pentacles_07",
+      "new_record_id": "pentacles_07",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "0b0224a4fb5ba7d820bb4f7f147103df7ff339ce3c4a7fdca361e8fad5c4abd0"
+    },
+    {
+      "old_record_id": "pentacles_08",
+      "new_record_id": "pentacles_08",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "8a744d2c029caf5ce682267c329fb0838f511c90237459cf4a5954075ca2b3c7"
+    },
+    {
+      "old_record_id": "pentacles_09",
+      "new_record_id": "pentacles_09",
+      "source_version": "3.0.0-pilot16",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "review_status"
+      ],
+      "unchanged_fields": [
+        "card_identity",
+        "semantics",
+        "symbolism",
+        "contextual_meanings"
+      ],
+      "review_status": "PILOT_AI_APPROVED",
+      "content_hash": "390108c9228b0ca1fbfafbfe1e9d71f825055403f880205787d82f2038430b6b"
+    },
+    {
+      "old_record_id": "pentacles_10",
+      "new_record_id": "pentacles_10",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "3ab432b6a349968640b07f65e06bc2cd4d72ce8c5cc929ef35db3568d8941fe0"
+    },
+    {
+      "old_record_id": "pentacles_11",
+      "new_record_id": "pentacles_11",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "62470d3a9e4a824b476d9c57973dca5465d95b41dddff8f8b3d5c5f2dfe095b7"
+    },
+    {
+      "old_record_id": "pentacles_12",
+      "new_record_id": "pentacles_12",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "cea5aca5f5f8f20fe691b1bb5f1416736af2829b884c5446a6584c33bddbef5c"
+    },
+    {
+      "old_record_id": "pentacles_13",
+      "new_record_id": "pentacles_13",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "8da7b4de99658096fd1ac9d124e4e265e50f42e26c1b969816d3e827a3fca55f"
+    },
+    {
+      "old_record_id": "pentacles_14",
+      "new_record_id": "pentacles_14",
+      "source_version": "2.3.0",
+      "target_version": "3.0.0",
+      "changed_fields": [
+        "name_en_canonical",
+        "split_6_models",
+        "cliche_cleanup",
+        "reversed_separation"
+      ],
+      "unchanged_fields": [
+        "card_id",
+        "name_en",
+        "artwork_id",
+        "element",
+        "valence"
+      ],
+      "review_status": "MIGRATED_AI_AUDITED",
+      "content_hash": "5bc3f1477ee7864a03f3fc41b57cce3c6c80237104de9f58727664d78c329df6"
+    }
+  ],
+  "manifest_hashes": {
+    "cards.json": "2a352c468472c8bc8744beea5f4ad3f4a4e27d1b32760c4599df9f7a09f421aa",
+    "card_semantics.json": "d795c4c67edc93417ec57548a1aac153125f736e7f5817fed2038e188b5611d8",
+    "card_symbolism.json": "430f35d1f5d8a95941fc96c97099acdd2b7800bce0fa7c5ca74e7482035aa990",
+    "contextual_meanings.json": "81a08098cf57103ac71221f00e893a0cd25605e27e2a0f8b002de94ac2815b98",
+    "concepts.json": "1cadff510bdf87ae88cf83ccbe6ad1cdf2357d85aa01cc03a0363ee819a599ef",
+    "relationships.json": "14ed166746b33f866e6d2a70cabf5814d5d00350ae62f4d96385c4d0afc72534",
+    "scenarios.json": "b6fffa5e4e3cf7c6bcad5cd1a1305a06781a44889c3a95b704fb9f7495e40125",
+    "spreads.json": "8bd9d7bc7a8b2cdbb1213a5e7f3ebdaaf6cfeed3b06d1c407710755b1990f43b",
+    "narrative_rules.json": "54abab3f4695516d53a01dff8604b6d8c25a79f29ec0da844c2f09a4dc0607ac",
+    "suggested_actions_vi.json": "f0ed53c526bef2d3f40d7bac6fd3055b352f597c77a57a8bc6ea5da9a041f284",
+    "reflection_prompts_vi.json": "29d3ab06aa5c423f9e299bfdda730ea0887d34cddcbd558f5b127d88c11d9783",
+    "transitions_vi.json": "94e45d5ff329d8d9b0ebd01535827dc85c3b2f10bac0519919b9ee40a80c437e"
+  }
+}

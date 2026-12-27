@@ -1,0 +1,40 @@
+{
+  "gate": "R2.3 + R3.0.1",
+  "branch": "research/cartavia-slm-gemma270m",
+  "base_commit": "a2dd001",
+  "overall_recommendation": "HOLD_R3_1_PENDING_CLEAN_ROOM_AND_KAGGLE_HARVEST",
+  "axes": {
+    "1_research_and_git_integrity": {
+      "status": "PASS_WITH_FLAGS",
+      "evidence": "sealed_match=True; private_eval_keys=0; model_binaries=0; tokenizer_binaries=0; credentials_or_env=0. 21 restricted teacher-derived files flagged locally (never pushed or uploaded to Kaggle)."
+    },
+    "2_v23_baseline_forensics": {
+      "status": "VERIFIED_ROOT_CAUSE_FOUND",
+      "evidence": "120 rejected/analyzed cases exported. Primary root causes: E_SCOPE_MISMATCH_OVERALL_VS_FULL (70), C_D_UPSTREAM_METADATA_LEAK (45, e.g. '(xoay quanh IT)'), E_RUBRIC_MISMATCH_AND_A_BOILERPLATE (4), A_ACTUAL_BOILERPLATE_QUALITY (1)."
+    },
+    "3_corrected_blind_evaluation": {
+      "status": "AI_VERIFIED_HUMAN_PENDING",
+      "evidence": "Track B v1.2.0 vs v1.1.0: mean 89.64 vs 85.43 (+4.21), W/D/L 93/9/18, 10k bootstrap win-rate 95% CI [0.700, 0.850], net pref [0.492, 0.750]. Decoys 18/18 (100%). Inter-rater agreement 73.3% (22/30). Independent Vietnamese human review remains PENDING."
+    },
+    "4_leakage_and_generalization_suite": {
+      "status": "PASS_WITH_FINDING",
+      "evidence": "v1.2.0 target TF-IDF max cosine <= 0.5817 (0 >= 0.70), Jaccard max <= 0.5938 (0 >= 0.60), unseen_combos overlap = 0. Caught counterfactual_dev_100 prompt overlap = 40. Built fresh disjoint r2_3_generalization_challenge.jsonl (150 cases) and r2_3_counterfactual_50_pairs.jsonl (50 single-variable pairs)."
+    },
+    "5_linguistic_quality_and_safety": {
+      "status": "PARTIAL_FINDINGS_DOCUMENTED",
+      "evidence": "Length-matched (25,000 tokens, 10 trials): v1.2.0 distinct-2=0.4306 vs v1.1.0 0.4470 (-0.0164), distinct-3=0.7321 vs 0.7484 (-0.0163). Corpus safety regex scan flagged 3 coercive_ban_phai and 1 fatalistic hits. 10 targeted patch proposals exported (frozen v1.2.0 unmodified)."
+    },
+    "6_runtime_tokenizer_parity": {
+      "status": "PARTIAL_HF_VERIFIED_RUNTIME_PENDING",
+      "evidence": "HF tokenizer parity 100/100 (BOS=2, PAD=0, <end_of_turn>=106, UTF-8 round-trip 100/100). Live C++ llama.cpp GGUF token-ID parity is PENDING (llama_cpp not installed, no ADB device connected)."
+    },
+    "7_training_eligibility_and_r3_1_prep": {
+      "status": "PASS_READY_FOR_CLEAN_ROOM",
+      "evidence": "Only r3_0_smoke_eligible_64.jsonl is PERMITTED for GPU training. v1.0.0-v1.2.0 remain RESTRICTED. r3_1_pilot.yaml, train_cartavia_r3_1_pilot.ipynb, and validate_r3_1_pilot.py pass preflight with strict PERMITTED guards."
+    },
+    "8_r3_0_1_kaggle_gpu_smoke_test": {
+      "status": "SUBMITTED_AWAITING_OUTPUT",
+      "evidence": "Stale sessions 388545659 & 388549408 cancelled; quota 108,000s/0s used. Submitted private T4 script kernel_id=155248741 (ngctnhong/cartavia-r3-0-1-gemma-270m-smoke-private) using clean-room 64 fixtures only. MCP currently returns empty status/log; no GPU metrics fabricated."
+    }
+  }
+}

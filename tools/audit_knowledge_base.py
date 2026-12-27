@@ -307,7 +307,7 @@ def main() -> None:
     }
 
     json_out = REPORTS_DIR / "kb_coverage_audit.json"
-    json_out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    json_out.write_text(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8")
 
     # Markdown report
     md_lines = [
