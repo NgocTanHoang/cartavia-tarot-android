@@ -1,0 +1,42 @@
+{
+  "schema_version": "3.0.0",
+  "knowledge_base_version": "3.0.0-pilot16",
+  "deck_id": "cartavia_renaissance_editorial_v1",
+  "language": "vi",
+  "card_count": 16,
+  "semantics_count": 32,
+  "contextual_meanings_count": 160,
+  "symbolism_count": 32,
+  "concepts_count": 48,
+  "relationships_count": 6,
+  "files": {
+    "cards.json": "cards.json",
+    "card_semantics.json": "card_semantics.json",
+    "card_symbolism.json": "card_symbolism.json",
+    "contextual_meanings.json": "contextual_meanings.json",
+    "concepts.json": "concepts.json",
+    "relationships.json": "relationships.json",
+    "scenarios.json": "scenarios.json",
+    "spreads.json": "spreads.json",
+    "narrative_rules.json": "narrative_rules.json",
+    "suggested_actions_vi.json": "suggested_actions_vi.json",
+    "reflection_prompts_vi.json": "reflection_prompts_vi.json",
+    "transitions_vi.json": "transitions_vi.json"
+  },
+  "hashes_sha256": {
+    "cards.json": "d63e24534de84bc8c2f589e59f71a964ee7fbf278f378ae873addd449ef8f051",
+    "card_semantics.json": "5a17a83849ac0a29147efcdd426eb8bc44d81bd8263224c5c07e203ec32dd0ec",
+    "card_symbolism.json": "c46df588bc4c3be9d613442fc977693499af854f44c92f400efbc133b34b8c0b",
+    "contextual_meanings.json": "994aa81645cb150568d16851fb225df71d797f96996ab70d8032aca003fb2387",
+    "concepts.json": "1cadff510bdf87ae88cf83ccbe6ad1cdf2357d85aa01cc03a0363ee819a599ef",
+    "relationships.json": "f4d79480a441c7abb121c84a5c267f32b7de87521a3536702f2b8e8f4edfe9d3",
+    "scenarios.json": "b6fffa5e4e3cf7c6bcad5cd1a1305a06781a44889c3a95b704fb9f7495e40125",
+    "spreads.json": "8bd9d7bc7a8b2cdbb1213a5e7f3ebdaaf6cfeed3b06d1c407710755b1990f43b",
+    "narrative_rules.json": "c2f6570fb0e30f3295a2f87b17b5017f65633b938fa429920360c714e55e676d",
+    "suggested_actions_vi.json": "7bf052164771afa88cf426aae4add6b69cc2ac1798559bd84bf614476176cd38",
+    "reflection_prompts_vi.json": "c9f9a79f3c27d72e05fe9f059d0a3154d575d446e347c92168ca61623fa6454f",
+    "transitions_vi.json": "94e45d5ff329d8d9b0ebd01535827dc85c3b2f10bac0519919b9ee40a80c437e"
+  },
+  "review_status": "PILOT_DRAFT",
+  "pilot_only": true
+}

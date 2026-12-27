@@ -1,0 +1,493 @@
+{
+  "schema_version": "3.0.0",
+  "concepts": [
+    {
+      "id": "BEGINNING",
+      "label_vi": "khởi đầu mới",
+      "related": [
+        "EXPLORATION",
+        "COURAGE",
+        "CREATIVE_SPARK"
+      ],
+      "contradicts": [
+        "COMPLETION"
+      ]
+    },
+    {
+      "id": "TRANSFORMATION",
+      "label_vi": "chuyển hóa",
+      "related": [
+        "LETTING_GO",
+        "TRANSITION",
+        "RENEWAL"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "RECOVERY",
+      "label_vi": "hồi phục",
+      "related": [
+        "PATIENCE",
+        "REST",
+        "SELF_COMPASSION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "INTROSPECTION",
+      "label_vi": "tự vấn nội tâm",
+      "related": [
+        "CLARITY",
+        "SELF_DISCOVERY",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "UNCERTAINTY",
+      "label_vi": "bất định",
+      "related": [
+        "INTROSPECTION",
+        "PATIENCE",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "CLARITY",
+      "label_vi": "sự sáng tỏ",
+      "related": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES",
+        "PRIORITIZATION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "CONNECTION",
+      "label_vi": "kết nối",
+      "related": [
+        "TRUST",
+        "MUTUAL_SUPPORT",
+        "COMMUNICATION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "BOUNDARIES",
+      "label_vi": "ranh giới",
+      "related": [
+        "HEALTHY_BOUNDARIES",
+        "INDEPENDENCE",
+        "ACCOUNTABILITY"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "PATIENCE",
+      "label_vi": "kiên nhẫn",
+      "related": [
+        "STABILITY",
+        "CONSISTENCY",
+        "TIMING"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "CONFLICT",
+      "label_vi": "cọ xát",
+      "related": [
+        "INNER_CONFLICT",
+        "HEALTHY_BOUNDARIES",
+        "COMMUNICATION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "RESPONSIBILITY",
+      "label_vi": "trách nhiệm",
+      "related": [
+        "ACCOUNTABILITY",
+        "STABILITY",
+        "DISCIPLINE"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "STABILITY",
+      "label_vi": "nền tảng vững vàng",
+      "related": [
+        "GROUNDING",
+        "CONSISTENCY",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "EXPLORATION",
+      "label_vi": "khám phá",
+      "related": [
+        "BEGINNING",
+        "ADAPTABILITY",
+        "SELF_DISCOVERY"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "ACCEPTANCE",
+      "label_vi": "chấp nhận dịu dàng",
+      "related": [
+        "LETTING_GO",
+        "SELF_COMPASSION",
+        "RECOVERY"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "TRANSITION",
+      "label_vi": "ngưỡng chuyển tiếp",
+      "related": [
+        "TRANSFORMATION",
+        "ADAPTABILITY",
+        "COMPLETION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "BALANCE",
+      "label_vi": "cân bằng",
+      "related": [
+        "RECOVERY",
+        "GROUNDING",
+        "PRIORITIZATION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "INDEPENDENCE",
+      "label_vi": "tự chủ",
+      "related": [
+        "PERSONAL_AGENCY",
+        "SELF_TRUST",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "contradicts": [
+        "MUTUAL_SUPPORT"
+      ]
+    },
+    {
+      "id": "TRUST",
+      "label_vi": "niềm tin thực tế",
+      "related": [
+        "SELF_TRUST",
+        "CONNECTION",
+        "INTEGRITY"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "LETTING_GO",
+      "label_vi": "buông bớt gánh nặng",
+      "related": [
+        "TRANSFORMATION",
+        "ACCEPTANCE",
+        "COMPLETION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "SELF_DISCOVERY",
+      "label_vi": "hiểu chính mình",
+      "related": [
+        "INTROSPECTION",
+        "EMOTIONAL_AWARENESS",
+        "INTEGRITY"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "SELF_TRUST",
+      "label_vi": "tin vào bản thân",
+      "related": [
+        "INDEPENDENCE",
+        "PERSONAL_AGENCY",
+        "COURAGE"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "HEALTHY_BOUNDARIES",
+      "label_vi": "ranh giới lành mạnh",
+      "related": [
+        "BOUNDARIES",
+        "COMMUNICATION",
+        "SELF_COMPASSION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "ACCOUNTABILITY",
+      "label_vi": "tự chịu trách nhiệm",
+      "related": [
+        "RESPONSIBILITY",
+        "INTEGRITY",
+        "PERSONAL_AGENCY"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "EMOTIONAL_AWARENESS",
+      "label_vi": "nhận diện cảm xúc",
+      "related": [
+        "INTROSPECTION",
+        "VULNERABILITY",
+        "SELF_COMPASSION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "COMMITMENT",
+      "label_vi": "cam kết bền bỉ",
+      "related": [
+        "CONSISTENCY",
+        "DISCIPLINE",
+        "TRUST"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "RESOURCE_MANAGEMENT",
+      "label_vi": "quản trị nguồn lực",
+      "related": [
+        "STABILITY",
+        "PRIORITIZATION",
+        "GROUNDING"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "PERSONAL_AGENCY",
+      "label_vi": "quyền chủ động",
+      "related": [
+        "INDEPENDENCE",
+        "SELF_TRUST",
+        "COURAGE"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "ADAPTABILITY",
+      "label_vi": "linh hoạt thích nghi",
+      "related": [
+        "TRANSITION",
+        "PERSPECTIVE_SHIFT",
+        "EXPLORATION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "REST",
+      "label_vi": "nghỉ ngơi phục hồi",
+      "related": [
+        "RECOVERY",
+        "GROUNDING",
+        "SELF_COMPASSION"
+      ],
+      "contradicts": [
+        "DISCIPLINE"
+      ]
+    },
+    {
+      "id": "CONSISTENCY",
+      "label_vi": "nhịp đều đặn",
+      "related": [
+        "PATIENCE",
+        "DISCIPLINE",
+        "COMMITMENT"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "INNER_CONFLICT",
+      "label_vi": "giằng co nội tâm",
+      "related": [
+        "CONFLICT",
+        "EXPECTATIONS",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "COMMUNICATION",
+      "label_vi": "đối thoại rõ ràng",
+      "related": [
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES",
+        "RECONCILIATION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "SELF_COMPASSION",
+      "label_vi": "bao dung với mình",
+      "related": [
+        "ACCEPTANCE",
+        "REST",
+        "RECOVERY"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "MUTUAL_SUPPORT",
+      "label_vi": "nâng đỡ hai chiều",
+      "related": [
+        "CONNECTION",
+        "COMMUNICATION",
+        "TRUST"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "EXPECTATIONS",
+      "label_vi": "kỳ vọng thực tế",
+      "related": [
+        "INNER_CONFLICT",
+        "ACCEPTANCE",
+        "CLARITY"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "PRIORITIZATION",
+      "label_vi": "chọn điều trọng tâm",
+      "related": [
+        "CLARITY",
+        "RESOURCE_MANAGEMENT",
+        "BALANCE"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "PERSPECTIVE_SHIFT",
+      "label_vi": "đổi góc nhìn",
+      "related": [
+        "ADAPTABILITY",
+        "UNCERTAINTY",
+        "INTROSPECTION"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "VULNERABILITY",
+      "label_vi": "mở lòng chân thật",
+      "related": [
+        "EMOTIONAL_AWARENESS",
+        "TRUST",
+        "COURAGE"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "CREATIVE_SPARK",
+      "label_vi": "tia sáng ý tưởng",
+      "related": [
+        "BEGINNING",
+        "EXPLORATION",
+        "RENEWAL"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "COMPLETION",
+      "label_vi": "khép lại trọn vẹn",
+      "related": [
+        "LETTING_GO",
+        "TRANSITION",
+        "RECOGNITION"
+      ],
+      "contradicts": [
+        "BEGINNING"
+      ]
+    },
+    {
+      "id": "DISCIPLINE",
+      "label_vi": "kỷ luật nhẹ nhàng",
+      "related": [
+        "RESPONSIBILITY",
+        "CONSISTENCY",
+        "STABILITY"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "TIMING",
+      "label_vi": "nhịp thời điểm",
+      "related": [
+        "PATIENCE",
+        "TRANSITION",
+        "GROUNDING"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "COURAGE",
+      "label_vi": "can đảm bước tới",
+      "related": [
+        "BEGINNING",
+        "PERSONAL_AGENCY",
+        "VULNERABILITY"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "INTEGRITY",
+      "label_vi": "nhất quán giá trị",
+      "related": [
+        "ACCOUNTABILITY",
+        "SELF_DISCOVERY",
+        "TRUST"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "RECOGNITION",
+      "label_vi": "ghi nhận thành quả",
+      "related": [
+        "COMPLETION",
+        "SELF_TRUST",
+        "RENEWAL"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "RENEWAL",
+      "label_vi": "làm mới nhịp sống",
+      "related": [
+        "TRANSFORMATION",
+        "CREATIVE_SPARK",
+        "REST"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "GROUNDING",
+      "label_vi": "neo giữ thực tế",
+      "related": [
+        "STABILITY",
+        "BALANCE",
+        "REST"
+      ],
+      "contradicts": []
+    },
+    {
+      "id": "RECONCILIATION",
+      "label_vi": "hàn gắn đối thoại",
+      "related": [
+        "COMMUNICATION",
+        "ACCEPTANCE",
+        "MUTUAL_SUPPORT"
+      ],
+      "contradicts": []
+    }
+  ]
+}

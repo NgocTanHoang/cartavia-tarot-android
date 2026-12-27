@@ -1,0 +1,837 @@
+{
+  "schema_version": "3.0.0",
+  "semantics": [
+    {
+      "card_id": "major_00",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Sự khởi đầu mới với tâm thế cởi mở, tò mò và sẵn sàng học qua trải nghiệm.",
+      "core_concepts": [
+        "BEGINNING",
+        "EXPLORATION"
+      ],
+      "supporting_concepts": [
+        "COURAGE",
+        "ADAPTABILITY"
+      ],
+      "semantic_tags": [
+        "new_start",
+        "curiosity",
+        "openness"
+      ],
+      "emotional_valence": 0.75,
+      "interpretation_boundaries": [
+        "Không đồng nghĩa với việc bỏ qua rủi ro thực tế hoặc chuẩn bị tối thiểu."
+      ],
+      "forbidden_inferences": [
+        "Không dự đoán chắc chắn thành công ngay khi bắt đầu."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "major_00",
+      "orientation": "REVERSED",
+      "core_meaning": "Sự chững lại giữa nỗi ngại bước tới và nguy cơ vội vàng thiếu chuẩn bị.",
+      "core_concepts": [
+        "UNCERTAINTY",
+        "EXPECTATIONS"
+      ],
+      "supporting_concepts": [
+        "GROUNDING",
+        "PATIENCE"
+      ],
+      "semantic_tags": [
+        "hesitation",
+        "impulsiveness",
+        "unpreparedness"
+      ],
+      "emotional_valence": -0.35,
+      "interpretation_boundaries": [
+        "Không xem là điềm xui khiến mọi khởi đầu thất bại."
+      ],
+      "forbidden_inferences": [
+        "Không khẳng định người dùng chắc chắn sẽ mắc sai lầm nghiêm trọng."
+      ],
+      "reversed_nuance_type": "RECONSIDERATION"
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Khoảng lặng chủ động để tự suy ngẫm và xác định lại điều thực sự quan trọng.",
+      "core_concepts": [
+        "INTROSPECTION",
+        "CLARITY"
+      ],
+      "supporting_concepts": [
+        "SELF_DISCOVERY",
+        "PATIENCE"
+      ],
+      "semantic_tags": [
+        "solitude",
+        "reflection",
+        "guidance"
+      ],
+      "emotional_valence": 0.45,
+      "interpretation_boundaries": [
+        "Không khuyến khích cắt đứt hoàn toàn với mạng lưới hỗ trợ xã hội."
+      ],
+      "forbidden_inferences": [
+        "Không khẳng định người dùng phải cô độc mới trưởng thành."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "REVERSED",
+      "core_meaning": "Nguy cơ thu mình quá mức khiến suy nghĩ quẩn quanh và xa rời điểm tựa thực tế.",
+      "core_concepts": [
+        "INNER_CONFLICT",
+        "CONNECTION"
+      ],
+      "supporting_concepts": [
+        "VULNERABILITY",
+        "MUTUAL_SUPPORT"
+      ],
+      "semantic_tags": [
+        "isolation",
+        "overthinking",
+        "withdrawal"
+      ],
+      "emotional_valence": -0.45,
+      "interpretation_boundaries": [
+        "Không gán nhãn tâm lý hoặc chẩn đoán trầm cảm."
+      ],
+      "forbidden_inferences": [
+        "Không nói người dùng đang bị mọi người bỏ rơi."
+      ],
+      "reversed_nuance_type": "EXCESS"
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Sự xáo trộn đột ngột buộc một cấu trúc hoặc giả định cũ không còn phù hợp phải bộc lộ rõ.",
+      "core_concepts": [
+        "TRANSFORMATION",
+        "CLARITY"
+      ],
+      "supporting_concepts": [
+        "ACCOUNTABILITY",
+        "ACCEPTANCE"
+      ],
+      "semantic_tags": [
+        "disruption",
+        "awakening",
+        "structural_change"
+      ],
+      "emotional_valence": -0.75,
+      "interpretation_boundaries": [
+        "Không dự báo tai nạn, thiên tai hay mất mát vật chất cụ thể."
+      ],
+      "forbidden_inferences": [
+        "Không nói người dùng sắp gặp biến cố không thể tránh khỏi."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "REVERSED",
+      "core_meaning": "Sự chần chừ trước một thay đổi khó tránh hoặc quá trình điều chỉnh diễn ra âm ỉ từ bên trong.",
+      "core_concepts": [
+        "LETTING_GO",
+        "ADAPTABILITY"
+      ],
+      "supporting_concepts": [
+        "INNER_CONFLICT",
+        "ACCEPTANCE"
+      ],
+      "semantic_tags": [
+        "avoidance",
+        "delayed_change",
+        "gradual_shift"
+      ],
+      "emotional_valence": -0.4,
+      "interpretation_boundaries": [
+        "Không đồng nghĩa với việc thảm họa chỉ bị hoãn lại để ập đến mạnh hơn."
+      ],
+      "forbidden_inferences": [
+        "Không dùng ngôn từ đe dọa về hậu quả tất yếu."
+      ],
+      "reversed_nuance_type": "RESISTANCE"
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Niềm tin thực tế và cảm giác dịu lại sau giai đoạn căng thẳng hoặc biến động.",
+      "core_concepts": [
+        "RECOVERY",
+        "TRUST"
+      ],
+      "supporting_concepts": [
+        "SELF_COMPASSION",
+        "RENEWAL"
+      ],
+      "semantic_tags": [
+        "hope",
+        "calm",
+        "renewal"
+      ],
+      "emotional_valence": 0.85,
+      "interpretation_boundaries": [
+        "Không hứa hẹn phép màu giải quyết vấn đề mà không cần hành động."
+      ],
+      "forbidden_inferences": [
+        "Không khẳng định chắc chắn điều mong muốn sẽ thành hiện thực."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "REVERSED",
+      "core_meaning": "Cảm giác hụt hơi tạm thời khi chưa thấy kết quả rõ rệt, khiến niềm tin vào bản thân dao động.",
+      "core_concepts": [
+        "SELF_TRUST",
+        "UNCERTAINTY"
+      ],
+      "supporting_concepts": [
+        "REST",
+        "SELF_COMPASSION"
+      ],
+      "semantic_tags": [
+        "discouragement",
+        "low_confidence",
+        "disconnection"
+      ],
+      "emotional_valence": -0.35,
+      "interpretation_boundaries": [
+        "Không xem là mất hết hy vọng hoặc bế tắc vĩnh viễn."
+      ],
+      "forbidden_inferences": [
+        "Không khẳng định người dùng sẽ thất bại lâu dài."
+      ],
+      "reversed_nuance_type": "INTERNALIZATION"
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Nguồn hứng khởi và động lực khởi xướng một ý tưởng hoặc hành động mới.",
+      "core_concepts": [
+        "CREATIVE_SPARK",
+        "BEGINNING"
+      ],
+      "supporting_concepts": [
+        "COURAGE",
+        "PERSONAL_AGENCY"
+      ],
+      "semantic_tags": [
+        "initiative",
+        "inspiration",
+        "vitality"
+      ],
+      "emotional_valence": 0.8,
+      "interpretation_boundaries": [
+        "Cần kế hoạch thực tế để duy trì sau giai đoạn hào hứng ban đầu."
+      ],
+      "forbidden_inferences": [
+        "Không bảo đảm ý tưởng sẽ thành công về tài chính."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "REVERSED",
+      "core_meaning": "Hứng khởi còn mờ nhạt hoặc bị phân tán, khiến khó bắt đầu hành động dứt khoát.",
+      "core_concepts": [
+        "TIMING",
+        "PRIORITIZATION"
+      ],
+      "supporting_concepts": [
+        "REST",
+        "CLARITY"
+      ],
+      "semantic_tags": [
+        "stalled_start",
+        "low_energy",
+        "scattered_focus"
+      ],
+      "emotional_valence": -0.3,
+      "interpretation_boundaries": [
+        "Không đồng nghĩa với thiếu năng lực sáng tạo."
+      ],
+      "forbidden_inferences": [
+        "Không phán xét người dùng là lười biếng."
+      ],
+      "reversed_nuance_type": "DELAY"
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Nhịp độ chuyển động tăng nhanh cùng nhiều thông tin cần phản hồi gọn gàng.",
+      "core_concepts": [
+        "ADAPTABILITY",
+        "PRIORITIZATION"
+      ],
+      "supporting_concepts": [
+        "COMMUNICATION",
+        "TIMING"
+      ],
+      "semantic_tags": [
+        "momentum",
+        "speed",
+        "updates"
+      ],
+      "emotional_valence": 0.7,
+      "interpretation_boundaries": [
+        "Nhanh không đồng nghĩa với phải quyết định vội mọi thứ."
+      ],
+      "forbidden_inferences": [
+        "Không dự đoán tin nhắn hoặc thư mời cụ thể chắc chắn sẽ tới trong ngày."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "REVERSED",
+      "core_meaning": "Sự trì hoãn hoặc gián đoạn trong quá trình tiến triển.",
+      "core_concepts": [
+        "PATIENCE",
+        "COMMUNICATION"
+      ],
+      "supporting_concepts": [
+        "CLARITY",
+        "TIMING"
+      ],
+      "semantic_tags": [
+        "delay",
+        "miscommunication",
+        "bottleneck"
+      ],
+      "emotional_valence": -0.3,
+      "interpretation_boundaries": [
+        "Không coi chậm trễ là từ chối hay dấu hiệu kết thúc."
+      ],
+      "forbidden_inferences": [
+        "Không bịa ra sự cố tin nhắn hoặc cuộc gọi nếu người dùng không nêu."
+      ],
+      "reversed_nuance_type": "DELAY"
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Áp lực từ việc gánh quá nhiều trách nhiệm hoặc đầu việc cùng một lúc.",
+      "core_concepts": [
+        "RESPONSIBILITY",
+        "PRIORITIZATION"
+      ],
+      "supporting_concepts": [
+        "BOUNDARIES",
+        "REST"
+      ],
+      "semantic_tags": [
+        "overburden",
+        "fatigue",
+        "duty"
+      ],
+      "emotional_valence": -0.45,
+      "interpretation_boundaries": [
+        "Không xem mệt mỏi là dấu hiệu yếu kém cá nhân."
+      ],
+      "forbidden_inferences": [
+        "Không đưa chẩn đoán kiệt sức y khoa."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "REVERSED",
+      "core_meaning": "Cơ hội buông bớt gánh nặng không thuộc về mình và thiết lập lại giới hạn sức lực.",
+      "core_concepts": [
+        "LETTING_GO",
+        "REST"
+      ],
+      "supporting_concepts": [
+        "SELF_COMPASSION",
+        "BOUNDARIES"
+      ],
+      "semantic_tags": [
+        "release",
+        "delegation",
+        "relief"
+      ],
+      "emotional_valence": 0.25,
+      "interpretation_boundaries": [
+        "Giảm tải không đồng nghĩa với vô trách nhiệm."
+      ],
+      "forbidden_inferences": [
+        "Không yêu cầu người dùng bỏ ngang mọi cam kết."
+      ],
+      "reversed_nuance_type": "RELEASE"
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Sự kết nối cân bằng dựa trên thiện chí, lắng nghe và tôn trọng lẫn nhau.",
+      "core_concepts": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT"
+      ],
+      "supporting_concepts": [
+        "TRUST",
+        "COMMUNICATION"
+      ],
+      "semantic_tags": [
+        "partnership",
+        "harmony",
+        "respect"
+      ],
+      "emotional_valence": 0.85,
+      "interpretation_boundaries": [
+        "Không đồng nghĩa hai người sẽ luôn đồng ý mọi điều."
+      ],
+      "forbidden_inferences": [
+        "Không bảo đảm mối quan hệ là tri kỷ trọn đời."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "REVERSED",
+      "core_meaning": "Sự lệch nhịp trong trao đổi hoặc cảm giác cho đi và nhận lại chưa cân bằng.",
+      "core_concepts": [
+        "BOUNDARIES",
+        "COMMUNICATION"
+      ],
+      "supporting_concepts": [
+        "INNER_CONFLICT",
+        "EXPECTATIONS"
+      ],
+      "semantic_tags": [
+        "disharmony",
+        "asymmetry",
+        "misalignment"
+      ],
+      "emotional_valence": -0.4,
+      "interpretation_boundaries": [
+        "Không khẳng định đối phương thiếu thiện chí hoặc phản bội."
+      ],
+      "forbidden_inferences": [
+        "Không suy đoán suy nghĩ bí mật của người kia."
+      ],
+      "reversed_nuance_type": "IMBALANCE"
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Sự tiếc nuối và hụt hẫng khiến tầm nhìn tạm thời dồn hết vào phần đã mất.",
+      "core_concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "supporting_concepts": [
+        "SELF_COMPASSION",
+        "EXPECTATIONS"
+      ],
+      "semantic_tags": [
+        "grief",
+        "regret",
+        "disappointment"
+      ],
+      "emotional_valence": -0.6,
+      "interpretation_boundaries": [
+        "Không phủ nhận nỗi buồn nhưng nhắc rằng phần còn lại vẫn chưa mất hết."
+      ],
+      "forbidden_inferences": [
+        "Không phán đoán tâm trạng sẽ u ám mãi mãi."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "REVERSED",
+      "core_meaning": "Cảm giác tiếc nuối bắt đầu dịu dần, mở ra khả năng nhìn thấy phần còn lại.",
+      "core_concepts": [
+        "RECOVERY",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "supporting_concepts": [
+        "ACCEPTANCE",
+        "SELF_COMPASSION"
+      ],
+      "semantic_tags": [
+        "healing",
+        "moving_on",
+        "acceptance"
+      ],
+      "emotional_valence": 0.3,
+      "interpretation_boundaries": [
+        "Phục hồi diễn ra từng bước, không ép bỏ qua cảm xúc còn sót."
+      ],
+      "forbidden_inferences": [
+        "Không bảo đảm người dùng đã hoàn toàn vượt qua mất mát."
+      ],
+      "reversed_nuance_type": "RECOVERY"
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Sự rời khỏi điều quen thuộc không còn nuôi dưỡng được ý nghĩa bên trong.",
+      "core_concepts": [
+        "TRANSITION",
+        "LETTING_GO"
+      ],
+      "supporting_concepts": [
+        "SELF_DISCOVERY",
+        "COURAGE"
+      ],
+      "semantic_tags": [
+        "departure",
+        "reassessment",
+        "meaning"
+      ],
+      "emotional_valence": -0.15,
+      "interpretation_boundaries": [
+        "Không bắt buộc phải cắt đứt vội vàng khi chưa cân nhắc thực tế."
+      ],
+      "forbidden_inferences": [
+        "Không khẳng định người dùng phải bỏ việc hay chia tay."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "REVERSED",
+      "core_meaning": "Trạng thái lưỡng lự giữa muốn rời đi và ngại thay đổi, dễ quay lại điều đã biết là mỏi.",
+      "core_concepts": [
+        "UNCERTAINTY",
+        "EXPECTATIONS"
+      ],
+      "supporting_concepts": [
+        "INNER_CONFLICT",
+        "ACCEPTANCE"
+      ],
+      "semantic_tags": [
+        "lingering",
+        "fear_of_leaving",
+        "in_between"
+      ],
+      "emotional_valence": -0.35,
+      "interpretation_boundaries": [
+        "Ở lại thêm để quan sát không luôn là sai lầm."
+      ],
+      "forbidden_inferences": [
+        "Không chỉ trích người dùng vì chưa dám quyết định."
+      ],
+      "reversed_nuance_type": "RESISTANCE"
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Nỗi đau hoặc thất vọng rõ nét do sự thật khó nghe, hiểu nhầm hoặc chia xa.",
+      "core_concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "supporting_concepts": [
+        "SELF_COMPASSION",
+        "COMMUNICATION"
+      ],
+      "semantic_tags": [
+        "heartache",
+        "disappointment",
+        "painful_truth"
+      ],
+      "emotional_valence": -0.75,
+      "interpretation_boundaries": [
+        "Không khẳng định sẽ xảy ra phản bội hoặc tan vỡ vĩnh viễn."
+      ],
+      "forbidden_inferences": [
+        "Không quy kết đối phương có ý định xấu."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "REVERSED",
+      "core_meaning": "Cảm giác tổn thương đang dịu dần khi bạn sẵn sàng nhìn nhận và xử lý từ bên trong.",
+      "core_concepts": [
+        "RECOVERY",
+        "LETTING_GO"
+      ],
+      "supporting_concepts": [
+        "RECONCILIATION",
+        "SELF_COMPASSION"
+      ],
+      "semantic_tags": [
+        "healing",
+        "forgiveness",
+        "softening_pain"
+      ],
+      "emotional_valence": 0.2,
+      "interpretation_boundaries": [
+        "Không ép buộc phải tha thứ ngay nếu vẫn còn cần thời gian."
+      ],
+      "forbidden_inferences": [
+        "Không khẳng định mọi tổn thương đã biến mất hoàn toàn."
+      ],
+      "reversed_nuance_type": "RECOVERY"
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Vòng lặp lo âu trong suy nghĩ, dễ phóng đại kịch bản xấu nhất khi mệt mỏi.",
+      "core_concepts": [
+        "UNCERTAINTY",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "supporting_concepts": [
+        "GROUNDING",
+        "REST"
+      ],
+      "semantic_tags": [
+        "worry",
+        "rumination",
+        "mental_fatigue"
+      ],
+      "emotional_valence": -0.7,
+      "interpretation_boundaries": [
+        "Không chẩn đoán rối loạn lo âu hay mất ngủ lâm sàng."
+      ],
+      "forbidden_inferences": [
+        "Không khẳng định điều người dùng đang lo sẽ thực sự xảy ra."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "REVERSED",
+      "core_meaning": "Nỗi lo dần hạ nhiệt khi bạn kiểm chứng lại bằng thực tế hoặc chia sẻ thành lời.",
+      "core_concepts": [
+        "RECOVERY",
+        "CLARITY"
+      ],
+      "supporting_concepts": [
+        "SELF_COMPASSION",
+        "MUTUAL_SUPPORT"
+      ],
+      "semantic_tags": [
+        "relief",
+        "reality_check",
+        "reaching_out"
+      ],
+      "emotional_valence": 0.15,
+      "interpretation_boundaries": [
+        "Không tự ý bỏ qua nhu cầu hỗ trợ chuyên môn nếu căng thẳng kéo dài."
+      ],
+      "forbidden_inferences": [
+        "Không hứa mọi vấn đề sẽ tự biến mất ngay lập tức."
+      ],
+      "reversed_nuance_type": "RELEASE"
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Sự tỉnh táo, thẳng thắn và khả năng thiết lập ranh giới công bằng.",
+      "core_concepts": [
+        "CLARITY",
+        "BOUNDARIES"
+      ],
+      "supporting_concepts": [
+        "INDEPENDENCE",
+        "COMMUNICATION"
+      ],
+      "semantic_tags": [
+        "discernment",
+        "honesty",
+        "fairness"
+      ],
+      "emotional_valence": 0.55,
+      "interpretation_boundaries": [
+        "Rõ ràng không đồng nghĩa với lạnh lùng hay gay gắt."
+      ],
+      "forbidden_inferences": [
+        "Không khuyến khích cắt đứt quan hệ mà thiếu đối thoại."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "REVERSED",
+      "core_meaning": "Nguy cơ phản ứng quá sắc bén hoặc dựng hàng rào phòng thủ cứng để che giấu tổn thương.",
+      "core_concepts": [
+        "INNER_CONFLICT",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "supporting_concepts": [
+        "SELF_COMPASSION",
+        "VULNERABILITY"
+      ],
+      "semantic_tags": [
+        "defensiveness",
+        "sharp_words",
+        "guardedness"
+      ],
+      "emotional_valence": -0.45,
+      "interpretation_boundaries": [
+        "Không gán nhãn người dùng là người cay nghiệt."
+      ],
+      "forbidden_inferences": [
+        "Không suy đoán ác ý từ người khác."
+      ],
+      "reversed_nuance_type": "IMBALANCE"
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Cảm giác thiếu hụt nguồn lực hoặc cô lập tạm thời khi phải xoay xở một mình.",
+      "core_concepts": [
+        "MUTUAL_SUPPORT",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "supporting_concepts": [
+        "SELF_COMPASSION",
+        "VULNERABILITY"
+      ],
+      "semantic_tags": [
+        "scarcity",
+        "isolation",
+        "hardship"
+      ],
+      "emotional_valence": -0.65,
+      "interpretation_boundaries": [
+        "Không đưa lời khuyên tài chính hay khẳng định phá sản."
+      ],
+      "forbidden_inferences": [
+        "Không khẳng định người dùng sắp rơi vào khủng hoảng tiền bạc."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "REVERSED",
+      "core_meaning": "Giai đoạn chật vật bắt đầu có lối mở khi bạn nhận ra hoặc đón nhận sự hỗ trợ sẵn có.",
+      "core_concepts": [
+        "RECOVERY",
+        "TRUST"
+      ],
+      "supporting_concepts": [
+        "STABILITY",
+        "MUTUAL_SUPPORT"
+      ],
+      "semantic_tags": [
+        "support_found",
+        "stabilizing",
+        "turning_corner"
+      ],
+      "emotional_valence": 0.35,
+      "interpretation_boundaries": [
+        "Sự hồi phục đến dần qua các bước thực tế, không đột biến."
+      ],
+      "forbidden_inferences": [
+        "Không cam kết thu nhập tăng chắc chắn."
+      ],
+      "reversed_nuance_type": "RECOVERY"
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Sự tiến bộ vững chắc đến từ việc kiên trì rèn luyện kỹ năng từng bước đều đặn.",
+      "core_concepts": [
+        "DISCIPLINE",
+        "CONSISTENCY"
+      ],
+      "supporting_concepts": [
+        "PATIENCE",
+        "STABILITY"
+      ],
+      "semantic_tags": [
+        "craftsmanship",
+        "practice",
+        "dedication"
+      ],
+      "emotional_valence": 0.7,
+      "interpretation_boundaries": [
+        "Cần phân biệt rèn luyện có chủ đích với làm việc quá sức thiếu hướng."
+      ],
+      "forbidden_inferences": [
+        "Không hứa hẹn chắc chắn thăng chức hoặc đậu phỏng vấn."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "REVERSED",
+      "core_meaning": "Nguy cơ sa vào cầu toàn tiểu tiết, làm việc lặp lại thiếu hướng hoặc kiệt sức vì thiếu nghỉ.",
+      "core_concepts": [
+        "EXPECTATIONS",
+        "BALANCE"
+      ],
+      "supporting_concepts": [
+        "REST",
+        "PRIORITIZATION"
+      ],
+      "semantic_tags": [
+        "perfectionism",
+        "burnout",
+        "tedium"
+      ],
+      "emotional_valence": -0.35,
+      "interpretation_boundaries": [
+        "Chững lại không phủ nhận kỹ năng bạn đã xây được."
+      ],
+      "forbidden_inferences": [
+        "Không nói người dùng chọn sai nghề."
+      ],
+      "reversed_nuance_type": "IMBALANCE"
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "UPRIGHT",
+      "core_meaning": "Sự tự chủ vững vàng và khả năng ghi nhận thành quả do chính mình vun đắp.",
+      "core_concepts": [
+        "INDEPENDENCE",
+        "RECOGNITION"
+      ],
+      "supporting_concepts": [
+        "STABILITY",
+        "SELF_TRUST"
+      ],
+      "semantic_tags": [
+        "self_reliance",
+        "abundance",
+        "poise"
+      ],
+      "emotional_valence": 0.85,
+      "interpretation_boundaries": [
+        "Tự lập không đồng nghĩa phải từ chối mọi sự sẻ chia."
+      ],
+      "forbidden_inferences": [
+        "Không bảo đảm giàu có hay tự do tài chính."
+      ],
+      "reversed_nuance_type": null
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "REVERSED",
+      "core_meaning": "Cảm giác thiếu vững chắc bên trong dù bề ngoài vẫn cố tỏ ra tự lập và ổn thỏa.",
+      "core_concepts": [
+        "SELF_TRUST",
+        "MUTUAL_SUPPORT"
+      ],
+      "supporting_concepts": [
+        "BOUNDARIES",
+        "EXPECTATIONS"
+      ],
+      "semantic_tags": [
+        "self_doubt",
+        "over_reliance",
+        "pressure_to_perform"
+      ],
+      "emotional_valence": -0.3,
+      "interpretation_boundaries": [
+        "Cần hỗ trợ không làm giảm giá trị tự chủ của bạn."
+      ],
+      "forbidden_inferences": [
+        "Không dự đoán thất bại tài chính."
+      ],
+      "reversed_nuance_type": "INTERNALIZATION"
+    }
+  ]
+}

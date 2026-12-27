@@ -1,28 +1,28 @@
 """
 CARTAVIA R3.1 Pilot Pre-Flight Validator.
-Ensures NO restricted dataset, NO sealed test set, and NO unsafe config values can enter R3.1 training.
+HARD ERROR if clean-room dataset is missing, incomplete, or contains any non-PERMITTED row.
 """
 import json
 import sys
 from pathlib import Path
 
 CFG_PATH = Path("research/cartavia-slm/configs/r3_1_pilot.yaml")
+CLEAN_TRAIN = Path("research/cartavia-slm/datasets/clean_room/v2.0.0/train.jsonl")
+CLEAN_VAL = Path("research/cartavia-slm/datasets/clean_room/v2.0.0/validation.jsonl")
 
 
 def main():
     errors = []
-    warnings = []
     if not CFG_PATH.exists():
         print(f"ERROR: Missing {CFG_PATH}")
         sys.exit(1)
 
     text = CFG_PATH.read_text(encoding="utf-8")
-    # Basic structural assertions without requiring PyYAML
     for must_have in [
         "assistant_only_loss: true",
-        "dtype: float16",
+        "dtype: float32",
         "gradient_checkpointing: true",
-        "fp16: true",
+        "fp16: false",
         "bf16: false",
         "require_training_eligibility: PERMITTED",
     ]:
@@ -38,31 +38,23 @@ def main():
         if forbidden_train in text:
             errors.append(f"Forbidden restricted/eval path in train_path: {forbidden_train}")
 
-    clean_train = Path("research/cartavia-slm/datasets/clean_room/train.jsonl")
-    clean_val = Path("research/cartavia-slm/datasets/clean_room/validation.jsonl")
-    if not clean_train.exists():
-        warnings.append(f"Clean-room train file not yet created: {clean_train} (expected before R3.1 launch)")
-    else:
-        for i, line in enumerate(clean_train.read_text(encoding="utf-8").splitlines(), 1):
-            if not line.strip():
-                continue
-            r = json.loads(line)
+    for label, fp in (("train", CLEAN_TRAIN), ("validation", CLEAN_VAL)):
+        if not fp.exists():
+            errors.append(f"HARD_GUARD: Missing clean-room {label} dataset: {fp}")
+            continue
+        rows = [json.loads(l) for l in fp.read_text(encoding="utf-8").splitlines() if l.strip()]
+        if not rows:
+            errors.append(f"HARD_GUARD: Empty clean-room {label} dataset: {fp}")
+        for i, r in enumerate(rows, 1):
             if r.get("training_eligibility") != "PERMITTED":
-                errors.append(f"Line {i} in {clean_train} has training_eligibility={r.get('training_eligibility')}")
-    if not clean_val.exists():
-        warnings.append(f"Clean-room val file not yet created: {clean_val} (expected before R3.1 launch)")
+                errors.append(f"HARD_GUARD: {fp} line {i} has training_eligibility={r.get('training_eligibility')}")
 
-    print("R3.1 Pilot Validator Result:")
-    print(f"  Errors:   {len(errors)}")
-    print(f"  Warnings: {len(warnings)}")
+    print(f"R3.1 Pilot Validator Result: errors={len(errors)}")
     for e in errors:
         print(f"  [ERROR] {e}")
-    for w in warnings:
-        print(f"  [WARN]  {w}")
-
     if errors:
         sys.exit(1)
-    print("PREFLIGHT_OK (config safeguards valid; awaiting clean-room dataset before training).")
+    print("READINESS_PASS: All config safeguards and clean-room PERMITTED datasets verified.")
 
 
 if __name__ == "__main__":

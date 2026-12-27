@@ -1,0 +1,11 @@
+{
+  "dataset_version": "cartavia-sft-vi-clean-2.0.0",
+  "training_eligibility": "PERMITTED",
+  "tokenizer_model_id": "unsloth/gemma-3-270m-it",
+  "files_sha256": {
+    "train.jsonl": "6ef7856d6e4487dc531bb13359d52f3f9869a3e574d3450708aca79c9e5dc859",
+    "validation.jsonl": "d9d13f8b176b169b3ed8baeeedbf993e596f832e20d71ddcea57a6b5ef0b099b",
+    "provenance.jsonl": "a384e6fb2d60fb0362bbe45c3b78bc393fbc218fabde951f0206ff84ab184690",
+    "rejected.jsonl": "05ab3401524a83c252644d444ac2997327d57022e5d7c5eab30d21df31a93599"
+  }
+}

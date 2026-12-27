@@ -1,0 +1,2091 @@
+{
+  "schema_version": "3.0.0",
+  "contextual_meanings": [
+    {
+      "card_id": "major_00",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Một hướng đi hoặc giai đoạn mới mở ra, khuyến khích thử nghiệm có ý thức thay vì chờ mọi thứ hoàn hảo.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_00",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Sự cởi mở giúp bạn bước vào kết nối bằng thái độ tự nhiên và ít định kiến từ chuyện cũ.",
+      "applicable_scenarios": [
+        "love_first_date"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [
+        "Với người mới quen, một buổi trò chuyện nhẹ nhàng thường dễ tạo cảm giác an toàn hơn."
+      ],
+      "evidence_requirements": [
+        "NEW_CONNECTION"
+      ],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_00",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Phù hợp để thử sức với vai trò, kỹ năng hoặc dự án mới ở quy mô vừa sức để tích lũy kinh nghiệm.",
+      "applicable_scenarios": [
+        "career_pivot",
+        "career_job_search"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_00",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Sẵn sàng lắng nghe góc nhìn khác biệt trong nhà với tinh thần ít phòng thủ hơn.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_00",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Cho phép bản thân làm người mới học, không tự gây áp lực phải biết sẵn mọi câu trả lời.",
+      "applicable_scenarios": [
+        "growth_new_start"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_00",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Bạn có thể đang phân vân giữa muốn đổi mới và lo mình chưa đủ vững vàng để bắt đầu.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_00",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Nên chậm lại trước những kỳ vọng hoặc lời hứa sớm nếu hai người vẫn đang tìm hiểu nhịp sống của nhau.",
+      "applicable_scenarios": [
+        "love_first_date",
+        "love_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_00",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Trước khi đổi hướng hoặc nhận cam kết lớn, nên kiểm tra lại thông tin cơ bản và kế hoạch dự phòng.",
+      "applicable_scenarios": [
+        "career_pivot",
+        "career_job_search"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_00",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Sự nóng vội trong phản ứng dễ khiến câu chuyện nhỏ trở nên căng thẳng hơn mức cần thiết.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_00",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Cảm giác chần chừ đôi khi là lời nhắc bạn cần thêm dữ kiện thay vì ép mình quyết ngay.",
+      "applicable_scenarios": [
+        "growth_lost_direction"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Bớt nhiễu động bên ngoài giúp bạn phân biệt rõ nhu cầu thật của mình với kỳ vọng của người khác.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Dành không gian riêng lành mạnh giúp mỗi người hiểu rõ mong muốn cá nhân trước khi bàn chuyện dài hạn.",
+      "applicable_scenarios": [
+        "love_reconciliation",
+        "love_breakup"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Hữu ích để rà soát lại hướng đi chuyên môn, trau dồi chiều sâu thay vì chạy theo quá nhiều lời khuyên.",
+      "applicable_scenarios": [
+        "career_pivot",
+        "career_job_search"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Giữ khoảng nghỉ ngắn khi bất đồng giúp bạn trả lời bình tĩnh thay vì phản ứng theo thói quen cũ.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Thời điểm phù hợp để viết ra suy nghĩ, nhìn lại bài học cũ và sắp xếp lại ưu tiên sống.",
+      "applicable_scenarios": [
+        "growth_lost_direction"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Im lặng kéo dài có thể biến từ sự nghỉ ngơi thành cảm giác cô lập nếu thiếu chia sẻ.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Giữ kín thắc mắc quá lâu dễ khiến khoảng cách giữa hai người rộng dần dù chưa ai muốn vậy.",
+      "applicable_scenarios": [
+        "love_long_distance",
+        "love_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Tự xoay xở mọi khó khăn một mình dễ làm chậm tiến độ; một góp ý từ người có kinh nghiệm sẽ thực tế hơn.",
+      "applicable_scenarios": [
+        "career_job_search",
+        "career_colleague_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Tách khỏi đối thoại quá lâu trong gia đình có thể làm hiểu lầm tồn đọng lâu hơn cần thiết.",
+      "applicable_scenarios": [
+        "family_care_distance",
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_09",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Khi tự suy nghĩ lặp lại mà không thêm góc nhìn mới, việc nói chuyện với một người tin cậy có thể giúp nhẹ đầu hơn.",
+      "applicable_scenarios": [
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Một thay đổi ngoài dự tính có thể làm bạn choáng ngợp lúc đầu, nhưng giúp nhận diện phần nền móng nào cần xây lại vững hơn.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Những điều né tránh lâu ngày có thể bật ra thành cuộc trao đổi thẳng thắn, buộc hai người nhìn lại sự trung thực trong kết nối.",
+      "applicable_scenarios": [
+        "love_conflict",
+        "love_breakup"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Một giả định về công việc hoặc kế hoạch có thể không còn đúng, cần cập nhật lại phương án theo thực tế mới.",
+      "applicable_scenarios": [
+        "career_pivot",
+        "career_colleague_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Bất đồng bị dồn nén lâu có thể bùng lên rõ nét, mở ra yêu cầu đặt lại ranh giới và cách giao tiếp trong nhà.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Khi niềm tin cũ lung lay, bạn có cơ hội gột bỏ kỳ vọng không còn phản ánh con người hiện tại.",
+      "applicable_scenarios": [
+        "growth_crisis_recovery"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Thay vì đợi biến động lớn mới phản ứng, bạn có thể chủ động sửa những vết nứt nhỏ ngay từ lúc này.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Nỗi ngại nói ra sự thật khiến căng thẳng âm ỉ kéo dài; trao đổi từng phần nhỏ sẽ dễ chịu hơn giữ kín.",
+      "applicable_scenarios": [
+        "love_conflict",
+        "love_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Bạn có thể đã cảm thấy mô hình làm việc hiện tại chưa phù hợp nhưng vẫn giữ nguyên vì quen thuộc.",
+      "applicable_scenarios": [
+        "career_pivot"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Việc cố giữ vẻ yên ổn bề mặt đôi khi khiến sự mệt mỏi trong gia đình tích tụ khó gỡ.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_16",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Giai đoạn thích nghi lại sau một biến động, nơi những góc nhìn mới đang dần trở nên ổn định.",
+      "applicable_scenarios": [
+        "growth_crisis_recovery"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Sau những xáo trộn, tâm thế bình tĩnh giúp bạn nhìn rõ hướng phục hồi và điều gì đáng tiếp tục vun đắp.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Cơ hội vun đắp lại lòng tin thông qua sự chân thành và trao đổi đều đặn giữa hai người.",
+      "applicable_scenarios": [
+        "love_reconciliation",
+        "love_first_date"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Giữ tinh thần ổn định và tiếp tục hoàn thiện năng lực từng bước ngay cả khi kết quả chưa đến ngay.",
+      "applicable_scenarios": [
+        "career_job_search",
+        "career_interview"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Không khí cởi mở hơn giúp các thành viên có thể nói chuyện thiện chí sau quãng thời gian căng thẳng.",
+      "applicable_scenarios": [
+        "family_reconciliation",
+        "family_celebration"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Ghi nhận sức bền của bản thân và nuôi dưỡng lại cảm hứng sống theo nhịp độ chậm rãi.",
+      "applicable_scenarios": [
+        "growth_crisis_recovery",
+        "growth_new_start"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Sự nản lòng lúc này phản ánh nhu cầu nghỉ ngơi và nạp lại năng lượng nhiều hơn là bằng chứng bạn đi sai hướng.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Kỳ vọng quá khắt khe dễ làm bạn khép lòng trước những tín hiệu quan tâm nhỏ bé nhưng chân thật.",
+      "applicable_scenarios": [
+        "love_breakup",
+        "love_long_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Khi nỗ lực chưa có hồi đáp nhanh, hãy bám vào các mốc kiểm chứng nhỏ để không đánh mất sự tự tin.",
+      "applicable_scenarios": [
+        "career_job_search"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Cảm giác mệt mỏi vì khác biệt quan điểm có thể làm bạn khó nhìn thấy thiện chí vốn có từ người thân.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "major_17",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Học cách chăm sóc lại niềm tin từ bên trong thay vì phụ thuộc hoàn toàn vào sự công nhận bên ngoài.",
+      "applicable_scenarios": [
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Một tia sáng ý tưởng xuất hiện; biến nó thành bước thử nghiệm nhỏ sẽ giúp bạn kiểm chứng sức sống của nó.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Năng lượng cởi mở, chủ động tạo điều kiện cho những khởi đầu hoặc làm mới cách quan tâm nhau.",
+      "applicable_scenarios": [
+        "love_first_date",
+        "love_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Động lực tốt để đề xuất sáng kiến, mở dự án phụ hoặc khởi động mục tiêu học kỹ năng mới.",
+      "applicable_scenarios": [
+        "career_pivot",
+        "career_promotion"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Thử đề xuất một hoạt động gắn kết đơn giản giúp không khí trong nhà thêm sinh động.",
+      "applicable_scenarios": [
+        "family_celebration"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Theo đuổi điều khiến bạn tò mò một cách lành mạnh để khơi lại cảm giác hứng thú sống.",
+      "applicable_scenarios": [
+        "growth_new_start"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Trước khi ép mình bứt tốc, nên kiểm tra xem thể lực và mục tiêu có đang rõ ràng hay chưa.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Khi nhiệt tình chưa đồng đều từ hai phía, việc chờ thêm nhịp hiểu nhau tự nhiên thường bền vững hơn.",
+      "applicable_scenarios": [
+        "love_first_date"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Ý tưởng chưa chín hoặc bị vướng lịch trình khác; thu hẹp phạm vi thử nghiệm sẽ dễ khởi động hơn.",
+      "applicable_scenarios": [
+        "career_pivot",
+        "career_job_search"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Nếu mọi người còn bận rộn hoặc mệt mỏi, để kế hoạch chung lui lại một dịp phù hợp hơn sẽ nhẹ nhàng hơn.",
+      "applicable_scenarios": [
+        "family_care_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_01",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Cảm giác chùng động lực có thể là dấu hiệu bạn cần nghỉ ngắn để nạp lại sự tập trung.",
+      "applicable_scenarios": [
+        "growth_lost_direction"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Các diễn biến có xu hướng nối tiếp nhanh; phân biệt việc cần xử lý ngay với việc chờ được sẽ giảm sai sót.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Sự cởi mở và phản hồi rõ ràng giúp cuộc trò chuyện giữa hai người diễn ra suôn sẻ và giàu sức sống.",
+      "applicable_scenarios": [
+        "love_long_distance",
+        "love_first_date"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Giai đoạn cần gọn gàng trong trao đổi và bám sát tiến độ khi nhiều đầu việc có thể dồn gần nhau.",
+      "applicable_scenarios": [
+        "career_interview",
+        "career_promotion"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Trao đổi thẳng và ngắn gọn giúp các thành viên phối hợp lịch trình hoặc kế hoạch chung trôi chảy hơn.",
+      "applicable_scenarios": [
+        "family_celebration"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Nắm bắt đà hăng hái hiện có để hoàn tất một việc đã trì hoãn khá lâu.",
+      "applicable_scenarios": [
+        "growth_new_start"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Nhịp xử lý có thể chậm lại so với mong đợi; kiểm tra lại chi tiết quan trọng giúp tránh hiểu sai.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Thông tin giữa hai người có thể chưa được truyền đạt đầy đủ.",
+      "applicable_scenarios": [
+        "love_long_distance",
+        "love_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [
+        "Một tin nhắn ngắn đôi khi khiến người đọc hiểu khác ý định ban đầu."
+      ],
+      "evidence_requirements": [
+        "TEXT_COMMUNICATION"
+      ],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Phản hồi hoặc tiến độ có thể tạm nghẽn; tập trung vào phần việc bạn chủ động kiểm soát được trước.",
+      "applicable_scenarios": [
+        "career_job_search",
+        "career_interview"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Lời nói vội trong lúc bận rộn dễ bỏ sót ý chính, khiến hai bên hiểu chưa trọn vẹn ý nhau.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_08",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Khoảng chậm bất ngờ là cơ hội kiểm tra lại mục tiêu thay vì cố đẩy nhanh trong mệt mỏi.",
+      "applicable_scenarios": [
+        "growth_lost_direction"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Gánh nặng hiện tại nhắc bạn rà xem phần nào thực sự thuộc trách nhiệm của mình và phần nào có thể chia sẻ.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Cảm giác một phía tự gánh phần duy trì kết nối dễ tích tụ bực bội ngầm nếu không nói rõ nhu cầu hỗ trợ.",
+      "applicable_scenarios": [
+        "love_conflict",
+        "love_long_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Khối lượng việc dày đặc dễ khiến bạn chỉ kịp xử lý bề mặt; ưu tiên việc trọng tâm sẽ bền sức hơn.",
+      "applicable_scenarios": [
+        "career_promotion",
+        "career_colleague_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Chăm lo quá nhiều việc chung mà quên nghỉ ngơi dễ làm bạn trở nên căng thẳng với chính người thân.",
+      "applicable_scenarios": [
+        "family_care_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Ghi nhận sự bền bỉ đã qua, đồng thời cho phép mình đặt bớt những kỳ vọng không cần thiết.",
+      "applicable_scenarios": [
+        "growth_crisis_recovery"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Bắt đầu nhận ra việc nào nên buông hoặc lùi lại giúp nhịp sống bớt căng cứng hơn.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Sẵn sàng chia sẻ trách nhiệm cảm xúc giúp cả hai bớt áp lực phải tự làm mọi thứ.",
+      "applicable_scenarios": [
+        "love_conflict",
+        "love_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Thử nhờ hỗ trợ, dời hạn hợp lý hoặc bỏ bớt đầu việc ít giá trị để lấy lại chiều sâu công việc.",
+      "applicable_scenarios": [
+        "career_promotion"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Trao đổi thẳng về giới hạn thời gian giúp sự quan tâm gia đình trở nên bền bỉ hơn.",
+      "applicable_scenarios": [
+        "family_care_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "wands_10",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Tự cho phép mình không phải chứng minh giá trị bằng cách chịu đựng quá tải.",
+      "applicable_scenarios": [
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Một mối hợp tác hoặc đồng hành có triển vọng khi cả hai cùng đầu tư sự chân thành ngang nhau.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Không khí dễ chịu để nuôi dưỡng sự thấu hiểu hai chiều thông qua chia sẻ thật và tôn trọng ranh giới.",
+      "applicable_scenarios": [
+        "love_first_date",
+        "love_reconciliation",
+        "love_proposal"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Thuận lợi cho việc phối hợp làm việc nhóm hai người và thống nhất rõ kỳ vọng với đồng nghiệp hoặc người hướng dẫn.",
+      "applicable_scenarios": [
+        "career_interview",
+        "career_colleague_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Cơ hội kéo gần khoảng cách với một người thân qua cuộc trò chuyện riêng tư và bình tĩnh.",
+      "applicable_scenarios": [
+        "family_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Xây dựng sự hòa hợp giữa lý trí và cảm xúc bên trong chính mình.",
+      "applicable_scenarios": [
+        "growth_new_start"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Cần kiểm tra lại xem kỳ vọng của các bên đã thực sự được nói rõ và thống nhất hay chưa.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Một bên có thể đang cố gồng hơn để giữ hòa khí; đối thoại dịu dàng sẽ giúp hai người nhìn lại sự cân bằng.",
+      "applicable_scenarios": [
+        "love_conflict",
+        "love_long_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Sự hiểu lệch về vai trò hoặc trách nhiệm chung cần được làm rõ trên tinh thần công việc.",
+      "applicable_scenarios": [
+        "career_colleague_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Khoảng cách cảm xúc dễ tăng khi mỗi người chỉ giữ quan điểm của riêng mình mà chưa kịp lắng nghe hết.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_02",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Chú ý những lúc bạn tự mâu thuẫn giữa điều mình mong muốn và điều mình đang đồng ý làm.",
+      "applicable_scenarios": [
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Cho phép mình buồn một khoảng vừa đủ rồi từng bước quay lại nhìn những gì còn đang đứng vững.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Nỗi thất vọng sau tổn thương hoặc chia xa cần được thừa nhận thay vì ép bản thân vui ngay.",
+      "applicable_scenarios": [
+        "love_breakup",
+        "love_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Một kết quả chưa như ý dễ khiến bạn phủ nhận cả quá trình cố gắng; tách thất bại đơn lẻ khỏi giá trị bản thân.",
+      "applicable_scenarios": [
+        "career_job_search",
+        "career_interview"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Tập trung quá nhiều vào điều chưa trọn vẹn trong gia đình có thể làm mờ những sự quan tâm thầm lặng khác.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Cho phép bản thân buồn đúng mức thay vì tự trách quá khứ, để dần nhận ra những điều tốt vẫn còn ở lại.",
+      "applicable_scenarios": [
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Sự chuyển hướng từ tự trách sang ghi nhận những điểm tựa còn đang có sẵn xung quanh.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Bớt mắc kẹt vào điều đã lỡ và mở lòng hơn với việc chăm sóc lại bản thân hoặc kết nối mới.",
+      "applicable_scenarios": [
+        "love_breakup",
+        "love_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Có thể rút kinh nghiệm thực tế từ kết quả chưa đạt mà không giữ cảm giác nặng nề quá lâu.",
+      "applicable_scenarios": [
+        "career_job_search",
+        "career_pivot"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Thái độ bao dung hơn giúp hai bên bớt nhắc lại chuyện cũ và hướng về cách ứng xử hiện tại.",
+      "applicable_scenarios": [
+        "family_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_05",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Bắt đầu chấp nhận chuyện đã qua như một phần kinh nghiệm thay vì gánh nặng định nghĩa bản thân.",
+      "applicable_scenarios": [
+        "growth_crisis_recovery",
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Lắng nghe dấu hiệu rằng bạn đã sẵn sàng bước ra khỏi một thói quen hoặc hoàn cảnh không còn phù hợp.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Cân nhắc trung thực xem kết nối hiện tại có còn đủ sự đồng hành cảm xúc hay chỉ đang duy trì vì thói quen.",
+      "applicable_scenarios": [
+        "love_breakup"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Cảm giác chững động lực trong môi trường cũ gợi ý tìm hiểu một hướng đi phù hợp giá trị cá nhân hơn.",
+      "applicable_scenarios": [
+        "career_pivot"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Tạo khoảng cách tôn trọng để trưởng thành độc lập, không phải phủ nhận tình thân.",
+      "applicable_scenarios": [
+        "family_care_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Buông một vai trò hoặc kỳ vọng cũ để dành chỗ cho sự phát triển chân thật hơn.",
+      "applicable_scenarios": [
+        "growth_lost_direction"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Xác định xem bạn đang ở lại vì còn giá trị thật hay chỉ vì sợ khoảng trống phía trước.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Sự do dự giữa tiếp tục thử lại và dừng lại cần một tiêu chí rõ ràng hơn thay vì chờ cảm xúc tự đổi.",
+      "applicable_scenarios": [
+        "love_reconciliation",
+        "love_breakup"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Nỗi ngại bắt đầu lại khiến bạn giữ công việc chưa phù hợp; thử tìm hiểu song song sẽ giảm bớt áp lực.",
+      "applicable_scenarios": [
+        "career_pivot"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Khó tách khỏi kỳ vọng của gia đình dễ tạo cảm giác vừa muốn tự chủ vừa áy náy.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "cups_08",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Dám gọi tên điều bạn đang cố níu kéo giúp giảm bớt sự giằng co trong tâm trí.",
+      "applicable_scenarios": [
+        "growth_lost_direction"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Gọi tên đúng điều làm bạn đau giúp tránh dồn nén cảm xúc sang những chuyện khác.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Cảm giác chạnh lòng hoặc tổn thương trong lời nói cần thời gian lắng dịu trước khi đối thoại giải quyết.",
+      "applicable_scenarios": [
+        "love_conflict",
+        "love_breakup"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Một lời góp ý thẳng hoặc kết quả chưa như ý có thể chạm vào lòng tự trọng; giữ khoảng nghỉ trước khi phản hồi.",
+      "applicable_scenarios": [
+        "career_colleague_conflict",
+        "career_job_search"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Sự khác biệt hoặc lời nói vô tình giữa người thân có thể gây đau lâu hơn vẻ ngoài của cuộc cãi vã.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Cho phép nỗi buồn được hiện diện trung thực thay vì dùng suy nghĩ tích cực gượng ép.",
+      "applicable_scenarios": [
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Áp lực cảm xúc đang hạ nhiệt; từng bước nhỏ chăm sóc lại tinh thần sẽ giúp lấy lại sự vững vàng.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Mở ra khả năng hạ cái tôi để lắng nghe lại, hoặc nhẹ nhàng buông dần những lời tự trách sau chia xa.",
+      "applicable_scenarios": [
+        "love_reconciliation",
+        "love_breakup"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Giảm bớt cảm giác nặng nề từ góp ý cũ, giữ lại phần bài học thực tế cho những lần thử tiếp theo.",
+      "applicable_scenarios": [
+        "career_interview",
+        "career_colleague_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Sự căng thẳng cũ có dấu hiệu nguôi ngoai, thuận lợi để bắt đầu lại câu chuyện bằng giọng điệu ôn hòa.",
+      "applicable_scenarios": [
+        "family_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_03",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Tập ngừng lặp lại những câu chuyện gây đau cũ để năng lượng được dành cho hiện tại.",
+      "applicable_scenarios": [
+        "growth_crisis_recovery",
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Tách rõ điều đã thực sự xảy ra với điều bạn đang lo xa giúp tâm trí giảm bớt tải nặng.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Suy diễn quá nhiều từ những chi tiết nhỏ dễ làm bạn mệt mỏi hơn cả thực trạng mối quan hệ.",
+      "applicable_scenarios": [
+        "love_long_distance",
+        "love_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Áp lực sợ sai sót hoặc sợ không kịp kỳ vọng thường tăng mạnh vào lúc thiếu nghỉ ngơi.",
+      "applicable_scenarios": [
+        "career_interview",
+        "career_job_search"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Lo lắng quá mức cho người thân nhưng giữ trong lòng dễ khiến bạn căng thẳng khi trao đổi.",
+      "applicable_scenarios": [
+        "family_care_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Đưa suy nghĩ ra giấy và chọn một việc kiểm soát được giúp cắt bớt vòng lặp tự dằn vặt.",
+      "applicable_scenarios": [
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Khi nỗi lo được nhìn thẳng vào ánh sáng thực tế, nó thường bớt đáng sợ hơn lúc nghĩ thầm một mình.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Một cuộc trao đổi rõ ràng giúp giải tỏa bớt các giả định bi quan vốn chỉ nằm trong suy nghĩ.",
+      "applicable_scenarios": [
+        "love_reconciliation",
+        "love_long_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Chia nhỏ đầu việc và đối chiếu dữ kiện thực tế giúp bạn lấy lại quyền chủ động thay vì sợ mơ hồ.",
+      "applicable_scenarios": [
+        "career_job_search"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Chia sẻ thật về điều đang làm bạn lo có thể nhận lại sự cảm thông bất ngờ từ người thân.",
+      "applicable_scenarios": [
+        "family_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_09",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Bước đầu thoát khỏi thói quen tự trách về những lỗi nhỏ đã qua.",
+      "applicable_scenarios": [
+        "growth_crisis_recovery"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Phân biệt rành mạch giữa sự kiện thực tế và cảm xúc nhất thời giúp quyết định công bằng hơn.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Nói rõ nhu cầu và giới hạn tôn trọng nhau giúp tránh hiểu lầm kéo dài trong mối quan hệ.",
+      "applicable_scenarios": [
+        "love_conflict",
+        "love_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Tập trung vào tiêu chí chuyên môn, lập luận ngắn gọn và phản hồi thẳng thắn trên tinh thần xây dựng.",
+      "applicable_scenarios": [
+        "career_colleague_conflict",
+        "career_interview"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Giữ ranh giới bình tĩnh trước khác biệt quan điểm giúp bảo vệ sự tôn trọng đôi bên.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Trung thực với chính mình về điều gì đang hợp và không hợp, dù sự thật hơi khó nghe.",
+      "applicable_scenarios": [
+        "growth_lost_direction"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Khi quá mệt mỏi, cách nói thẳng dễ trở thành gay gắt; dịu lại một chút sẽ giúp thông điệp dễ đón nhận hơn.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Phòng thủ quá cứng có thể khiến người thiện chí khó tiếp cận; thử chia sẻ nỗi lo phía dưới lời nói sắc.",
+      "applicable_scenarios": [
+        "love_conflict",
+        "love_breakup"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Tránh đánh giá quá khắt khe bản thân hoặc đồng nghiệp khi cảm xúc đang căng thẳng.",
+      "applicable_scenarios": [
+        "career_colleague_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Giữ lập trường riêng là cần thiết nhưng nên tránh giọng điệu tranh thắng thua với người thân.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "swords_13",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Dịu dàng hơn với những phần chưa hoàn hảo của bản thân thay vì tự phê phán liên tục.",
+      "applicable_scenarios": [
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Thừa nhận khi mình đang thiếu điểm tựa và chủ động tìm sự giúp đỡ phù hợp thay vì cố gồng.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Cảm giác xa cách hoặc thiếu an toàn cảm xúc cần được chia sẻ trực tiếp thay vì chịu đựng im lặng.",
+      "applicable_scenarios": [
+        "love_long_distance",
+        "love_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Khi nỗ lực chưa mang lại hồi đáp hoặc nguồn lực hạn chế, chia sẻ gánh nặng và nhờ góp ý thực tế rất hữu ích.",
+      "applicable_scenarios": [
+        "career_job_search"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Đừng ngại bày tỏ nhu cầu được quan tâm hoặc hỗ trợ khi bạn cảm thấy đang phải tự lo quá nhiều.",
+      "applicable_scenarios": [
+        "family_care_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Giá trị bản thân không bị thu hẹp chỉ vì một giai đoạn khó khăn hoặc thiếu hụt tạm thời.",
+      "applicable_scenarios": [
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Tinh thần chủ động hỏi han và sắp xếp lại nguồn lực giúp giảm bớt cảm giác bị mắc kẹt.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Hai người bắt đầu bớt cô đơn trong mối quan hệ khi chịu lắng nghe và giúp nhau qua giai đoạn khó.",
+      "applicable_scenarios": [
+        "love_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Các bước điều chỉnh thực tế và việc tìm người hướng dẫn giúp bạn lấy lại nhịp ổn định dần.",
+      "applicable_scenarios": [
+        "career_job_search",
+        "career_pivot"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Mở lòng đón nhận thiện chí giúp đỡ từ gia đình có thể làm giảm bớt áp lực bạn đang mang.",
+      "applicable_scenarios": [
+        "family_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_05",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Bắt đầu thoát khỏi tư duy khan hiếm để ghi nhận những nguồn lực nhỏ nhưng thực tế đang có.",
+      "applicable_scenarios": [
+        "growth_crisis_recovery"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Chọn một việc cốt lõi và làm đều mỗi ngày hiệu quả hơn ôm nhiều mục tiêu cùng lúc.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Quan hệ bền vững được xây từ những thói quen quan tâm nhỏ lặp lại chân thành hằng ngày.",
+      "applicable_scenarios": [
+        "love_proposal",
+        "love_long_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Giai đoạn thích hợp để củng cố tay nghề, hoàn thiện sản phẩm mẫu hoặc chỉnh lại hồ sơ năng lực cho cụ thể hơn.",
+      "applicable_scenarios": [
+        "career_job_search",
+        "career_interview",
+        "career_promotion"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [
+        "Đối chiếu ba yêu cầu chính của vị trí với kinh nghiệm hoặc dự án thực tế đã làm."
+      ],
+      "evidence_requirements": [
+        "JOB_APPLICATION"
+      ],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Dành thời gian đều đặn nhưng vừa sức cho sinh hoạt chung giúp gắn kết gia đình tự nhiên.",
+      "applicable_scenarios": [
+        "family_care_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Kỷ luật nhẹ nhàng mỗi ngày giúp xây dựng lòng tự tin có cơ sở thực tế.",
+      "applicable_scenarios": [
+        "growth_new_start"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Xem lại liệu nỗ lực hiện tại có đang đặt đúng chỗ hay chỉ đang bận rộn theo quán tính.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Quá tập trung vào việc sửa lỗi từng chút dễ làm mất đi sự tự nhiên và ấm áp giữa hai người.",
+      "applicable_scenarios": [
+        "love_conflict"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Cẩn trọng với kiểu làm đi làm lại thiếu mục tiêu rõ ràng hoặc sợ chưa hoàn hảo nên trì hoãn gửi đi.",
+      "applicable_scenarios": [
+        "career_job_search",
+        "career_promotion"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Áp đặt tiêu chuẩn quá cao trong việc nhà dễ khiến cả bạn lẫn người thân đều thấy mệt.",
+      "applicable_scenarios": [
+        "family_disagreement"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_08",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Chấp nhận mức đủ tốt để tiếp tục học thay vì đợi bản thân hoàn hảo mới hành động.",
+      "applicable_scenarios": [
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "UPRIGHT",
+      "focus": "GENERAL",
+      "meaning": "Ghi nhận chặng đường đã đi được và tận hưởng khoảng bình yên mà kỷ luật của bạn tạo ra.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "UPRIGHT",
+      "focus": "LOVE",
+      "meaning": "Khi mỗi người đều có nền tảng cá nhân vững vàng, sự gắn bó trở thành lựa chọn tự nguyện và lành mạnh hơn.",
+      "applicable_scenarios": [
+        "love_first_date",
+        "love_proposal"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "UPRIGHT",
+      "focus": "CAREER",
+      "meaning": "Thành quả của năng lực tự quản lý và làm việc độc lập thể hiện rõ qua độ tin cậy của công việc bạn hoàn thành.",
+      "applicable_scenarios": [
+        "career_promotion",
+        "career_interview"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "UPRIGHT",
+      "focus": "FAMILY",
+      "meaning": "Giữ sự vững vàng cá nhân giúp bạn hỗ trợ người thân bình tĩnh mà không bị cuốn theo áp lực chung.",
+      "applicable_scenarios": [
+        "family_celebration",
+        "family_care_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "UPRIGHT",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Tin tưởng hơn vào khả năng tự chăm sóc và đưa ra quyết định của chính mình.",
+      "applicable_scenarios": [
+        "growth_new_start"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "REVERSED",
+      "focus": "GENERAL",
+      "meaning": "Kiểm tra lại xem bạn có đang đánh giá giá trị bản thân quá nặng theo vẻ ngoài hoặc thành tích.",
+      "applicable_scenarios": [],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "REVERSED",
+      "focus": "LOVE",
+      "meaning": "Tránh gồng mình tỏ ra không cần ai quan tâm; chia sẻ nhu cầu thật sẽ giúp kết nối chân thành hơn.",
+      "applicable_scenarios": [
+        "love_conflict",
+        "love_reconciliation"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "REVERSED",
+      "focus": "CAREER",
+      "meaning": "Cân nhắc lại mức độ phụ thuộc vào sự công nhận bên ngoài để giữ nhịp phát triển bền vững.",
+      "applicable_scenarios": [
+        "career_promotion",
+        "career_job_search"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "REVERSED",
+      "focus": "FAMILY",
+      "meaning": "Áp lực phải luôn là điểm tựa mạnh mẽ cho gia đình đôi khi khiến bạn giấu đi sự mệt mỏi của mình.",
+      "applicable_scenarios": [
+        "family_care_distance"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    },
+    {
+      "card_id": "pentacles_09",
+      "orientation": "REVERSED",
+      "focus": "PERSONAL_GROWTH",
+      "meaning": "Tự hỏi điều gì giúp bạn cảm thấy đủ đầy thật sự thay vì chạy theo chuẩn mực người khác.",
+      "applicable_scenarios": [
+        "growth_sadness"
+      ],
+      "excluded_scenarios": [],
+      "optional_examples": [],
+      "evidence_requirements": [],
+      "review_status": "PILOT_DRAFT"
+    }
+  ]
+}

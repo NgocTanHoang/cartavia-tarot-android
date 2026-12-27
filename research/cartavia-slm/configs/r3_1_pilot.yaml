@@ -1,12 +1,13 @@
-# CARTAVIA R3.1 Pilot Training Config (TEMPLATE — DO NOT RUN ON RESTRICTED DATA)
+# CARTAVIA R3.1 Pilot Training Config — Cartavia-270M-VI-v0.1
 experiment_name: cartavia-270m-vi-r3-1-pilot
-status: PREPARED_AWAITING_CLEAN_ROOM_DATA
+model_name: Cartavia-270M-VI-v0.1
+status: READY_WHEN_CLEAN_ROOM_PRESENT
 seed: 42
 
 model:
   base_model_id: google/gemma-3-270m-it
   mirror_model_id: unsloth/gemma-3-270m-it
-  dtype: float16
+  dtype: float32  # Empirical R3.0.2 fix: Gemma 3 overflows FP16 dynamic range on Tesla T4
   attn_implementation: eager
   use_cache: false
   gradient_checkpointing: true
@@ -26,10 +27,13 @@ lora:
     - down_proj
 
 data:
+  dataset_version: cartavia-sft-vi-clean-2.0.0
   max_seq_len: 512
   assistant_only_loss: true
-  train_path: research/cartavia-slm/datasets/clean_room/train.jsonl
-  validation_path: research/cartavia-slm/datasets/clean_room/validation.jsonl
+  train_path: research/cartavia-slm/datasets/clean_room/v2.0.0/train.jsonl
+  validation_path: research/cartavia-slm/datasets/clean_room/v2.0.0/validation.jsonl
+  expected_train_count: 220
+  expected_validation_count: 30
   forbidden_paths:
     - research/cartavia-slm/datasets/v1.0.0/
     - research/cartavia-slm/datasets/v1.1.0/
@@ -41,20 +45,35 @@ training:
   hardware: NvidiaTeslaT4
   cuda_visible_devices: "0"
   per_device_train_batch_size: 2
-  gradient_accumulation_steps: 16
-  effective_batch_size: 32
+  per_device_eval_batch_size: 1
+  gradient_accumulation_steps: 4
+  effective_batch_size: 8
+  oom_fallback_batch_size: 1
+  oom_fallback_grad_accum: 8
   num_train_epochs: 3
   learning_rate: 1.0e-4
   lr_scheduler_type: cosine
   warmup_ratio: 0.05
+  weight_decay: 0.01
   max_grad_norm: 1.0
-  fp16: true
+  optimizer: adamw_torch
+  fp16: false
   bf16: false
   logging_steps: 1
-  eval_strategy: epoch
-  save_strategy: epoch
+  eval_strategy: steps
+  eval_steps: 10
+  save_strategy: steps
+  save_steps: 10
+  save_total_limit: 3
+  load_best_model_at_end: true
+  metric_for_best_model: eval_loss
+  greater_is_better: false
+  prediction_loss_only: true
+  report_to: none
 
-export:
-  target_quantization: Q4_K_M
-  max_ctx_runtime: 512
-  max_new_tokens_runtime: 120
+generation:
+  temperature: 0.3
+  top_p: 0.9
+  top_k: 30
+  max_new_tokens: 120
+  repetition_penalty: 1.1

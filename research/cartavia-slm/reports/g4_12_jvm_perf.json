@@ -1,0 +1,1 @@
+{"kb_v3_load_ms":75.27,"total_cases_exported":220,"v23_p50_ms":5.55,"v23_p95_ms":16.7,"v3_p50_ms":28.94,"v3_p95_ms":105.64,"variant_b_note":"NOT_SIMULATED: NarrativeComposer V2.3 reads legacy TarotCard/TarotDomains monolithic objects rather than normalized KnowledgeBaseV3 models; adapting V2.3 would fabricate a hybrid rather than isolate KB contribution."}
