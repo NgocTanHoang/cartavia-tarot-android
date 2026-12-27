@@ -29,6 +29,9 @@ class CompactPlanSerializer @Inject constructor() {
             if (!plan.scenarioLabelVi.isNullOrBlank()) {
                 add("SCENARIO:${plan.scenarioLabelVi}")
             }
+            if (plan.userFacts.isNotEmpty()) {
+                add("FACTS:${plan.userFacts.first().take(120)}")
+            }
         }
 
         val cardLines = plan.cards.map { card ->

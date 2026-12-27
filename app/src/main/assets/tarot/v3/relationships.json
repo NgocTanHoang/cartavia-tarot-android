@@ -1,0 +1,2028 @@
+{
+  "schema_version": "3.0.0",
+  "relationships": [
+    {
+      "relationship_id": "REL_V3_TOWER_STAR_UU",
+      "source_card_id": "major_16",
+      "target_card_id": "major_17",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "TRANSFORMATION",
+        "RECOVERY",
+        "TRUST"
+      ],
+      "synthesis_hint": "Sự xáo trộn từ The Tower tạo khoảng trống cần thiết để The Star gợi mở hướng hồi phục thực tế.",
+      "exclusions": [],
+      "priority": 95
+    },
+    {
+      "relationship_id": "REL_V3_3SWORDS_STAR_UU",
+      "source_card_id": "swords_03",
+      "target_card_id": "major_17",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "ACCEPTANCE",
+        "RECOVERY",
+        "SELF_COMPASSION"
+      ],
+      "synthesis_hint": "Three of Swords thừa nhận nỗi buồn trung thực, trong khi The Star giữ điểm tựa hy vọng để hồi phục dần.",
+      "exclusions": [],
+      "priority": 92
+    },
+    {
+      "relationship_id": "REL_V3_2CUPS_QSWORDS_UU",
+      "source_card_id": "cups_02",
+      "target_card_id": "swords_13",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "BALANCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "GENERAL"
+      ],
+      "supporting_concepts": [
+        "CONNECTION",
+        "BOUNDARIES",
+        "COMMUNICATION"
+      ],
+      "synthesis_hint": "Two of Cups mang lại thiện chí gắn kết, còn Queen of Swords giúp giữ sự minh bạch và ranh giới công bằng.",
+      "exclusions": [],
+      "priority": 88
+    },
+    {
+      "relationship_id": "REL_V3_5CUPS_8CUPS_UU",
+      "source_card_id": "cups_05",
+      "target_card_id": "cups_08",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE"
+      ],
+      "applicable_focus": [
+        "LOVE",
+        "CAREER",
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "supporting_concepts": [
+        "ACCEPTANCE",
+        "LETTING_GO",
+        "TRANSITION"
+      ],
+      "synthesis_hint": "Five of Cups đi qua nỗi tiếc nuối còn Eight of Cups gợi mở bước chuyển sang điều phù hợp hơn.",
+      "exclusions": [],
+      "priority": 90
+    },
+    {
+      "relationship_id": "REL_V3_10WANDS_4SWORDS_UU",
+      "source_card_id": "wands_10",
+      "target_card_id": "swords_04",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "BALANCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "supporting_concepts": [
+        "RESPONSIBILITY",
+        "REST",
+        "BALANCE"
+      ],
+      "synthesis_hint": "Ten of Wands phản ánh áp lực ôm đồm, còn Four of Swords nhắc ưu tiên nghỉ ngơi để giữ sức bền.",
+      "exclusions": [],
+      "priority": 91
+    },
+    {
+      "relationship_id": "REL_V3_8PENT_7PENT_UU",
+      "source_card_id": "pentacles_08",
+      "target_card_id": "pentacles_07",
+      "source_orientation": "UPRIGHT",
+      "target_orientation": "UPRIGHT",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE"
+      ],
+      "applicable_focus": [
+        "CAREER",
+        "PERSONAL_GROWTH",
+        "GENERAL"
+      ],
+      "supporting_concepts": [
+        "DISCIPLINE",
+        "PATIENCE",
+        "CONSISTENCY"
+      ],
+      "synthesis_hint": "Eight of Pentacles chú trọng rèn kỹ năng mỗi ngày, còn Seven of Pentacles gợi ý dừng lại đánh giá kết quả thực tế.",
+      "exclusions": [],
+      "priority": 89
+    },
+    {
+      "relationship_id": "REL_V3_MIG_002",
+      "source_card_id": "major_00",
+      "target_card_id": "major_01",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "BEGINNING",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Sự cởi mở ban đầu kết hợp cùng khả năng sắp xếp nguồn lực thực tế tạo nên bước khởi động vững vàng.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_003",
+      "source_card_id": "major_02",
+      "target_card_id": "major_09",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "INTROSPECTION",
+        "TRUST"
+      ],
+      "synthesis_hint": "Hai lá bài cùng mời gọi khoảng lặng quan sát nội tâm trước khi đưa ra lựa chọn vội vàng.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_004",
+      "source_card_id": "major_12",
+      "target_card_id": "major_13",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "REST",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "synthesis_hint": "Nhịp tạm dừng để đổi góc nhìn đang dẫn tới một sự khép lại cần thiết cho chu kỳ mới.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_005",
+      "source_card_id": "major_18",
+      "target_card_id": "major_19",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Từ những băn khoăn còn mờ sương, mạch trải bài dần dịch chuyển về phía sáng tỏ và tin cậy hơn.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_006",
+      "source_card_id": "major_04",
+      "target_card_id": "major_14",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "RESPONSIBILITY"
+      ],
+      "synthesis_hint": "Tính kỷ luật và cấu trúc được cân bằng bởi sự mềm dẻo, điều độ trong cách ứng xử.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_007",
+      "source_card_id": "major_07",
+      "target_card_id": "major_09",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CONTRASTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "synthesis_hint": "Một bên thúc đẩy tiến bước quyết đoán, bên kia nhắc giữ nhịp chậm để kiểm tra lại hướng đi.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_008",
+      "source_card_id": "major_15",
+      "target_card_id": "major_14",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CONTRASTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "LETTING_GO"
+      ],
+      "synthesis_hint": "Sự căng thẳng hoặc ràng buộc thói quen được soi chiếu bởi nhu cầu tiết chế và lập lại ranh giới.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_009",
+      "source_card_id": "wands_01",
+      "target_card_id": "pentacles_03",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "BEGINNING",
+        "CREATIVE_SPARK"
+      ],
+      "synthesis_hint": "Ý tưởng khởi phát ban đầu gặp được tinh thần rèn giũa tỉ mỉ để đi vào thực tế.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_010",
+      "source_card_id": "cups_05",
+      "target_card_id": "cups_06",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "ACCEPTANCE",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "synthesis_hint": "Bên cạnh cảm giác tiếc nuối điều đã qua vẫn còn những ký ức ấm áp và điểm tựa nâng đỡ hiện tại.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_011",
+      "source_card_id": "swords_02",
+      "target_card_id": "swords_06",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "UNCERTAINTY",
+        "INNER_CONFLICT"
+      ],
+      "synthesis_hint": "Trạng thái phân vân giằng co đang tìm đường rời khỏi vùng áp lực để hướng về sự bình ổn.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_012",
+      "source_card_id": "swords_09",
+      "target_card_id": "pentacles_09",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CONTRASTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "INNER_CONFLICT",
+        "UNCERTAINTY"
+      ],
+      "synthesis_hint": "Nỗi lo âu trong suy nghĩ đối lập với năng lực tự chủ và thành quả thực tế bạn đang có.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_013",
+      "source_card_id": "wands_08",
+      "target_card_id": "pentacles_07",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CREATES_TENSION",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "TIMING",
+        "PRIORITIZATION"
+      ],
+      "synthesis_hint": "Mong muốn tiến nhanh gặp lời nhắc kiên nhẫn chờ thành quả chín muồi theo nhịp tự nhiên.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_014",
+      "source_card_id": "cups_02",
+      "target_card_id": "swords_03",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CREATES_TENSION",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT"
+      ],
+      "synthesis_hint": "Mong muốn kết nối chân thành đi cùng một vết chạm cảm xúc cần được trò chuyện thẳng thắn.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_015",
+      "source_card_id": "pentacles_08",
+      "target_card_id": "pentacles_10",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "DISCIPLINE",
+        "CONSISTENCY"
+      ],
+      "synthesis_hint": "Sự bền bỉ trong từng việc nhỏ mỗi ngày đang bồi đắp nền tảng ổn định dài lâu.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_017",
+      "source_card_id": "major_09",
+      "target_card_id": "major_00",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Khoảng lặng suy tư sâu sắc giúp bước khởi đầu mới trở nên tỉnh táo thay vì bốc đồng.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_018",
+      "source_card_id": "major_06",
+      "target_card_id": "major_11",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "CONNECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Sự lựa chọn từ trái tim đi cùng tinh thần công bằng, trách nhiệm giúp quyết định bền vững hơn.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_019",
+      "source_card_id": "major_13",
+      "target_card_id": "major_14",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "TRANSFORMATION",
+        "LETTING_GO"
+      ],
+      "synthesis_hint": "Sau khi khép lại một giai đoạn cũ, sự điều độ giúp tâm thế hồi phục và ổn định dần trở lại.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_020",
+      "source_card_id": "major_18",
+      "target_card_id": "swords_01",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "INTROSPECTION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Khi sương mù cảm xúc còn dày, một nhát cắt tư duy rành mạch giúp tách bạch sự thật và suy diễn.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_021",
+      "source_card_id": "major_03",
+      "target_card_id": "major_04",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "RECOVERY",
+        "PATIENCE"
+      ],
+      "synthesis_hint": "Sự nuôi dưỡng mềm mại kết hợp cùng khung kỷ luật rõ ràng tạo nên môi trường phát triển bền vững.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_022",
+      "source_card_id": "major_05",
+      "target_card_id": "major_00",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CONTRASTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "STABILITY",
+        "TRUST"
+      ],
+      "synthesis_hint": "Một bên đề cao khuôn khổ truyền thống, bên kia thôi thúc thử nghiệm lối đi mới ít ràng buộc.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_023",
+      "source_card_id": "major_08",
+      "target_card_id": "major_07",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Sức bền điềm tĩnh nâng đỡ cho ý chí tiến bước, tránh việc đốt sức quá nhanh ở chặng đầu.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_024",
+      "source_card_id": "major_10",
+      "target_card_id": "major_14",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "BEGINNING",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Giữa những xoay vần khó đoán, sự điều độ giúp bạn giữ nhịp cân bằng ổn định thay vì phản ứng cực đoan.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_025",
+      "source_card_id": "major_11",
+      "target_card_id": "major_05",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "CLARITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Chuẩn mực đạo đức, tính minh bạch và trách nhiệm với cam kết là điểm giao rõ rệt giữa hai lá bài này.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_026",
+      "source_card_id": "major_15",
+      "target_card_id": "major_06",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CREATES_TENSION",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "LETTING_GO"
+      ],
+      "synthesis_hint": "Sự gắn bó dựa trên thói quen hoặc phụ thuộc cần được phân biệt rõ với lựa chọn tự nguyện lành mạnh.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_027",
+      "source_card_id": "major_16",
+      "target_card_id": "major_13",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "TRANSFORMATION",
+        "CLARITY"
+      ],
+      "synthesis_hint": "Cả hai lá cùng phản ánh lúc những cấu trúc lỗi thời chạm ngưỡng cần tháo gỡ để mở khoảng trống cho điều mới.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_028",
+      "source_card_id": "major_17",
+      "target_card_id": "major_19",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Niềm hy vọng lặng lẽ gợi mở khả năng chuyển hóa thành sự ấm áp, rõ ràng và tin tưởng vào bản thân hơn.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_029",
+      "source_card_id": "major_20",
+      "target_card_id": "major_21",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "TRANSFORMATION",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Quá trình nhìn lại và tha thứ cho những gì đã qua giúp bạn khép lại chu kỳ một cách trọn vẹn.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_030",
+      "source_card_id": "major_01",
+      "target_card_id": "major_02",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "synthesis_hint": "Hành động chủ động bên ngoài cần đi song hành với trực giác lắng nghe tinh tế bên trong.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_031",
+      "source_card_id": "major_08",
+      "target_card_id": "major_12",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "RECOVERY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Bản lĩnh không chỉ là kiên trì giữ vững nội lực mà còn là sự điềm tĩnh khi tạm dừng để đổi góc nhìn.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_032",
+      "source_card_id": "major_19",
+      "target_card_id": "major_21",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "CLARITY",
+        "SELF_DISCOVERY"
+      ],
+      "synthesis_hint": "Sự sáng tỏ và việc ghi nhận thành quả tạo nên cảm giác đủ đầy, sẵn sàng cho chặng mới.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_033",
+      "source_card_id": "cups_08",
+      "target_card_id": "wands_02",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "LETTING_GO",
+        "COURAGE"
+      ],
+      "synthesis_hint": "Khi can đảm rời khỏi điều không còn nuôi dưỡng mình, tầm nhìn cho hướng đi mới dần mở rộng.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_034",
+      "source_card_id": "wands_01",
+      "target_card_id": "wands_03",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "BEGINNING",
+        "CREATIVE_SPARK"
+      ],
+      "synthesis_hint": "Tia sáng cảm hứng ban đầu có thể phát triển thành tầm nhìn cụ thể hơn khi bạn sẵn sàng mở rộng hướng đi.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_035",
+      "source_card_id": "wands_02",
+      "target_card_id": "pentacles_02",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "EXPLORATION",
+        "PRIORITIZATION"
+      ],
+      "synthesis_hint": "Việc hoạch định tương lai cần đi kèm khả năng xoay xở linh hoạt nguồn lực trong hiện tại.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_036",
+      "source_card_id": "wands_05",
+      "target_card_id": "cups_02",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "CONFLICT",
+        "COMMUNICATION"
+      ],
+      "synthesis_hint": "Những va chạm quan điểm có thể hạ nhiệt nếu các bên quay lại lắng nghe thiện chí ban đầu.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_037",
+      "source_card_id": "wands_06",
+      "target_card_id": "pentacles_06",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "RECOGNITION",
+        "SELF_TRUST"
+      ],
+      "synthesis_hint": "Sự ghi nhận đạt được sẽ bền hơn khi đi cùng tinh thần chia sẻ và trao đổi công bằng.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_038",
+      "source_card_id": "wands_07",
+      "target_card_id": "swords_04",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "COURAGE",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Thế phòng thủ căng thẳng kéo dài cần được thay bằng một khoảng nghỉ để hồi sức.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_039",
+      "source_card_id": "wands_09",
+      "target_card_id": "major_08",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "PATIENCE",
+        "RECOVERY"
+      ],
+      "synthesis_hint": "Dù chuỗi thử thách vừa qua không ít mỏi mệt, sức bền thầm lặng bên trong vẫn đủ nâng đỡ bạn đứng vững.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_040",
+      "source_card_id": "wands_11",
+      "target_card_id": "wands_12",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "EXPLORATION",
+        "CREATIVE_SPARK"
+      ],
+      "synthesis_hint": "Sự tò mò học hỏi kết hợp với nhiệt huyết hành động tạo nên động lực thử nghiệm mạnh mẽ.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_041",
+      "source_card_id": "wands_13",
+      "target_card_id": "wands_14",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "SELF_TRUST",
+        "COURAGE"
+      ],
+      "synthesis_hint": "Sức hút tự tin đi cùng tầm nhìn dài hạn giúp bạn dẫn dắt mục tiêu một cách điềm tĩnh.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_042",
+      "source_card_id": "cups_01",
+      "target_card_id": "cups_02",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "BEGINNING",
+        "CONNECTION"
+      ],
+      "synthesis_hint": "Cảm xúc cởi mở ban đầu dễ dàng tìm thấy sự đồng điệu và tương tác hai chiều.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_043",
+      "source_card_id": "cups_03",
+      "target_card_id": "cups_10",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "CONNECTION",
+        "MUTUAL_SUPPORT"
+      ],
+      "synthesis_hint": "Niềm vui chia sẻ cùng bạn bè, người thân bồi đắp cảm giác thuộc về và gắn kết.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_044",
+      "source_card_id": "cups_04",
+      "target_card_id": "cups_01",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CONTRASTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "INTROSPECTION",
+        "EXPECTATIONS"
+      ],
+      "synthesis_hint": "Sự chán nản thu mình có thể khiến bạn vô tình bỏ qua một cơ hội kết nối mới ngay trước mắt.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_045",
+      "source_card_id": "cups_07",
+      "target_card_id": "swords_01",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "UNCERTAINTY",
+        "EXPECTATIONS"
+      ],
+      "synthesis_hint": "Giữa nhiều lựa chọn mộng mơ, tư duy phân tích rõ ràng giúp bạn chọn ra một ưu tiên thực tế.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_046",
+      "source_card_id": "cups_09",
+      "target_card_id": "cups_04",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CONTRASTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "ACCEPTANCE",
+        "RECOGNITION"
+      ],
+      "synthesis_hint": "Trải bài nhắc đối chiếu giữa sự hài lòng thực sự bên trong và cảm giác hờ hững nhất thời.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_047",
+      "source_card_id": "cups_11",
+      "target_card_id": "cups_13",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "EMOTIONAL_AWARENESS",
+        "CREATIVE_SPARK"
+      ],
+      "synthesis_hint": "Sự nhạy cảm chân thành được nâng đỡ bởi khả năng thấu cảm điềm tĩnh và ranh giới vững.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_048",
+      "source_card_id": "cups_12",
+      "target_card_id": "swords_12",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CONTRASTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "CONNECTION",
+        "VULNERABILITY"
+      ],
+      "synthesis_hint": "Một bên đi theo nhịp cảm xúc dịu dàng, bên kia thúc đẩy hành động lý trí và tốc độ.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_049",
+      "source_card_id": "cups_14",
+      "target_card_id": "pentacles_14",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "EMOTIONAL_AWARENESS",
+        "STABILITY"
+      ],
+      "synthesis_hint": "Sự chín chắn về cảm xúc kết hợp với nền tảng thực tế vững vàng tạo nên chỗ dựa tin cậy.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_050",
+      "source_card_id": "swords_02",
+      "target_card_id": "swords_01",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "UNCERTAINTY",
+        "INNER_CONFLICT"
+      ],
+      "synthesis_hint": "Thế giằng co lưỡng lự có thể được tháo gỡ dễ hơn khi bạn gọi tên thẳng thắn điều mình thực sự biết.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_052",
+      "source_card_id": "swords_04",
+      "target_card_id": "major_09",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "REST",
+        "RECOVERY"
+      ],
+      "synthesis_hint": "Tạm rời khỏi tiếng ồn bên ngoài là lời mời chung của hai lá bài này để đầu óc lắng lại và hồi phục sự tỉnh táo.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_053",
+      "source_card_id": "swords_05",
+      "target_card_id": "swords_06",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "CONFLICT",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Sau những tranh cãi hơn thua gây mệt mỏi, lựa chọn lùi lại để giữ bình yên là bước đi khôn ngoan.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_054",
+      "source_card_id": "swords_07",
+      "target_card_id": "major_11",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CONTRASTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "INTEGRITY",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Lối đi vòng né tránh va chạm được đặt cạnh lời nhắc về sự minh bạch và thẳng thắn.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_055",
+      "source_card_id": "swords_08",
+      "target_card_id": "swords_01",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "UNCERTAINTY",
+        "INNER_CONFLICT"
+      ],
+      "synthesis_hint": "Cảm giác bị bó buộc bởi nỗi lo có thể nhẹ dần khi bạn tách bạch và kiểm chứng từng giả định bằng lý trí.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_056",
+      "source_card_id": "swords_10",
+      "target_card_id": "wands_01",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "COMPLETION",
+        "RECOVERY"
+      ],
+      "synthesis_hint": "Khi một giai đoạn kiệt sức thực sự khép lại, tia sáng cho một khởi đầu mới có cơ hội xuất hiện.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_057",
+      "source_card_id": "swords_11",
+      "target_card_id": "swords_13",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "CLARITY",
+        "EXPLORATION"
+      ],
+      "synthesis_hint": "Sự tò mò đặt câu hỏi được rèn giũa thành góc nhìn sắc bén, thẳng thắn nhưng vẫn giữ ranh giới.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_058",
+      "source_card_id": "swords_14",
+      "target_card_id": "major_11",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "CLARITY",
+        "INTEGRITY"
+      ],
+      "synthesis_hint": "Tính khách quan, kỷ luật tư duy và quyết định công tâm được củng cố mạnh mẽ khi hai lá đứng cạnh nhau.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_059",
+      "source_card_id": "pentacles_01",
+      "target_card_id": "pentacles_08",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "BEGINNING",
+        "STABILITY"
+      ],
+      "synthesis_hint": "Cơ hội thực tế ban đầu cần được nuôi dưỡng bằng sự kiên trì rèn nghề từng ngày.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_060",
+      "source_card_id": "pentacles_02",
+      "target_card_id": "major_14",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "BALANCE",
+        "ADAPTABILITY"
+      ],
+      "synthesis_hint": "Khả năng cân đối nhiều đầu việc cùng lúc phản ánh tinh thần điều độ và linh hoạt.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_061",
+      "source_card_id": "pentacles_03",
+      "target_card_id": "cups_03",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "MUTUAL_SUPPORT",
+        "CONSISTENCY"
+      ],
+      "synthesis_hint": "Tinh thần hợp tác chuyên môn đi cùng bầu không khí gắn kết giúp nhóm làm việc hiệu quả.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_062",
+      "source_card_id": "pentacles_04",
+      "target_card_id": "pentacles_06",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CONTRASTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "STABILITY",
+        "RESOURCE_MANAGEMENT"
+      ],
+      "synthesis_hint": "Tâm thế giữ chặt vì sợ thiếu được cân đối bởi bài học về sự lưu thông và chia sẻ hợp lý.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_063",
+      "source_card_id": "pentacles_05",
+      "target_card_id": "pentacles_06",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "SUPPORTS_RECOVERY",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "VULNERABILITY",
+        "MUTUAL_SUPPORT"
+      ],
+      "synthesis_hint": "Khi cảm thấy hụt hơi về nguồn lực, cởi mở đón nhận sự hỗ trợ xung quanh có thể mở ra lối thoát thực tế.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_064",
+      "source_card_id": "pentacles_07",
+      "target_card_id": "pentacles_09",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "TRANSFORMS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "PATIENCE",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "synthesis_hint": "Quãng thời gian kiên nhẫn đánh giá và điều chỉnh có thể góp phần tạo nên sự tự chủ vững vàng hơn.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_065",
+      "source_card_id": "pentacles_09",
+      "target_card_id": "pentacles_13",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "INDEPENDENCE",
+        "SELF_TRUST"
+      ],
+      "synthesis_hint": "Sự độc lập chín chắn đi cùng khả năng chăm sóc bản thân và không gian sống chu đáo.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_066",
+      "source_card_id": "pentacles_11",
+      "target_card_id": "pentacles_03",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "EXPLORATION",
+        "DISCIPLINE"
+      ],
+      "synthesis_hint": "Tinh thần ham học từ nền tảng cơ bản rất phù hợp để tham gia môi trường rèn luyện thực tế.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_067",
+      "source_card_id": "pentacles_12",
+      "target_card_id": "wands_08",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "CONTRASTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "CONSISTENCY",
+        "DISCIPLINE"
+      ],
+      "synthesis_hint": "Nhịp bước chậm rãi, chắc chắn giúp kiềm lại sự nôn nóng muốn thấy kết quả ngay lập tức.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_068",
+      "source_card_id": "pentacles_13",
+      "target_card_id": "cups_13",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "COMPLEMENTS",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "MUTUAL_SUPPORT",
+        "GROUNDING"
+      ],
+      "synthesis_hint": "Sự chăm lo thiết thực trong đời sống khi đi cùng lòng thấu cảm sẽ tạo nên chỗ dựa nâng đỡ trọn vẹn.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_069",
+      "source_card_id": "pentacles_14",
+      "target_card_id": "major_04",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "STABILITY",
+        "RESPONSIBILITY"
+      ],
+      "synthesis_hint": "Năng lực quản trị nguồn lực ổn định và tinh thần gánh vác dài hạn cộng hưởng rõ giữa cặp lá này.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_070",
+      "source_card_id": "major_00",
+      "target_card_id": "wands_11",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "BEGINNING",
+        "HEALTHY_BOUNDARIES"
+      ],
+      "synthesis_hint": "Tinh thần sẵn sàng thử nghiệm cái mới hòa nhịp cùng sự hào hứng tươi mới và tò mò học hỏi.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_071",
+      "source_card_id": "major_07",
+      "target_card_id": "wands_06",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "HEALTHY_BOUNDARIES",
+        "EMOTIONAL_AWARENESS"
+      ],
+      "synthesis_hint": "Nỗ lực bền bỉ khi giữ vững tay lái qua thử thách gợi mở cơ hội được ghi nhận xứng đáng.",
+      "exclusions": [],
+      "priority": 60
+    },
+    {
+      "relationship_id": "REL_V3_MIG_072",
+      "source_card_id": "major_12",
+      "target_card_id": "swords_04",
+      "source_orientation": "ANY",
+      "target_orientation": "ANY",
+      "relationship_type": "REINFORCES",
+      "applicable_spreads": [
+        "THREE_CARD_FLOW",
+        "SITUATION_CHALLENGE_ADVICE",
+        "MIND_BODY_SPIRIT"
+      ],
+      "applicable_focus": [
+        "GENERAL",
+        "LOVE",
+        "CAREER",
+        "FAMILY",
+        "PERSONAL_GROWTH"
+      ],
+      "supporting_concepts": [
+        "REST",
+        "PERSPECTIVE_SHIFT"
+      ],
+      "synthesis_hint": "Chủ động dừng lại để quan sát giúp bạn nhìn ra những góc khuất mà khi vội vàng mình dễ bỏ sót.",
+      "exclusions": [],
+      "priority": 60
+    }
+  ]
+}

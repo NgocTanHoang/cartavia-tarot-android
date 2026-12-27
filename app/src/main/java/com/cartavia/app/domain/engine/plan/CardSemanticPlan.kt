@@ -11,6 +11,8 @@ data class CardSemanticPlan(
     @SerialName("position_label_en") val positionLabelEn: String,
     @SerialName("position_role") val positionRole: String,
     @SerialName("core_meaning_vi") val coreMeaningVi: String,
+    @SerialName("contextual_meaning_vi") val contextualMeaningVi: String = "",
+    @SerialName("optional_example_vi") val optionalExampleVi: String = "",
     @SerialName("concepts") val concepts: List<String>,
     @SerialName("symbolism_keywords") val symbolismKeywords: List<String>
 )

@@ -1,0 +1,42 @@
+{
+  "schema_version": "3.0.0",
+  "knowledge_base_version": "3.0.0",
+  "deck_id": "cartavia_renaissance_editorial_v1",
+  "language": "vi",
+  "card_count": 78,
+  "semantics_count": 156,
+  "contextual_meanings_count": 780,
+  "symbolism_count": 156,
+  "concepts_count": 48,
+  "relationships_count": 75,
+  "files": {
+    "cards.json": "cards.json",
+    "card_semantics.json": "card_semantics.json",
+    "card_symbolism.json": "card_symbolism.json",
+    "contextual_meanings.json": "contextual_meanings.json",
+    "concepts.json": "concepts.json",
+    "relationships.json": "relationships.json",
+    "scenarios.json": "scenarios.json",
+    "spreads.json": "spreads.json",
+    "narrative_rules.json": "narrative_rules.json",
+    "suggested_actions_vi.json": "suggested_actions_vi.json",
+    "reflection_prompts_vi.json": "reflection_prompts_vi.json",
+    "transitions_vi.json": "transitions_vi.json"
+  },
+  "hashes_sha256": {
+    "cards.json": "2a352c468472c8bc8744beea5f4ad3f4a4e27d1b32760c4599df9f7a09f421aa",
+    "card_semantics.json": "d795c4c67edc93417ec57548a1aac153125f736e7f5817fed2038e188b5611d8",
+    "card_symbolism.json": "430f35d1f5d8a95941fc96c97099acdd2b7800bce0fa7c5ca74e7482035aa990",
+    "contextual_meanings.json": "81a08098cf57103ac71221f00e893a0cd25605e27e2a0f8b002de94ac2815b98",
+    "concepts.json": "1cadff510bdf87ae88cf83ccbe6ad1cdf2357d85aa01cc03a0363ee819a599ef",
+    "relationships.json": "14ed166746b33f866e6d2a70cabf5814d5d00350ae62f4d96385c4d0afc72534",
+    "scenarios.json": "b6fffa5e4e3cf7c6bcad5cd1a1305a06781a44889c3a95b704fb9f7495e40125",
+    "spreads.json": "8bd9d7bc7a8b2cdbb1213a5e7f3ebdaaf6cfeed3b06d1c407710755b1990f43b",
+    "narrative_rules.json": "54abab3f4695516d53a01dff8604b6d8c25a79f29ec0da844c2f09a4dc0607ac",
+    "suggested_actions_vi.json": "f0ed53c526bef2d3f40d7bac6fd3055b352f597c77a57a8bc6ea5da9a041f284",
+    "reflection_prompts_vi.json": "29d3ab06aa5c423f9e299bfdda730ea0887d34cddcbd558f5b127d88c11d9783",
+    "transitions_vi.json": "94e45d5ff329d8d9b0ebd01535827dc85c3b2f10bac0519919b9ee40a80c437e"
+  },
+  "review_status": "V3_AI_AUDITED_HUMAN_PENDING",
+  "pilot_only": false
+}

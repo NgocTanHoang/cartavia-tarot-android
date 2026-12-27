@@ -27,10 +27,13 @@ branding/tarot-deck/approved/
 *.gguf
 *.safetensors
 *.bin
+*.pt
+*.pth
 models_cache/
 research/cartavia-slm/models/
 research/cartavia-slm/build/
 research/cartavia-slm/llama.cpp/
+research/cartavia-slm/training_outputs/
 checkpoints/
 training_outputs/
 
@@ -39,5 +42,8 @@ training_outputs/
 node_modules/
 app-release-bench-signed.apk
 
-# Private blind evaluation answer keys (never commit publicly)
+# Private blind evaluation answer keys & Python caches (never commit publicly)
 evaluation/private/
+research/cartavia-slm/evaluation/private/
+**/__pycache__/
+*.pyc

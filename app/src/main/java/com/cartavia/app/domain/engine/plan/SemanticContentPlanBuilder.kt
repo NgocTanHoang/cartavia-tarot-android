@@ -52,13 +52,23 @@ class SemanticContentPlanBuilder @Inject constructor(
                     .take(3)
             }
 
+            val orientationCode = if (drawn.orientation == CardOrientation.REVERSED) "R" else "U"
+            val normKey = "${drawn.card.id}|$orientationCode|${packet.focus.name}"
+            val normalized = NORMALIZED_GLOSSES[normKey]
+            val finalCoreVi = normalized?.coreMeaningVi
+                ?: conciseSentence(stripParentheticalMetadata(domainSummary), maxChars = 200)
+            val finalContextualVi = normalized?.contextualMeaningVi ?: ""
+            val finalExampleVi = normalized?.optionalExampleVi ?: ""
+
             CardSemanticPlan(
                 cardId = drawn.card.id,
                 cardNameEn = drawn.card.nameEn,
-                orientation = if (drawn.orientation == CardOrientation.REVERSED) "R" else "U",
+                orientation = orientationCode,
                 positionLabelEn = pos.labelEn,
                 positionRole = shortPositionCode(packet.spread.type, index, pos.labelEn),
-                coreMeaningVi = conciseSentence(domainSummary, maxChars = 200),
+                coreMeaningVi = finalCoreVi,
+                contextualMeaningVi = finalContextualVi,
+                optionalExampleVi = finalExampleVi,
                 concepts = concepts,
                 symbolismKeywords = symbolismKeywords
             )
@@ -70,9 +80,25 @@ class SemanticContentPlanBuilder @Inject constructor(
             .filter { it.isNotBlank() }
             .take(2)
 
+        val cleanedQuestion = packet.userQuestionVi.trim().replace(Regex("\\s+"), " ")
+        val userFacts = if (cleanedQuestion.isNotBlank()) listOf(cleanedQuestion) else emptyList()
+        val observedContext = buildList {
+            packet.scenario?.labelVi?.takeIf { it.isNotBlank() }?.let { add("Bối cảnh: $it") }
+            val emoTag = packet.nlpAnalysis.detectedEmotions.firstOrNull()?.name
+                ?: mapEmotionalProbeToSemanticTag(packet.emotionalProbe)
+            add("Cảm xúc: $emoTag")
+        }
+        val requiredConcepts = cardPlans.flatMap { it.concepts }.distinct().take(6)
+        val optionalExamples = cardPlans.mapNotNull { it.optionalExampleVi.takeIf { ex -> ex.isNotBlank() } }
+        val evidenceIds = buildList {
+            cardPlans.forEach { add("${it.cardId}:${it.orientation}") }
+            packet.scenario?.id?.let { add("scenario:$it") }
+        }
+        val sanitizedFallback = stripParentheticalMetadata(interpretation.overallSynthesis)
+
         val theme = packet.scenario?.labelVi
             ?: conciseSentence(
-                packet.userQuestionVi.ifBlank { "Suy ngẫm ${focusVi(packet.focus)}" },
+                cleanedQuestion.ifBlank { "Suy ngẫm ${focusVi(packet.focus)}" },
                 maxChars = 75
             )
 
@@ -118,12 +144,66 @@ class SemanticContentPlanBuilder @Inject constructor(
             ),
             tone = "CALM",
             maxOutputTokens = 120,
+            userFacts = userFacts,
+            observedContext = observedContext,
+            requiredConcepts = requiredConcepts,
+            optionalExamples = optionalExamples,
+            forbiddenClaims = listOf(
+                "Không khẳng định sự kiện đời thực chưa được người dùng nêu.",
+                "Không đọc tâm trí hay ý định riêng của người khác.",
+                "Không tiên tri chắc chắn về tương lai.",
+                "Không đưa lời khuyên y tế, pháp lý hoặc tài chính."
+            ),
+            evidenceIds = evidenceIds,
+            narrativeTone = "CALM",
+            uncertaintyLevel = "CONDITIONAL",
             internalMetadata = SemanticPlanInternalMetadata(
                 sessionSeed = packet.sessionSeed,
                 valenceTrajectory = packet.valenceTrajectory.name,
                 averageValence = packet.averageValence,
                 internalSignals = packet.internalSignals.map { it.name },
-                fallbackSynthesisVi = interpretation.overallSynthesis
+                fallbackSynthesisVi = sanitizedFallback
+            )
+        )
+    }
+
+    private fun stripParentheticalMetadata(raw: String): String =
+        raw.replace(Regex("\\s*\\(xoay quanh [^)]*\\)"), "")
+            .replace(Regex("\\s*\\(Soi chiếu cách[^)]*\\)"), "")
+            .replace(Regex("\\s+"), " ")
+            .trim()
+
+    private data class NormalizedGloss(
+        val coreMeaningVi: String,
+        val contextualMeaningVi: String,
+        val optionalExampleVi: String
+    )
+
+    companion object {
+        /**
+         * Targeted research-only normalization separating core symbolism from
+         * overly specific hypothetical communication/event examples.
+         */
+        private val NORMALIZED_GLOSSES: Map<String, NormalizedGloss> = mapOf(
+            "wands_08|R|LOVE" to NormalizedGloss(
+                coreMeaningVi = "Giao tiếp có thể bị trì hoãn hoặc thiếu rõ ràng.",
+                contextualMeaningVi = "Thông điệp giữa hai người có thể chưa được hiểu đúng.",
+                optionalExampleVi = "Tin nhắn đôi khi khiến người đọc hiểu khác ý định ban đầu."
+            ),
+            "wands_08|R|GENERAL" to NormalizedGloss(
+                coreMeaningVi = "Nhịp độ phản hồi có thể chậm lại hoặc dễ phát sinh hiểu nhầm nhỏ nếu quá vội vàng.",
+                contextualMeaningVi = "Nên rà soát kỹ thông tin trước khi truyền đạt hoặc chốt lịch.",
+                optionalExampleVi = "Một trao đổi ngắn vội vã đôi khi dễ bỏ sót chi tiết quan trọng."
+            ),
+            "wands_08|U|CAREER" to NormalizedGloss(
+                coreMeaningVi = "Tiến độ công việc có dấu hiệu tăng tốc với nhiều thông tin cần xử lý.",
+                contextualMeaningVi = "Ưu tiên gọn gàng giúp bạn bắt nhịp các mốc hành động ngắn hạn.",
+                optionalExampleVi = "Các phản hồi hoặc cập nhật công việc có thể đến gần nhau hơn."
+            ),
+            "pentacles_12|R|LOVE" to NormalizedGloss(
+                coreMeaningVi = "Nhịp gắn kết có thể trở nên lặp lại hoặc thiếu sự tươi mới.",
+                contextualMeaningVi = "Cả hai có thể cân nhắc một thay đổi nhỏ trong cách chia sẻ thời gian.",
+                optionalExampleVi = "Một hoạt động khác thói quen quen thuộc có thể tạo thêm sinh khí."
             )
         )
     }

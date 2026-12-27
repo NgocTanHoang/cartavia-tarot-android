@@ -32,9 +32,17 @@ data class SemanticContentPlan(
     @SerialName("forbidden_interpretations") val forbiddenInterpretations: List<String>,
     @SerialName("tone") val tone: String = "CALM",
     @SerialName("max_output_tokens") val maxOutputTokens: Int = 120,
+    @SerialName("user_facts") val userFacts: List<String> = emptyList(),
+    @SerialName("observed_context") val observedContext: List<String> = emptyList(),
+    @SerialName("required_concepts") val requiredConcepts: List<String> = emptyList(),
+    @SerialName("optional_examples") val optionalExamples: List<String> = emptyList(),
+    @SerialName("forbidden_claims") val forbiddenClaims: List<String> = emptyList(),
+    @SerialName("evidence_ids") val evidenceIds: List<String> = emptyList(),
+    @SerialName("narrative_tone") val narrativeTone: String = "CALM",
+    @SerialName("uncertainty_level") val uncertaintyLevel: String = "CONDITIONAL",
     @SerialName("internal_metadata") val internalMetadata: SemanticPlanInternalMetadata? = null
 ) {
     companion object {
-        const val SCHEMA_VERSION = "1.1.0"
+        const val SCHEMA_VERSION = "1.2.0"
     }
 }

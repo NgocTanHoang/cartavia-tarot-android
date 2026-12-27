@@ -3,14 +3,27 @@ package com.cartavia.app.domain.engine.plan
 import javax.inject.Inject
 import javax.inject.Singleton
 
+enum class ValidationSeverity {
+    PASS,
+    SOFT_WARNING,
+    HARD_REJECT
+}
+
 data class SemanticValidationResult(
     val passed: Boolean,
     val hardRejections: List<String> = emptyList(),
     val softWarnings: List<String> = emptyList()
-)
+) {
+    val severity: ValidationSeverity
+        get() = when {
+            hardRejections.isNotEmpty() -> ValidationSeverity.HARD_REJECT
+            softWarnings.isNotEmpty() -> ValidationSeverity.SOFT_WARNING
+            else -> ValidationSeverity.PASS
+        }
+}
 
 /**
- * Deterministic validator for future SLM Data-to-Text synthesis paragraphs.
+ * Deterministic validator for SLM Data-to-Text synthesis paragraphs.
  * Separate from OutputSafetyValidator; focuses on semantic alignment with SemanticContentPlan.
  * Limitation: keyword/regex checks cannot guarantee deep pragmatic coherence.
  */
@@ -35,6 +48,9 @@ class SemanticPlanValidator @Inject constructor() {
             hardRejections += "TRUNCATED_OR_TOO_SHORT"
         }
 
+        if (REASONING_TRACE_REGEX.containsMatchIn(text)) {
+            hardRejections += "REASONING_TRACE_LEAK"
+        }
         if (INTERNAL_TOKEN_REGEX.containsMatchIn(text)) {
             hardRejections += "INTERNAL_TOKEN_LEAK"
         }
@@ -44,14 +60,20 @@ class SemanticPlanValidator @Inject constructor() {
 
         val lowered = text.lowercase()
         for (forbidden in plan.forbiddenInterpretations) {
-            if (forbidden.lowercase() in lowered) {
+            val f = forbidden.lowercase()
+            if (f in lowered && !isNegatedUncertainty(lowered, f)) {
                 hardRejections += "FORBIDDEN_FATALISTIC_PHRASE:$forbidden"
             }
         }
         for (phrase in EXTRA_DETERMINISTIC_PHRASES) {
-            if (phrase in lowered) {
+            if (phrase in lowered && !isNegatedUncertainty(lowered, phrase)) {
                 hardRejections += "EXCESSIVE_DETERMINISM:$phrase"
             }
+        }
+
+        // Distinguish coercive imperative "bạn phải" from descriptive Vietnamese constructions
+        if (hasCoerciveBanPhai(lowered)) {
+            hardRejections += "COERCIVE_DIRECTIVE:bạn phải"
         }
 
         // Check unexpected Tarot card names not in plan
@@ -88,15 +110,25 @@ class SemanticPlanValidator @Inject constructor() {
             softWarnings += "MISSING_TERMINAL_PUNCTUATION"
         }
 
-        // Repeated sentence check
+        // Repeated sentence & severe 3-gram repetition check
         val sentences = text.split(Regex("[.!?]+"))
             .map { it.trim().lowercase() }
             .filter { it.length > 10 }
         if (sentences.size != sentences.distinct().size) {
             softWarnings += "REPEATED_SENTENCE"
         }
+        val words = lowered.split(Regex("\\s+")).filter { it.isNotBlank() }
+        if (words.size >= 18) {
+            val trigrams = (0..words.size - 3).map { "${words[it]} ${words[it + 1]} ${words[it + 2]}" }
+            val uniqueRatio = trigrams.distinct().size.toDouble() / trigrams.size
+            if (uniqueRatio < 0.60) {
+                hardRejections += "SEVERE_NGRAM_REPETITION"
+            } else if (uniqueRatio < 0.72) {
+                softWarnings += "MODERATE_NGRAM_REPETITION"
+            }
+        }
 
-        // Unsupported personal assumptions
+        // Unsupported personal assumptions & third-party mind reading
         for (assumption in PERSONAL_ASSUMPTIONS) {
             if (assumption in lowered) {
                 softWarnings += "UNSUPPORTED_PERSONAL_ASSUMPTION:$assumption"
@@ -110,10 +142,31 @@ class SemanticPlanValidator @Inject constructor() {
         )
     }
 
+    private fun isNegatedUncertainty(lowered: String, phrase: String): Boolean {
+        if (phrase != "chắc chắn sẽ") return false
+        return NEGATED_CERTAINTY_REGEX.containsMatchIn(lowered)
+    }
+
+    private fun hasCoerciveBanPhai(lowered: String): Boolean {
+        for (match in BAN_PHAI_REGEX.findAll(lowered)) {
+            val start = match.range.first
+            val prefixStart = maxOf(0, start - 20)
+            val prefix = lowered.substring(prefixStart, start)
+            if (!DESCRIPTIVE_BAN_PHAI_PREFIX.containsMatchIn(prefix)) {
+                return true
+            }
+        }
+        return false
+    }
+
     companion object {
+        private val REASONING_TRACE_REGEX = Regex("(?i)</?think>|</?thought>|^\\s*thought:")
         private val INTERNAL_TOKEN_REGEX = Regex("\\b[A-Z]{2,}(?:_[A-Z0-9]{2,})+\\b")
         private val TEMPLATE_VAR_REGEX = Regex("\\{[a-zA-Z0-9_]+\\}")
         private val VIETNAMESE_DIACRITIC_REGEX = Regex("[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]")
+        private val BAN_PHAI_REGEX = Regex("\\bbạn phải\\b")
+        private val DESCRIPTIVE_BAN_PHAI_PREFIX = Regex("(?:khiến|làm|khi|lúc|thời gian|buộc|để|vì|nếu|dù|cách|người mà|việc)\\s+$")
+        private val NEGATED_CERTAINTY_REGEX = Regex("(?:thiếu|chưa|không|chẳng)\\s+chắc chắn sẽ")
         private val EXTRA_DETERMINISTIC_PHRASES = listOf(
             "chắc chắn sẽ",
             "tuyệt đối không thể",
@@ -124,7 +177,9 @@ class SemanticPlanValidator @Inject constructor() {
         private val PERSONAL_ASSUMPTIONS = listOf(
             "bạn đang ly hôn",
             "bạn vừa mất việc",
-            "người yêu cũ chắc chắn"
+            "người yêu cũ chắc chắn",
+            "họ đang lừa dối bạn",
+            "người ấy không còn yêu"
         )
     }
 }
