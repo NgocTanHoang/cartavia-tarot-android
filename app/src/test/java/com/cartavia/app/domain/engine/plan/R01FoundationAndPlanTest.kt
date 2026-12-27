@@ -336,7 +336,7 @@ class R01FoundationAndPlanTest {
 
     @Test
     fun `export 90 synthetic research semantic content plans`() {
-        val outDir = resolveRepoFile("research/cartavia-slm/samples")
+        val outDir = resolveRepoFile("research/cartavia-slm/generated/samples")
         outDir.mkdirs()
         val outFile = File(outDir, "semantic_plans_r1_90.json")
 

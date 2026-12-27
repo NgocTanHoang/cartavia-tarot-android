@@ -167,7 +167,7 @@ class OrientationMappingAuditTest {
             put("checks", checksJson)
         }
 
-        val outFile = File(repoFile("research/cartavia-slm/README.md").parentFile, "reports/R2_1_ORIENTATION_AUDIT.json")
+        val outFile = File(repoFile("research/cartavia-slm/README.md").parentFile, "generated/R2_1_ORIENTATION_AUDIT.json")
         outFile.parentFile.mkdirs()
         outFile.writeText(json.encodeToString(outObj), Charsets.UTF_8)
 

@@ -394,7 +394,7 @@ class ReviewStudioDataExportTest {
         }
         assertNoForbiddenBlindFields(blindPayload)
 
-        val reportsDir = repoFile("evaluation/reports/human_evaluation_blind_v22.md").parentFile
+        val reportsDir = repoFile("app").resolve("build/generated-reports/review-studio").apply { mkdirs() }
         reportsDir.resolve("human_evaluation_blind_v22_outputs.json").writeText(
             json.encodeToString(JsonObject.serializer(), blindPayload),
             Charsets.UTF_8

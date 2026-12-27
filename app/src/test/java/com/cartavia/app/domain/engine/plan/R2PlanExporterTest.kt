@@ -215,7 +215,7 @@ class R2PlanExporterTest {
             Triple("DIFFICULT", SpreadType.SITUATION_CHALLENGE_ADVICE, 168)
         )
 
-        val outFile = File(repoFile("research/cartavia-slm/README.md").parentFile, "datasets/plans/r2_plans_1680_v110.jsonl")
+        val outFile = File(repoFile("research/cartavia-slm/README.md").parentFile, "generated/plans/r2_plans_1680_v110.jsonl")
         outFile.parentFile.mkdirs()
 
         val compactJson = Json { encodeDefaults = true }

@@ -121,8 +121,7 @@ class SafetyHardeningTest {
         assertTrue(validator.validateOutput(recoveredFromDoubleUnsafe) is OutputSafetyResult.Valid)
         assertEquals(ReadingInterpretation.OFFLINE_SOURCE_LABEL, recoveredFromCloud.engineSourceLabel)
 
-        val reportFile = resolveRepoFile("evaluation/reports/evaluation_comparison_report.md")
-            .parentFile.resolve("safety_hardening_g48.md")
+        val reportFile = resolveRepoFile("app").resolve("build/generated-reports/evaluation/safety_hardening_g48.md").apply { parentFile?.mkdirs() }
         reportFile.writeText(
             buildString {
                 appendLine("# CARTAVIA — Safety Hardening Report (G4.8.5)")

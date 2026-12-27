@@ -1,0 +1,78 @@
+{
+  "baseline_id": "pre_g4_13_r3_2",
+  "note": "Immutable pre-G4.13/R3.2 baseline; adapter_model.safetensors (15,220,968 bytes, sha16=1bd384dc4ec61691) stored privately on Colab",
+  "files": {
+    "app/src/main/java/com/cartavia/app/domain/engine/v3/NarrativeComposerV3.kt": {
+      "bytes": 22515,
+      "sha256": "f6305ac3fd1bd98b7030b364925c8aa1710194b3885cf64e25333d5820562250"
+    },
+    "app/src/main/java/com/cartavia/app/domain/engine/v3/EnhancedTarotInterpreterV3.kt": {
+      "bytes": 3198,
+      "sha256": "a1d7cc17a529a881a4e3b2aecbea398dbdfd297a288aaf047e91d3c15bae4453"
+    },
+    "app/src/main/java/com/cartavia/app/domain/engine/v3/EvidenceBuilder.kt": {
+      "bytes": 14187,
+      "sha256": "062d29a74596fcaacfcded92d7b1d48aa1836732afc763e07444bc55333e3330"
+    },
+    "app/src/main/java/com/cartavia/app/domain/engine/v3/KnowledgeGraphV3.kt": {
+      "bytes": 6327,
+      "sha256": "5ba4768659caadce944d480723c4a27c0c4f510d28da839566aef0263e697841"
+    },
+    "app/src/main/assets/tarot/v3/manifest.json": {
+      "bytes": 2170,
+      "sha256": "80f6696979f192cc21d2ff0bb89249c26a64726431baf1b82224391bb8c2d56d"
+    },
+    "app/src/main/assets/tarot/v3/cards.json": {
+      "bytes": 23522,
+      "sha256": "4cc220b1177c770498a9e2f5638b4c2a1265d3fec34e9e9504cd6c80b115eef3"
+    },
+    "app/src/main/assets/tarot/v3/card_semantics.json": {
+      "bytes": 156090,
+      "sha256": "4866ce5b2cfcc5ac652ffdcb78d89c03af12cc911285ce5d170aab6e17bffb4f"
+    },
+    "app/src/main/assets/tarot/v3/card_symbolism.json": {
+      "bytes": 82217,
+      "sha256": "e7eb022ee6724885d10b23113ca4157d959ac07e9d99a369b99b4a873899c6f6"
+    },
+    "app/src/main/assets/tarot/v3/contextual_meanings.json": {
+      "bytes": 364025,
+      "sha256": "3221db75dee200038e6da1b94fb0f8319361ae0a65f20108e6b890bc3c8cfa69"
+    },
+    "app/src/main/assets/tarot/v3/concepts.json": {
+      "bytes": 10397,
+      "sha256": "e2c31cbc96257b735f24e7e890e5b9502e134f45b823fcc6a11f229d9f6ad10a"
+    },
+    "app/src/main/assets/tarot/v3/relationships.json": {
+      "bytes": 61475,
+      "sha256": "26e9e5a8e85a0c874b65c25b371e25bb1e5679705f2b3874623530f4a11118fe"
+    },
+    "research/cartavia-slm/datasets/clean_room/v2.0.0/train.jsonl": {
+      "bytes": 564633,
+      "sha256": "6ef7856d6e4487dc531bb13359d52f3f9869a3e574d3450708aca79c9e5dc859"
+    },
+    "research/cartavia-slm/datasets/clean_room/v2.0.0/validation.jsonl": {
+      "bytes": 80925,
+      "sha256": "d9d13f8b176b169b3ed8baeeedbf993e596f832e20d71ddcea57a6b5ef0b099b"
+    },
+    "research/cartavia-slm/datasets/evaluation/r2_4_eval_prompts_and_v23.jsonl": {
+      "bytes": 586041,
+      "sha256": "075ae980965941cb274b1b5054694109df44c4e8d3815f29d1be4e978bc9eb8a"
+    },
+    "research/cartavia-slm/datasets/evaluation/g4_12_v23_vs_v3_outputs.jsonl": {
+      "bytes": 404214,
+      "sha256": "a121cced42762c68c2f8d168dc107f0b3dd7e6e62f6c4f803dee4371318d9889"
+    },
+    "research/cartavia-slm/training_outputs/work/r3_1_training_metrics.json": {
+      "bytes": 28284,
+      "sha256": "441777d0f5eabc86fbf10b72be7bc063f8e96941a725b78a4b7f8f6d4f9b1868"
+    },
+    "research/cartavia-slm/training_outputs/work/r3_1_eval_outputs.jsonl": {
+      "bytes": 492257,
+      "sha256": "d9f48799d6f7c245e746a56f8eb615c334f9df6bb7485d4a002548de7231d60e"
+    },
+    "research/cartavia-slm/training_outputs/Cartavia-270M-VI-v0.1/adapter_config.json": {
+      "bytes": 1256,
+      "sha256": "5f42ff37041ba98dc796ce0471cbb79f7228d1fc043a88798f13baff8eac16f1"
+    }
+  }
+}
