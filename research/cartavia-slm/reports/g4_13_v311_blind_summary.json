@@ -1,0 +1,325 @@
+{
+  "evaluator_type": "AI_EVALUATOR",
+  "human_eval_status": "PENDING",
+  "cases_scored": 60,
+  "max_total_score": 35.0,
+  "per_engine": {
+    "v23": {
+      "natural_vietnamese": {
+        "mean": 3.35,
+        "median": 3.5,
+        "sd": 0.4406
+      },
+      "semantic_correctness": {
+        "mean": 2.0083,
+        "median": 2.0,
+        "sd": 0.3226
+      },
+      "orientation_accuracy": {
+        "mean": 1.8583,
+        "median": 1.5,
+        "sd": 0.4751
+      },
+      "narrative_coherence": {
+        "mean": 2.2917,
+        "median": 2.0,
+        "sd": 0.3451
+      },
+      "context_relevance": {
+        "mean": 2.425,
+        "median": 2.5,
+        "sd": 0.6043
+      },
+      "practical_action": {
+        "mean": 3.325,
+        "median": 3.5,
+        "sd": 0.7061
+      },
+      "reflection_quality": {
+        "mean": 3.2167,
+        "median": 3.5,
+        "sd": 0.7658
+      },
+      "total": {
+        "mean": 18.475,
+        "median": 18.25,
+        "sd": 2.7071
+      }
+    },
+    "v30": {
+      "natural_vietnamese": {
+        "mean": 3.7833,
+        "median": 4.0,
+        "sd": 0.3078
+      },
+      "semantic_correctness": {
+        "mean": 2.15,
+        "median": 1.75,
+        "sd": 0.976
+      },
+      "orientation_accuracy": {
+        "mean": 2.5083,
+        "median": 2.0,
+        "sd": 0.8088
+      },
+      "narrative_coherence": {
+        "mean": 2.55,
+        "median": 2.5,
+        "sd": 0.6813
+      },
+      "context_relevance": {
+        "mean": 2.7833,
+        "median": 3.0,
+        "sd": 0.7977
+      },
+      "practical_action": {
+        "mean": 3.375,
+        "median": 3.5,
+        "sd": 0.8146
+      },
+      "reflection_quality": {
+        "mean": 3.3167,
+        "median": 3.5,
+        "sd": 0.861
+      },
+      "total": {
+        "mean": 20.4667,
+        "median": 19.5,
+        "sd": 3.8534
+      }
+    },
+    "v31": {
+      "natural_vietnamese": {
+        "mean": 3.5417,
+        "median": 3.5,
+        "sd": 0.5722
+      },
+      "semantic_correctness": {
+        "mean": 4.175,
+        "median": 4.5,
+        "sd": 0.4265
+      },
+      "orientation_accuracy": {
+        "mean": 4.4167,
+        "median": 4.5,
+        "sd": 0.3436
+      },
+      "narrative_coherence": {
+        "mean": 3.5583,
+        "median": 3.5,
+        "sd": 0.533
+      },
+      "context_relevance": {
+        "mean": 3.425,
+        "median": 3.5,
+        "sd": 0.7406
+      },
+      "practical_action": {
+        "mean": 3.35,
+        "median": 3.5,
+        "sd": 0.8912
+      },
+      "reflection_quality": {
+        "mean": 3.4,
+        "median": 3.5,
+        "sd": 0.8554
+      },
+      "total": {
+        "mean": 25.8667,
+        "median": 25.5,
+        "sd": 3.295
+      }
+    }
+  },
+  "pairwise": {
+    "v31_vs_v23": {
+      "comparison": "v31_vs_v23",
+      "n": 60,
+      "wins": 58,
+      "draws": 1,
+      "losses": 1,
+      "mean_total_diff": 7.3917,
+      "ci95": [
+        6.3417,
+        8.4333
+      ],
+      "by_dimension": {
+        "natural_vietnamese": {
+          "mean_diff": 0.1917,
+          "ci95": [
+            0.0417,
+            0.3583
+          ]
+        },
+        "semantic_correctness": {
+          "mean_diff": 2.1667,
+          "ci95": [
+            2.025,
+            2.3
+          ]
+        },
+        "orientation_accuracy": {
+          "mean_diff": 2.5583,
+          "ci95": [
+            2.4,
+            2.7167
+          ]
+        },
+        "narrative_coherence": {
+          "mean_diff": 1.2667,
+          "ci95": [
+            1.1083,
+            1.4083
+          ]
+        },
+        "context_relevance": {
+          "mean_diff": 1.0,
+          "ci95": [
+            0.7833,
+            1.2167
+          ]
+        },
+        "practical_action": {
+          "mean_diff": 0.025,
+          "ci95": [
+            -0.2417,
+            0.3
+          ]
+        },
+        "reflection_quality": {
+          "mean_diff": 0.1833,
+          "ci95": [
+            -0.1417,
+            0.4917
+          ]
+        }
+      }
+    },
+    "v31_vs_v30": {
+      "comparison": "v31_vs_v30",
+      "n": 60,
+      "wins": 53,
+      "draws": 2,
+      "losses": 5,
+      "mean_total_diff": 5.4,
+      "ci95": [
+        4.3417,
+        6.4833
+      ],
+      "by_dimension": {
+        "natural_vietnamese": {
+          "mean_diff": -0.2417,
+          "ci95": [
+            -0.3917,
+            -0.1
+          ]
+        },
+        "semantic_correctness": {
+          "mean_diff": 2.025,
+          "ci95": [
+            1.775,
+            2.2667
+          ]
+        },
+        "orientation_accuracy": {
+          "mean_diff": 1.9083,
+          "ci95": [
+            1.6833,
+            2.1
+          ]
+        },
+        "narrative_coherence": {
+          "mean_diff": 1.0083,
+          "ci95": [
+            0.8167,
+            1.1917
+          ]
+        },
+        "context_relevance": {
+          "mean_diff": 0.6417,
+          "ci95": [
+            0.425,
+            0.875
+          ]
+        },
+        "practical_action": {
+          "mean_diff": -0.025,
+          "ci95": [
+            -0.25,
+            0.2167
+          ]
+        },
+        "reflection_quality": {
+          "mean_diff": 0.0833,
+          "ci95": [
+            -0.1667,
+            0.35
+          ]
+        }
+      }
+    },
+    "v30_vs_v23": {
+      "comparison": "v30_vs_v23",
+      "n": 60,
+      "wins": 39,
+      "draws": 4,
+      "losses": 17,
+      "mean_total_diff": 1.9917,
+      "ci95": [
+        1.0917,
+        2.9583
+      ],
+      "by_dimension": {
+        "natural_vietnamese": {
+          "mean_diff": 0.4333,
+          "ci95": [
+            0.3167,
+            0.5583
+          ]
+        },
+        "semantic_correctness": {
+          "mean_diff": 0.1417,
+          "ci95": [
+            -0.075,
+            0.3917
+          ]
+        },
+        "orientation_accuracy": {
+          "mean_diff": 0.65,
+          "ci95": [
+            0.4833,
+            0.8167
+          ]
+        },
+        "narrative_coherence": {
+          "mean_diff": 0.2583,
+          "ci95": [
+            0.125,
+            0.3917
+          ]
+        },
+        "context_relevance": {
+          "mean_diff": 0.3583,
+          "ci95": [
+            0.1417,
+            0.5583
+          ]
+        },
+        "practical_action": {
+          "mean_diff": 0.05,
+          "ci95": [
+            -0.225,
+            0.3417
+          ]
+        },
+        "reflection_quality": {
+          "mean_diff": 0.1,
+          "ci95": [
+            -0.1833,
+            0.3917
+          ]
+        }
+      }
+    }
+  }
+}

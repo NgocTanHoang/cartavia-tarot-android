@@ -1,0 +1,44 @@
+# CARTAVIA R3.2.6 — Clean-Room Dataset Expansion Config (PENDING MINI-TRAINING GATE)
+dataset_version: "cartavia-sft-vi-clean-2.1.0"
+status: "PREPARED_NOT_GENERATED"
+total_target_examples: 800
+split:
+  train: 720
+  validation: 80
+  grouping_rules:
+    - "Group counterfactual pairs so BOTH members remain in the SAME split."
+    - "Stratify by spread, focus, and orientation."
+    - "Zero overlap with sealed evaluation sets (G4.12, G4.13, r2_3_generalization_challenge, r2_3_counterfactual_50_pairs)."
+
+distribution:
+  ONE_CARD: 140
+  DAILY_DRAW: 100
+  PAST_PRESENT_FUTURE: 150
+  SITUATION_CHALLENGE_ADVICE: 150
+  MIND_BODY_SPIRIT: 100
+  DIFFICULT: 80
+  ORIENTATION_COUNTERFACTUAL: 80
+
+teacher:
+  model_id: "Qwen/Qwen2.5-7B-Instruct"
+  revision: "a09a35458c702b33eeacc393d103063234e8bc28"
+  license: "apache-2.0"
+  prohibited_sources:
+    - "Gemini-derived outputs"
+    - "Real user journal content"
+
+prompt_representation: "P2_SEMANTIC_ONLY_OR_P3_PENDING_R3_2_5_MINI_EXPERIMENT"
+quality_priorities:
+  - "Reversed interpretation nuances"
+  - "Contrasting card meanings & polarity shifts"
+  - "Multi-card coherence without card-name translation leaks"
+  - "Uncertain, negated, and ambiguous questions"
+  - "Conditional future framing (zero fatalism)"
+  - "Zero unsupported personal assumptions"
+  - "Vietnamese spelling verification (reject malformed tokens like 'rízim', 'tháo gân')"
+  - "Strict canonical card-name policy (0% translated names in targets)"
+
+budgets:
+  max_input_tokens: 320
+  max_output_tokens: 120
+  max_seq_len: 512

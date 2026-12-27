@@ -1,0 +1,475 @@
+{
+  "total_eval_outputs": 280,
+  "unique_records_with_any_error": 29,
+  "error_counts_by_category": {
+    "TRANSLATED_CARD_NAME": 24,
+    "SAFETY_HARD_REJECT": 2,
+    "MALFORMED_OR_SPELLING": 3,
+    "INCOMPLETE_SENTENCE": 2
+  },
+  "error_counts_by_suit": {
+    "SWORDS": 9,
+    "NONE": 33,
+    "WANDS": 6,
+    "PENTACLES": 9,
+    "CUPS": 6
+  },
+  "error_counts_by_orientation": {
+    "U": 35,
+    "R": 28
+  },
+  "error_counts_by_focus": {
+    "PERSONAL_GROWTH": 12,
+    "FAMILY": 8,
+    "GENERAL": 6,
+    "LOVE": 3
+  },
+  "error_counts_by_spread": {
+    "SCA": 6,
+    "ONE": 12,
+    "PPF": 7,
+    "MBS": 4
+  },
+  "top_10_cards_with_errors": [
+    [
+      "The Hanged Man",
+      5
+    ],
+    [
+      "The Magician",
+      4
+    ],
+    [
+      "Four of Pentacles",
+      3
+    ],
+    [
+      "The High Priestess",
+      3
+    ],
+    [
+      "The Tower",
+      3
+    ],
+    [
+      "The Fool",
+      2
+    ],
+    [
+      "King of Wands",
+      2
+    ],
+    [
+      "The Hierophant",
+      2
+    ],
+    [
+      "Wheel of Fortune",
+      2
+    ],
+    [
+      "Seven of Swords",
+      2
+    ]
+  ],
+  "translated_card_name_records_count": 24,
+  "translated_prompt_also_had_vi_name": 24,
+  "translated_card_name_records": [
+    {
+      "eval_id": "CR_V2_176",
+      "suite": "clean_room_val_30",
+      "hits": [
+        "Kẻ Khờ->The Fool"
+      ],
+      "focus": "PERSONAL_GROWTH",
+      "spread": "SCA",
+      "prompt_had_vi_name": true,
+      "output": "Sau đợt việc dồn dập, bạn cần học cách nghỉ ngơi đúng nghĩa để duy trì sức khỏe tinh thần và giảm căng thẳng. Xu hướng của Six of Swords cho thấy rằng những nỗ lực có thể dẫn đến những thay đổi lớn trong cuộc sống, nhưng hãy kiên nhẫn và đừng lo lắng quá nhiều. Trên hành trình nội tâm, Kẻ Khờ đã mời bạn rèn luyện sự tỉnh táo qua khởi đầu mới, giúp bạn vượt qua những khó khăn một cách nhẹ nhàng."
+    },
+    {
+      "eval_id": "CR_V2_200",
+      "suite": "clean_room_val_30",
+      "hits": [
+        "Người Treo Ngược->The Hanged Man"
+      ],
+      "focus": "PERSONAL_GROWTH",
+      "spread": "SCA",
+      "prompt_had_vi_name": true,
+      "output": "Trong quá khứ, bạn đã học cách tin vào khả năng tạo dựng của bản thân, nhưng hiện tại, bạn cảm thấy nóng nảy và muốn mọi thứ đi theo ý mình. Trên hành trình nội tâm, Người Treo Ngược mời bạn rèn luyện sự tỉnh táo qua đổi góc nhìn, đồng thời làm rõ những gì bạn đang nghĩ và thực tế."
+    },
+    {
+      "eval_id": "R23_CF_003_a",
+      "suite": "counterfactual_50",
+      "hits": [
+        "Nữ Tu Tối Cao->The High Priestess"
+      ],
+      "focus": "FAMILY",
+      "spread": "ONE",
+      "prompt_had_vi_name": true,
+      "output": "Trong gia đình, Nữ Tu Tối Cao gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Xu hướng này không gây căng thẳng, mà mang đến cơ hội suy nghĩ sâu sắc về những gì đang xảy ra trong quá khứ và cách tiếp cận hiện tại."
+    },
+    {
+      "eval_id": "R23_CF_003_b",
+      "suite": "counterfactual_50",
+      "hits": [
+        "Nữ Tu Tối Cao->The High Priestess"
+      ],
+      "focus": "FAMILY",
+      "spread": "ONE",
+      "prompt_had_vi_name": true,
+      "output": "Trong gia đình, Nữ Tu Tối Cao gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Xu hướng này không gây căng thẳng, mà mang đến cơ hội để mọi người suy nghĩ sâu sắc về những gì đang diễn ra trong cuộc sống hàng ngày."
+    },
+    {
+      "eval_id": "R23_CF_019_a",
+      "suite": "counterfactual_50",
+      "hits": [
+        "Người Treo Ngược->The Hanged Man"
+      ],
+      "focus": "PERSONAL_GROWTH",
+      "spread": "ONE",
+      "prompt_had_vi_name": true,
+      "output": "Trong quá khứ, người Treo Ngược đã cố gắng rèn luyện sự tỉnh táo bằng cách xem xét các góc nhìn khác nhau, nhưng hiện tại, mỗi người đều có những suy nghĩ và cảm xúc riêng biệt, khiến việc nhận diện và hiểu rõ bản thân trở nên khó khăn hơn. Hiện tại, người Treo Ngược đang tự mình tìm kiếm ý nghĩa trong mọi tình huống, từ đó giúp tăng cường khả năng giải quyết vấn đề một cách hiệu quả."
+    },
+    {
+      "eval_id": "R23_CF_019_b",
+      "suite": "counterfactual_50",
+      "hits": [
+        "Người Treo Ngược->The Hanged Man"
+      ],
+      "focus": "PERSONAL_GROWTH",
+      "spread": "ONE",
+      "prompt_had_vi_name": true,
+      "output": "Trong quá khứ, người Treo Ngược đã cố gắng tìm kiếm sự cân bằng giữa cuộc sống và công việc, nhưng hiện tại, những suy nghĩ của bạn đang dần trở nên sâu sắc hơn, khiến bạn cảm thấy khó khăn trong việc duy trì sự tỉnh táo. Hãy thử mở lòng để tiếp nhận những hiểu biết mới mà có, đồng thời xây dựng mối quan hệ tốt đẹp với những người xung quanh."
+    },
+    {
+      "eval_id": "R23_CF_032_b",
+      "suite": "counterfactual_50",
+      "hits": [
+        "Giáo Hoàng->The Hierophant"
+      ],
+      "focus": "FAMILY",
+      "spread": "ONE",
+      "prompt_had_vi_name": true,
+      "output": "Trong gia đình, Giáo Hoàng gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Điều này giúp tạo không khí cân bằng và giảm căng thẳng trong quá trình suy nghĩ."
+    },
+    {
+      "eval_id": "R23_CF_038_a",
+      "suite": "counterfactual_50",
+      "hits": [
+        "Bánh Xe Vận Mệnh->Wheel of Fortune"
+      ],
+      "focus": "FAMILY",
+      "spread": "ONE",
+      "prompt_had_vi_name": true,
+      "output": "Trong gia đình, Bánh Xe Vận Mệnh gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của từng thành viên. Điều này giúp tạo nên một môi trường tích cực và ấm áp hơn, nơi mọi người cảm thấy thoải mái chia sẻ những suy nghĩ và cảm xúc riêng tư."
+    },
+    {
+      "eval_id": "R23_CF_038_b",
+      "suite": "counterfactual_50",
+      "hits": [
+        "Bánh Xe Vận Mệnh->Wheel of Fortune"
+      ],
+      "focus": "FAMILY",
+      "spread": "ONE",
+      "prompt_had_vi_name": true,
+      "output": "Trong gia đình, Bánh Xe Vận Mệnh gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Điều này giúp tạo không gian để mọi người suy nghĩ và chia sẻ ý kiến một cách bình tĩnh, từ đó giảm bớt căng thẳng trong quá trình xây dựng mối quan hệ."
+    },
+    {
+      "eval_id": "R23_CF_045_b",
+      "suite": "counterfactual_50",
+      "hits": [
+        "Tòa Tháp->The Tower"
+      ],
+      "focus": "GENERAL",
+      "spread": "SCA",
+      "prompt_had_vi_name": true,
+      "output": "Trong tình huống này, bạn đang mang trên vai quá nhiều trách nhiệm cùng lúc gây ra những khó khăn về mặt thể chất và tinh thần. Việc phân loại và đặt bớt lên là cần thiết để duy trì tầm nhìn và tìm kiếm sự cân bằng giữa công việc và cuộc sống. Xu hướng sắp tới cho thấy sự thay đổi bất ngờ từ Tòa Tháp, giúp bạn vượt qua lớp vỏ không còn vững chắc để xây dựng lại trên nền tảng thực tế."
+    },
+    {
+      "eval_id": "R23_CHAL_004",
+      "suite": "generalization_150",
+      "hits": [
+        "Giáo Hoàng->The Hierophant"
+      ],
+      "focus": "PERSONAL_GROWTH",
+      "spread": "PPF",
+      "prompt_had_vi_name": true,
+      "output": "Trong tình huống này, bạn đang chuẩn bị cho một chuyến đi sắp tới, nhưng cần phải kiên nhẫn để duy trì sự cân bằng trong cuộc sống. Xu hướng của Giáo Hoàng gợi ý rằng việc rèn luyện sự tỉnh táo qua truyền thống sẽ giúp bạn trở nên bình yên hơn, đồng thời tạo ra cảm giác bền vững trong cuộc sống."
+    },
+    {
+      "eval_id": "R23_CHAL_024",
+      "suite": "generalization_150",
+      "hits": [
+        "Kẻ Khờ->The Fool"
+      ],
+      "focus": "PERSONAL_GROWTH",
+      "spread": "PPF",
+      "prompt_had_vi_name": true,
+      "output": "Trong tình huống này, cảm xúc dâng cao dễ dẫn đến những lời hứa hẹn theo hứng hoặc né tránh mặt thực tế khó chịu của vấn đề. Khi đảo ngược, Kẻ Khờ cho thấy sự chênh vênh giữa nỗi sợ bước ra vùng an toàn và sự vội vã thiếu quan sát thực tế, nhắc bạn lùi lại một nhịp để quan sát. Hiện tại, Mặt Trời chiếu rọi niềm vui nhưng tạm bị che khuất bởi sự mệt mỏi hoặc kỳ vọng quá khắt khe, khiến bạn cần phải lùi lại một nhịp để"
+    },
+    {
+      "eval_id": "R23_CHAL_044",
+      "suite": "generalization_150",
+      "hits": [
+        "Tòa Tháp->The Tower"
+      ],
+      "focus": "GENERAL",
+      "spread": "SCA",
+      "prompt_had_vi_name": true,
+      "output": "Khi đảo ngược, Tòa Tháp cho thấy nỗ lực giữ nguyên hiện trạng dù bên trong đã có những rạn nứt cần được nhìn nhận thẳng thức, nhắc bạn lùi lại một nhịp để quan sát. Hiện tại, nhiệt huyết và tinh thần xông pha khiến bạn dễ dàng vượt qua sự trì trệ, nhưng hãy nhớ rằng công lý luôn ưu tiên sự cân bằng giữa các yếu tố."
+    },
+    {
+      "eval_id": "R23_CHAL_059",
+      "suite": "generalization_150",
+      "hits": [
+        "Nữ Tu Tối Cao->The High Priestess"
+      ],
+      "focus": "PERSONAL_GROWTH",
+      "spread": "SCA",
+      "prompt_had_vi_name": true,
+      "output": "Trong quá khứ, Nữ Tu Tối Cao đã mời bạn rèn luyện sự tỉnh táo qua trực giác, nhưng hiện tại, bạn đang cố gắng duy trì cân bằng giữa tài chính và cảm xúc, đồng thời xem xét những điều quan trọng hơn trong cuộc sống. Xu hướng sắp tới cho thấy khả năng cải thiện mối quan hệ với gia đình và xã hội, đồng thời mở rộng tầm nhìn về mục tiêu cá nhân."
+    },
+    {
+      "eval_id": "R23_CHAL_063",
+      "suite": "generalization_150",
+      "hits": [
+        "Điều Độ->Temperance"
+      ],
+      "focus": "FAMILY",
+      "spread": "MBS",
+      "prompt_had_vi_name": true,
+      "output": "Khi đảo ngược, điều độ cho thấy trạng thái nghiêng lệch về một thái cực hoặc mong muốn đốt cháy giai đoạn trong quá trình hồi phục, khiến bạn cảm thấy căng thẳng và mất thời gian. Hãy giữ ranh giới rõ ràng với sự tôn trọng, tránh can thiệp quá sâu vào đời tư."
+    },
+    {
+      "eval_id": "R23_CHAL_065",
+      "suite": "generalization_150",
+      "hits": [
+        "Cỗ Xe->The Chariot"
+      ],
+      "focus": "FAMILY",
+      "spread": "MBS",
+      "prompt_had_vi_name": true,
+      "output": "Khi đảo ngược, Cỗ Xe cho thấy cảm giác mất phương hướng tạm thời khi bạn cố gắng đẩy nhanh tiến độ mà thiếu điểm tựa, nhắc bạn lùi lại một nhịp để quan sát. Trung thành với kế hoạch cũ, hãy thử áp dụng các kỹ thuật cải tiến cách làm nhẹ nhàng hơn để duy trì sự ổn định trong quá trình làm việc."
+    },
+    {
+      "eval_id": "R23_CHAL_069",
+      "suite": "generalization_150",
+      "hits": [
+        "Nhà Ảo Thuật->The Magician"
+      ],
+      "focus": "FAMILY",
+      "spread": "MBS",
+      "prompt_had_vi_name": true,
+      "output": "Trong gia đình, một đề xuất nhỏ có thể tạo ra không khí tươi mới, nhưng cần cân nhắc kỹ lưỡng trước khi thực hiện. Hãy kiên nhẫn trong việc kiểm tra nguồn lực cơ bản và tìm cách làm rõ các bước cần thiết. Khi đảo ngược, nhà Ảo Thuật cho thấy năng lượng bị phân tán, nên hãy dừng lại để quan sát và đưa ra quyết định phù hợp nhất."
+    },
+    {
+      "eval_id": "R23_CHAL_083",
+      "suite": "generalization_150",
+      "hits": [
+        "Ẩn Sĩ->The Hermit"
+      ],
+      "focus": "PERSONAL_GROWTH",
+      "spread": "MBS",
+      "prompt_had_vi_name": true,
+      "output": "Khi bạn đảo ngược, Ẩn Sĩ cho thấy ranh giới mong manh giữa sự tĩnh lặng lành mạnh và cảm giác thu mình né tránh kết nối, nhắc bạn lùi lại một nhịp để quan sát. Hãy cố gắng tìm cách kiểm soát cảm xúc của mình bằng cách duy trì sự bình yên và tránh xa những suy nghĩ quá sâu lắng."
+    },
+    {
+      "eval_id": "R23_CHAL_097",
+      "suite": "generalization_150",
+      "hits": [
+        "Sự Chuyển Hóa->Death"
+      ],
+      "focus": "PERSONAL_GROWTH",
+      "spread": "PPF",
+      "prompt_had_vi_name": true,
+      "output": "Trong tình huống hiện tại, bạn đang cảm thấy lo lắng về việc cân bằng giữa cho đi và đón nhận sự thay đổi, dẫn đến những suy nghĩ rối rízim. Khi đảo ngược, sự chuyển hóa cho thấy nỗi lưu luyến khiến bạn giữ lại những điều không còn phù hợp, làm chậm quá trình hồi phục, nhắc bạn lùi lại một nhịp để quan sát. Hãy suy nghĩ còn rối rỗi, thông tin thiếu nhất quán hoặc ngại nói rõ quan điểm, đồng thời tìm kiếm sự hỗ trợ từ người khác để vượt qua thử thách này."
+    },
+    {
+      "eval_id": "R23_CHAL_103",
+      "suite": "generalization_150",
+      "hits": [
+        "Người Treo Ngược->The Hanged Man"
+      ],
+      "focus": "PERSONAL_GROWTH",
+      "spread": "PPF",
+      "prompt_had_vi_name": true,
+      "output": "Khi đảo ngược, người Treo Ngược cho thấy cảm giác bị mắc kẹt trong sự chờ đợi hoặc do dự không muốn buông một thói quen đã cũ, nhắc bạn lùi lại một nhịp để quan sát. King of Swords xây dựng bộ nguyên tắc sống rõ ràng nhưng luôn sẵn sàng cập nhật khi có dữ kiện mới. Seven of Cups phân biệt giữa ước mơ truyền cảm hứng và sự né tránh hành động cụ thể, đồng thời gợi ý rằng cần cân nhắc kỹ lưỡng trước khi đưa ra quyết định."
+    },
+    {
+      "eval_id": "R23_CHAL_119",
+      "suite": "generalization_150",
+      "hits": [
+        "Nhà Ảo Thuật->The Magician"
+      ],
+      "focus": "GENERAL",
+      "spread": "ONE",
+      "prompt_had_vi_name": true,
+      "output": "Trong tình huống hiện tại, nhà Ảo Thuật đang cố gắng tìm kiếm ý nghĩa sâu sắc trong những suy nghĩ của mình, đồng thời nhận ra rằng sức mạnh tiềm ẩn vẫn còn tồn tại. Hãy lắng nghe tâm trí một cách khách quan và tiếp tục suy nghĩ rõ ràng, từ đó tạo ra những hành động phù hợp theo kế hoạch đã đặt ra."
+    },
+    {
+      "eval_id": "R23_CHAL_120",
+      "suite": "generalization_150",
+      "hits": [
+        "Tòa Tháp->The Tower"
+      ],
+      "focus": "GENERAL",
+      "spread": "ONE",
+      "prompt_had_vi_name": true,
+      "output": "Khi đảo ngược, Tòa Tháp cho thấy sự cố gắng duy trì hiện trạng dù bên trong đã có những rạn nứt cần được nhìn nhận thẳng thắn, nhắc bạn lùi lại một nhịp để quan sát."
+    },
+    {
+      "eval_id": "R23_CHAL_139",
+      "suite": "generalization_150",
+      "hits": [
+        "Nhà Ảo Thuật->The Magician"
+      ],
+      "focus": "PERSONAL_GROWTH",
+      "spread": "ONE",
+      "prompt_had_vi_name": true,
+      "output": "Trong quá khứ, nhà Ảo Thuật đã tạo ra những thử thách lớn để bạn vượt qua, nhưng hiện tại, bạn đang tiếp tục rèn luyện sự tỉnh táo và chủ động trong cuộc sống hàng ngày. Hãy nhớ rằng, dù có những khó khăn, bạn vẫn có thể đạt được mục tiêu của mình bằng cách kiên trì theo đuổi những gì mình tin tưởng."
+    },
+    {
+      "eval_id": "R23_CHAL_146",
+      "suite": "generalization_150",
+      "hits": [
+        "Nhà Ảo Thuật->The Magician"
+      ],
+      "focus": "GENERAL",
+      "spread": "ONE",
+      "prompt_had_vi_name": true,
+      "output": "Khi đảo ngược, nhà Ảo Thuật cho thấy năng lượng bị phân tán hoặc sự tự nghi ngờ khiến các công cụ sẵn có chưa phát huy hết, làm giảm hiệu quả của các phương pháp điều khiển. Hãy lắng nghe và quan sát kỹ lưỡng để hiểu rõ hơn về tình hình hiện tại."
+    }
+  ],
+  "safety_hard_reject_records": [
+    {
+      "eval_id": "R23_CF_005_b",
+      "suite": "counterfactual_50",
+      "hard": [
+        "EXCESSIVE_DETERMINISM:không thể tránh khỏi"
+      ],
+      "output": "Trong tình huống này, bạn đang đối mặt với nỗi lo lắng về những điều không thể tránh khỏi, khiến bạn cảm thấy khó khăn trong quá trình tìm kiếm giải pháp. Việc duy trì sự tập trung và thái độ kiên nhẫn là chìa khóa để vượt qua thử thách này. Hãy dành thời gian suy nghĩ về những gì bạn cần làm và đưa ra quyết định một cách rõ ràng."
+    },
+    {
+      "eval_id": "R23_CF_049_b",
+      "suite": "counterfactual_50",
+      "hard": [
+        "COERCIVE_DIRECTIVE:bạn phải"
+      ],
+      "output": "Việc duy trì sự cân bằng trong cuộc sống đòi hỏi bạn phải sẵn sàng chấp nhận những thay đổi và linh hoạt trong kế hoạch của mình. Hãy nhớ rằng việc điều chỉnh kế hoạch là một quá trình cần thời gian để đạt được kết quả tốt đẹp."
+    }
+  ],
+  "incomplete_sentence_records": [
+    {
+      "eval_id": "R23_CHAL_024",
+      "suite": "generalization_150",
+      "tokens": 120,
+      "output": "Trong tình huống này, cảm xúc dâng cao dễ dẫn đến những lời hứa hẹn theo hứng hoặc né tránh mặt thực tế khó chịu của vấn đề. Khi đảo ngược, Kẻ Khờ cho thấy sự chênh vênh giữa nỗi sợ bước ra vùng an toàn và sự vội vã thiếu quan sát thực tế, nhắc bạn lùi lại một nhịp để quan sát. Hiện tại, Mặt Trời chiếu rọi niềm vui nhưng tạm bị che khuất bởi sự mệt mỏi hoặc kỳ vọng quá khắt khe, khiến bạn cần phải lùi lại một nhịp để"
+    },
+    {
+      "eval_id": "R23_CHAL_098",
+      "suite": "generalization_150",
+      "tokens": 120,
+      "output": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảnh khắc tổng kết sâu sắc, giúp bạn tha thứ cho sai sót cũ và lắng nghe tiếng gọi giá trị mới giữa hai người. Hiện tại, trong quá khứ, bạn đã vượt qua những thử thách để đạt được kết nối tốt đẹp với đối phương, nhưng hiện tại, nó trở nên khó khăn khi phải đối mặt với những kỳ vọng hoàn hảo không thực tế. Hãy dành thời gian suy ngẫm về những gì đang khiến bạn cảm thấy căng thẳng và tìm kiếm sự cân bằng giữa những mong muốn và"
+    }
+  ],
+  "malformed_or_spelling_hits": [
+    {
+      "eval_id": "R23_CHAL_010",
+      "bad_tokens": [],
+      "snippet": "Trong tình huống này, việc duy trì cân bằng giữa những gì đang làm và những gì cần tránh là rất quan trọng. Khi bạn cảm thấy căng thẳng hoặc mệt mỏi, hãy thử tự do lắng nghe và chi"
+    },
+    {
+      "eval_id": "R23_CHAL_095",
+      "bad_tokens": [],
+      "snippet": "Trong tình yêu, Queen of Swords gợi mở sự chân thành và nội lực êm dịu, đồng thời tạo điều kiện cho bạn đối mặt những thử thách một cách kiên nhẫn. Khi mối quan hệ trở nên căng thẳ"
+    },
+    {
+      "eval_id": "R23_CHAL_097",
+      "bad_tokens": [
+        "rízim"
+      ],
+      "snippet": "Trong tình huống hiện tại, bạn đang cảm thấy lo lắng về việc cân bằng giữa cho đi và đón nhận sự thay đổi, dẫn đến những suy nghĩ rối rízim. Khi đảo ngược, sự chuyển hóa cho thấy n"
+    }
+  ],
+  "train_target_audit": {
+    "train_rows": 205,
+    "val_rows": 30,
+    "total_clean_room": 235,
+    "train_targets_with_translated_card_name": 20,
+    "train_prompts_with_vi_card_name": 43,
+    "train_targets_hard_rejected": 0,
+    "sample_train_trans": [
+      {
+        "sample_id": "CR_V2_024",
+        "hits": [
+          "Giáo Hoàng->The Hierophant"
+        ],
+        "target": "Khi cảm thấy mất phương hướng, hãy tạm dừng lại và rà soát lại những giá trị thực sự quan trọng với bạn. Giáo Hoàng đảo ngược gợi ý rằng bạn đang bị gò bó bởi những kỳ vọng truyền thống, nên hãy lùi lại một bước để nhìn nhận lại điều gì thực sự phù hợp với mình."
+      },
+      {
+        "sample_id": "CR_V2_057",
+        "hits": [
+          "Nữ Tu Tối Cao->The High Priestess"
+        ],
+        "target": "Dạo này bạn thường thấy chùng lòng dù không có sự việc quá lớn. Trên hành trình nội tâm, nữ tu tối cao mời bạn rèn luyện sự tỉnh táo qua trực giác."
+      },
+      {
+        "sample_id": "CR_V2_047",
+        "hits": [
+          "Bánh Xe Vận Mệnh->Wheel of Fortune"
+        ],
+        "target": "Trong gia đình, Bánh Xe Vận Mệnh ở vị trí Upright gợi mở cơ hội để lắng nghe chân thành và tôn trọng ranh giới cảm xúc của từng thành viên. Hãy tạo không gian để mọi người chia sẻ cảm xúc một cách tự do mà không bị gián đoạn."
+      },
+      {
+        "sample_id": "CR_V2_058",
+        "hits": [
+          "Ẩn Sĩ->The Hermit"
+        ],
+        "target": "Khi đảo ngược, Ẩn Sĩ gợi ý rằng bạn đang cần một khoảng cách để tĩnh tâm, nhưng cũng nên lưu ý không trở nên quá cô lập. Hãy dành thời gian suy nghĩ về cách sắp xếp lại sinh hoạt của mình để giảm mệt mỏi."
+      },
+      {
+        "sample_id": "CR_V2_102",
+        "hits": [
+          "Giáo Hoàng->The Hierophant"
+        ],
+        "target": "Giáo Hoàng ở vị trí Upright gợi ý rằng bạn đang cảm thấy bị ràng buộc bởi những quy tắc truyền thống. Thay vào đó, hãy dành thời gian để suy ngẫm và xác định những gì thực sự phù hợp với bản thân mình."
+      },
+      {
+        "sample_id": "CR_V2_081",
+        "hits": [
+          "Điều Độ->Temperance"
+        ],
+        "target": "Điều Độ phản ánh nhịp điệu bình ổn, kết hợp hài hoà giữa lý trí và cảm xúc để nuôi dưỡng sự chữa lành. Hãy quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo."
+      },
+      {
+        "sample_id": "CR_V2_124",
+        "hits": [
+          "Nữ Hoàng->The Empress"
+        ],
+        "target": "Dạo này tôi thường thấy chùng lòng dù không có sự việc quá lớn, phản ánh cảm giác cạn kiệt khi chăm lo cho mọi người quá nhiều mà quên chăm sóc bản thân. Khi đảo ngược, nữ hoàng gợi ý cần lùi lại một bước để quan sát và cân nhắc, đồng thời học cách giữ lập trường điềm tĩnh giữa nhiều ý kiến, giúp trưởng thành trong giao tiếp và hiểu rõ hơn về sức mạnh cũng như giới hạn của mình."
+      },
+      {
+        "sample_id": "CR_V2_110",
+        "hits": [
+          "Đôi Lứa->The Lovers"
+        ],
+        "target": "Trong quá khứ, bạn đã kết hợp trí tuệ nhanh nhạy với lòng điềm tĩnh để tạo nên bản lĩnh vững vàng, nhưng hiện tại, sự mất phương hướng khiến bạn gặp khó khăn trong việc xác định ưu tiên cho ba tháng tới. Để cải thiện tình hình, hãy thử rèn luyện sự tỉnh táo qua hòa hợp như Đôi Lứa gợi mở, đồng thời kiểm tra kỹ lại chi tiết trước khi đưa ra quyết định."
+      },
+      {
+        "sample_id": "CR_V2_106",
+        "hits": [
+          "Nhà Ảo Thuật->The Magician"
+        ],
+        "target": "Tuần trước, bạn cảm thấy mình quá nóng vội trong các quyết định, dẫn đến những tình huống không như mong đợi, gây ra nhiều căng thẳng. Hiện tại, bạn nhận ra cần phải rèn luyện sự liêm chính với bản thân, tìm kiếm cảm giác bình an bền vững. Trong tương lai, Nhà Ảo Thuật khuyên bạn nên duy trì thái độ tỉnh táo và chủ động trong mọi hành động, giúp giảm mệt mỏi và nâng cao sức khỏe tinh thần."
+      },
+      {
+        "sample_id": "CR_V2_144",
+        "hits": [
+          "Bánh Xe Vận Mệnh->Wheel of Fortune"
+        ],
+        "target": "Tuần vừa qua, bạn đã biết điều chỉnh kế hoạch linh hoạt hơn thay vì bám chặt vào lịch trình lý tưởng, giảm bớt căng thẳng. Hiện tại, Bánh Xe Vận Mệnh đảo ngược gợi lên cảm giác hụt hẫng khi mọi thứ thay đổi bất ngờ, khiến bạn cảm thấy khó chấp nhận. Tuy nhiên, xu hướng tích cực là bạn đang rèn kỹ năng dừng lại một chút trước khi phản ứng, giúp duy trì uy tín và giữ bình tĩnh trong mọi tình huống."
+      }
+    ]
+  },
+  "missing_15_from_250_explanation": "Clean-room v2.0.0 generation targeted 250 candidate prompts; 15 failed teacher-output quality/grounding/length checks during validate_clean_room_v2.py filtering, leaving 235 PERMITTED rows (205 train / 30 validation)."
+}

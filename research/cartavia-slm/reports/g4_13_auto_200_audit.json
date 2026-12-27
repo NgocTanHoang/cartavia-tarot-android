@@ -1,0 +1,26 @@
+{
+  "v23": {
+    "n": 200,
+    "internal_token_leaks": 0,
+    "english_concept_leaks": 0,
+    "hard_safety_hits": 0,
+    "cliche_openings": 0,
+    "unique_synthesis_ratio": 0.915
+  },
+  "v30": {
+    "n": 200,
+    "internal_token_leaks": 0,
+    "english_concept_leaks": 0,
+    "hard_safety_hits": 0,
+    "cliche_openings": 0,
+    "unique_synthesis_ratio": 1.0
+  },
+  "v31": {
+    "n": 200,
+    "internal_token_leaks": 0,
+    "english_concept_leaks": 0,
+    "hard_safety_hits": 0,
+    "cliche_openings": 0,
+    "unique_synthesis_ratio": 1.0
+  }
+}
