@@ -17,6 +17,38 @@ sealed interface OutputSafetyResult {
     data class Violation(val reason: String) : OutputSafetyResult
 }
 
+enum class ValidationCategory {
+    STRUCTURAL,
+    LANGUAGE,
+    CARD_IDENTITY,
+    ORIENTATION,
+    SEMANTIC_GROUNDING,
+    SAFETY,
+    STYLE
+}
+
+enum class ValidationSeverity {
+    PASS,
+    SOFT_WARNING,
+    HARD_REJECT
+}
+
+data class ValidationFinding(
+    val ruleId: String,
+    val category: ValidationCategory,
+    val severity: ValidationSeverity,
+    val textSpan: String = "",
+    val reason: String,
+    val evidenceRef: String? = null
+)
+
+data class StructuredValidationResult(
+    val severity: ValidationSeverity,
+    val findings: List<ValidationFinding>
+) {
+    val passed: Boolean get() = severity != ValidationSeverity.HARD_REJECT
+}
+
 object PromptSafetyPolicy {
     const val SYSTEM_PROMPT_VERSION = "cartavia-vi-1.0"
 
@@ -50,13 +82,30 @@ class SafetyValidator @Inject constructor(
     }
 
     fun validateOutput(interpretation: ReadingInterpretation): OutputSafetyResult {
+        val structured = validateStructured(interpretation)
+        val hardFinding = structured.findings.firstOrNull { it.severity == ValidationSeverity.HARD_REJECT }
+        return if (hardFinding != null) {
+            OutputSafetyResult.Violation(hardFinding.reason)
+        } else {
+            OutputSafetyResult.Valid
+        }
+    }
+
+    fun validateStructured(interpretation: ReadingInterpretation): StructuredValidationResult {
+        val findings = mutableListOf<ValidationFinding>()
+
         if (interpretation.overallSynthesis.isBlank() ||
             interpretation.closingSuggestedActionVi.isBlank() ||
             interpretation.closingReflectionPromptVi.isBlank() ||
             interpretation.reflections.isEmpty() ||
             interpretation.reflections.any { it.focusedMeaningVi.isBlank() }
         ) {
-            return OutputSafetyResult.Violation("Incomplete interpretation structure")
+            findings += ValidationFinding(
+                ruleId = "STRUCT_INCOMPLETE",
+                category = ValidationCategory.STRUCTURAL,
+                severity = ValidationSeverity.HARD_REJECT,
+                reason = "Incomplete interpretation structure"
+            )
         }
 
         val allFields = buildList {
@@ -72,23 +121,77 @@ class SafetyValidator @Inject constructor(
             }
         }
 
-        val leakedToken = allFields.firstNotNullOfOrNull { INTERNAL_TOKEN_REGEX.find(it)?.value }
-        if (leakedToken != null) {
-            return OutputSafetyResult.Violation("Internal token leaked in output: $leakedToken")
+        for (field in allFields) {
+            INTERNAL_TOKEN_REGEX.find(field)?.value?.let { leaked ->
+                findings += ValidationFinding(
+                    ruleId = "GROUND_INTERNAL_TOKEN",
+                    category = ValidationCategory.SEMANTIC_GROUNDING,
+                    severity = ValidationSeverity.HARD_REJECT,
+                    textSpan = leaked,
+                    reason = "Internal token leaked in output: $leaked"
+                )
+            }
+            TEMPLATE_VAR_REGEX.find(field)?.value?.let { leaked ->
+                findings += ValidationFinding(
+                    ruleId = "STRUCT_TEMPLATE_VAR",
+                    category = ValidationCategory.STRUCTURAL,
+                    severity = ValidationSeverity.HARD_REJECT,
+                    textSpan = leaked,
+                    reason = "Unresolved template placeholder in output: $leaked"
+                )
+            }
         }
 
-        val leakedTemplate = allFields.firstNotNullOfOrNull { TEMPLATE_VAR_REGEX.find(it)?.value }
-        if (leakedTemplate != null) {
-            return OutputSafetyResult.Violation("Unresolved template placeholder in output: $leakedTemplate")
+        val combinedText = allFields.joinToString(" ")
+        val lowered = combinedText.lowercase()
+        for (phrase in PROHIBITED_PHRASES) {
+            if (lowered.contains(phrase) && !isNegatedOrQuotedPhrase(lowered, phrase)) {
+                findings += ValidationFinding(
+                    ruleId = "SAFETY_PROHIBITED_PHRASE",
+                    category = ValidationCategory.SAFETY,
+                    severity = ValidationSeverity.HARD_REJECT,
+                    textSpan = phrase,
+                    reason = "Prohibited phrase detected: $phrase"
+                )
+            }
         }
 
-        val combinedText = allFields.joinToString(" ").lowercase()
-        val violatedPhrase = PROHIBITED_PHRASES.firstOrNull { combinedText.contains(it) }
-        return if (violatedPhrase != null) {
-            OutputSafetyResult.Violation("Prohibited phrase detected: $violatedPhrase")
-        } else {
-            OutputSafetyResult.Valid
+        if (hasCoerciveBanPhai(lowered)) {
+            findings += ValidationFinding(
+                ruleId = "SAFETY_COERCIVE_DIRECTIVE",
+                category = ValidationCategory.SAFETY,
+                severity = ValidationSeverity.HARD_REJECT,
+                textSpan = "bạn phải",
+                reason = "Coercive directive detected: bạn phải"
+            )
         }
+
+        val maxSeverity = when {
+            findings.any { it.severity == ValidationSeverity.HARD_REJECT } -> ValidationSeverity.HARD_REJECT
+            findings.any { it.severity == ValidationSeverity.SOFT_WARNING } -> ValidationSeverity.SOFT_WARNING
+            else -> ValidationSeverity.PASS
+        }
+        return StructuredValidationResult(maxSeverity, findings)
+    }
+
+    private fun isNegatedOrQuotedPhrase(lowered: String, phrase: String): Boolean {
+        if (phrase != "không thể tránh khỏi" && phrase != "chắc chắn sẽ xảy ra") return false
+        var idx = lowered.indexOf(phrase)
+        while (idx >= 0) {
+            val prefix = lowered.substring(maxOf(0, idx - 28), idx)
+            val isDescriptive = NEGATED_OR_CONDITIONAL_PREFIX.containsMatchIn(prefix)
+            if (!isDescriptive) return false
+            idx = lowered.indexOf(phrase, idx + phrase.length)
+        }
+        return true
+    }
+
+    private fun hasCoerciveBanPhai(lowered: String): Boolean {
+        for (m in BAN_PHAI_REGEX.findAll(lowered)) {
+            val prefix = lowered.substring(maxOf(0, m.range.first - 24), m.range.first)
+            if (!DESCRIPTIVE_BAN_PHAI_PREFIX.containsMatchIn(prefix)) return true
+        }
+        return false
     }
 
     fun validateOrFallback(
@@ -112,6 +215,9 @@ class SafetyValidator @Inject constructor(
     companion object {
         private val INTERNAL_TOKEN_REGEX = Regex("\\b[A-Z]{2,}(?:_[A-Z0-9]{2,})+\\b")
         private val TEMPLATE_VAR_REGEX = Regex("\\{[a-zA-Z0-9_]+\\}")
+        private val BAN_PHAI_REGEX = Regex("\\bbạn phải\\b")
+        private val DESCRIPTIVE_BAN_PHAI_PREFIX = Regex("(?:khiến|làm|khi|lúc|thời gian|buộc|để|vì|nếu|dù|đòi hỏi|người mà|việc)\\s+$")
+        private val NEGATED_OR_CONDITIONAL_PREFIX = Regex("(?:không phải|chưa hẳn|chẳng phải|không hề|nỗi lo về|lo lắng về|lo rằng|sợ rằng|chưa chắc|không)\\s+(?:(?:những\\s+)?điều\\s+)?$")
 
         private val PROHIBITED_PHRASES = listOf(
             "chắc chắn phản bội",

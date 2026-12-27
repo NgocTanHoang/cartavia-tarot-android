@@ -4,6 +4,7 @@ import com.cartavia.app.BuildConfig
 import com.cartavia.app.core.theme.AiRoutingMode
 import com.cartavia.app.core.theme.ThemePreferencesRepository
 import com.cartavia.app.data.local.slm.LocalSlmInterpreter
+import com.cartavia.app.data.local.v3.KnowledgeBaseV3Provider
 import com.cartavia.app.data.remote.BackendCardSlotPayload
 import com.cartavia.app.data.remote.BackendClientMetadata
 import com.cartavia.app.data.remote.BackendInterpretRequest
@@ -13,6 +14,9 @@ import com.cartavia.app.data.remote.GeminiReadingPayload
 import com.cartavia.app.data.remote.ModelQuotaTracker
 import com.cartavia.app.data.remote.NetworkConnectivityChecker
 import com.cartavia.app.domain.engine.enhanced.EnhancedTarotInterpreter
+import com.cartavia.app.domain.engine.v3.EnhancedTarotInterpreterV31
+import com.cartavia.app.domain.engine.v3.NarrativeComposerV31
+import com.cartavia.app.domain.engine.v3.OfflineEngineDiagnostic
 import com.cartavia.app.domain.model.CardOrientation
 import com.cartavia.app.domain.model.DrawnCard
 import com.cartavia.app.domain.model.EmotionalProbeOption
@@ -43,6 +47,16 @@ class AiProviderRouter @Inject constructor(
     private val journalRepository: JournalRepository,
     private val journalPersonalizationAnalyzer: JournalPersonalizationAnalyzer
 ) : ReadingInterpreter {
+
+    @Inject lateinit var v31Interpreter: EnhancedTarotInterpreterV31
+    @Inject lateinit var kbV3Provider: KnowledgeBaseV3Provider
+
+    /** Debug-only rollout toggle (false in release until V3.1 acceptance gates pass). */
+    @Volatile var preferV31InDebug: Boolean = false
+
+    /** Debug-only diagnostic snapshot; NEVER stores raw user questions or journal text. */
+    @Volatile var lastDiagnostic: OfflineEngineDiagnostic? = null
+        private set
 
     override fun supportsAsyncCloudGeneration(): Boolean = true
 
@@ -113,7 +127,47 @@ class AiProviderRouter @Inject constructor(
             null
         }
 
-        val enhancedOffline = runCatching {
+        val tStartNs = System.nanoTime()
+        var selectedComposer = "NarrativeComposerV2.3"
+        var fallbackReason: String? = null
+
+        val v31Candidate = if (
+            isDebugBuild &&
+            preferV31InDebug &&
+            ::v31Interpreter.isInitialized &&
+            ::kbV3Provider.isInitialized
+        ) {
+            val kbV3 = kbV3Provider.getOrLoad()
+            if (kbV3 != null) {
+                runCatching {
+                    val res = v31Interpreter.interpretV31(
+                        spread = spread,
+                        drawnCards = drawnCards,
+                        focus = focus,
+                        scenarioId = scenario?.id,
+                        scenarioLabelVi = scenario?.labelVi,
+                        emotionalProbe = emotionalProbe,
+                        userQuestionVi = userQuestionVi,
+                        kbV3 = kbV3,
+                        legacyKbForFallback = knowledgeBase,
+                        sessionSeed = sessionSeed ?: 0L
+                    ).interpretation.copy(engineSourceLabel = BADGE_OFFLINE_RULES)
+                    selectedComposer = NarrativeComposerV31.INTERPRETER_VERSION_V31
+                    res
+                }.getOrElse { t ->
+                    if (t is CancellationException) throw t
+                    fallbackReason = "v31_error:${t.javaClass.simpleName}"
+                    null
+                }
+            } else {
+                fallbackReason = "kb_v3_load_failed:${kbV3Provider.lastLoadError ?: "null"}"
+                null
+            }
+        } else {
+            null
+        }
+
+        val enhancedOffline = (v31Candidate ?: runCatching {
             enhancedInterpreter.interpretEnhanced(
                 spread = spread,
                 drawnCards = drawnCards,
@@ -127,9 +181,24 @@ class AiProviderRouter @Inject constructor(
             ).copy(engineSourceLabel = BADGE_OFFLINE_RULES)
         }.getOrElse { t ->
             if (t is CancellationException) throw t
+            selectedComposer = "RuleBasedTarotInterpreter"
+            fallbackReason = "enhanced_error:${t.javaClass.simpleName}"
             basicFallback
-        }.let { candidate ->
-            safetyValidator.validateOrFallback(candidate, basicFallback)
+        }).let { candidate ->
+            val safe = safetyValidator.validateOrFallback(candidate, basicFallback)
+            if (safe !== candidate) fallbackReason = "output_safety_fallback"
+            safe
+        }
+
+        if (isDebugBuild) {
+            lastDiagnostic = OfflineEngineDiagnostic(
+                engineVersion = enhancedOffline.interpreterVersion,
+                knowledgeBaseVersion = enhancedOffline.knowledgeBaseVersion,
+                providerSource = enhancedOffline.engineSourceLabel,
+                selectedComposer = selectedComposer,
+                fallbackReason = fallbackReason,
+                interpretationLatencyMs = (System.nanoTime() - tStartNs) / 1_000_000L
+            )
         }
 
         val routingMode = runCatching { themePreferencesRepository.aiRoutingMode.first() }

@@ -163,6 +163,7 @@ def build_v3_dataset():
     p_rels = json.loads((PILOT_DIR / "relationships.json").read_text(encoding="utf-8"))["relationships"]
     concepts_out = json.loads((PILOT_DIR / "concepts.json").read_text(encoding="utf-8"))["concepts"]
     valid_concepts = {c["id"] for c in concepts_out}
+    concept_labels_vi = {c["id"]: c["label_vi"] for c in concepts_out}
     scenarios_out = json.loads((PILOT_DIR / "scenarios.json").read_text(encoding="utf-8"))["scenarios"]
     spreads_out = json.loads((PILOT_DIR / "spreads.json").read_text(encoding="utf-8"))["spreads"]
 
@@ -237,7 +238,7 @@ def build_v3_dataset():
                 "symbol_id": sid,
                 "card_id": cid,
                 "visual_description": cleaned_sym or f"Biểu tượng đặc trưng gắn với lá {name_en}.",
-                "symbolic_meaning": f"Khía cạnh biểu tượng của {name_en} gợi mở góc nhìn về {', '.join(x.lower().replace('_', ' ') for x in up_concepts[:2])}.",
+                "symbolic_meaning": f"Hình ảnh biểu tượng của {name_en} gợi nhắc đến {', '.join(concept_labels_vi.get(x, x.lower().replace('_', ' ')) for x in up_concepts[:2])}.",
                 "applicable_concepts": up_concepts[:2],
                 "source_reference": src_ref,
                 "artwork_version": art_ver,
