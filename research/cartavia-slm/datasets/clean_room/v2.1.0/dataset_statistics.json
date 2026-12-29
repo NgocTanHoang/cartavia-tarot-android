@@ -1,0 +1,173 @@
+{
+  "total": 800,
+  "train": 720,
+  "val": 80,
+  "unique_cards_in_train": 78,
+  "unique_card_orientation_pairs_in_train": 156,
+  "validation_error_count": 1,
+  "validation_errors_sample": [
+    [
+      "CR21_0403",
+      "VI_CARD_NAME"
+    ]
+  ],
+  "prompt_overlap_across_splits": 0,
+  "normalized_target_overlap_across_splits": 0,
+  "sealed_files_checked": [
+    "research\\cartavia-slm\\datasets\\evaluation\\r2_4_eval_prompts_and_v23.jsonl",
+    "research\\cartavia-slm\\datasets\\evaluation\\r3_5_independent_holdout_60.jsonl"
+  ],
+  "sealed_prompt_overlap": 0,
+  "sealed_target_overlap": 0,
+  "near_duplicate_target_pairs_jaccard_085": 0,
+  "near_duplicate_sample": [],
+  "split_counterfactual_pairs": 0,
+  "buckets": {
+    "ORIENTATION_COUNTERFACTUAL": 80,
+    "DIFFICULT": 80,
+    "ONE_CARD": 140,
+    "DAILY_DRAW": 100,
+    "PAST_PRESENT_FUTURE": 150,
+    "SITUATION_CHALLENGE_ADVICE": 150,
+    "MIND_BODY_SPIRIT": 100
+  },
+  "focus": {
+    "GENERAL": 200,
+    "LOVE": 151,
+    "CAREER": 142,
+    "FAMILY": 154,
+    "PERSONAL_GROWTH": 153
+  },
+  "spread_code": {
+    "ONE": 199,
+    "MBS": 135,
+    "PPF": 195,
+    "SCA": 171,
+    "DAILY": 100
+  },
+  "question_tone": {
+    "NEGATED": 66,
+    "DIRECT": 481,
+    "AMBIGUOUS": 99,
+    "HYPOTHETICAL": 62,
+    "MISSING_CONTEXT": 92
+  },
+  "emotion": {
+    "CALM": 42,
+    "CURIOUS": 154,
+    "HOPEFUL": 43,
+    "TIRED": 165,
+    "ANXIOUS": 52,
+    "UNCERTAIN": 160,
+    "OVERWHELMED": 49,
+    "BALANCED": 135
+  },
+  "orientation_counts": {
+    "U": 875,
+    "R": 927
+  },
+  "top_12_openings_4words": [
+    [
+      "Bạn đang cảm thấy",
+      20
+    ],
+    [
+      "Bây giờ là lúc",
+      15
+    ],
+    [
+      "Trong gia đình, góc",
+      14
+    ],
+    [
+      "Trong mối quan hệ",
+      14
+    ],
+    [
+      "Với bản thân, góc",
+      13
+    ],
+    [
+      "Ở phương diện công",
+      11
+    ],
+    [
+      "Ở góc độ nội",
+      9
+    ],
+    [
+      "Bắt đầu từ sự",
+      8
+    ],
+    [
+      "Trong công việc, bạn",
+      8
+    ],
+    [
+      "Hiện tại, bạn đang",
+      7
+    ],
+    [
+      "Trong gia đình, chúng",
+      6
+    ],
+    [
+      "Bàn về mối quan",
+      6
+    ]
+  ],
+  "max_opening_share": 0.025,
+  "top_12_closings_4words": [
+    [
+      "cách nhẹ nhàng hơn",
+      6
+    ],
+    [
+      "quen nhẹ nhàng hơn",
+      6
+    ],
+    [
+      "một cách hiệu quả",
+      6
+    ],
+    [
+      "từng bước thực tế",
+      6
+    ],
+    [
+      "trước khi tiếp tục",
+      5
+    ],
+    [
+      "tiếp tục hành trình",
+      4
+    ],
+    [
+      "trong mối quan hệ",
+      4
+    ],
+    [
+      "tiến lên phía trước",
+      4
+    ],
+    [
+      "trộn sang hồi phục",
+      4
+    ],
+    [
+      "quan hệ gia đình",
+      3
+    ],
+    [
+      "làm việc hiện tại",
+      3
+    ],
+    [
+      "phát triển nội tâm",
+      3
+    ]
+  ],
+  "max_closing_share": 0.0075,
+  "mean_teacher_tokens": 83.02,
+  "mean_p2_chars": 576.3
+}
