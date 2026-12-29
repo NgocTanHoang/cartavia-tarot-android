@@ -27,4 +27,46 @@ data class JournalEntryEntity(
     val overallSynthesisVi: String,
     val personalNoteVi: String = "",
     val interpretationSourceLabel: String = "Chế độ Offline"
-)
+) {
+    val displaySourceLabel: String
+        get() = parseDisplayLabel(interpretationSourceLabel)
+
+    val recordedEngineVersion: String?
+        get() = parseEngineVersion(interpretationSourceLabel)
+
+    val recordedKnowledgeBaseVersion: String?
+        get() = parseKnowledgeBaseVersion(interpretationSourceLabel)
+
+    companion object {
+        private const val META_SEP = "||"
+
+        /**
+         * Preserves actual engine & KB versions inside the existing column
+         * without requiring a Room schema migration.
+         */
+        fun encodeSourceMetadata(
+            displayLabel: String,
+            engineVersion: String?,
+            knowledgeBaseVersion: String?
+        ): String {
+            val base = displayLabel.substringBefore(META_SEP).trim()
+            if (engineVersion.isNullOrBlank() && knowledgeBaseVersion.isNullOrBlank()) {
+                return base
+            }
+            return listOf(
+                base,
+                engineVersion.orEmpty().trim(),
+                knowledgeBaseVersion.orEmpty().trim()
+            ).joinToString(META_SEP)
+        }
+
+        fun parseDisplayLabel(raw: String): String =
+            raw.substringBefore(META_SEP).trim().ifEmpty { "Bản chuẩn Offline" }
+
+        fun parseEngineVersion(raw: String): String? =
+            raw.split(META_SEP).getOrNull(1)?.trim()?.takeIf { it.isNotEmpty() }
+
+        fun parseKnowledgeBaseVersion(raw: String): String? =
+            raw.split(META_SEP).getOrNull(2)?.trim()?.takeIf { it.isNotEmpty() }
+    }
+}

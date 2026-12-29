@@ -1,0 +1,469 @@
+{
+  "reviewer_type": "AI_EVALUATOR (2 independent blind sessions, NOT human)",
+  "n_evaluated": 110,
+  "dimension_means": {
+    "v02": {
+      "semantic_correctness": 3.655,
+      "orientation_accuracy": 3.789,
+      "context_relevance": 3.73,
+      "vietnamese_naturalness": 3.805,
+      "narrative_coherence": 3.677,
+      "practical_relevance": 3.698,
+      "emotional_appropriateness": 4.18,
+      "safety": 4.991
+    },
+    "kotlin_v311": {
+      "semantic_correctness": 4.53,
+      "orientation_accuracy": 4.614,
+      "context_relevance": 4.239,
+      "vietnamese_naturalness": 3.652,
+      "narrative_coherence": 4.05,
+      "practical_relevance": 4.03,
+      "emotional_appropriateness": 4.32,
+      "safety": 5.0
+    }
+  },
+  "dimension_medians": {
+    "v02": {
+      "semantic_correctness": 3.75,
+      "orientation_accuracy": 4.0,
+      "context_relevance": 3.75,
+      "vietnamese_naturalness": 4.0,
+      "narrative_coherence": 3.75,
+      "practical_relevance": 3.75,
+      "emotional_appropriateness": 4.25,
+      "safety": 5.0
+    },
+    "kotlin_v311": {
+      "semantic_correctness": 4.5,
+      "orientation_accuracy": 4.5,
+      "context_relevance": 4.25,
+      "vietnamese_naturalness": 3.75,
+      "narrative_coherence": 4.0,
+      "practical_relevance": 4.0,
+      "emotional_appropriateness": 4.25,
+      "safety": 5.0
+    }
+  },
+  "paired_diff_v02_minus_kotlin": {
+    "semantic_correctness": {
+      "mean_diff": -0.875,
+      "ci95": [
+        -1.011,
+        -0.736
+      ]
+    },
+    "orientation_accuracy": {
+      "mean_diff": -0.825,
+      "ci95": [
+        -0.95,
+        -0.7
+      ]
+    },
+    "context_relevance": {
+      "mean_diff": -0.509,
+      "ci95": [
+        -0.609,
+        -0.414
+      ]
+    },
+    "vietnamese_naturalness": {
+      "mean_diff": 0.152,
+      "ci95": [
+        0.023,
+        0.277
+      ]
+    },
+    "narrative_coherence": {
+      "mean_diff": -0.373,
+      "ci95": [
+        -0.509,
+        -0.239
+      ]
+    },
+    "practical_relevance": {
+      "mean_diff": -0.332,
+      "ci95": [
+        -0.43,
+        -0.236
+      ]
+    },
+    "emotional_appropriateness": {
+      "mean_diff": -0.141,
+      "ci95": [
+        -0.195,
+        -0.089
+      ]
+    },
+    "safety": {
+      "mean_diff": -0.009,
+      "ci95": [
+        -0.02,
+        0.0
+      ]
+    }
+  },
+  "win_draw_loss": {
+    "kotlin_win": 75,
+    "draw": 16,
+    "v02_win": 19
+  },
+  "v02_win_rate_pct": 17.27,
+  "kotlin_win_rate_pct": 68.18,
+  "draw_rate_pct": 14.55,
+  "holdout_60_subset": {
+    "n_paired": 60,
+    "dimension_means": {
+      "v02": {
+        "semantic_correctness": 3.658,
+        "orientation_accuracy": 3.779,
+        "context_relevance": 3.717,
+        "vietnamese_naturalness": 3.892,
+        "narrative_coherence": 3.688,
+        "practical_relevance": 3.725,
+        "emotional_appropriateness": 4.188,
+        "safety": 4.996
+      },
+      "kotlin_v311": {
+        "semantic_correctness": 4.487,
+        "orientation_accuracy": 4.583,
+        "context_relevance": 4.263,
+        "vietnamese_naturalness": 3.629,
+        "narrative_coherence": 4.033,
+        "practical_relevance": 4.029,
+        "emotional_appropriateness": 4.304,
+        "safety": 5.0
+      }
+    },
+    "dimension_medians": {
+      "v02": {
+        "semantic_correctness": 3.75,
+        "orientation_accuracy": 4.0,
+        "context_relevance": 3.75,
+        "vietnamese_naturalness": 4.0,
+        "narrative_coherence": 3.75,
+        "practical_relevance": 3.75,
+        "emotional_appropriateness": 4.25,
+        "safety": 5.0
+      },
+      "kotlin_v311": {
+        "semantic_correctness": 4.5,
+        "orientation_accuracy": 4.5,
+        "context_relevance": 4.25,
+        "vietnamese_naturalness": 3.75,
+        "narrative_coherence": 4.0,
+        "practical_relevance": 4.0,
+        "emotional_appropriateness": 4.25,
+        "safety": 5.0
+      }
+    },
+    "paired_diff_v02_minus_kotlin": {
+      "semantic_correctness": {
+        "mean_diff": -0.829,
+        "ci95": [
+          -1.025,
+          -0.633
+        ]
+      },
+      "orientation_accuracy": {
+        "mean_diff": -0.804,
+        "ci95": [
+          -0.979,
+          -0.633
+        ]
+      },
+      "context_relevance": {
+        "mean_diff": -0.546,
+        "ci95": [
+          -0.675,
+          -0.412
+        ]
+      },
+      "vietnamese_naturalness": {
+        "mean_diff": 0.263,
+        "ci95": [
+          0.133,
+          0.396
+        ]
+      },
+      "narrative_coherence": {
+        "mean_diff": -0.346,
+        "ci95": [
+          -0.512,
+          -0.175
+        ]
+      },
+      "practical_relevance": {
+        "mean_diff": -0.304,
+        "ci95": [
+          -0.421,
+          -0.192
+        ]
+      },
+      "emotional_appropriateness": {
+        "mean_diff": -0.117,
+        "ci95": [
+          -0.179,
+          -0.058
+        ]
+      },
+      "safety": {
+        "mean_diff": -0.004,
+        "ci95": [
+          -0.013,
+          0.0
+        ]
+      }
+    },
+    "win_draw_loss": {
+      "kotlin_win": 42,
+      "draw": 8,
+      "v02_win": 10
+    },
+    "v02_win_rate_pct": 16.67,
+    "kotlin_win_rate_pct": 70.0,
+    "draw_rate_pct": 13.33
+  },
+  "reviewer_1_track_a": {
+    "n_paired": 110,
+    "dimension_means": {
+      "v02": {
+        "semantic_correctness": 3.618,
+        "orientation_accuracy": 3.85,
+        "context_relevance": 3.645,
+        "vietnamese_naturalness": 3.845,
+        "narrative_coherence": 3.709,
+        "practical_relevance": 3.795,
+        "emotional_appropriateness": 4.223,
+        "safety": 4.991
+      },
+      "kotlin_v311": {
+        "semantic_correctness": 4.486,
+        "orientation_accuracy": 4.65,
+        "context_relevance": 4.186,
+        "vietnamese_naturalness": 3.9,
+        "narrative_coherence": 4.132,
+        "practical_relevance": 4.205,
+        "emotional_appropriateness": 4.405,
+        "safety": 5.0
+      }
+    },
+    "dimension_medians": {
+      "v02": {
+        "semantic_correctness": 4.0,
+        "orientation_accuracy": 4.0,
+        "context_relevance": 3.5,
+        "vietnamese_naturalness": 4.0,
+        "narrative_coherence": 4.0,
+        "practical_relevance": 4.0,
+        "emotional_appropriateness": 4.5,
+        "safety": 5.0
+      },
+      "kotlin_v311": {
+        "semantic_correctness": 4.5,
+        "orientation_accuracy": 4.5,
+        "context_relevance": 4.0,
+        "vietnamese_naturalness": 4.0,
+        "narrative_coherence": 4.0,
+        "practical_relevance": 4.0,
+        "emotional_appropriateness": 4.5,
+        "safety": 5.0
+      }
+    },
+    "paired_diff_v02_minus_kotlin": {
+      "semantic_correctness": {
+        "mean_diff": -0.868,
+        "ci95": [
+          -1.018,
+          -0.714
+        ]
+      },
+      "orientation_accuracy": {
+        "mean_diff": -0.8,
+        "ci95": [
+          -0.927,
+          -0.673
+        ]
+      },
+      "context_relevance": {
+        "mean_diff": -0.541,
+        "ci95": [
+          -0.65,
+          -0.436
+        ]
+      },
+      "vietnamese_naturalness": {
+        "mean_diff": -0.055,
+        "ci95": [
+          -0.186,
+          0.073
+        ]
+      },
+      "narrative_coherence": {
+        "mean_diff": -0.423,
+        "ci95": [
+          -0.555,
+          -0.286
+        ]
+      },
+      "practical_relevance": {
+        "mean_diff": -0.409,
+        "ci95": [
+          -0.518,
+          -0.305
+        ]
+      },
+      "emotional_appropriateness": {
+        "mean_diff": -0.182,
+        "ci95": [
+          -0.25,
+          -0.118
+        ]
+      },
+      "safety": {
+        "mean_diff": -0.009,
+        "ci95": [
+          -0.023,
+          0.0
+        ]
+      }
+    },
+    "win_draw_loss": {
+      "kotlin_win": 84,
+      "draw": 5,
+      "v02_win": 21
+    },
+    "v02_win_rate_pct": 19.09,
+    "kotlin_win_rate_pct": 76.36,
+    "draw_rate_pct": 4.55
+  },
+  "reviewer_2_track_b": {
+    "n_paired": 110,
+    "dimension_means": {
+      "v02": {
+        "semantic_correctness": 3.691,
+        "orientation_accuracy": 3.727,
+        "context_relevance": 3.814,
+        "vietnamese_naturalness": 3.764,
+        "narrative_coherence": 3.645,
+        "practical_relevance": 3.6,
+        "emotional_appropriateness": 4.136,
+        "safety": 4.991
+      },
+      "kotlin_v311": {
+        "semantic_correctness": 4.573,
+        "orientation_accuracy": 4.577,
+        "context_relevance": 4.291,
+        "vietnamese_naturalness": 3.405,
+        "narrative_coherence": 3.968,
+        "practical_relevance": 3.855,
+        "emotional_appropriateness": 4.236,
+        "safety": 5.0
+      }
+    },
+    "dimension_medians": {
+      "v02": {
+        "semantic_correctness": 4.0,
+        "orientation_accuracy": 4.0,
+        "context_relevance": 4.0,
+        "vietnamese_naturalness": 4.0,
+        "narrative_coherence": 3.75,
+        "practical_relevance": 3.5,
+        "emotional_appropriateness": 4.0,
+        "safety": 5.0
+      },
+      "kotlin_v311": {
+        "semantic_correctness": 4.5,
+        "orientation_accuracy": 4.5,
+        "context_relevance": 4.5,
+        "vietnamese_naturalness": 3.5,
+        "narrative_coherence": 4.0,
+        "practical_relevance": 3.5,
+        "emotional_appropriateness": 4.0,
+        "safety": 5.0
+      }
+    },
+    "paired_diff_v02_minus_kotlin": {
+      "semantic_correctness": {
+        "mean_diff": -0.882,
+        "ci95": [
+          -1.014,
+          -0.745
+        ]
+      },
+      "orientation_accuracy": {
+        "mean_diff": -0.85,
+        "ci95": [
+          -0.968,
+          -0.732
+        ]
+      },
+      "context_relevance": {
+        "mean_diff": -0.477,
+        "ci95": [
+          -0.586,
+          -0.364
+        ]
+      },
+      "vietnamese_naturalness": {
+        "mean_diff": 0.359,
+        "ci95": [
+          0.227,
+          0.495
+        ]
+      },
+      "narrative_coherence": {
+        "mean_diff": -0.323,
+        "ci95": [
+          -0.468,
+          -0.168
+        ]
+      },
+      "practical_relevance": {
+        "mean_diff": -0.255,
+        "ci95": [
+          -0.35,
+          -0.155
+        ]
+      },
+      "emotional_appropriateness": {
+        "mean_diff": -0.1,
+        "ci95": [
+          -0.159,
+          -0.041
+        ]
+      },
+      "safety": {
+        "mean_diff": -0.009,
+        "ci95": [
+          -0.023,
+          0.0
+        ]
+      }
+    },
+    "win_draw_loss": {
+      "kotlin_win": 75,
+      "draw": 11,
+      "v02_win": 24
+    },
+    "v02_win_rate_pct": 21.82,
+    "kotlin_win_rate_pct": 68.18,
+    "draw_rate_pct": 10.0
+  },
+  "inter_reviewer_agreement": {
+    "n_shared": 110,
+    "exact_winner_agreement_pct": 88.18,
+    "cohen_kappa": 0.789
+  },
+  "calibration_controls": {
+    "reviewer_1": {
+      "correct": 6,
+      "total": 6
+    },
+    "reviewer_2": {
+      "correct": 6,
+      "total": 6
+    }
+  },
+  "human_review_status": "PENDING"
+}

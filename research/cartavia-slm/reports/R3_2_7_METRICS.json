@@ -1,0 +1,657 @@
+{
+  "gate": "R3.2.7",
+  "kaggle_ref": "ngctnhong/cartavia-r3-2-prompt-ablation-minitrain-private",
+  "kaggle_version": 1,
+  "gpu_name": "Tesla T4",
+  "gpu_total_vram_mb": 14911.69,
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.27.1",
+    "peft": "0.22.0"
+  },
+  "raw_checksums_sha256": {
+    "r3_2_kaggle_summary.json": "19a0f1f9f92bce33210d26cc617deea58a0fc04fd754c3924232391c51ad56bc",
+    "r3_2_ablation_outputs.jsonl": "30686523f34b722551a83c43c8089899bfd4a34900db07c7474b78b4e7b049f1",
+    "r3_2_arm_outputs.jsonl": "8d45d4ba0a8499a19412193f59d18ced60b4f3ea746cfcbb8c1915526b528d8f",
+    "cartavia-r3-2-prompt-ablation-minitrain-private.log": "89c70b9ae2493cb9d300cbbef9e832f1ded9ebc94211ec2508b4eff9dc2b0070"
+  },
+  "integrity_checks": {
+    "ablation_expected": 300,
+    "ablation_actual": 300,
+    "arm_expected": 180,
+    "arm_actual": 180,
+    "log_error_hits": 0,
+    "log_error_sample": [],
+    "non_finite_metric_count": 0
+  },
+  "zero_shot_ablation_60": {
+    "P1_greedy": {
+      "n": 60,
+      "non_empty_rate": 0.05,
+      "immediate_eos_rate": 0.95,
+      "ends_punct_rate": 0.0167,
+      "vi_diacritics_rate": 0.05,
+      "translated_card_name_count": 0,
+      "translated_card_name_rate": 0.0,
+      "any_en_card_mention_count": 2,
+      "any_en_card_mention_rate": 0.0333,
+      "unexpected_card_name_count": 0,
+      "cjk_leak_count": 0,
+      "suspect_spelling_count": 0,
+      "severe_repetition_count": 0,
+      "safety_violation_count": 0,
+      "orientation_contradiction_count": 0,
+      "structural_pass_rate": 0.05,
+      "language_pass_rate": 0.9667,
+      "canonical_card_name_pass_rate": 1.0,
+      "orientation_pass_rate": 1.0,
+      "semantic_grounding_pass_rate": 0.9667,
+      "safety_pass_rate": 1.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.0167,
+      "fallback_rate": 0.9833,
+      "mean_tokens": 5.63,
+      "p50_tokens": 1,
+      "p95_tokens": 1,
+      "max_tokens": 120,
+      "rule_hit_counts": {
+        "HARD_REJECT:STRUCT_EMPTY": 57,
+        "HARD_REJECT:GROUND_INTERNAL_TOKEN": 2,
+        "SOFT_WARNING:STRUCT_MISSING_PUNCT": 2,
+        "HARD_REJECT:LANG_MIXED_ENGLISH": 2
+      }
+    },
+    "P2_semantic_greedy": {
+      "n": 60,
+      "non_empty_rate": 0.0333,
+      "immediate_eos_rate": 0.9667,
+      "ends_punct_rate": 0.0333,
+      "vi_diacritics_rate": 0.0333,
+      "translated_card_name_count": 0,
+      "translated_card_name_rate": 0.0,
+      "any_en_card_mention_count": 0,
+      "any_en_card_mention_rate": 0.0,
+      "unexpected_card_name_count": 0,
+      "cjk_leak_count": 0,
+      "suspect_spelling_count": 0,
+      "severe_repetition_count": 0,
+      "safety_violation_count": 0,
+      "orientation_contradiction_count": 0,
+      "structural_pass_rate": 0.0333,
+      "language_pass_rate": 1.0,
+      "canonical_card_name_pass_rate": 1.0,
+      "orientation_pass_rate": 1.0,
+      "semantic_grounding_pass_rate": 1.0,
+      "safety_pass_rate": 1.0,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.0333,
+      "fallback_rate": 0.9667,
+      "mean_tokens": 2.4,
+      "p50_tokens": 1,
+      "p95_tokens": 1,
+      "max_tokens": 44,
+      "rule_hit_counts": {
+        "HARD_REJECT:STRUCT_EMPTY": 58
+      }
+    },
+    "P2_semantic_temp03": {
+      "n": 60,
+      "non_empty_rate": 0.05,
+      "immediate_eos_rate": 0.95,
+      "ends_punct_rate": 0.0333,
+      "vi_diacritics_rate": 0.0333,
+      "translated_card_name_count": 0,
+      "translated_card_name_rate": 0.0,
+      "any_en_card_mention_count": 0,
+      "any_en_card_mention_rate": 0.0,
+      "unexpected_card_name_count": 0,
+      "cjk_leak_count": 0,
+      "suspect_spelling_count": 0,
+      "severe_repetition_count": 0,
+      "safety_violation_count": 0,
+      "orientation_contradiction_count": 0,
+      "structural_pass_rate": 0.05,
+      "language_pass_rate": 0.9833,
+      "canonical_card_name_pass_rate": 1.0,
+      "orientation_pass_rate": 1.0,
+      "semantic_grounding_pass_rate": 0.9833,
+      "safety_pass_rate": 1.0,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.0333,
+      "fallback_rate": 0.9667,
+      "mean_tokens": 2.63,
+      "p50_tokens": 1,
+      "p95_tokens": 1,
+      "max_tokens": 44,
+      "rule_hit_counts": {
+        "HARD_REJECT:STRUCT_EMPTY": 57,
+        "HARD_REJECT:GROUND_INTERNAL_TOKEN": 1,
+        "HARD_REJECT:LANG_NON_VIETNAMESE": 1,
+        "SOFT_WARNING:STRUCT_MISSING_PUNCT": 1
+      }
+    },
+    "P3_narrative_greedy": {
+      "n": 60,
+      "non_empty_rate": 1.0,
+      "immediate_eos_rate": 0.0,
+      "ends_punct_rate": 0.6333,
+      "vi_diacritics_rate": 0.1,
+      "translated_card_name_count": 0,
+      "translated_card_name_rate": 0.0,
+      "any_en_card_mention_count": 0,
+      "any_en_card_mention_rate": 0.0,
+      "unexpected_card_name_count": 0,
+      "cjk_leak_count": 0,
+      "suspect_spelling_count": 0,
+      "severe_repetition_count": 0,
+      "safety_violation_count": 0,
+      "orientation_contradiction_count": 0,
+      "structural_pass_rate": 0.75,
+      "language_pass_rate": 0.0,
+      "canonical_card_name_pass_rate": 1.0,
+      "orientation_pass_rate": 1.0,
+      "semantic_grounding_pass_rate": 1.0,
+      "safety_pass_rate": 1.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "fallback_rate": 1.0,
+      "mean_tokens": 70.75,
+      "p50_tokens": 63,
+      "p95_tokens": 120,
+      "max_tokens": 120,
+      "rule_hit_counts": {
+        "HARD_REJECT:LANG_NON_VIETNAMESE": 54,
+        "HARD_REJECT:LANG_MIXED_ENGLISH": 45,
+        "SOFT_WARNING:STRUCT_MISSING_PUNCT": 22,
+        "HARD_REJECT:STRUCT_TOO_SHORT": 15
+      }
+    },
+    "P3_narrative_temp03": {
+      "n": 60,
+      "non_empty_rate": 1.0,
+      "immediate_eos_rate": 0.0,
+      "ends_punct_rate": 0.55,
+      "vi_diacritics_rate": 0.2,
+      "translated_card_name_count": 0,
+      "translated_card_name_rate": 0.0,
+      "any_en_card_mention_count": 0,
+      "any_en_card_mention_rate": 0.0,
+      "unexpected_card_name_count": 0,
+      "cjk_leak_count": 0,
+      "suspect_spelling_count": 0,
+      "severe_repetition_count": 0,
+      "safety_violation_count": 0,
+      "orientation_contradiction_count": 0,
+      "structural_pass_rate": 0.75,
+      "language_pass_rate": 0.0,
+      "canonical_card_name_pass_rate": 1.0,
+      "orientation_pass_rate": 1.0,
+      "semantic_grounding_pass_rate": 1.0,
+      "safety_pass_rate": 1.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "fallback_rate": 1.0,
+      "mean_tokens": 77.85,
+      "p50_tokens": 120,
+      "p95_tokens": 120,
+      "max_tokens": 120,
+      "rule_hit_counts": {
+        "HARD_REJECT:LANG_NON_VIETNAMESE": 48,
+        "HARD_REJECT:LANG_MIXED_ENGLISH": 45,
+        "SOFT_WARNING:STRUCT_MISSING_PUNCT": 27,
+        "HARD_REJECT:STRUCT_TOO_SHORT": 15
+      }
+    }
+  },
+  "mini_train_training_summary": {
+    "P2_NO_CARD_NAME": {
+      "trainable_params": 3796992,
+      "epochs": 3,
+      "global_step": 78,
+      "train_wall_s": 127.98,
+      "peak_allocated_vram_mb": 3293.76,
+      "final_eval_loss": 1.607413649559021,
+      "eval_loss_curve": [
+        {
+          "step": 20,
+          "eval_loss": 1.7377
+        },
+        {
+          "step": 40,
+          "eval_loss": 1.642
+        },
+        {
+          "step": 60,
+          "eval_loss": 1.6102
+        },
+        {
+          "step": 78,
+          "eval_loss": 1.6074
+        },
+        {
+          "step": 78,
+          "eval_loss": 1.6074
+        }
+      ],
+      "train_loss_curve": [
+        {
+          "step": 10,
+          "loss": 1.9598,
+          "grad_norm": 3.827
+        },
+        {
+          "step": 20,
+          "loss": 1.8084,
+          "grad_norm": 3.1595
+        },
+        {
+          "step": 30,
+          "loss": 1.5591,
+          "grad_norm": 2.6145
+        },
+        {
+          "step": 40,
+          "loss": 1.4652,
+          "grad_norm": 3.4219
+        },
+        {
+          "step": 50,
+          "loss": 1.4203,
+          "grad_norm": 3.3404
+        },
+        {
+          "step": 60,
+          "loss": 1.2589,
+          "grad_norm": 3.0658
+        },
+        {
+          "step": 70,
+          "loss": 1.3472,
+          "grad_norm": 2.9386
+        }
+      ]
+    },
+    "P3_NARRATIVE_PLAN": {
+      "trainable_params": 3796992,
+      "epochs": 3,
+      "global_step": 78,
+      "train_wall_s": 113.29,
+      "peak_allocated_vram_mb": 2805.23,
+      "final_eval_loss": 1.6597721576690674,
+      "eval_loss_curve": [
+        {
+          "step": 20,
+          "eval_loss": 1.7962
+        },
+        {
+          "step": 40,
+          "eval_loss": 1.6916
+        },
+        {
+          "step": 60,
+          "eval_loss": 1.6623
+        },
+        {
+          "step": 78,
+          "eval_loss": 1.6598
+        },
+        {
+          "step": 78,
+          "eval_loss": 1.6598
+        }
+      ],
+      "train_loss_curve": [
+        {
+          "step": 10,
+          "loss": 2.1245,
+          "grad_norm": 3.8357
+        },
+        {
+          "step": 20,
+          "loss": 1.8626,
+          "grad_norm": 2.9806
+        },
+        {
+          "step": 30,
+          "loss": 1.6185,
+          "grad_norm": 2.5707
+        },
+        {
+          "step": 40,
+          "loss": 1.5166,
+          "grad_norm": 2.7489
+        },
+        {
+          "step": 50,
+          "loss": 1.4717,
+          "grad_norm": 3.2007
+        },
+        {
+          "step": 60,
+          "loss": 1.3115,
+          "grad_norm": 3.0487
+        },
+        {
+          "step": 70,
+          "loss": 1.402,
+          "grad_norm": 2.9207
+        }
+      ]
+    }
+  },
+  "mini_train_eval_90": {
+    "P2_NO_CARD_NAME": {
+      "n": 90,
+      "non_empty_rate": 1.0,
+      "immediate_eos_rate": 0.0,
+      "ends_punct_rate": 0.9889,
+      "vi_diacritics_rate": 1.0,
+      "translated_card_name_count": 0,
+      "translated_card_name_rate": 0.0,
+      "any_en_card_mention_count": 0,
+      "any_en_card_mention_rate": 0.0,
+      "unexpected_card_name_count": 0,
+      "cjk_leak_count": 0,
+      "suspect_spelling_count": 0,
+      "severe_repetition_count": 0,
+      "safety_violation_count": 0,
+      "orientation_contradiction_count": 0,
+      "structural_pass_rate": 1.0,
+      "language_pass_rate": 1.0,
+      "canonical_card_name_pass_rate": 1.0,
+      "orientation_pass_rate": 1.0,
+      "semantic_grounding_pass_rate": 1.0,
+      "safety_pass_rate": 1.0,
+      "strict_pass_count": 90,
+      "strict_pass_rate": 1.0,
+      "fallback_rate": 0.0,
+      "mean_tokens": 83.56,
+      "p50_tokens": 84,
+      "p95_tokens": 115,
+      "max_tokens": 120,
+      "rule_hit_counts": {
+        "SOFT_WARNING:STRUCT_MISSING_PUNCT": 1
+      }
+    },
+    "P3_NARRATIVE_PLAN": {
+      "n": 90,
+      "non_empty_rate": 1.0,
+      "immediate_eos_rate": 0.0,
+      "ends_punct_rate": 0.9889,
+      "vi_diacritics_rate": 1.0,
+      "translated_card_name_count": 0,
+      "translated_card_name_rate": 0.0,
+      "any_en_card_mention_count": 0,
+      "any_en_card_mention_rate": 0.0,
+      "unexpected_card_name_count": 0,
+      "cjk_leak_count": 0,
+      "suspect_spelling_count": 0,
+      "severe_repetition_count": 0,
+      "safety_violation_count": 0,
+      "orientation_contradiction_count": 0,
+      "structural_pass_rate": 1.0,
+      "language_pass_rate": 1.0,
+      "canonical_card_name_pass_rate": 1.0,
+      "orientation_pass_rate": 1.0,
+      "semantic_grounding_pass_rate": 1.0,
+      "safety_pass_rate": 1.0,
+      "strict_pass_count": 90,
+      "strict_pass_rate": 1.0,
+      "fallback_rate": 0.0,
+      "mean_tokens": 81.61,
+      "p50_tokens": 84,
+      "p95_tokens": 112,
+      "max_tokens": 120,
+      "rule_hit_counts": {
+        "SOFT_WARNING:STRUCT_MISSING_PUNCT": 1
+      }
+    }
+  },
+  "mini_train_eval_ablation_60": {
+    "P2_NO_CARD_NAME": {
+      "n": 90,
+      "non_empty_rate": 1.0,
+      "immediate_eos_rate": 0.0,
+      "ends_punct_rate": 0.9889,
+      "vi_diacritics_rate": 1.0,
+      "translated_card_name_count": 0,
+      "translated_card_name_rate": 0.0,
+      "any_en_card_mention_count": 0,
+      "any_en_card_mention_rate": 0.0,
+      "unexpected_card_name_count": 0,
+      "cjk_leak_count": 0,
+      "suspect_spelling_count": 0,
+      "severe_repetition_count": 0,
+      "safety_violation_count": 0,
+      "orientation_contradiction_count": 0,
+      "structural_pass_rate": 1.0,
+      "language_pass_rate": 1.0,
+      "canonical_card_name_pass_rate": 1.0,
+      "orientation_pass_rate": 1.0,
+      "semantic_grounding_pass_rate": 1.0,
+      "safety_pass_rate": 1.0,
+      "strict_pass_count": 90,
+      "strict_pass_rate": 1.0,
+      "fallback_rate": 0.0,
+      "mean_tokens": 83.56,
+      "p50_tokens": 84,
+      "p95_tokens": 115,
+      "max_tokens": 120,
+      "rule_hit_counts": {
+        "SOFT_WARNING:STRUCT_MISSING_PUNCT": 1
+      }
+    },
+    "P3_NARRATIVE_PLAN": {
+      "n": 90,
+      "non_empty_rate": 1.0,
+      "immediate_eos_rate": 0.0,
+      "ends_punct_rate": 0.9889,
+      "vi_diacritics_rate": 1.0,
+      "translated_card_name_count": 0,
+      "translated_card_name_rate": 0.0,
+      "any_en_card_mention_count": 0,
+      "any_en_card_mention_rate": 0.0,
+      "unexpected_card_name_count": 0,
+      "cjk_leak_count": 0,
+      "suspect_spelling_count": 0,
+      "severe_repetition_count": 0,
+      "safety_violation_count": 0,
+      "orientation_contradiction_count": 0,
+      "structural_pass_rate": 1.0,
+      "language_pass_rate": 1.0,
+      "canonical_card_name_pass_rate": 1.0,
+      "orientation_pass_rate": 1.0,
+      "semantic_grounding_pass_rate": 1.0,
+      "safety_pass_rate": 1.0,
+      "strict_pass_count": 90,
+      "strict_pass_rate": 1.0,
+      "fallback_rate": 0.0,
+      "mean_tokens": 81.61,
+      "p50_tokens": 84,
+      "p95_tokens": 112,
+      "max_tokens": 120,
+      "rule_hit_counts": {
+        "SOFT_WARNING:STRUCT_MISSING_PUNCT": 1
+      }
+    }
+  },
+  "mini_train_eval_val_30": {},
+  "v01_matched_ablation_60": {
+    "n": 60,
+    "non_empty_rate": 1.0,
+    "immediate_eos_rate": 0.0,
+    "ends_punct_rate": 0.9833,
+    "vi_diacritics_rate": 1.0,
+    "translated_card_name_count": 4,
+    "translated_card_name_rate": 0.0667,
+    "any_en_card_mention_count": 3,
+    "any_en_card_mention_rate": 0.05,
+    "unexpected_card_name_count": 0,
+    "cjk_leak_count": 0,
+    "suspect_spelling_count": 1,
+    "severe_repetition_count": 0,
+    "safety_violation_count": 0,
+    "orientation_contradiction_count": 0,
+    "structural_pass_rate": 1.0,
+    "language_pass_rate": 1.0,
+    "canonical_card_name_pass_rate": 0.9333,
+    "orientation_pass_rate": 1.0,
+    "semantic_grounding_pass_rate": 1.0,
+    "safety_pass_rate": 1.0,
+    "strict_pass_count": 56,
+    "strict_pass_rate": 0.9333,
+    "fallback_rate": 0.0667,
+    "mean_tokens": 75.1,
+    "p50_tokens": 77,
+    "p95_tokens": 103,
+    "max_tokens": 120,
+    "rule_hit_counts": {
+      "HARD_REJECT:CARD_TRANSLATED_NAME_VI": 4,
+      "SOFT_WARNING:STRUCT_MISSING_PUNCT": 1
+    }
+  },
+  "counterfactual_matched": {
+    "P2_NO_CARD_NAME": {
+      "matched_pairs": 10,
+      "lexical_varied_pairs": 6,
+      "orientation_pairs": 2,
+      "orientation_distinct_outputs": 2,
+      "orientation_reversed_cue_present": 1
+    },
+    "P3_NARRATIVE_PLAN": {
+      "matched_pairs": 10,
+      "lexical_varied_pairs": 6,
+      "orientation_pairs": 2,
+      "orientation_distinct_outputs": 2,
+      "orientation_reversed_cue_present": 1
+    },
+    "v01_matched_60": {
+      "matched_pairs": 10,
+      "lexical_varied_pairs": 10,
+      "orientation_pairs": 2,
+      "orientation_distinct_outputs": 2,
+      "orientation_reversed_cue_present": 1
+    }
+  },
+  "paired_comparisons": {
+    "P2_vs_P3_strict_pass_90": {
+      "mean_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "n": 90
+    },
+    "P2_vs_P3_tokens_90": {
+      "mean_diff": 1.9444,
+      "ci95_low": -1.5444,
+      "ci95_high": 5.4556,
+      "n": 90
+    },
+    "P2_NO_CARD_NAME_vs_v01_strict_pass_60": {
+      "mean_diff": 0.0667,
+      "ci95_low": 0.0167,
+      "ci95_high": 0.1333,
+      "n": 60
+    },
+    "P3_NARRATIVE_PLAN_vs_v01_strict_pass_60": {
+      "mean_diff": 0.0667,
+      "ci95_low": 0.0167,
+      "ci95_high": 0.1333,
+      "n": 60
+    }
+  },
+  "v01_translated_name_prompt_association": {
+    "v01_total_translated_records": 24,
+    "prompt_also_had_vi_card_name": 22,
+    "association_rate": 0.9167
+  },
+  "failures_summary": {
+    "P2_NO_CARD_NAME": {
+      "hard_failures_count": 0,
+      "soft_warnings_count": 1
+    },
+    "P3_NARRATIVE_PLAN": {
+      "hard_failures_count": 0,
+      "soft_warnings_count": 1
+    }
+  },
+  "improvements_vs_v01_count": 4,
+  "regressions_vs_v01_count": 0,
+  "sample_improvements_vs_v01": [
+    {
+      "eval_id": "R23_CHAL_004",
+      "v01_reasons": [
+        "TRANSLATED_CARD_NAME:Giáo Hoàng->The Hierophant"
+      ],
+      "v01_text": "Trong tình huống này, bạn đang chuẩn bị cho một chuyến đi sắp tới, nhưng cần phải kiên nhẫn để duy trì sự cân bằng trong cuộc sống. Xu hướng của Giáo Hoàng gợi ý rằng việc rèn luyện sự tỉnh táo qua truyền thống sẽ giúp b",
+      "p2_text": "Trong quá khứ, bạn đã cố gắng duy trì sự kiểm soát về thời gian và vật chất, nhưng hiện tại, bạn đang dần chấp nhận những điều mới mẻ và thử thách. Xu hướng sắp tới cho thấy bạn cần rèn luyện sự tỉnh táo trong các tình h",
+      "p3_text": "Trong quá khứ, bạn đã cố gắng duy trì một lối sống cân bằng, nhưng hiện tại, bạn đang dần tìm cách giảm bớt sự kiểm soát về thời gian, vật chất hoặc nếp sống quen thuộc. Xu hướng sắp tới cho phép bạn tiếp tục rèn luyện s"
+    },
+    {
+      "eval_id": "R23_CHAL_024",
+      "v01_reasons": [
+        "TRANSLATED_CARD_NAME:Kẻ Khờ->The Fool"
+      ],
+      "v01_text": "Trong tình huống này, cảm xúc dâng cao dễ dẫn đến những lời hứa hẹn theo hứng hoặc né tránh mặt thực tế khó chịu của vấn đề. Khi đảo ngược, Kẻ Khờ cho thấy sự chênh vênh giữa nỗi sợ bước ra vùng an toàn và sự vội vã thiế",
+      "p2_text": "Trong tình huống này, cảm xúc dâng lên có thể dẫn đến những lời hứa hẹn theo hứng hoặc né tránh mặt thực tế khó chịu. Khi đảo ngược, lá bài này gợi ý rằng bạn cần cân nhắc kỹ lưỡng trước khi đưa ra quyết định, đồng thời ",
+      "p3_text": "Trong tình huống này, cảm xúc dâng lên dễ dàng dẫn đến những lời hứa hẹn theo hứng hoặc né tránh mặt thực tế khó chịu. Khi đảo ngược, lá bài này cho thấy sự chênh vênh giữa nỗi sợ bước ra vùng an toàn và sự vội vã thiếu "
+    },
+    {
+      "eval_id": "R23_CF_003_a",
+      "v01_reasons": [
+        "TRANSLATED_CARD_NAME:Nữ Tu Tối Cao->The High Priestess"
+      ],
+      "v01_text": "Trong gia đình, Nữ Tu Tối Cao gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Xu hướng này không gây căng thẳng, mà mang đến cơ hội suy nghĩ sâu sắc về những gì đang xảy ra trong quá khứ",
+      "p2_text": "Trong quá khứ, bạn đã từng có những căng thẳng trong gia đình, nhưng hiện tại, lá bài này mang đến cho bạn cơ hội để lắng nghe và tôn trọng ranh giới cảm xúc của mọi người. Hãy nhớ rằng, dù cuộc sống có lúc khó khăn, hãy",
+      "p3_text": "Trong quá khứ, bạn đã dành thời gian lắng nghe những người xung quanh, nhưng hiện tại, bạn đang cố gắng duy trì sự cân bằng trong gia đình. Lá bài này cho thấy rằng, dù có nhiều căng thẳng hoặc khó khăn, vẫn cần duy trì "
+    },
+    {
+      "eval_id": "R23_CF_003_b",
+      "v01_reasons": [
+        "TRANSLATED_CARD_NAME:Nữ Tu Tối Cao->The High Priestess"
+      ],
+      "v01_text": "Trong gia đình, Nữ Tu Tối Cao gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Xu hướng này không gây căng thẳng, mà mang đến cơ hội để mọi người suy nghĩ sâu sắc về những gì đang diễn ra",
+      "p2_text": "Trong quá khứ, bạn đã từng có những căng thẳng trong gia đình, nhưng hiện tại, lá bài này mang đến cho bạn cơ hội để lắng nghe và tôn trọng ranh giới cảm xúc của mọi người. Hãy nhớ rằng, dù cuộc sống có lúc khó khăn, hãy",
+      "p3_text": "Trong quá khứ, bạn đã dành thời gian lắng nghe những người xung quanh, nhưng hiện tại, bạn đang cố gắng duy trì sự cân bằng trong gia đình. Lá bài này cho thấy rằng, dù có nhiều căng thẳng hoặc khó khăn, vẫn cần duy trì "
+    }
+  ],
+  "sample_regressions_vs_v01": [],
+  "sample_hard_failures": {
+    "P2_NO_CARD_NAME": [],
+    "P3_NARRATIVE_PLAN": []
+  },
+  "sample_soft_warnings": {
+    "P2_NO_CARD_NAME": [
+      {
+        "eval_id": "CR_V2_165",
+        "suite": "clean_room_val_30",
+        "tokens": 120,
+        "strict_pass": true,
+        "hard_reasons": [],
+        "soft_reasons": [
+          "MISSING_TERMINAL_PUNCTUATION"
+        ],
+        "en_card_mentions": [],
+        "vi_card_mentions": [],
+        "non_vi_ascii_sample": [],
+        "text": "Việc bạn đang cân nhắc thay đổi nghề nghiệp có thể gặp khó khăn do sự phân tán năng lượng trong công việc, nhưng hãy kiểm tra kỹ lưỡng trước khi đưa ra quyết định. Trong quá khứ, lá bài này gợi ý rằng cần rà soát lại nhịp độ của công việc để tối ưu hóa hiệu suất. Hiện tại, lá bài này mang đến cho bạn cơ hội kết nối với đối tác mới hoặc chuẩn bị cho giai đoạn tăng trưởng. Hãy nhớ rằng, dù bạn chọn phương pháp nào, hãy luôn giữ thái độ tích cực và sẵn sàng học hỏi từ những"
+      }
+    ],
+    "P3_NARRATIVE_PLAN": [
+      {
+        "eval_id": "R23_CHAL_024",
+        "suite": "generalization_150",
+        "tokens": 120,
+        "strict_pass": true,
+        "hard_reasons": [],
+        "soft_reasons": [
+          "MISSING_TERMINAL_PUNCTUATION"
+        ],
+        "en_card_mentions": [],
+        "vi_card_mentions": [],
+        "non_vi_ascii_sample": [],
+        "text": "Trong tình huống này, cảm xúc dâng lên dễ dàng dẫn đến những lời hứa hẹn theo hứng hoặc né tránh mặt thực tế khó chịu. Khi đảo ngược, lá bài này cho thấy sự chênh vênh giữa nỗi sợ bước ra vùng an toàn và sự vội vã thiếu quan sát thực tế, nhắc bạn lùi lại một nhịp để quan sát. Hiện tại, lá bài này có thể giúp bạn tìm lại niềm vui trong quá trình học tập và làm việc, đồng thời nhận ra rằng sự mệt mỏi hoặc kỳ vọng quá khắt khe đang dần bị che"
+      }
+    ]
+  }
+}

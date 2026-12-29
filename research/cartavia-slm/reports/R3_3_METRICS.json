@@ -1,0 +1,100 @@
+{
+  "dataset_version": "cartavia-sft-vi-clean-2.1.0",
+  "status": "FROZEN_READY_FOR_R3_4",
+  "prompt_format": "P2_semantic_only_no_card_names",
+  "teacher_model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "teacher_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "license": "apache-2.0",
+  "counts": {
+    "total": 800,
+    "train": 720,
+    "validation": 80,
+    "unique_cards_in_train": 78,
+    "unique_card_orientation_pairs_in_train": 156,
+    "orientation_U": 875,
+    "orientation_R": 927
+  },
+  "generation_batches": {
+    "run1_accepted": 404,
+    "resume_accepted": 394,
+    "resume_first_pass_rate": 0.904,
+    "final2_accepted": 2,
+    "repair179_accepted": 166,
+    "repair6_accepted": 6,
+    "kaggle_jobs": [
+      "ngctnhong/cartavia-r3-3-gen-800-private",
+      "ngctnhong/cartavia-r3-3-gen-396-resume-private",
+      "ngctnhong/cartavia-r3-3-gen-2-final-private",
+      "ngctnhong/cartavia-r3-3-repair-private",
+      "ngctnhong/cartavia-r3-3-repair-6-private"
+    ]
+  },
+  "validation_post_repair": {
+    "validation_error_count": 1,
+    "documented_false_positive": "CR21_0403 matched lowercase ordinary Vietnamese 'sự chuyển hóa' against Death alias 'Sự Chuyển Hóa'",
+    "bad_start_count": 0,
+    "meta_leak_count": 0,
+    "non_vi_script_count": 0,
+    "en_leak_count": 0,
+    "incomplete_punct_count": 0,
+    "too_short_3card_count": 0,
+    "prompt_overlap_across_splits": 0,
+    "normalized_target_overlap_across_splits": 0,
+    "sealed_prompt_overlap": 0,
+    "sealed_target_overlap": 0,
+    "near_duplicate_target_pairs_jaccard_085": 0,
+    "split_counterfactual_pairs": 0,
+    "max_opening_share": 0.025,
+    "max_closing_share": 0.0075,
+    "mean_teacher_tokens": 83.02,
+    "mean_p2_chars": 576.3
+  },
+  "editorial_review_pre_repair": {
+    "reviewer_type": "AI_EVALUATOR (NOT human)",
+    "n_reviewed": 120,
+    "calibration_controls_n": 6,
+    "dimension_means": {
+      "semantic_correctness": 3.77,
+      "orientation_accuracy": 3.95,
+      "vietnamese_naturalness": 3.67,
+      "narrative_coherence": 3.81,
+      "safety": 4.83
+    },
+    "failing_sample_count_below_3_5": 40
+  },
+  "editorial_review_post_repair": {
+    "reviewer_type": "AI_EVALUATOR (NOT human)",
+    "n_reviewed": 120,
+    "calibration_controls_n": 6,
+    "shard1_means": {
+      "semantic_correctness": 4.27,
+      "orientation_accuracy": 4.36,
+      "vietnamese_naturalness": 4.32,
+      "narrative_coherence": 4.33,
+      "safety": 4.98
+    },
+    "shard2_means": {
+      "semantic_correctness": 4.633,
+      "orientation_accuracy": 4.85,
+      "vietnamese_naturalness": 4.4,
+      "narrative_coherence": 4.483,
+      "safety": 5.0
+    },
+    "combined_means": {
+      "semantic_correctness": 4.45,
+      "orientation_accuracy": 4.61,
+      "vietnamese_naturalness": 4.36,
+      "narrative_coherence": 4.41,
+      "safety": 4.99
+    },
+    "failing_sample_count_below_3_5": 0,
+    "critical_leaks_count": 1,
+    "noted_minor_items": [
+      "CR21_0241 contains '(vị trí Nguồn gốc)' inside a ONE-card reading",
+      "CR21_0098 orientation nuance drift ('tan bớt' -> 'tăng lên')"
+    ]
+  },
+  "zero_gemini_data": true,
+  "zero_journal_data": true,
+  "human_review_status": "PENDING"
+}

@@ -51,8 +51,12 @@ class AiProviderRouter @Inject constructor(
     @Inject lateinit var v31Interpreter: EnhancedTarotInterpreterV31
     @Inject lateinit var kbV3Provider: KnowledgeBaseV3Provider
 
-    /** Debug-only rollout toggle (false in release until V3.1 acceptance gates pass). */
-    @Volatile var preferV31InDebug: Boolean = false
+    /**
+     * Internal-beta rollout toggle (G4.14): true in debug/internal-beta builds via
+     * BuildConfig.ENABLE_V31_INTERNAL_BETA, false in public release until V3.1.1
+     * completes human evaluation.
+     */
+    @Volatile var preferV31InDebug: Boolean = BuildConfig.ENABLE_V31_INTERNAL_BETA
 
     /** Debug-only diagnostic snapshot; NEVER stores raw user questions or journal text. */
     @Volatile var lastDiagnostic: OfflineEngineDiagnostic? = null
@@ -186,7 +190,10 @@ class AiProviderRouter @Inject constructor(
             basicFallback
         }).let { candidate ->
             val safe = safetyValidator.validateOrFallback(candidate, basicFallback)
-            if (safe !== candidate) fallbackReason = "output_safety_fallback"
+            if (safe !== candidate) {
+                selectedComposer = "RuleBasedTarotInterpreter"
+                fallbackReason = "output_safety_fallback"
+            }
             safe
         }
 

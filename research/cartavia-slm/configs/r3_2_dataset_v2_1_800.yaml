@@ -1,6 +1,6 @@
-# CARTAVIA R3.2.6 — Clean-Room Dataset Expansion Config (PENDING MINI-TRAINING GATE)
+# CARTAVIA R3.3 — Clean-Room Dataset Expansion Config (Approved via R3.2.7 GO_P2)
 dataset_version: "cartavia-sft-vi-clean-2.1.0"
-status: "PREPARED_NOT_GENERATED"
+status: "FROZEN_READY_FOR_R3_4"
 total_target_examples: 800
 split:
   train: 720
@@ -27,7 +27,8 @@ teacher:
     - "Gemini-derived outputs"
     - "Real user journal content"
 
-prompt_representation: "P2_SEMANTIC_ONLY_OR_P3_PENDING_R3_2_5_MINI_EXPERIMENT"
+prompt_representation: "P2_semantic_only_no_card_names"
+selected_by_gate: "R3_2_7_GO_P2"
 quality_priorities:
   - "Reversed interpretation nuances"
   - "Contrasting card meanings & polarity shifts"

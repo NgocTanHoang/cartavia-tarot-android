@@ -166,7 +166,7 @@ fun JournalDetailScreen(
                                     color = extended.ornamentAccent
                                 )
                                 Text(
-                                    text = "Nguồn luận giải: ${currentEntry.interpretationSourceLabel}",
+                                    text = "Nguồn luận giải: ${currentEntry.displaySourceLabel}",
                                     style = MaterialTheme.typography.labelSmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )

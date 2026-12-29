@@ -357,7 +357,7 @@ class KnowledgeBaseV3AndEngineTest {
             emitCase("G412_CF_%02d_B".format(i + 1), "counterfactual_30", st, focus, q, cardsB, (3000 + i).toLong())
         }
 
-        val outJsonl = File(repoRoot, "research/cartavia-slm/datasets/evaluation/g4_12_v23_vs_v3_outputs.jsonl")
+        val outJsonl = File(repoRoot, "research/cartavia-slm/generated/g4_12/g4_12_v23_vs_v3_outputs.jsonl")
         outJsonl.parentFile.mkdirs()
         outJsonl.writeText(lines.joinToString("\n") + "\n", Charsets.UTF_8)
 
@@ -376,7 +376,7 @@ class KnowledgeBaseV3AndEngineTest {
             put("v3_p95_ms", pct(v3TimesMs, 0.95))
             put("variant_b_note", "NOT_SIMULATED: NarrativeComposer V2.3 reads legacy TarotCard/TarotDomains monolithic objects rather than normalized KnowledgeBaseV3 models; adapting V2.3 would fabricate a hybrid rather than isolate KB contribution.")
         }
-        val perfFile = File(repoRoot, "research/cartavia-slm/reports/g4_12_jvm_perf.json")
+        val perfFile = File(repoRoot, "research/cartavia-slm/generated/g4_12/g4_12_jvm_perf.json")
         perfFile.parentFile.mkdirs()
         perfFile.writeText(perf.toString() + "\n", Charsets.UTF_8)
         assertEquals(220, lines.size)

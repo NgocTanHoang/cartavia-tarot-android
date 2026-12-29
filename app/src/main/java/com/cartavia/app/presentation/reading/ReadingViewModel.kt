@@ -341,7 +341,11 @@ class ReadingViewModel @Inject constructor(
             drawnCardsJson = Json.encodeToString(snapshots),
             overallSynthesisVi = interpretation.overallSynthesis,
             personalNoteVi = "",
-            interpretationSourceLabel = interpretation.engineSourceLabel
+            interpretationSourceLabel = JournalEntryEntity.encodeSourceMetadata(
+                displayLabel = interpretation.engineSourceLabel,
+                engineVersion = interpretation.interpreterVersion,
+                knowledgeBaseVersion = interpretation.knowledgeBaseVersion
+            )
         )
 
         viewModelScope.launch {

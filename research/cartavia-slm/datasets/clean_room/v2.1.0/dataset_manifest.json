@@ -1,0 +1,14 @@
+{
+  "dataset_version": "cartavia-sft-vi-clean-2.1.0",
+  "prompt_format": "P2_semantic_only_no_card_names",
+  "total_records": 800,
+  "train_records": 720,
+  "validation_records": 80,
+  "teacher_model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "teacher_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "license": "apache-2.0",
+  "zero_gemini_data": true,
+  "zero_journal_data": true,
+  "train_sha256": "c9622a0f24a7346e1da29951ab0d8bee42c95f69e47a4fdc9933f2f1bfad3184",
+  "validation_sha256": "47ffb783aadaada5de049cc20199f1ccec5419e1cb59b27be14351bff9323b52"
+}
