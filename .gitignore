@@ -42,9 +42,13 @@ training_outputs/
 node_modules/
 app-release-bench-signed.apk
 
-# Private blind evaluation answer keys, generated test outputs & Python caches
+# Private blind evaluation answer keys, generated test outputs, work dir & Python caches
 evaluation/private/
 research/cartavia-slm/evaluation/private/
 research/cartavia-slm/generated/
+research/cartavia-slm/work/
+research/cartavia-slm/datasets/clean_room/v2.1.0/train.jsonl
+research/cartavia-slm/datasets/clean_room/v2.1.0/validation.jsonl
+research/cartavia-slm/datasets/clean_room/v2.1.0/provenance.jsonl
 **/__pycache__/
 *.pyc
