@@ -36,10 +36,12 @@ android {
     buildTypes {
         debug {
             buildConfigField("boolean", "ENABLE_EXPERIMENTAL_SLM", "true")
+            buildConfigField("boolean", "ENABLE_V31_INTERNAL_BETA", "true")
             buildConfigField("String", "GEMINI_API_KEY", "\"${geminiApiKey.replace("\"", "\\\"")}\"")
         }
         release {
             buildConfigField("boolean", "ENABLE_EXPERIMENTAL_SLM", "false")
+            buildConfigField("boolean", "ENABLE_V31_INTERNAL_BETA", "false")
             buildConfigField("String", "GEMINI_API_KEY", "\"\"")
             isMinifyEnabled = true
             isShrinkResources = true
