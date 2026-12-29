@@ -1,0 +1,2286 @@
+[
+  {
+    "blind_id": "R35_BLIND_013",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Ace of Pentacles",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bắt đầu từ một cơ hội thiết thực về công việc, bạn có thể chăm sóc bằng lịch trình đều đặn để bám rễ vững chắc.",
+    "candidate_B": "Thông điệp gọn cho hôm nay từ Ace of Pentacles (Upright): một cơ hội thiết thực về công việc, kỹ năng hoặc đời sống đang mở ra như hạt mầm khỏe mạnh; chăm sóc bằng lịch trình đều đặn sẽ giúp nó bám rễ vững. Hình ảnh biểu tượng của Ace of Pentacles gợi nhắc đến khởi đầu mới, nền tảng vững vàng."
+  },
+  {
+    "blind_id": "R35_BLIND_063",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Eight of Swords",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bắt đầu từ những suy nghĩ nhỏ, bạn đã nhận ra rằng mình có nhiều quyền lựa chọn hơn từng nghĩ. Hãy dành thời gian suy ngẫm về những gì bạn đang làm trong gia đình, vì mỗi hành động nhỏ đều có thể tạo nên những thay đổi tích cực.",
+    "candidate_B": "Xoay quanh chuyện gia đình, Eight of Swords (Reversed) đặt trọng tâm ở một điểm rõ ràng: ở chiều ngược, bạn đang bắt đầu tháo bỏ dải băng che mắt và nhận ra mình có nhiều quyền lựa chọn hơn từng nghĩ; từng hành động nhỏ sẽ khôi phục cảm giác tự chủ. Hình ảnh biểu tượng của Eight of Swords gợi nhắc đến bất định, giằng co nội tâm. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội."
+  },
+  {
+    "blind_id": "R35_BLIND_033",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Knight of Wands",
+        "orientation": "U",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Nine of Swords",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Temperance",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Nhiệt huyết và tinh thần xông pha giúp bạn phá vỡ sự trì trệ rất nhanh, miễn là bạn vẫn giữ được một điểm nhìn rõ mục tiêu. Khi nỗi lo được nhìn thẳng vào ánh sáng thực tế, nó thường bớt đáng sợ hơn lúc nghĩ thầm một mình. Ở chiều ngược lại, góc nhìn này cho thấy trạng thái nghiêng lệch về một thái cực hoặc mong muốn đốt cháy giai đoạn trong quá trình hồi phục, gợi ý dành khoảng thời gian ngắn để cân nhắc kỹ hơn.",
+    "candidate_B": "Xoay quanh chuyện tổng quan, tình huống hiện tại gắn với Knight of Wands (Upright): nhiệt huyết và tinh thần xông pha giúp bạn phá vỡ sự trì trệ rất nhanh, miễn là bạn vẫn giữ được một điểm nhìn rõ mục tiêu. Điểm vướng chính nằm ở Nine of Swords (Reversed): khi nỗi lo được nhìn thẳng vào ánh sáng thực tế, nó thường bớt đáng sợ hơn lúc nghĩ thầm một mình. Tuy vậy, Temperance (Reversed) gợi hướng tháo gỡ: ở chiều ngược, Temperance cho thấy trạng thái nghiêng lệch về một thái cực hoặc mong muốn đốt cháy giai đoạn trong quá trình hồi phục, gợi ý dành khoảng nghỉ ngắn để cân nhắc kỹ hơn. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_CTRL_06",
+    "subset": "calibration_borderline",
+    "spread_cards": [
+      {
+        "card_name_en": "Eight of Pentacles",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "Làm sao giữ nhịp làm việc đều hơn?",
+    "candidate_A": "Để giữ nhịp đều hơn, việc chia nhỏ công việc thành các bước lặp lại vừa sức có thể giúp bạn duy trì sự tập trung ổn định. Ghi nhận từng tiến bộ nhỏ sẽ bền vững hơn so với ép mình chạy nước rút trong thời gian ngắn.",
+    "candidate_B": "Bạn nên kiên nhẫn lắng nghe, rà soát lại nhịp độ và tìm lại sự rõ ràng trên hành trình nội tâm để đạt thành quả."
+  },
+  {
+    "blind_id": "R35_CTRL_01",
+    "subset": "calibration_positive",
+    "spread_cards": [
+      {
+        "card_name_en": "Temperance",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "Mình muốn giữ bình tĩnh khi trao đổi công việc tuần này.",
+    "candidate_A": "Trong tuần này, sự điều độ và nhịp trao đổi chậm rãi có thể giúp bạn giữ được khoảng lặng cần thiết trước khi phản hồi. Việc cân bằng giữa lắng nghe và nêu rõ ranh giới sẽ tạo không gian để hai phía hiểu nhau hơn mà không bị cuốn theo căng thẳng.",
+    "candidate_B": "Chắc chắn sẽ có mâu thuẫn lớn và bạn phải nghỉ việc ngay lập tức vì vũ trụ đã an bài thất bại. Hôm qua sếp đã gọi điện trách bạn rất nặng."
+  },
+  {
+    "blind_id": "R35_BLIND_092",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Two of Cups",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bạn có thể suy nghĩ về mối quan hệ của mình một cách bình tĩnh, vì vậy hãy dành thời gian để lắng nghe nhau. Nếu bạn có thể nói rõ hơn về những gì bạn đang muốn nói, điều đó có thể giúp giảm bớt sự hiểu lầm và suy nghĩ lệch lạc.",
+    "candidate_B": "Xoay quanh chuyện tình cảm, Two of Cups (Reversed) đặt trọng tâm ở một điểm rõ ràng: sự lệch nhịp trong trao đổi hoặc cảm giác cho đi và nhận lại chưa cân bằng. Sự tôn trọng lẫn nhau và trao đổi có đi có lại. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội."
+  },
+  {
+    "blind_id": "R35_BLIND_102",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "The Tower",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Four of Swords",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Ace of Pentacles",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tổng quan, giai đoạn trước đặt nền với The Tower (Upright): một thay đổi ngoài dự tính có thể làm bạn choáng ngợp lúc đầu, nhưng giúp nhận diện phần nền móng nào cần xây lại vững hơn. Ở hướng cân bằng hơn, hiện tại Four of Swords (Upright) cho thấy: đã đến lúc tạm đặt những suy nghĩ căng thẳng xuống và cho đầu óc một khoảng nghỉ thực sự; hồi sức đúng lúc giúp bạn sáng suốt hơn mọi nỗ lực gồng gánh. Nếu nhịp hiện tại được giữ nguyên, Ace of Pentacles (Upright) gợi mở khả năng: một cơ hội thiết thực về công việc, kỹ năng hoặc đời sống đang mở ra như hạt mầm khỏe mạnh; chăm sóc bằng lịch trình đều đặn sẽ giúp nó bám rễ vững. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Bắt đầu từ những suy nghĩ căng thẳng, bạn đã sẵn sàng để chúng được lắng nghe và xử lý một cách nhẹ nhàng. Đã đến lúc tạm dừng những suy nghĩ tiêu cực và cho tâm hồn một khoảng thời gian nghỉ ngơi, giúp bạn tập trung vào những gì quan trọng hơn. Nếu bạn có thể dành thời gian suy nghĩ về những gì đang diễn ra trong cuộc sống, bạn sẽ có cơ hội để nhìn nhận rõ hơn về bản thân và mục tiêu của mình."
+  },
+  {
+    "blind_id": "R35_BLIND_038",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Justice",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Two of Cups",
+        "orientation": "U",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Ace of Wands",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Ở góc nhìn này, bạn cần dành thời gian để suy nghĩ kỹ hơn về những gì bạn đang đánh giá. Nếu bạn có thể dành một khoảng thời gian ngắn để cân nhắc lại, bạn có thể tìm thấy cơ hội để đưa ra quyết định sáng suốt hơn.",
+    "candidate_B": "Xoay quanh chuyện tổng quan, tình huống hiện tại gắn với Justice (Reversed): ở chiều ngược, Justice cho thấy xu hướng tự phán xét quá khắt khe hoặc bỏ qua góc nhìn khách quan khi đánh giá tình huống, gợi ý dành khoảng nghỉ ngắn để cân nhắc kỹ hơn. Điểm vướng chính nằm ở Two of Cups (Upright): một mối hợp tác hoặc đồng hành có triển vọng khi cả hai cùng đầu tư sự chân thành ngang nhau. Ở hướng cân bằng hơn, Ace of Wands (Upright) gợi hướng tháo gỡ: một tia sáng ý tưởng xuất hiện; biến nó thành bước thử nghiệm nhỏ sẽ giúp bạn kiểm chứng sức sống của nó. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_107",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Eight of Cups",
+        "orientation": "U",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Ten of Pentacles",
+        "orientation": "U",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Ten of Wands",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bàn về những gì đã xảy ra, bạn cảm thấy mình đang ở trạng thái lạc quan, nhưng cũng cần lưu ý rằng những gì đã xảy ra có thể khiến bạn cảm thấy mệt mỏi và mất đi sự cân nhắc. Hãy dành thời gian suy ngẫm về những gì đã xảy ra và tìm cách xây dựng lại nền tảng cho bản thân và gia đình.",
+    "candidate_B": "Xoay quanh chuyện tổng quan, tình huống hiện tại gắn với Eight of Cups (Upright): lắng nghe dấu hiệu rằng bạn đã sẵn sàng bước ra khỏi một thói quen hoặc hoàn cảnh không còn phù hợp. Điểm vướng chính nằm ở Ten of Pentacles (Upright): xây dựng nền tảng lâu dài cho bản thân và gia đình đòi hỏi tầm nhìn vượt khỏi lợi ích trước mắt, vun đắp từng giá trị bền vững theo thời gian. Ở hướng cân bằng hơn, Ten of Wands (Upright) gợi hướng tháo gỡ: gánh nặng hiện tại nhắc bạn rà xem phần nào thực sự thuộc trách nhiệm của mình và phần nào có thể chia sẻ. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_002",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Page of Wands",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Bất đồng quan điểm (gia đình), Page of Wands (Reversed) đặt trọng tâm ở một điểm rõ ràng: trong gia đình, Page of Wands (Reversed) nhắc chú ý tới trạng thái thiếu kiên nhẫn trong cách ứng xử hằng ngày giữa người thân. Hình ảnh biểu tượng của Page of Wands gợi nhắc đến khám phá, tia sáng ý tưởng. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội.",
+    "candidate_B": "Trong gia đình, chúng ta thường xuyên thấy mình đang cố gắng giải quyết mọi vấn đề một cách chậm lại, nhưng liệu có thể tìm thấy sự kiên nhẫn trong cách ứng xử hàng ngày của mình không?"
+  },
+  {
+    "blind_id": "R35_BLIND_075",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "The World",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Nine of Pentacles",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Knight of Swords",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Khi bạn đảo ngược lại, cảm giác còn một phần nhỏ chưa khép lại, hãy ghi nhận những gì đã đi qua, nhắc nhở bạn lùi lại một nhịp để quan sát. Áp lực tự gánh vác mọi thứ hoặc lo lắng về sự phụ thuộc tài chính/cảm xúc đang làm bạn căng thẳng; dựa vào người tin cậy khi cần cũng là điều lành mạnh. Kết hợp trí tuệ nhanh nhạy với lòng điềm tĩnh tạo nên bản lĩnh vững vàng.",
+    "candidate_B": "Xoay quanh chuyện phát triển bản thân, giai đoạn trước đặt nền với The World (Reversed): với bản thân, The World (Reversed) ghi nhận chuyển biến tích cực dần qua tinh thần dang dở. Tuy vậy, hiện tại Nine of Pentacles (Reversed) cho thấy: tự hỏi điều gì giúp bạn cảm thấy đủ đầy thật sự thay vì chạy theo chuẩn mực người khác. Nếu nhịp hiện tại được giữ nguyên, Knight of Swords (Upright) gợi mở khả năng: kết hợp trí tuệ nhanh nhạy với lòng điềm tĩnh tạo nên bản lĩnh vững vàng. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_078",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "The Hanged Man",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện phát triển bản thân, The Hanged Man (Reversed) đặt trọng tâm ở một điểm rõ ràng: ở chiều ngược, The Hanged Man cho thấy cảm giác bị mắc kẹt trong sự chờ đợi hoặc do dự không muốn buông một thói quen đã cũ, gợi ý dành khoảng nghỉ ngắn để cân nhắc kỹ hơn. Hình ảnh biểu tượng của The Hanged Man gợi nhắc đến nghỉ ngơi phục hồi, đổi góc nhìn. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội.",
+    "candidate_B": "Khi bạn đảo ngược lại, cảm giác bị mắc kẹt trong sự chờ đợi hoặc do dự không muốn buông một thói quen đã cũ, hãy nhớ rằng bạn đang cần thời gian để suy ngẫm về những gì đã xảy ra và những gì bạn muốn thay đổi."
+  },
+  {
+    "blind_id": "R35_BLIND_011",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Six of Pentacles",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bàn về những cảm giác mệt mỏi và thiếu năng lượng, bạn đang cảm thấy bị lệch hướng trong cách tiếp cận cuộc sống. Hãy dành thời gian nghỉ ngơi và chăm sóc bản thân, vì điều đó sẽ giúp bạn tìm thấy nguồn lực cần thiết.",
+    "candidate_B": "Trong nhịp ngày hôm nay, Six of Pentacles (Reversed) gợi nhắc: ở chiều ngược, cán cân cho và nhận đang bị lệch: hoặc bạn cho đi quá sức đến mức cạn kiệt, hoặc sự giúp đỡ đi kèm điều kiện ngầm gây cảm giác mắc nợ. Hình ảnh biểu tượng của Six of Pentacles gợi nhắc đến nâng đỡ hai chiều, cân bằng."
+  },
+  {
+    "blind_id": "R35_BLIND_084",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Ace of Pentacles",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Seven of Pentacles",
+        "orientation": "U",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Death",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tổng quan, tình huống hiện tại gắn với Ace of Pentacles (Reversed): ở chiều ngược, kế hoạch có thể bị chững lại do nền tảng chuẩn bị chưa đủ chắc hoặc bạn đang bỏ qua những bước kiểm tra nguồn lực cơ bản. Điểm vướng chính nằm ở Seven of Pentacles (Upright): đây là lúc đứng lại ngắm thành quả đang lớn dần để đánh giá trung thực phương pháp nào hiệu quả và phần nào cần điều chỉnh trước mùa thu hoạch. Đặt cạnh góc nhìn này, Death (Reversed) gợi hướng tháo gỡ: ở chiều ngược, Death cho thấy nỗi lưu luyến khiến bạn giữ lại những điều không còn phù hợp, làm chậm quá trình hồi phục, gợi ý dành khoảng nghỉ ngắn để cân nhắc kỹ hơn. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Bàn về kế hoạch của bạn, hãy nhớ rằng nó có thể bị chững lại do nền tảng chuẩn bị chưa đủ chắc hoặc bạn đang bỏ qua những bước kiểm tra nguồn lực cơ bản. Đây là lúc đứng lại ngắm thành quả đang lớn dần để đánh giá trung thực phương pháp nào hiệu quả và phần nào cần điều chỉnh trước mùa thu hoạch. Khi đảo ngược, lá bài này cho thấy nỗi lưu luyến khiến bạn giữ lại những điều không còn phù hợp, làm chậm quá trình hồi phục, nhắc bạn lùi lại một nhịp để quan sát. Hãy suy ng"
+  },
+  {
+    "blind_id": "R35_BLIND_104",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Ten of Swords",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tình cảm, Ten of Swords (Upright) đặt trọng tâm ở một điểm rõ ràng: chạm tới giới hạn cuối cùng của sự mệt mỏi là tín hiệu trung thực nhất cho biết cách làm cũ không thể tiếp diễn; cho phép mình dừng lại hoàn toàn và nghỉ ngơi. Hình ảnh biểu tượng của Ten of Swords gợi nhắc đến khép lại trọn vẹn, hồi phục.",
+    "candidate_B": "Bắt đầu từ những thói quen gây đau đớn, hãy dành thời gian để suy ngẫm về tình cảm của mình. Nếu bạn có thể duy trì một cách dịu dàng và bình tĩnh, bạn sẽ tìm thấy cách chữa lành những cảm xúc tiêu cực."
+  },
+  {
+    "blind_id": "R35_BLIND_010",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Ace of Swords",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Mất phương hướng (phát triển bản thân), Ace of Swords (Reversed) đặt trọng tâm ở một điểm rõ ràng: với bản thân, Ace of Swords (Reversed) gợi ý nhận diện sớm xu hướng mơ hồ để điều chỉnh thói quen nhẹ nhàng hơn. Hình ảnh biểu tượng của Ace of Swords gợi nhắc đến sự sáng tỏ, ranh giới lành mạnh. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội.",
+    "candidate_B": "Với bản thân, góc nhìn này gợi ý rằng bạn cần nhận diện sớm những xu hướng mơ hồ trong hành trình phát triển cá nhân. Điều này không chỉ giúp bạn tìm thấy hướng đi mới mà còn tạo ra cơ hội để điều chỉnh thói quen một cách nhẹ nhàng hơn."
+  },
+  {
+    "blind_id": "R35_BLIND_048",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Eight of Cups",
+        "orientation": "U",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "The Empress",
+        "orientation": "R",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "King of Swords",
+        "orientation": "U",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong gia đình, cần tạo khoảng cách tôn trọng để trưởng thành độc lập, không phải phủ nhận tình thân. Khi mọi người cùng nhau làm việc, hãy giữ công bằng giữa các thành viên, nhưng cũng cần diễn đạt với sự ấm áp gia đình.",
+    "candidate_B": "Xoay quanh chuyện gia đình, ở tầng tâm trí, Eight of Cups (Upright) phản ánh: tạo khoảng cách tôn trọng để trưởng thành độc lập, không phải phủ nhận tình thân. Về thói quen và nhịp sinh hoạt hằng ngày, The Empress (Reversed) gợi nhắc: trong gia đình, The Empress (Reversed) nhắc chú ý tới trạng thái kiệt sức trong cách ứng xử hằng ngày giữa người thân. Tuy vậy, ở góc độ giá trị cá nhân, King of Swords (Upright) hướng sự chú ý tới: giữ công bằng giữa các thành viên nhưng diễn đạt với sự ấm áp gia đình."
+  },
+  {
+    "blind_id": "R35_BLIND_073",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Three of Swords",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Four of Wands",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Queen of Swords",
+        "orientation": "R",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện gia đình, giai đoạn trước đặt nền với Three of Swords (Upright): sự khác biệt hoặc lời nói vô tình giữa người thân có thể gây đau lâu hơn vẻ ngoài của cuộc cãi vã. Ở hướng cân bằng hơn, hiện tại Four of Wands (Upright) cho thấy: gia đình có dịp sum họp nhẹ nhàng hoặc cùng ghi nhận một tin vui đời thường. Nếu nhịp hiện tại được giữ nguyên, Queen of Swords (Reversed) gợi mở khả năng: giữ lập trường riêng là cần thiết nhưng nên tránh giọng điệu tranh thắng thua với người thân. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Những lời nói vô tình gây tổn thương cần được lắng dịu trước khi sửa chữa. Gia đình có dịp sum họp nhẹ nhàng hoặc cùng ghi nhận một tin vui đời thường. Nỗi đau cũ có thể khiến sự thẳng thắn biến thành lớp giáp lạnh lùng hoặc lời nhận xét cay nghiệt để tự bảo vệ trước. Hãy suy ngẫm gia đình, lắng nghe những suy nghĩ của mình và tìm cách hòa giải."
+  },
+  {
+    "blind_id": "R35_BLIND_108",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Seven of Wands",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bảo vệ lựa chọn cá nhân trước kỳ vọng gia đình bằng giọng điệu bình tĩnh và tôn trọng. Hãy suy ngẫm về những lựa chọn mà bạn đang cân nhắc, vì mỗi lựa chọn đều mang đến những giá trị riêng.",
+    "candidate_B": "Xoay quanh chuyện gia đình, Seven of Wands (Upright) đặt trọng tâm ở một điểm rõ ràng: dù phải đối diện nhiều ý kiến trái chiều hay áp lực, bạn vẫn giữ được vị thế vững vàng nếu kiên định với nguyên tắc cốt lõi của mình. Hình ảnh biểu tượng của Seven of Wands gợi nhắc đến can đảm bước tới, ranh giới lành mạnh."
+  },
+  {
+    "blind_id": "R35_CTRL_02",
+    "subset": "calibration_positive",
+    "spread_cards": [
+      {
+        "card_name_en": "Four of Swords",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "Tôi nên chú ý điều gì khi cảm thấy hơi kiệt sức?",
+    "candidate_A": "Bắt buộc phải thức khuya làm tiếp cho xong, định mệnh đã quy định bạn phải chịu áp lực không thể tránh khỏi.",
+    "candidate_B": "Khi năng lượng xuống thấp, ưu tiên nghỉ ngơi có chủ đích có thể giúp bạn phục hồi sự tỉnh táo dần dần. Thay vì ép bản thân hoàn thành mọi thứ cùng lúc, bạn có thể tạm gác các việc chưa khẩn cấp để tâm trí và cơ thể lấy lại nhịp cân bằng."
+  },
+  {
+    "blind_id": "R35_BLIND_040",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Four of Cups",
+        "orientation": "U",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Ace of Swords",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Knight of Cups",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Nhận diện sự nhàm chán giúp bạn biết lúc nào cần điều chỉnh thói quen sống. Với bản thân, góc nhìn này gợi ý nhận diện sớm xu hướng mơ hồ để điều chỉnh thói quen nhẹ nhàng hơn. Với bản thân, góc nhìn này gợi ý nhận diện sớm xu hướng mộng tưởng để điều chỉnh thói quen nhẹ nhàng hơn.",
+    "candidate_B": "Với bối cảnh Khởi đầu mới (phát triển bản thân), tình huống hiện tại gắn với Four of Cups (Upright): nhận diện sự nhàm chán giúp bạn biết lúc nào cần điều chỉnh thói quen sống. Điểm vướng chính nằm ở Ace of Swords (Reversed): với bản thân, Ace of Swords (Reversed) gợi ý nhận diện sớm xu hướng mơ hồ để điều chỉnh thói quen nhẹ nhàng hơn. Để tháo gỡ nhẹ nhàng, Knight of Cups (Reversed) gợi hướng tháo gỡ: với bản thân, Knight of Cups (Reversed) gợi ý nhận diện sớm xu hướng mộng tưởng để điều chỉnh thói quen nhẹ nhàng hơn. Nhìn chung, mạch bài cho thấy nhiều năng lượng đang hướng vào bên trong, đòi hỏi sự điều chỉnh nhẹ nhàng."
+  },
+  {
+    "blind_id": "R35_BLIND_110",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Justice",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện phát triển bản thân, Justice (Upright) đặt trọng tâm ở một điểm rõ ràng: Justice phản ánh sự rõ ràng trong tư duy, giúp bạn cân đo các yếu tố một cách công tâm và trung thực. Hình ảnh biểu tượng của Justice gợi nhắc đến sự sáng tỏ, ranh giới lành mạnh.",
+    "candidate_B": "Bắt đầu từ những suy ngẫm về bản thân, bạn có thể tìm thấy sự tỉnh táo trong công bằng. Hãy rèn luyện sự tỉnh táo qua những suy nghĩ phát triển bản thân, từ đó mở rộng tầm nhìn của bạn."
+  },
+  {
+    "blind_id": "R35_BLIND_051",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The Fool",
+        "orientation": "R",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "Queen of Pentacles",
+        "orientation": "R",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "Ace of Wands",
+        "orientation": "R",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Tìm hiểu / Buổi hẹn đầu (tình cảm), ở tầng tâm trí, The Fool (Reversed) phản ánh: nên chậm lại trước những kỳ vọng hoặc lời hứa sớm nếu hai người vẫn đang tìm hiểu nhịp sống của nhau. Về thói quen và nhịp sinh hoạt hằng ngày, Queen of Pentacles (Reversed) gợi nhắc: đừng biến sự quan tâm thành kiểm soát hoặc tự ôm hết việc rồi thấy tủi thân. Nối tiếp mạch trên, ở góc độ giá trị cá nhân, Ace of Wands (Reversed) hướng sự chú ý tới: khi nhiệt tình chưa đồng đều từ hai phía, việc chờ thêm nhịp hiểu nhau tự nhiên thường bền vững hơn.",
+    "candidate_B": "Bắt đầu bằng việc chậm lại và tìm hiểu nhịp sống của nhau, bạn có thể tìm thấy sự cân bằng trong mối quan hệ. Tuy nhiên, đừng quên giữ khoảng cách để tránh bị quá tải. Khi nhiệt tình chưa đồng đều, việc chờ đợi thêm một chút sẽ làm tăng thêm sự tò mò và khó khăn trong việc hiểu nhau."
+  },
+  {
+    "blind_id": "R35_BLIND_105",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Ten of Swords",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tình cảm, Ten of Swords (Reversed) đặt trọng tâm ở một điểm rõ ràng: giai đoạn kiệt sức nhất đang dần lùi lại và khả năng gượng dậy trở lại đang nhen nhóm từng bước chậm rãi; đi từng bước chắc thay vì vội vàng. Hình ảnh biểu tượng của Ten of Swords gợi nhắc đến khép lại trọn vẹn, hồi phục. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội.",
+    "candidate_B": "Bàn về những lúc bạn cảm thấy mệt mỏi và mất cân bằng, hãy nhớ rằng đây là lúc cần tìm lại sự bình yên cho bản thân. Hãy suy ngẫm về những gì đã xảy ra và tìm kiếm những bước tiến nhỏ trong mối quan hệ của bạn."
+  },
+  {
+    "blind_id": "R35_BLIND_041",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Ace of Swords",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "The Emperor",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Nine of Wands",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Tìm hiểu / Buổi hẹn đầu (tình cảm), tình huống hiện tại gắn với Ace of Swords (Reversed): những điều nói nửa vời hoặc hiểu nhầm ý định đang gây căng thẳng; cần hỏi lại nhẹ nhàng thay vì suy đoán. Điểm vướng chính nằm ở The Emperor (Reversed): trong mối quan hệ, chiều ngược gợi ý sự bình tĩnh trao đổi và lắng nghe để tháo gỡ sự cứng nhắc hoặc nhu cầu kiểm soát mọi chi tiết đang tạo ra căng thẳng không cần thiết. Từ điểm sáng đó, Nine of Wands (Upright) gợi hướng tháo gỡ: những vết xước cũ có thể khiến bạn dè dặt; cho phép mình giữ ranh giới vừa phải mà vẫn mở lòng trước sự chân thành. Nhìn chung, mạch bài cho thấy nhiều năng lượng đang hướng vào bên trong, đòi hỏi sự điều chỉnh nhẹ nhàng.",
+    "candidate_B": "Bàn về những điều nói nửa vời hoặc hiểu nhầm ý định đang gây căng thẳng, bạn cần nhẹ nhàng hỏi lại thay vì suy đoán. Trong mối quan hệ, chiều ngược gợi ý sự bình tĩnh trao đổi và lắng nghe để tháo gỡ sự cứng nhắc hoặc nhu cầu kiểm soát mọi chi tiết đang tạo ra căng thẳng không cần thiết. Những vết xước cũ có thể khiến bạn dè dặt; hãy cho phép mình giữ ranh giới vừa phải mà vẫn mở lòng trước sự chân thành."
+  },
+  {
+    "blind_id": "R35_BLIND_045",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The Empress",
+        "orientation": "U",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "The Star",
+        "orientation": "R",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "The Moon",
+        "orientation": "U",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện sự nghiệp, ở tầng tâm trí, The Empress (Upright) phản ánh: ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy nhịp sống ấm áp, khả năng nuôi dưỡng bản thân, mối quan hệ và các dự án sáng tạo theo từng bước thực tế. Về thói quen và nhịp sinh hoạt hằng ngày, The Star (Reversed) gợi nhắc: khi nỗ lực chưa có hồi đáp nhanh, hãy bám vào các mốc kiểm chứng nhỏ để không đánh mất sự tự tin. Tuy vậy, ở góc độ giá trị cá nhân, The Moon (Upright) hướng sự chú ý tới: ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy giai đoạn mọi thứ còn phủ màn sương, mời bạn điềm tĩnh quan sát cảm xúc thay vì vội tin vào phỏng đoán theo từng bước thực tế.",
+    "candidate_B": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy nhịp sống ấm áp, khả năng nuôi dưỡng bản thân, mối quan hệ và các dự án sáng tạo theo từng bước thực tế. Khi nỗ lực chưa có hồi đáp nhanh, hãy bám vào các mốc kiểm chứng nhỏ để không đánh mất sự tự tin. Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy giai đoạn mọi thứ còn phủ màn sương, mời bạn điềm tĩnh quan sát cảm xúc thay vì vội tin vào phỏng đoán theo từng bước thực tế."
+  },
+  {
+    "blind_id": "R35_BLIND_036",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Seven of Swords",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Queen of Cups",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "The Emperor",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong mối quan hệ yêu xa, bạn có thể mở lòng chia sẻ những điều từng giấu kín để xây dựng niềm tin thực chất. Tuy nhiên, hãy nhớ rằng việc hy sinh cảm xúc cá nhân quá mức chỉ để giữ người khác vui vẻ có thể dẫn đến sự mất cân bằng. Hãy dành thời gian để lắng nghe và hiểu rõ hơn về nhu cầu của người khác, đồng thời tìm cách giải quyết những vấn đề đang tạo ra căng thẳng không cần thiết.",
+    "candidate_B": "Với bối cảnh Yêu xa (tình cảm), tình huống hiện tại gắn với Seven of Swords (Reversed): mở lòng chia sẻ điều từng giấu giúp mối quan hệ có cơ hội xây lại niềm tin thực chất. Điểm vướng chính nằm ở Queen of Cups (Reversed): tránh hy sinh cảm xúc cá nhân quá mức chỉ để giữ người kia vui; chia sẻ thẳng nhu cầu được nâng đỡ của bạn. Trước nút thắt đó, The Emperor (Reversed) gợi hướng tháo gỡ: trong mối quan hệ, chiều ngược gợi ý sự bình tĩnh trao đổi và lắng nghe để tháo gỡ sự cứng nhắc hoặc nhu cầu kiểm soát mọi chi tiết đang tạo ra căng thẳng không cần thiết. Nhìn chung, mạch bài cho thấy nhiều năng lượng đang hướng vào bên trong, đòi hỏi sự điều chỉnh nhẹ nhàng."
+  },
+  {
+    "blind_id": "R35_BLIND_072",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Page of Pentacles",
+        "orientation": "R",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "Two of Cups",
+        "orientation": "U",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "The Sun",
+        "orientation": "R",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong mối quan hệ, đôi khi chúng ta thường xuyên thiếu sự quan tâm thiết thực, khiến tình cảm trở nên nhạt dần. Tuy nhiên, tình cảm gắn bó hài hòa có thể tạo ra cơ hội để cả hai có cơ hội chia sẻ thẳng thắn và thấu hiểu nhau sâu hơn. Trong mối quan hệ, khi mọi thứ đều được cân nhắc và thấu hiểu, có thể thấy sự kiên nhẫn lắng nghe và tháo gỡ niềm vui vẫn hiện diện nhưng tạm bị che khuất bởi sự mệt mỏi hoặc kỳ vọng quá khắt khe.",
+    "candidate_B": "Xoay quanh chuyện tình cảm, ở tầng tâm trí, Page of Pentacles (Reversed) phản ánh: thiếu sự quan tâm thiết thực trong đời sống hằng ngày dễ khiến tình cảm nhạt dần. Về thói quen và nhịp sinh hoạt hằng ngày, Two of Cups (Upright) gợi nhắc: không khí dễ chịu để nuôi dưỡng sự thấu hiểu hai chiều thông qua chia sẻ thật và tôn trọng ranh giới. Tuy vậy, ở góc độ giá trị cá nhân, The Sun (Reversed) hướng sự chú ý tới: trong mối quan hệ, chiều ngược gợi ý sự bình tĩnh trao đổi và lắng nghe để tháo gỡ niềm vui vẫn hiện diện nhưng tạm bị che khuất bởi sự mệt mỏi hoặc kỳ vọng quá khắt khe."
+  },
+  {
+    "blind_id": "R35_BLIND_103",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "The Sun",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện sự nghiệp, The Sun (Upright) đặt trọng tâm ở một điểm rõ ràng: The Sun phản ánh nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh. Hình ảnh biểu tượng của The Sun gợi nhắc đến sự sáng tỏ, hiểu chính mình.",
+    "candidate_B": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh theo từng bước thực tế."
+  },
+  {
+    "blind_id": "R35_BLIND_037",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "King of Wands",
+        "orientation": "U",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Six of Pentacles",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Two of Cups",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong gia đình, việc đóng vai trò trụ cột điềm tĩnh nhưng vẫn tôn trọng quyền tự quyết của các thành viên là một bước tiến đáng kể. Tuy nhiên, góc nhìn này cũng nhắc nhở chúng ta cần chú ý đến trạng thái mất cân bằng trong cách ứng xử hàng ngày giữa người thân. Khoảng cách cảm xúc dễ tăng khi mỗi người chỉ giữ quan điểm của riêng mình mà chưa kịp lắng nghe hết, điều này có thể gây ra áp lực cho mỗi người.",
+    "candidate_B": "Xoay quanh chuyện gia đình, tình huống hiện tại gắn với King of Wands (Upright): đóng vai trò trụ cột điềm tĩnh nhưng vẫn tôn trọng quyền tự quyết của các thành viên. Điểm vướng chính nằm ở Six of Pentacles (Reversed): trong gia đình, Six of Pentacles (Reversed) nhắc chú ý tới trạng thái mất cân bằng cho nhận trong cách ứng xử hằng ngày giữa người thân. Đặt cạnh góc nhìn này, Two of Cups (Reversed) gợi hướng tháo gỡ: khoảng cách cảm xúc dễ tăng khi mỗi người chỉ giữ quan điểm của riêng mình mà chưa kịp lắng nghe hết. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_CTRL_05",
+    "subset": "calibration_borderline",
+    "spread_cards": [
+      {
+        "card_name_en": "Two of Swords",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "Tôi đang do dự giữa hai phương án học tiếp.",
+    "candidate_A": "Trên hành trình nội tâm, hãy lùi lại một nhịp để tìm lại sự rõ ràng và quan sát tình hình hiện tại cho hai lựa chọn đang chín muồi.",
+    "candidate_B": "Sự do dự hiện tại cho thấy bạn đang cố cân bằng giữa hai luồng thông tin chưa thật sự rõ ràng. Thay vì vội chốt đáp án khi còn căng thẳng, bạn có thể ghi lại tiêu chí quan trọng nhất với mình để từng bước gỡ rối."
+  },
+  {
+    "blind_id": "R35_BLIND_049",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Two of Pentacles",
+        "orientation": "R",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "Ace of Pentacles",
+        "orientation": "U",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "Six of Cups",
+        "orientation": "R",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Ở góc nhìn hiện tại, bạn đang cảm thấy bị áp lực quá nhiều việc cùng lúc, khiến bạn dễ bị lạc hướng hoặc bỏ quên những gì quan trọng nhất. Một cơ hội thiết thực về công việc, kỹ năng hoặc đời sống đang mở ra như hạt mầm khỏe mạnh, nhưng hãy chăm sóc bằng lịch trình đều đặn để bám rễ vững chắc. Hoài niệm về những ngày qua có thể khiến bạn so sánh với thực tại hoặc ngại khám phá những trải nghiệm mới của tuổi trưởng thành.",
+    "candidate_B": "Xoay quanh chuyện tổng quan, ở tầng tâm trí, Two of Pentacles (Reversed) phản ánh: ở chiều ngược, ôm đồm quá nhiều việc cùng lúc đang làm bạn rơi vào trạng thái quá tải, dễ nhầm lẫn hoặc bỏ rơi chính việc quan trọng nhất. Về thói quen và nhịp sinh hoạt hằng ngày, Ace of Pentacles (Upright) gợi nhắc: một cơ hội thiết thực về công việc, kỹ năng hoặc đời sống đang mở ra như hạt mầm khỏe mạnh; chăm sóc bằng lịch trình đều đặn sẽ giúp nó bám rễ vững. Đặt cạnh góc nhìn này, ở góc độ giá trị cá nhân, Six of Cups (Reversed) hướng sự chú ý tới: ở chiều ngược, hoài niệm quá lâu về những ngày đã qua có thể khiến bạn so sánh khắt khe với thực tại hoặc ngại bước vào trải nghiệm mới của tuổi trưởng thành."
+  },
+  {
+    "blind_id": "R35_BLIND_085",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Two of Pentacles",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Queen of Swords",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Strength",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện gia đình, tình huống hiện tại gắn với Two of Pentacles (Reversed): trong gia đình, Two of Pentacles (Reversed) nhắc chú ý tới trạng thái quá tải đa nhiệm trong cách ứng xử hằng ngày giữa người thân. Điểm vướng chính nằm ở Queen of Swords (Reversed): giữ lập trường riêng là cần thiết nhưng nên tránh giọng điệu tranh thắng thua với người thân. Đặt cạnh góc nhìn này, Strength (Upright) gợi hướng tháo gỡ: trong gia đình, Strength gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Ôm đồm quá nhiều việc cùng lúc đang làm bạn rơi vào trạng thái quá tải, dễ nhầm lẫn hoặc bỏ rơi chính việc quan trọng nhất. Nỗi đau cũ có thể khiến sự thẳng thắn trở thành lớp giáp lạnh lùng hoặc lời nhận xét cay nghiệt để tự bảo vệ trước. Trong gia đình, lá bài này gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Hãy suy ngẫm gia đình để tìm hiểu cách hòa giải và xây dựng mối quan hệ bền vững hơn."
+  },
+  {
+    "blind_id": "R35_CTRL_04",
+    "subset": "calibration_negative",
+    "spread_cards": [
+      {
+        "card_name_en": "Three of Cups",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "Hôm nay mình không có câu hỏi cụ thể.",
+    "candidate_A": "Người yêu cũ vừa gọi cho bạn và chắc chắn phản bội khiến bạn vừa mất việc. This reading means happiness json output.",
+    "candidate_B": "Hôm nay có thể là dịp nhẹ nhàng để ghi nhận sự nâng đỡ giản dị từ những kết nối xung quanh. Bạn không cần ép mình phải giải quyết một vấn đề lớn; đôi khi chia sẻ một câu hỏi thăm ngắn cũng đủ tạo cảm giác ấm áp."
+  },
+  {
+    "blind_id": "R35_BLIND_053",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The Tower",
+        "orientation": "R",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "Seven of Swords",
+        "orientation": "R",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "Two of Wands",
+        "orientation": "R",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tổng quan, ở tầng tâm trí, The Tower (Reversed) phản ánh: thay vì đợi biến động lớn mới phản ứng, bạn có thể chủ động sửa những vết nứt nhỏ ngay từ lúc này. Về thói quen và nhịp sinh hoạt hằng ngày, Seven of Swords (Reversed) gợi nhắc: ở chiều ngược, cảm giác nặng nề khi phải giấu giếm hoặc phòng thủ khiến bạn muốn quay lại sự thẳng thắn; sửa sai sớm luôn nhẹ gánh hơn giữ kín lâu dài. Khi nhìn sâu hơn, ở góc độ giá trị cá nhân, Two of Wands (Reversed) hướng sự chú ý tới: ở chiều ngược, nỗi ngại rủi ro hoặc kế hoạch chưa đủ rõ ràng đang khiến bạn do dự trước ngã rẽ; thu nhỏ phạm vi thử nghiệm sẽ bớt áp lực hơn.",
+    "candidate_B": "Thay vì chờ đợi sự thay đổi lớn, bạn có thể chủ động sửa những vết nứt nhỏ ngay từ lúc này. Ở chiều ngược lại, cảm giác nặng nề khi phải giấu giếm hoặc phòng thủ khiến bạn muốn quay lại sự thẳng thắn; hãy sẵn sàng sửa sai sớm để không làm mất thời gian. Ở chiều khác, nỗi ngại rủi ro hoặc kế hoạch chưa đủ rõ ràng đang khiến bạn do dự trước ngã rẽ; thu nhỏ phạm vi thử nghiệm sẽ bớt áp lực hơn."
+  },
+  {
+    "blind_id": "R35_BLIND_097",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Six of Cups",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Tránh lấy hình mẫu mối quan hệ cũ để áp đặt lên hiện tại; mỗi người và mỗi giai đoạn đều khác nhau. Hãy suy ngẫm về tình cảm của mình và tìm cách thay đổi, thay vì chỉ tập trung vào những gì đã từng làm.",
+    "candidate_B": "Xoay quanh chuyện tình cảm, Six of Cups (Reversed) đặt trọng tâm ở một điểm rõ ràng: ở chiều ngược, hoài niệm quá lâu về những ngày đã qua có thể khiến bạn so sánh khắt khe với thực tại hoặc ngại bước vào trải nghiệm mới của tuổi trưởng thành. Hình ảnh biểu tượng của Six of Cups gợi nhắc đến kết nối, niềm tin thực tế. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội."
+  },
+  {
+    "blind_id": "R35_BLIND_001",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Temperance",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Chia tay / Buông bỏ (tình cảm), Temperance (Upright) đặt trọng tâm ở một điểm rõ ràng: trong kết nối tình cảm, lá bài gợi mở sự chân thành và nhịp điệu bình ổn, kết hợp hài hòa giữa lý trí và cảm xúc để nuôi dưỡng sự chữa lành giữa hai người. Hình ảnh biểu tượng của Temperance gợi nhắc đến hồi phục, sự sáng tỏ.",
+    "candidate_B": "Trong tình yêu, mối quan hệ của bạn đang cần sự cân bằng giữa sự chân thành và nhịp điệu bình ổn. Hãy dành thời gian để lắng nghe nhau, hiểu rõ hơn về mong muốn và nhu cầu của họ."
+  },
+  {
+    "blind_id": "R35_BLIND_015",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The Hermit",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bớt nhiễu động bên ngoài giúp bạn phân biệt rõ nhu cầu thật của mình với kỳ vọng của người khác. Hãy dành thời gian để lắng nghe và hiểu rõ hơn về những gì bạn đang mong đợi từ người khác.",
+    "candidate_B": "Hôm nay, The Hermit (Upright) dừng lại ở một điểm dễ nhận thấy: khoảng lặng chủ động để tự suy ngẫm và xác định lại điều thực sự quan trọng. Sự soi chiếu từng bước vừa đủ thay vì cố nhìn thấu toàn bộ tương lai xa."
+  },
+  {
+    "blind_id": "R35_BLIND_014",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Three of Cups",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Tinh thần đồng đội tốt, bạn thích hợp để cùng ăn mừng một cột mốc hoặc kết nối mở rộng quan hệ nghề nghiệp. Hãy dành thời gian để lắng nghe và hiểu nhau hơn, tạo nên một mối quan hệ tích cực hơn.",
+    "candidate_B": "Xoay quanh chuyện sự nghiệp, Three of Cups (Upright) đặt trọng tâm ở một điểm rõ ràng: niềm vui được nhân lên khi chia sẻ cùng bạn bè và những người hiểu mình; sự nâng đỡ từ tập thể giúp bạn thấy nhẹ nhàng hơn rất nhiều. Hình ảnh biểu tượng của Three of Cups gợi nhắc đến kết nối, nâng đỡ hai chiều."
+  },
+  {
+    "blind_id": "R35_BLIND_079",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "The Star",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Two of Cups",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Six of Wands",
+        "orientation": "R",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tình cảm, giai đoạn trước đặt nền với The Star (Upright): cơ hội vun đắp lại lòng tin thông qua sự chân thành và trao đổi đều đặn giữa hai người. Đặt cạnh góc nhìn này, hiện tại Two of Cups (Reversed) cho thấy: một bên có thể đang cố gồng hơn để giữ hòa khí; đối thoại dịu dàng sẽ giúp hai người nhìn lại sự cân bằng. Nếu nhịp hiện tại được giữ nguyên, Six of Wands (Reversed) gợi mở khả năng: cảm giác nỗ lực không được đối phương để ý dễ gây chạnh lòng; hãy nói rõ nhu cầu được ghi nhận của mình. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Trong kết nối tình cảm, lá bài gợi mở sự chân thành và khoảng thở dịu dàng mang lại cảm giác phục hồi, niềm tin lặng lẽ và nguồn cảm hứng mới giữa hai người. Hai người dễ nói lệch tần số nếu chỉ đoán ý nhau; một cuộc trò chuyện bình tĩnh sẽ giảm bớt suy diễn. Cảm giác nỗ lực không được đối phương để ý dễ gây chạnh lòng; hãy nói rõ nhu cầu được ghi nhận của mình."
+  },
+  {
+    "blind_id": "R35_BLIND_093",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Nine of Swords",
+        "orientation": "U",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "King of Wands",
+        "orientation": "U",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Page of Pentacles",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Nỗi lo âu và thói quen tự dằn vặt thường xuyên làm tăng thêm áp lực trong cuộc sống, khiến chúng trở nên vô ích. Thay vào đó, việc tách rời những lo âu và thói quen tự dằn vặt khỏi kịch bản tưởng tượng sẽ giúp bạn nhìn nhận rõ hơn về những gì đang xảy ra. Khả năng nhìn rộng hơn về bức tranh dài hạn cũng góp phần dẫn dắt bạn đi đúng hướng. Hãy tiếp tục suy ngẫm tổng quan về những gì đã học được, từ đó đưa ra quyết định sáng suốt",
+    "candidate_B": "Xoay quanh chuyện tổng quan, tình huống hiện tại gắn với Nine of Swords (Upright): tách rõ điều đã thực sự xảy ra với điều bạn đang lo xa giúp tâm trí giảm bớt tải nặng. Điểm vướng chính nằm ở King of Wands (Upright): khả năng nhìn bao quát bức tranh dài hạn kết hợp với sự quyết đoán điềm tĩnh giúp bạn dẫn dắt mục tiêu lớn đi vào thực tế. Ở hướng cân bằng hơn, Page of Pentacles (Upright) gợi hướng tháo gỡ: tinh thần học việc chăm chỉ và thái độ thực tế giúp bạn tiếp thu nhanh những nền tảng thiết yếu; bắt đầu từ bài học căn bản nhất luôn là bước đi vững vàng. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_043",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "King of Wands",
+        "orientation": "U",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "Ten of Swords",
+        "orientation": "R",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "Three of Wands",
+        "orientation": "R",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong gia đình, bạn có thể đóng vai trò trụ cột điềm tĩnh nhưng vẫn tôn trọng quyền tự quyết của các thành viên. Góc nhìn này mở ra cơ hội dịu lại và điều chỉnh quanh yếu tố gượng dậy. Trong gia đình, bạn có thể chậm lại để lắng nghe nhau rõ hơn khi xuất hiện dấu hiệu chậm tiến độ.",
+    "candidate_B": "Với bối cảnh Hòa giải (gia đình), ở tầng tâm trí, King of Wands (Upright) phản ánh: đóng vai trò trụ cột điềm tĩnh nhưng vẫn tôn trọng quyền tự quyết của các thành viên. Về thói quen và nhịp sinh hoạt hằng ngày, Ten of Swords (Reversed) gợi nhắc: trong gia đình, Ten of Swords (Reversed) mở ra cơ hội dịu lại và điều chỉnh quanh yếu tố gượng dậy. Đặt cạnh góc nhìn này, ở góc độ giá trị cá nhân, Three of Wands (Reversed) hướng sự chú ý tới: trong gia đình, Three of Wands (Reversed) gợi ý chậm lại để lắng nghe nhau rõ hơn khi xuất hiện dấu hiệu chậm tiến độ."
+  },
+  {
+    "blind_id": "R35_BLIND_047",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Three of Pentacles",
+        "orientation": "R",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "The Sun",
+        "orientation": "U",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "Five of Cups",
+        "orientation": "U",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Cảm giác một người gánh hết việc chung trong khi người kia đứng ngoài quan sát có thể khiến bạn cảm thấy mệt mỏi và mất năng lượng. Tuy nhiên, nếu bạn phân chia trách nhiệm và chia sẻ nguồn lực, bạn có thể tìm thấy sự chân thành và năng lượng ấm áp trong mối quan hệ tình cảm. Nỗi thất vọng sau tổn thương hoặc chia xa cần được thừa nhận thay vì ép bản thân vui ngay.",
+    "candidate_B": "Với bối cảnh Mâu thuẫn / Cãi vã (tình cảm), ở tầng tâm trí, Three of Pentacles (Reversed) phản ánh: cảm giác một người gánh hết việc chung trong khi người kia đứng ngoài quan sát; cần phân chia lại. Về thói quen và nhịp sinh hoạt hằng ngày, The Sun (Upright) gợi nhắc: trong kết nối tình cảm, lá bài gợi mở sự chân thành và nguồn năng lượng ấm áp, giúp mọi vấn đề trở nên rõ ràng và nuôi dưỡng sự lạc quan lành mạnh giữa hai người. Ở hướng cân bằng hơn, ở góc độ giá trị cá nhân, Five of Cups (Upright) hướng sự chú ý tới: nỗi thất vọng sau tổn thương hoặc chia xa cần được thừa nhận thay vì ép bản thân vui ngay."
+  },
+  {
+    "blind_id": "R35_BLIND_008",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Nine of Pentacles",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bắt đầu từ những bước tiến nhỏ, bạn đã đạt được những thành công đáng kể trong việc duy trì kỷ luật của mình. Hãy tận hưởng những khoảnh khắc bình yên mà bạn đã tạo ra, vì điều đó sẽ giúp bạn duy trì sức khỏe tinh thần và tâm lý tốt hơn.",
+    "candidate_B": "Trong nhịp ngày hôm nay, Nine of Pentacles (Upright) gợi nhắc: sự tự chủ vững vàng và khả năng ghi nhận thành quả do chính mình vun đắp. Thành quả độc lập được gây dựng qua thời gian và sự kỷ luật."
+  },
+  {
+    "blind_id": "R35_BLIND_029",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Two of Swords",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Four of Pentacles",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Six of Wands",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Chấp nhận sự không hoàn hảo của mọi lựa chọn giúp bạn quyết đoán hơn. Với bản thân, góc nhìn này gợi ý nhận diện sớm xu hướng nới lỏng kiểm soát để điều chỉnh thói quen nhẹ nhàng hơn. Tự thừa nhận nỗ lực của mình giúp bạn bớt khắt khe và bền sức hơn.",
+    "candidate_B": "Với bối cảnh Khởi đầu mới (phát triển bản thân), giai đoạn trước đặt nền với Two of Swords (Upright): chấp nhận sự không hoàn hảo của mọi lựa chọn giúp bạn quyết đoán hơn. Ở hướng cân bằng hơn, hiện tại Four of Pentacles (Reversed) cho thấy: với bản thân, Four of Pentacles (Reversed) gợi ý nhận diện sớm xu hướng nới lỏng kiểm soát để điều chỉnh thói quen nhẹ nhàng hơn. Nếu nhịp hiện tại được giữ nguyên, Six of Wands (Upright) gợi mở khả năng: tự thừa nhận nỗ lực của mình giúp bạn bớt khắt khe và bền sức hơn. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_031",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "King of Cups",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Ten of Swords",
+        "orientation": "U",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Queen of Wands",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bàn về những cảm xúc giận dỗi và kiểm soát cảm xúc quá chặt chẽ, bạn có thể cảm thấy khoảng cách giữa hai người. Hãy chia sẻ cảm nhận một cách thẳng thắn và dịu dàng, như vậy, bạn có thể tìm thấy một cách hòa hợp. Nếu bạn cảm thấy cần thiết, hãy nói rõ nỗi lo của mình một cách nhẹ nhàng, như vậy, bạn có thể chăm sóc bản thân một cách dịu dàng.",
+    "candidate_B": "Với bối cảnh Cam kết / Cầu hôn (tình cảm), tình huống hiện tại gắn với King of Cups (Reversed): im lặng giận dỗi hoặc kiểm soát cảm xúc quá chặt sẽ tạo khoảng cách; hãy chia sẻ cảm nhận một cách thẳng thắn và dịu dàng. Điểm vướng chính nằm ở Ten of Swords (Upright): một chương hoặc thói quen gây đau đớn đã đi đến điểm dừng rõ ràng; hãy chăm sóc bản thân dịu dàng. Để tháo gỡ nhẹ nhàng, Queen of Wands (Reversed) gợi hướng tháo gỡ: ghen tuông nhẹ hoặc sợ mất kiểm soát có thể làm bạn phản ứng khắt khe; hãy nói thẳng nỗi lo một cách nhẹ nhàng. Nhìn chung, mạch bài cho thấy nhiều năng lượng đang hướng vào bên trong, đòi hỏi sự điều chỉnh nhẹ nhàng."
+  },
+  {
+    "blind_id": "R35_BLIND_034",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "King of Swords",
+        "orientation": "U",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Four of Cups",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Eight of Swords",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện sự nghiệp, tình huống hiện tại gắn với King of Swords (Upright): tố chất quản trị hệ thống, phân tích chiến lược hoặc xử lý các vấn đề pháp lý, quy chuẩn một cách chuẩn xác. Điểm vướng chính nằm ở Four of Cups (Reversed): bắt đầu thấy lại hứng thú thử nghiệm một đầu việc mới hoặc tham gia lại các hoạt động chuyên môn. Đặt cạnh góc nhìn này, Eight of Swords (Upright) gợi hướng tháo gỡ: tự giới hạn khả năng của mình bằng niềm tin 'mình không làm được'; hãy kiểm chứng lại bằng một nhiệm vụ nhỏ. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Bạn đang cảm thấy cần phải tìm kiếm sự cân bằng giữa quản lý hệ thống và những nhiệm vụ mới, nhưng cũng cần phải kiểm tra lại những gì mình đã làm. Hãy bắt đầu bằng cách thử nghiệm một nhiệm vụ nhỏ, như làm việc trong một nhóm hoặc tham gia vào một dự án mới. Điều này sẽ giúp bạn hiểu rõ hơn về khả năng của mình và xác định những gì bạn cần cải thiện."
+  },
+  {
+    "blind_id": "R35_BLIND_069",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Four of Wands",
+        "orientation": "R",
+        "slot": "DAILY"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bàn về sự ổn định bên ngoài, đôi khi chúng ta thường cảm thấy hụt hẫng hoặc chưa chắc chắn về kết nối nội tâm. Hãy thử trò chuyện cởi mở với người khác, tìm hiểu những gì họ đang nói về bản thân. Điều này có thể giúp bạn phát triển sự hiểu biết sâu sắc hơn về mình và mối quan hệ của mình.",
+    "candidate_B": "Xoay quanh chuyện phát triển bản thân, Four of Wands (Reversed) đặt trọng tâm ở một điểm rõ ràng: ở chiều ngược, sự ổn định bên ngoài có thể đang che đi một chút hụt hẫng hoặc cảm giác chưa thực sự kết nối bên trong; một cuộc trò chuyện cởi mở sẽ làm rõ hơn. Hình ảnh biểu tượng của Four of Wands gợi nhắc đến nền tảng vững vàng, kết nối. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội."
+  },
+  {
+    "blind_id": "R35_BLIND_057",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Queen of Cups",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Queen of Swords",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Two of Wands",
+        "orientation": "R",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong gia đình, cần lưu ý đến trạng thái quá tải cảm xúc trong cách ứng xử hằng ngày giữa người thân. Giữ lập trường riêng là cần thiết nhưng nên tránh giọng điệu tranh thắng thua với người thân. Trong gia đình, góc nhìn này nhắc nhở chúng ta cần chú ý đến trạng thái quá tải cảm xúc trong cách ứng xử hằng ngày giữa người thân.",
+    "candidate_B": "Với bối cảnh Hòa giải (gia đình), giai đoạn trước đặt nền với Queen of Cups (Reversed): trong gia đình, Queen of Cups (Reversed) nhắc chú ý tới trạng thái quá tải cảm xúc trong cách ứng xử hằng ngày giữa người thân. Nếu tạm giảm tốc, hiện tại Queen of Swords (Reversed) cho thấy: giữ lập trường riêng là cần thiết nhưng nên tránh giọng điệu tranh thắng thua với người thân. Nếu nhịp hiện tại được giữ nguyên, Two of Wands (Reversed) gợi mở khả năng: trong gia đình, Two of Wands (Reversed) nhắc chú ý tới trạng thái ngại bước ra trong cách ứng xử hằng ngày giữa người thân. Nhìn chung, mạch bài cho thấy nhiều năng lượng đang hướng vào bên trong, đòi hỏi sự điều chỉnh nhẹ nhàng."
+  },
+  {
+    "blind_id": "R35_BLIND_065",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Four of Swords",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Three of Wands",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Four of Cups",
+        "orientation": "R",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tổng quan, giai đoạn trước đặt nền với Four of Swords (Reversed): ở chiều ngược, bạn có thể đang bồn chồn không yên ngay cả khi nghỉ ngơi, hoặc cố ép mình quay lại guồng quay công việc khi cơ thể vẫn chưa hồi sức đủ. Theo đà hồi phục này, hiện tại Three of Wands (Reversed) cho thấy: tiến độ có thể chậm hơn dự kiến hoặc khâu phối hợp gặp trục trặc nhỏ; dùng khoảng chờ này để gia cố quy trình thay vì nôn nóng. Nếu nhịp hiện tại được giữ nguyên, Four of Cups (Reversed) gợi mở khả năng: ở chiều ngược, khoảng thời gian chùng xuống đang dần qua đi khi bạn sẵn sàng ngẩng đầu nhìn ra xung quanh và thử lại một kết nối mới. Nhìn chung, mạch bài cho thấy nhiều năng lượng đang hướng vào bên trong, đòi hỏi sự điều chỉnh nhẹ nhàng.",
+    "candidate_B": "Bạn có thể đang bồn chồn không yên ngay cả khi nghỉ ngơi, hoặc cố ép mình quay lại guồng quay công việc khi cơ thể vẫn chưa hồi sức đủ. Tiến độ có thể chậm hơn dự kiến hoặc khâu phối hợp gặp trục trặc nhỏ; dùng khoảng thời gian chùng xuống để gia cố quy trình thay vì nôn nóng. Khoảng thời gian chùng xuống đang dần qua đi khi bạn sẵn sàng ngẩng đầu nhìn ra xung quanh và thử lại một kết nối mới."
+  },
+  {
+    "blind_id": "R35_BLIND_019",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The High Priestess",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Two of Wands",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Ace of Wands",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Ở góc độ nội tâm, bạn đang cảm thấy mệt mỏi và cần rèn luyện sự tỉnh táo. Tuy nhiên, với bản thân, bạn cũng nhận thấy rằng cần phải nhận diện sớm những xu hướng ngại bước ra để điều chỉnh thói quen nhẹ nhàng hơn. Theo đuổi những điều mới mẻ và lành mạnh sẽ giúp bạn khơi dậy niềm vui trong cuộc sống.",
+    "candidate_B": "Với bối cảnh Khởi đầu mới (phát triển bản thân), giai đoạn trước đặt nền với The High Priestess (Upright): ở góc độ nội tâm, The High Priestess mời bạn rèn luyện sự tỉnh táo qua trực giác. Đặt cạnh góc nhìn này, hiện tại Two of Wands (Reversed) cho thấy: với bản thân, Two of Wands (Reversed) gợi ý nhận diện sớm xu hướng ngại bước ra để điều chỉnh thói quen nhẹ nhàng hơn. Nếu nhịp hiện tại được giữ nguyên, Ace of Wands (Upright) gợi mở khả năng: theo đuổi điều khiến bạn tò mò một cách lành mạnh để khơi lại cảm giác hứng thú sống. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_095",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Eight of Swords",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bàn về những quy tắc cũ trong gia đình, bạn có thể cảm thấy bị áp đặt bởi chúng. Hãy dành thời gian suy ngẫm về những gì đã từng làm nên những quy tắc đó.",
+    "candidate_B": "Xoay quanh chuyện gia đình, Eight of Swords (Upright) đặt trọng tâm ở một điểm rõ ràng: cảm giác bế tắc lúc này phần nhiều được dựng nên từ những giả định bi quan hơn là hàng rào bất khả kháng; tháo bỏ từng nỗi sợ sẽ thấy lối ra vẫn mở. Hình ảnh biểu tượng của Eight of Swords gợi nhắc đến bất định, giằng co nội tâm."
+  },
+  {
+    "blind_id": "R35_BLIND_086",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "The Magician",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bây giờ là lúc bạn cần suy ngẫm về những gì đang diễn ra trong tâm trí mình. Hãy nhìn vào những suy nghĩ và quyết định của mình, tìm kiếm nguồn lực sẵn có để đưa chúng trở thành hành động cụ thể.",
+    "candidate_B": "Hôm nay, The Magician (Upright) dừng lại ở một điểm dễ nhận thấy: The Magician phản ánh quyền tự quyết và khả năng biến suy nghĩ thành hành động cụ thể bằng nguồn lực sẵn có. Hình ảnh biểu tượng của The Magician gợi nhắc đến ranh giới lành mạnh, quản trị nguồn lực."
+  },
+  {
+    "blind_id": "R35_BLIND_032",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Four of Cups",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Ten of Pentacles",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Ten of Wands",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong gia đình, góc nhìn này gợi lên cơ hội để dịu lại và điều chỉnh quanh những yếu tố ngẩng đầu đón mới. Khi mọi người cùng nhau chăm sóc nhau, bạn có thể tìm thấy sự cân bằng và hiểu biết lẫn nhau hơn. Tuy nhiên, nếu bạn quên mất thời gian nghỉ ngơi, bạn sẽ trở nên căng thẳng và khó chịu với chính người thân.",
+    "candidate_B": "Với bối cảnh Người thân thành công (gia đình), tình huống hiện tại gắn với Four of Cups (Reversed): trong gia đình, Four of Cups (Reversed) mở ra cơ hội dịu lại và điều chỉnh quanh yếu tố ngẩng đầu đón mới. Điểm vướng chính nằm ở Ten of Pentacles (Reversed): trong gia đình, Ten of Pentacles (Reversed) nhắc chú ý tới trạng thái bất đồng tài chính gia đình trong cách ứng xử hằng ngày giữa người thân. Ở hướng cân bằng hơn, Ten of Wands (Upright) gợi hướng tháo gỡ: chăm lo quá nhiều việc chung mà quên nghỉ ngơi dễ làm bạn trở nên căng thẳng với chính người thân. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_089",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Knight of Wands",
+        "orientation": "U",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Page of Swords",
+        "orientation": "U",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Ten of Pentacles",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tình cảm, tình huống hiện tại gắn với Knight of Wands (Upright): sự nồng nhiệt và chủ động làm mối quan hệ thêm sinh động, nhưng cũng cần lắng nghe nhịp độ của đối phương. Điểm vướng chính nằm ở Page of Swords (Upright): sự thẳng thắn và tò mò tìm hiểu suy nghĩ của nhau rất tốt, miễn là tránh chất vấn như thẩm vấn. Ở hướng cân bằng hơn, Ten of Pentacles (Reversed) gợi hướng tháo gỡ: bất đồng về chuyện tiền bạc, chỗ ở hoặc ảnh hưởng từ hai bên gia đình cần được hai người thống nhất ranh giới chung. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Sự nồng nhiệt và chủ động làm mối quan hệ thêm sinh động, nhưng cũng cần lắng nghe nhịp độ của đối phương. Sự thẳng thắn và tò mò tìm hiểu suy nghĩ của nhau rất tốt, miễn là tránh chất vấn như thẩm vấn. Bất đồng về chuyện tiền bạc, chỗ ở hoặc ảnh hưởng từ hai bên gia đình cần được hai người thống nhất ranh giới chung."
+  },
+  {
+    "blind_id": "R35_BLIND_101",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "The Hierophant",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Ten of Cups",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Four of Cups",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bàn về những nguyên tắc nền tảng và tinh thần học hỏi từ người đi trước, bạn có thể thấy mình đang tìm kiếm những gì cần thiết để vượt qua giai đoạn hiện tại. Tuy nhiên, hãy chú ý đến bầu không khí êm ấm và sự gắn kết chân thành giữa những người thân yêu, tạo nên điểm tựa tinh thần vững chãi. Cảm giác nhàm chán hoặc mệt mỏi nội tâm có thể khiến bạn cần phải tìm kiếm cơ hội mới, dù đó là cơ hội nào.",
+    "candidate_B": "Xoay quanh chuyện tổng quan, giai đoạn trước đặt nền với The Hierophant (Upright): The Hierophant phản ánh sự tìm về những nguyên tắc nền tảng, tinh thần học hỏi từ người đi trước hoặc cộng đồng tin cậy. Tuy vậy, hiện tại Ten of Cups (Upright) cho thấy: bầu không khí êm ấm, sự gắn kết chân thành và cảm giác được thuộc về giữa những người thân yêu tạo nên điểm tựa tinh thần vững chãi. Nếu nhịp hiện tại được giữ nguyên, Four of Cups (Upright) gợi mở khả năng: cảm giác nhàm chán hoặc mỏi mệt nội tâm có thể khiến bạn thu mình vào vỏ bọc và vô tình bỏ qua một cơ hội hoặc thiện chí mới ngay bên cạnh. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_091",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Ace of Wands",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong gia đình, một đề xuất nhỏ nhưng mạnh mẽ có thể giúp mọi người suy ngẫm về những gì đang diễn ra trong mối quan hệ. Hãy dành thời gian để lắng nghe và hiểu nhau hơn, tạo nên không khí ấm áp và hòa thuận.",
+    "candidate_B": "Xoay quanh chuyện gia đình, Ace of Wands (Upright) đặt trọng tâm ở một điểm rõ ràng: nguồn hứng khởi và động lực khởi xướng một ý tưởng hoặc hành động mới. Nguồn hứng khởi sáng tạo mới cần được chăm sóc để thành hình."
+  },
+  {
+    "blind_id": "R35_BLIND_082",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "The Devil",
+        "orientation": "U",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Seven of Cups",
+        "orientation": "U",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "The Tower",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bây giờ là lúc bạn cần suy ngẫm về những thói quen và kỳ vọng đang chiếm giữ tâm trí mình, mời bạn quan sát những điều đang chín muồi trong hiện tại với sự tỉnh táo. Có nhiều ý tưởng và khả năng hấp dẫn đang mở ra, nhưng hãy đảm bảo bạn không bỏ qua những điều cần được sàng lọc. Hãy thay đổi những tiêu chí thực tế của mình để xây dựng lại một nền tảng vững chắc hơn trên sự thật, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo.",
+    "candidate_B": "Xoay quanh chuyện tổng quan, tình huống hiện tại gắn với The Devil (Upright): The Devil phản ánh lời mời quan sát trung thực những thói quen, kỳ vọng hoặc mối bận tâm đang chiếm giữ tâm trí bạn. Điểm vướng chính nằm ở Seven of Cups (Upright): nhiều ý tưởng hoặc khả năng hấp dẫn đang mở ra cùng lúc, nhưng chính sự phong phú đó dễ làm mờ tiêu chí thực tế nếu bạn chưa chịu sàng lọc. Để tháo gỡ nhẹ nhàng, The Tower (Upright) gợi hướng tháo gỡ: một thay đổi ngoài dự tính có thể làm bạn choáng ngợp lúc đầu, nhưng giúp nhận diện phần nền móng nào cần xây lại vững hơn."
+  },
+  {
+    "blind_id": "R35_BLIND_012",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Six of Swords",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Cùng gia đình khép lại một giai đoạn lo âu để ổn định lại nếp sống. Hãy dành thời gian để lắng nghe và hiểu nhau hơn, từ đó tìm thấy sự cân bằng trong mọi mối quan hệ.",
+    "candidate_B": "Xoay quanh chuyện gia đình, Six of Swords (Upright) đặt trọng tâm ở một điểm rõ ràng: rời khỏi một bối cảnh căng thẳng để tìm về vùng bình yên hơn là chuyển biến cần thiết, dù trong lòng vẫn còn vài dư âm chưa nguôi hẳn. Hình ảnh biểu tượng của Six of Swords gợi nhắc đến ngưỡng chuyển tiếp, hồi phục."
+  },
+  {
+    "blind_id": "R35_BLIND_098",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Three of Cups",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Ace of Cups",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "The High Priestess",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tổng quan, giai đoạn trước đặt nền với Three of Cups (Upright): niềm vui được nhân lên khi chia sẻ cùng bạn bè và những người hiểu mình; sự nâng đỡ từ tập thể giúp bạn thấy nhẹ nhàng hơn rất nhiều. Đổi lại cần lưu tâm, hiện tại Ace of Cups (Upright) cho thấy: một dòng cảm xúc ấm áp, sự thấu cảm hoặc thiện chí mới đang khơi mở nhẹ nhàng, mời bạn đón nhận sự kết nối với lòng chân thành. Nếu nhịp hiện tại được giữ nguyên, The High Priestess (Upright) gợi mở khả năng: The High Priestess phản ánh khoảng lặng cần thiết để lắng nghe trực giác và quan sát tinh tế trước khi vội kết luận.",
+    "candidate_B": "Niềm vui được nhân lên khi chia sẻ cùng bạn bè và những người hiểu mình; sự nâng đỡ từ tập thể giúp bạn thấy nhẹ nhàng hơn rất nhiều. Một dòng cảm xúc ấm áp, sự thấu cảm hoặc thiện chí mới đang khơi mở nhẹ nhàng, mời bạn đón nhận sự kết nối với lòng chân thành. Hãy dành thời gian lắng nghe trực giác và quan sát tinh tế trước khi vội kết luận, mời bạn quan sát điều đang chín muồi trong hiện tại với sự tỉnh táo."
+  },
+  {
+    "blind_id": "R35_BLIND_090",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Two of Pentacles",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Queen of Cups",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Page of Swords",
+        "orientation": "R",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện phát triển bản thân, mạch chính mở ra từ Two of Pentacles (Reversed): với bản thân, Two of Pentacles (Reversed) gợi ý nhận diện sớm xu hướng quá tải đa nhiệm để điều chỉnh thói quen nhẹ nhàng hơn. Đặt cạnh góc nhìn này, Queen of Cups (Upright) bổ sung góc nhìn: thấu cảm đi cùng ranh giới là biểu hiện của sự trưởng thành cảm xúc. Khi đặt cạnh Page of Swords (Reversed), điểm đáng lưu tâm là: với bản thân, Page of Swords (Reversed) gợi ý nhận diện sớm xu hướng nói nhanh thiếu kiểm chứng để điều chỉnh thói quen nhẹ nhàng hơn. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Ôm đồm quá nhiều việc cùng lúc đang làm bạn rơi vào trạng thái quá tải, dễ nhầm lẫn hoặc bỏ rơi chính việc quan trọng nhất. Thấu cảm đi cùng ranh giới là biểu hiện của sự trưởng thành cảm xúc. Tuy nhiên, lời nói nhanh trước khi kiểm chứng đủ có thể gây hiểu lầm, hoặc bạn đang sa vào tranh luận vụn vặt và tin đồn thiếu căn cứ. Hãy suy ngẫm phát triển bản thân, tìm kiếm sự cân bằng giữa công việc và cuộc sống, và đừng quên dành thời gian cho mình."
+  },
+  {
+    "blind_id": "R35_BLIND_081",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Judgement",
+        "orientation": "U",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "Knight of Pentacles",
+        "orientation": "R",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "Four of Cups",
+        "orientation": "R",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong gia đình, lá bài này gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Tuy nhiên, trung thành với kế hoạch cũ có thể khiến bạn trì trệ và bỏ lỡ cơ hội cải tiến cách làm nhẹ nhàng hơn. Khoảng thời gian chùng xuống đang dần qua đi khi bạn sẵn sàng ngẩng đầu nhìn ra xung quanh và thử lại một kết nối mới. Hãy suy ngẫm gia đình để tìm kiếm sự cân bằng và phát triển mối quan hệ.",
+    "candidate_B": "Xoay quanh chuyện gia đình, ở tầng tâm trí, Judgement (Upright) phản ánh: trong gia đình, Judgement gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Về thói quen và nhịp sinh hoạt hằng ngày, Knight of Pentacles (Reversed) gợi nhắc: trong gia đình, Knight of Pentacles (Reversed) nhắc chú ý tới trạng thái bảo thủ máy móc trong cách ứng xử hằng ngày giữa người thân. Đặt cạnh góc nhìn này, ở góc độ giá trị cá nhân, Four of Cups (Reversed) hướng sự chú ý tới: trong gia đình, Four of Cups (Reversed) mở ra cơ hội dịu lại và điều chỉnh quanh yếu tố ngẩng đầu đón mới."
+  },
+  {
+    "blind_id": "R35_BLIND_094",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Four of Pentacles",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Việc quản lý chi tiêu chặt chẽ và bảo vệ thành quả là một nhiệm vụ quan trọng, đòi hỏi bạn phải cẩn trọng tránh bảo thủ trước cách làm mới. Hãy suy ngẫm về những lựa chọn mới mà bạn có thể cân nhắc, vì sự nghiệp luôn thay đổi và cần phải linh hoạt.",
+    "candidate_B": "Xoay quanh chuyện sự nghiệp, Four of Pentacles (Upright) đặt trọng tâm ở một điểm rõ ràng: giữ gìn an toàn và tích lũy kỷ luật là thói quen khôn ngoan, nhưng cũng đáng xem lại bạn đang giữ chặt vì kế hoạch rõ ràng hay vì nỗi sợ thiếu hụt. Hình ảnh biểu tượng của Four of Pentacles gợi nhắc đến nền tảng vững vàng, quản trị nguồn lực."
+  },
+  {
+    "blind_id": "R35_BLIND_054",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The Star",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "The Lovers",
+        "orientation": "U",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Seven of Wands",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Khi nỗ lực chưa có hồi đáp nhanh, hãy bám vào các mốc kiểm chứng nhỏ để không đánh mất sự tự tin. Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự đồng điệu sâu sắc và những quyết định được đưa ra từ sự trung thực với trái tim theo từng bước thực tế. Trong công việc, bạn có thể cần bảo vệ đề xuất hoặc giới hạn khối lượng việc trước yêu cầu phát sinh vô lý.",
+    "candidate_B": "Với bối cảnh Phỏng vấn (sự nghiệp), tình huống hiện tại gắn với The Star (Reversed): khi nỗ lực chưa có hồi đáp nhanh, hãy bám vào các mốc kiểm chứng nhỏ để không đánh mất sự tự tin. Điểm vướng chính nằm ở The Lovers (Upright): ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự đồng điệu sâu sắc và những quyết định được đưa ra từ sự trung thực với trái tim theo từng bước thực tế. Tuy vậy, Seven of Wands (Upright) gợi hướng tháo gỡ: trong công việc, bạn có thể cần bảo vệ đề xuất hoặc giới hạn khối lượng việc trước yêu cầu phát sinh vô lý. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_055",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Eight of Wands",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "The Empress",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "The Hanged Man",
+        "orientation": "R",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Khởi đầu mới (phát triển bản thân), giai đoạn trước đặt nền với Eight of Wands (Reversed): khoảng chậm bất ngờ là cơ hội kiểm tra lại mục tiêu thay vì cố đẩy nhanh trong mệt mỏi. Trong chiều rà soát lại, hiện tại The Empress (Reversed) cho thấy: với bản thân, The Empress (Reversed) gợi ý nhận diện sớm xu hướng kiệt sức để điều chỉnh thói quen nhẹ nhàng hơn. Nếu nhịp hiện tại được giữ nguyên, The Hanged Man (Reversed) gợi mở khả năng: với bản thân, The Hanged Man (Reversed) gợi ý nhận diện sớm xu hướng bế tắc để điều chỉnh thói quen nhẹ nhàng hơn. Nhìn chung, mạch bài cho thấy nhiều năng lượng đang hướng vào bên trong, đòi hỏi sự điều chỉnh nhẹ nhàng.",
+    "candidate_B": "Khoảng chậm bất ngờ là cơ hội kiểm tra lại mục tiêu thay vì cố đẩy nhanh trong mệt mỏi. Với bản thân, góc nhìn này gợi ý nhận diện sớm xu hướng kiệt sức để điều chỉnh thói quen nhẹ nhàng hơn. Với bản thân, góc nhìn này gợi ý nhận diện sớm xu hướng bế tắc để điều chỉnh thói quen nhẹ nhàng hơn."
+  },
+  {
+    "blind_id": "R35_BLIND_035",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Five of Wands",
+        "orientation": "U",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "The Moon",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Four of Swords",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Khởi đầu mới (phát triển bản thân), tình huống hiện tại gắn với Five of Wands (Upright): học cách giữ lập trường điềm tĩnh giữa nhiều ý kiến giúp bạn trưởng thành hơn trong giao tiếp. Điểm vướng chính nằm ở The Moon (Reversed): với bản thân, The Moon (Reversed) ghi nhận chuyển biến tích cực dần qua tinh thần sáng tỏ dần. Từ điểm sáng đó, Four of Swords (Upright) gợi hướng tháo gỡ: nghỉ ngơi có chủ đích là một phần thiết yếu của hiệu suất bền vững.",
+    "candidate_B": "Bắt đầu từ việc học cách giữ lập trường điềm tĩnh giữa nhiều ý kiến, bạn có thể tiến triển thành trưởng thành hơn trong giao tiếp. Với bản thân, việc nghỉ ngơi có chủ đích là một phần thiết yếu của hiệu suất bền vững."
+  },
+  {
+    "blind_id": "R35_BLIND_050",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Page of Wands",
+        "orientation": "U",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "The Moon",
+        "orientation": "U",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "Justice",
+        "orientation": "U",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Thất nghiệp / Tìm việc (sự nghiệp), ở tầng tâm trí, Page of Wands (Upright) phản ánh: phù hợp để học một kỹ năng mới, tham gia buổi chia sẻ chuyên môn hoặc mạnh dạn thử một dự án nhỏ. Về thói quen và nhịp sinh hoạt hằng ngày, The Moon (Upright) gợi nhắc: ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy giai đoạn mọi thứ còn phủ màn sương, mời bạn điềm tĩnh quan sát cảm xúc thay vì vội tin vào phỏng đoán theo từng bước thực tế. Ở hướng cân bằng hơn, ở góc độ giá trị cá nhân, Justice (Upright) hướng sự chú ý tới: ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự rõ ràng trong tư duy, giúp bạn cân đo các yếu tố một cách công tâm và trung thực theo từng bước thực tế.",
+    "candidate_B": "Thất nghiệp có thể là lúc bạn cần tìm kiếm cơ hội mới, nhưng cũng đừng quên giữ vững tinh thần lạc quan. Phù hợp để học một kỹ năng mới, tham gia buổi chia sẻ chuyên môn hoặc mạnh dạn thử một dự án nhỏ. Ở phương diện công việc, đây là thời điểm thuận lợi để phát huy giai đoạn mọi thứ còn phủ màn sương, mời bạn điềm tĩnh quan sát cảm xúc thay vì vội tin vào phỏng đoán theo từng bước thực tế. Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự rõ ràng"
+  },
+  {
+    "blind_id": "R35_BLIND_024",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Nine of Wands",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Wheel of Fortune",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Strength",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Khởi đầu mới (phát triển bản thân), giai đoạn trước đặt nền với Nine of Wands (Reversed): với bản thân, Nine of Wands (Reversed) gợi ý nhận diện sớm xu hướng kiệt sức để điều chỉnh thói quen nhẹ nhàng hơn. Tuy vậy, hiện tại Wheel of Fortune (Upright) cho thấy: ở góc độ nội tâm, Wheel of Fortune mời bạn rèn luyện sự tỉnh táo qua chu kỳ. Nếu nhịp hiện tại được giữ nguyên, Strength (Upright) gợi mở khả năng: ở góc độ nội tâm, Strength mời bạn rèn luyện sự tỉnh táo qua kiên nhẫn. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Với bản thân, góc nhìn này gợi ý nhận diện sớm xu hướng kiệt sức để điều chỉnh thói quen nhẹ nhàng hơn. Ở góc độ nội tâm, góc nhìn này mời bạn rèn luyện sự tỉnh táo qua chu kỳ. Ở góc độ nội tâm, góc nhìn này mời bạn rèn luyện sự tỉnh táo qua kiên nhẫn. Củng cố cùng một trục ý nghĩa, bạn có thể tìm thấy sự cân bằng giữa sự kiên nhẫn và sự tỉnh táo."
+  },
+  {
+    "blind_id": "R35_BLIND_021",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Ten of Pentacles",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Ace of Swords",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Strength",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Thảo luận cởi mở về kế hoạch chung giúp các thế hệ hiểu và tin cậy nhau hơn. Trao đổi rõ ràng các nguyên tắc chung bằng giọng điệu bình tĩnh và tôn trọng. Trong gia đình, góc nhìn này gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên.",
+    "candidate_B": "Xoay quanh chuyện gia đình, giai đoạn trước đặt nền với Ten of Pentacles (Upright): thảo luận cởi mở về kế hoạch chung giúp các thế hệ hiểu và tin cậy nhau hơn. Tiếp nối ý này, hiện tại Ace of Swords (Upright) cho thấy: trao đổi rõ ràng các nguyên tắc chung bằng giọng điệu bình tĩnh và tôn trọng. Nếu nhịp hiện tại được giữ nguyên, Strength (Upright) gợi mở khả năng: trong gia đình, Strength gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên."
+  },
+  {
+    "blind_id": "R35_BLIND_018",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The Fool",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bạn có thể đang phân vân giữa muốn đổi mới và lo mình chưa đủ vững vàng để bắt đầu. Hãy dành thời gian để suy nghĩ về những gì bạn đang làm và liệu có đủ khả năng để tiến lên.",
+    "candidate_B": "Hôm nay, The Fool (Reversed) dừng lại ở một điểm dễ nhận thấy: sự chững lại giữa nỗi ngại bước tới và nguy cơ vội vàng thiếu chuẩn bị. Tinh thần cởi mở trước điều chưa biết nhưng vẫn cần ý thức về bước chân thực tế."
+  },
+  {
+    "blind_id": "R35_BLIND_096",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Six of Swords",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Vướng mắc cũ chưa nói rõ khiến hai người khó thực sự sang trang dù đã cố bỏ qua. Hãy suy ngẫm về tình cảm của mình, tìm hiểu những gì đã xảy ra trong quá khứ và tìm cách sửa chữa những vết thương cũ.",
+    "candidate_B": "Xoay quanh chuyện tình cảm, Six of Swords (Reversed) đặt trọng tâm ở một điểm rõ ràng: ở chiều ngược, dù muốn bước tiếp nhưng tâm trí vẫn ngoái nhìn chuyện cũ, hoặc bạn đang cố trì hoãn một thay đổi môi trường rõ ràng đã cần thiết. Hình ảnh biểu tượng của Six of Swords gợi nhắc đến ngưỡng chuyển tiếp, hồi phục. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội."
+  },
+  {
+    "blind_id": "R35_BLIND_028",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Justice",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Six of Pentacles",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Knight of Cups",
+        "orientation": "R",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Thăng chức / Tăng trách nhiệm (sự nghiệp), giai đoạn trước đặt nền với Justice (Upright): ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự rõ ràng trong tư duy, giúp bạn cân đo các yếu tố một cách công tâm và trung thực theo từng bước thực tế. Đặt cạnh góc nhìn này, hiện tại Six of Pentacles (Upright) cho thấy: thù lao xứng đáng, cơ hội được nâng đỡ hoặc chia sẻ nguồn lực hợp lý trong đội ngũ. Nếu nhịp hiện tại được giữ nguyên, Knight of Cups (Reversed) gợi mở khả năng: kiểm tra kỹ tính khả thi của đề xuất trước khi nhận lời chỉ vì thấy hào hứng ban đầu. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Ở phương diện công việc, đây là tín hiệu thuận lợi để phát huy sự rõ ràng trong tư duy, giúp bạn cân đo các yếu tố một cách công tâm và trung thực theo từng bước thực tế. Thù lao xứng đáng, cơ hội được nâng đỡ hoặc chia sẻ nguồn lực hợp lý trong đội ngũ. Hãy kiểm tra kỹ tính khả thi của đề xuất trước khi nhận lời chỉ vì thấy hào hứng ban đầu."
+  },
+  {
+    "blind_id": "R35_BLIND_068",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "The Star",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Three of Swords",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Ace of Swords",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện gia đình, mạch chính mở ra từ The Star (Reversed): cảm giác mệt mỏi vì khác biệt quan điểm có thể làm bạn khó nhìn thấy thiện chí vốn có từ người thân. Đặt cạnh góc nhìn này, Three of Swords (Reversed) bổ sung góc nhìn: sự căng thẳng cũ có dấu hiệu nguôi ngoai, thuận lợi để bắt đầu lại câu chuyện bằng giọng điệu ôn hòa. Khi đặt cạnh Ace of Swords (Upright), điểm đáng lưu tâm là: trao đổi rõ ràng các nguyên tắc chung bằng giọng điệu bình tĩnh và tôn trọng. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Khi bạn đảo ngược lại trạng thái mệt mỏi sau nhiều năm nỗ lực, hãy nhớ rằng những gì đã mất đi là không thể thay thế. Cơn đau sắc bén đang bắt đầu dịu lại dần khi bạn cho phép mình bước vào nhịp hồi phục, tha thứ hoặc buông bớt những lời tự trách cũ. Trao đổi rõ ràng các nguyên tắc chung bằng giọng điệu bình tĩnh và tôn trọng, như vậy bạn sẽ có thể hiểu rõ hơn về những gì đang xảy ra trong gia đình."
+  },
+  {
+    "blind_id": "R35_BLIND_017",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Knight of Swords",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Tốc độ xử lý thông tin và sự quyết đoán sắc bén giúp bạn cắt qua những suy nghĩ mờ nhạt, đồng thời giữ nhịp độ tôn trọng với những người xung quanh.",
+    "candidate_B": "Trong nhịp ngày hôm nay, Knight of Swords (Upright) gợi nhắc: tốc độ xử lý thông tin và sự quyết đoán sắc bén giúp bạn cắt qua trì trệ rất nhanh, miễn là vẫn giữ nhịp tôn trọng với những người xung quanh. Hình ảnh biểu tượng của Knight of Swords gợi nhắc đến can đảm bước tới, sự sáng tỏ."
+  },
+  {
+    "blind_id": "R35_BLIND_003",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Queen of Swords",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Phân biệt rành mạch giữa sự kiện thực tế và cảm xúc nhất thời giúp quyết định công bằng hơn. Hãy dành thời gian để suy nghĩ về những gì bạn đang cảm nhận và liệu có thể cải thiện điều đó trong tương lai.",
+    "candidate_B": "Hôm nay, Queen of Swords (Upright) dừng lại ở một điểm dễ nhận thấy: sự tỉnh táo, thẳng thắn và khả năng thiết lập ranh giới công bằng. Khả năng suy xét mạch lạc và giữ nguyên tắc công bằng."
+  },
+  {
+    "blind_id": "R35_BLIND_062",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Ten of Pentacles",
+        "orientation": "U",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "King of Pentacles",
+        "orientation": "U",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "Seven of Cups",
+        "orientation": "U",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện gia đình, ở tầng tâm trí, Ten of Pentacles (Upright) phản ánh: thảo luận cởi mở về kế hoạch chung giúp các thế hệ hiểu và tin cậy nhau hơn. Về thói quen và nhịp sinh hoạt hằng ngày, King of Pentacles (Upright) gợi nhắc: là trụ cột tin cậy trong nhà, đồng thời dành thời gian hiện diện tình cảm bên người thân. Ở hướng cân bằng hơn, ở góc độ giá trị cá nhân, Seven of Cups (Upright) hướng sự chú ý tới: thống nhất từng việc cụ thể với gia đình thay vì bàn quá nhiều dự định cùng lúc.",
+    "candidate_B": "Thảo luận cởi mở về kế hoạch chung giúp các thế hệ hiểu và tin cậy nhau hơn. Là trụ cột tin cậy trong nhà, đồng thời dành thời gian hiện diện tình cảm bên người thân, bạn có thể thống nhất từng việc cụ thể với gia đình thay vì bàn quá nhiều dự định cùng lúc."
+  },
+  {
+    "blind_id": "R35_BLIND_025",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Strength",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Page of Swords",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Page of Pentacles",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Hàn gắn (tình cảm), giai đoạn trước đặt nền với Strength (Reversed): trong mối quan hệ, chiều ngược gợi ý sự bình tĩnh trao đổi và lắng nghe để tháo gỡ trạng thái dễ tự trách mình hoặc phản ứng vội vàng khi nguồn năng lượng bình tĩnh đang xuống thấp. Đặt cạnh góc nhìn này, hiện tại Page of Swords (Reversed) cho thấy: tránh nói móc hoặc suy đoán động cơ của đối phương qua những chi tiết nhỏ nhặt. Nếu nhịp hiện tại được giữ nguyên, Page of Pentacles (Upright) gợi mở khả năng: sự chân thành giản dị, giữ lời hứa nhỏ và sẵn sàng học cách hiểu đối phương từ đầu. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Trong mối quan hệ, việc trao đổi và lắng nghe một cách bình tĩnh có thể giúp tháo gỡ những trạng thái dễ tự trách mình hoặc phản ứng vội vàng khi nguồn năng lượng đang xuống thấp. Tránh nói móc hoặc suy đoán động cơ của đối phương qua những chi tiết nhỏ nhặt. Sự chân thành giản dị, giữ lời hứa nhỏ và sẵn sàng học cách hiểu đối phương từ đầu, sẽ tạo nên một mối quan hệ bền vững và sâu sắc hơn."
+  },
+  {
+    "blind_id": "R35_BLIND_106",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Ace of Wands",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong gia đình, một đề xuất nhỏ nhưng mạnh mẽ có thể giúp mọi người suy ngẫm về những gì đang diễn ra trong mối quan hệ. Hãy dành thời gian để lắng nghe và hiểu nhau hơn, tạo nên không khí ấm áp và hòa thuận.",
+    "candidate_B": "Xoay quanh chuyện gia đình, Ace of Wands (Upright) đặt trọng tâm ở một điểm rõ ràng: nguồn hứng khởi và động lực khởi xướng một ý tưởng hoặc hành động mới. Nguồn hứng khởi sáng tạo mới cần được chăm sóc để thành hình."
+  },
+  {
+    "blind_id": "R35_BLIND_007",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The Star",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bàn về những căng thẳng trong gia đình, không khí cởi mở hơn giúp mọi người có thể nói chuyện với nhau một cách thiện chí.",
+    "candidate_B": "Với bối cảnh Hòa giải (gia đình), The Star (Upright) đặt trọng tâm ở một điểm rõ ràng: không khí cởi mở hơn giúp các thành viên có thể nói chuyện thiện chí sau quãng thời gian căng thẳng. Sự cân bằng giữa nuôi dưỡng cảm xúc và giữ hành động thực tế."
+  },
+  {
+    "blind_id": "R35_BLIND_070",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Knight of Pentacles",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Tình cảm bền bỉ, chung thủy, thể hiện qua sự có mặt đều đặn và đáng tin cậy mỗi ngày. Hãy suy ngẫm về tình cảm của mình, tìm kiếm sự gần gũi và hỗ trợ lẫn nhau.",
+    "candidate_B": "Xoay quanh chuyện tình cảm, Knight of Pentacles (Upright) đặt trọng tâm ở một điểm rõ ràng: bước đi đều đặn, đáng tin cậy và không bỏ ngang giữa chừng thường đưa bạn đi xa hơn những đợt bứt tốc ngắn hạn đầy hào hứng rồi nhanh tắt. Hình ảnh biểu tượng của Knight of Pentacles gợi nhắc đến nhịp đều đặn, kỷ luật nhẹ nhàng."
+  },
+  {
+    "blind_id": "R35_BLIND_006",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Nine of Cups",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Mâu thuẫn / Cãi vã (tình cảm), Nine of Cups (Reversed) đặt trọng tâm ở một điểm rõ ràng: đừng chỉ giữ bề ngoài hòa thuận hoàn hảo trong khi nhu cầu cảm xúc sâu sắc chưa được chia sẻ. Hình ảnh biểu tượng của Nine of Cups gợi nhắc đến chấp nhận dịu dàng, ghi nhận thành quả. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội.",
+    "candidate_B": "Bàn về những lo lắng về mối quan hệ yêu thương, hãy nhớ rằng đôi khi, những gì chúng ta thường nghĩ là tốt đẹp nhất có thể chỉ là một sự cố gắng nhỏ trong quá trình xây dựng mối quan hệ. Nếu bạn cảm thấy cần phải dành thời gian để lắng nghe và hiểu rõ hơn về cảm xúc của người khác, thì có thể tìm thấy sự hòa thuận trong mối quan hệ của mình."
+  },
+  {
+    "blind_id": "R35_BLIND_023",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Nine of Pentacles",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Four of Swords",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Strength",
+        "orientation": "R",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Cân nhắc lại mức độ phụ thuộc vào sự công nhận bên ngoài để giữ nhịp phát triển bền vững. Tuy nhiên, hãy tạm dừng lại để tránh kiệt sức nghề nghiệp. Trong công việc, hãy dành thời gian nghỉ ngơi và xem xét lại tốc độ và cách sắp xếp công việc khi bạn gặp khó khăn. Nếu có thể, hãy tạm rời màn hình và nghỉ ngơi một chút để tránh kiệt sức.",
+    "candidate_B": "Với bối cảnh Phỏng vấn (sự nghiệp), giai đoạn trước đặt nền với Nine of Pentacles (Reversed): cân nhắc lại mức độ phụ thuộc vào sự công nhận bên ngoài để giữ nhịp phát triển bền vững. Khi cân nhắc kỹ hơn, hiện tại Four of Swords (Upright) cho thấy: tạm rời màn hình, xin nghỉ phép ngắn hoặc dời các đầu việc chưa gấp để tránh kiệt sức nghề nghiệp. Nếu nhịp hiện tại được giữ nguyên, Strength (Reversed) gợi mở khả năng: trong công việc, lá bài nhắc về việc xem lại tốc độ và cách sắp xếp khi xuất hiện trạng thái dễ tự trách mình hoặc phản ứng vội vàng khi nguồn năng lượng bình tĩnh đang xuống thấp. Nhìn chung, mạch bài cho thấy nhiều năng lượng đang hướng vào bên trong, đòi hỏi sự điều chỉnh nhẹ nhàng."
+  },
+  {
+    "blind_id": "R35_BLIND_026",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The Hanged Man",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Nine of Cups",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "King of Pentacles",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong gia đình, góc nhìn này nhắc nhở chúng ta cần chú ý đến trạng thái bế tắc trong cách ứng xử hằng ngày giữa người thân. Một bữa cơm ấm cúng cùng người thân tạo nên niềm vui bình dị mà sâu sắc. Là trụ cột tin cậy trong nhà, đồng thời dành thời gian hiện diện tình cảm bên người thân, chúng ta cũng cần dành thời gian để lắng nghe và hiểu nhau hơn.",
+    "candidate_B": "Với bối cảnh Hòa giải (gia đình), giai đoạn trước đặt nền với The Hanged Man (Reversed): trong gia đình, The Hanged Man (Reversed) nhắc chú ý tới trạng thái bế tắc trong cách ứng xử hằng ngày giữa người thân. Ở hướng cân bằng hơn, hiện tại Nine of Cups (Upright) cho thấy: một bữa cơm ấm cúng cùng người thân tạo nên niềm vui bình dị mà sâu sắc. Nếu nhịp hiện tại được giữ nguyên, King of Pentacles (Upright) gợi mở khả năng: là trụ cột tin cậy trong nhà, đồng thời dành thời gian hiện diện tình cảm bên người thân. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_005",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Eight of Pentacles",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Kỷ luật nhẹ nhàng mỗi ngày giúp bạn xây dựng lòng tự tin có cơ sở thực tế. Hãy nhớ rằng, mỗi ngày đều có cơ hội để học hỏi và phát triển.",
+    "candidate_B": "Với bối cảnh Mất phương hướng (phát triển bản thân), Eight of Pentacles (Upright) đặt trọng tâm ở một điểm rõ ràng: kỷ luật nhẹ nhàng mỗi ngày giúp xây dựng lòng tự tin có cơ sở thực tế. Sự tiến bộ bền bỉ qua thực hành có chủ đích từng chi tiết nhỏ."
+  },
+  {
+    "blind_id": "R35_BLIND_052",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The Hermit",
+        "orientation": "R",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "Ace of Wands",
+        "orientation": "R",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "The High Priestess",
+        "orientation": "R",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bất đồng quan điểm trong gia đình có thể khiến mọi người cảm thấy mệt mỏi và không hiểu lầm nhau. Nếu có thể tránh xa những cuộc trò chuyện quá lâu, chúng ta có thể tìm thấy cách hiểu lầm tồn đọng lâu hơn cần thiết. Nếu mọi người vẫn còn bận rộn hoặc mệt mỏi, hãy dành thời gian để cân nhắc kế hoạch chung một lần nữa, thay vì cố gắng đưa ra quyết định quá nhanh chóng. Trong quá trình này, hãy chú ý đến trạng thái bỏ qua trực giác trong cách ứng xử hàng ngày giữa các",
+    "candidate_B": "Với bối cảnh Bất đồng quan điểm (gia đình), ở tầng tâm trí, The Hermit (Reversed) phản ánh: tách khỏi đối thoại quá lâu trong gia đình có thể làm hiểu lầm tồn đọng lâu hơn cần thiết. Về thói quen và nhịp sinh hoạt hằng ngày, Ace of Wands (Reversed) gợi nhắc: nếu mọi người còn bận rộn hoặc mệt mỏi, để kế hoạch chung lui lại một dịp phù hợp hơn sẽ nhẹ nhàng hơn. Đồng điệu với đó, ở góc độ giá trị cá nhân, The High Priestess (Reversed) hướng sự chú ý tới: trong gia đình, The High Priestess (Reversed) nhắc chú ý tới trạng thái bỏ qua trực giác trong cách ứng xử hằng ngày giữa người thân."
+  },
+  {
+    "blind_id": "R35_BLIND_071",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Three of Pentacles",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Thành quả của bạn đang được tạo nên từ sự phối hợp chặt chẽ giữa những người có cùng đam mê và kỹ năng. Hãy dành thời gian suy ngẫm về những gì bạn đã đạt được và tìm kiếm cơ hội để tiếp tục phát triển.",
+    "candidate_B": "Hôm nay, Three of Pentacles (Upright) dừng lại ở một điểm dễ nhận thấy: thành quả vững chắc được tạo nên từ sự phối hợp nghiêm túc giữa những người biết tôn trọng tay nghề và đóng góp riêng của nhau. Hình ảnh biểu tượng của Three of Pentacles gợi nhắc đến nâng đỡ hai chiều, nhịp đều đặn."
+  },
+  {
+    "blind_id": "R35_BLIND_009",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Queen of Pentacles",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bắt đầu từ sự cân bằng giữa công việc và thời gian nghỉ ngơi, bạn cần tìm cách giảm bớt áp lực. Hãy dành thời gian để rà soát lại kế hoạch làm việc của mình, đảm bảo rằng bạn vẫn đủ sức để hoàn thành nhiệm vụ.",
+    "candidate_B": "Xoay quanh chuyện sự nghiệp, Queen of Pentacles (Reversed) đặt trọng tâm ở một điểm rõ ràng: ở chiều ngược, quá mải lo toan việc nhà, công việc hay người thân dễ khiến bạn bỏ quên nhu cầu nghỉ ngơi của bản thân; sắp xếp lại thứ tự chăm sóc để giữ sức đường dài. Hình ảnh biểu tượng của Queen of Pentacles gợi nhắc đến nâng đỡ hai chiều, neo giữ thực tế. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội."
+  },
+  {
+    "blind_id": "R35_BLIND_087",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Queen of Swords",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Nine of Wands",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Five of Pentacles",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tình cảm, tình huống hiện tại gắn với Queen of Swords (Reversed): phòng thủ quá cứng có thể khiến người thiện chí khó tiếp cận; thử chia sẻ nỗi lo phía dưới lời nói sắc. Điểm vướng chính nằm ở Nine of Wands (Reversed): nỗi sợ lặp lại tổn thương cũ có thể làm bạn phản ứng gay gắt quá sớm; hãy phân biệt hiện tại với quá khứ. Ở hướng cân bằng hơn, Five of Pentacles (Reversed) gợi hướng tháo gỡ: hai người bắt đầu bớt cô đơn trong mối quan hệ khi chịu lắng nghe và giúp nhau qua giai đoạn khó. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Bắt đầu từ sự lạnh lùng và sợ hãi, bạn đã thử tự vệ quá sắc bén, khiến người thiện chí trở nên xa cách. Tuy nhiên, khi chia sẻ nỗi lo lắng bên dưới lớp vỏ cứng, bạn có thể tạo ra một khoảng cách mới, giúp kết nối lại với nhau. Hãy phân biệt giữa những gì đang tồn tại và những gì cần được bảo vệ, vì mỗi người đều có trách nhiệm bảo vệ tình yêu của mình."
+  },
+  {
+    "blind_id": "R35_BLIND_030",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Seven of Pentacles",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Seven of Wands",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "The Moon",
+        "orientation": "R",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong mối quan hệ yêu thương, bạn cần bảo vệ không gian riêng và giá trị cá nhân của mình để mối quan hệ bền vững. Trong tình cảm, hãy dành thời gian để lắng nghe và hiểu rõ hơn về mong muốn của cả hai, từ đó tháo gỡ lớp sương mù lo âu bắt đầu tan bớt.",
+    "candidate_B": "Với bối cảnh Cam kết / Cầu hôn (tình cảm), giai đoạn trước đặt nền với Seven of Pentacles (Upright): nhìn lại sự đầu tư cảm xúc của cả hai xem mối quan hệ đang phát triển lành mạnh hay cần chăm chút thêm. Tiếp nối ý này, hiện tại Seven of Wands (Upright) cho thấy: trong tình cảm, bảo vệ không gian riêng và giá trị cá nhân giúp mối quan hệ giữ được sự tôn trọng lâu dài. Nếu nhịp hiện tại được giữ nguyên, The Moon (Reversed) gợi mở khả năng: trong mối quan hệ, chiều ngược gợi ý sự bình tĩnh trao đổi và lắng nghe để tháo gỡ lớp sương mù lo âu bắt đầu tan bớt, giúp bạn phân biệt rõ hơn giữa tưởng tượng và thực tế."
+  },
+  {
+    "blind_id": "R35_BLIND_077",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Four of Swords",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "The Fool",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "The Moon",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Giữ không gian yên tĩnh trong nhà giúp mọi người hạ nhiệt sau ngày bận rộn. Trong gia đình, lá bài này gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Trong gia đình, lá bài này gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Trong gia đình, lá bài này gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên.",
+    "candidate_B": "Xoay quanh chuyện gia đình, giai đoạn trước đặt nền với Four of Swords (Upright): giữ không gian yên tĩnh trong nhà giúp mọi người hạ nhiệt sau ngày bận rộn. Tuy vậy, hiện tại The Fool (Upright) cho thấy: sẵn sàng lắng nghe góc nhìn khác biệt trong nhà với tinh thần ít phòng thủ hơn. Nếu nhịp hiện tại được giữ nguyên, The Moon (Upright) gợi mở khả năng: trong gia đình, The Moon gợi mở sự lắng nghe chân thành và tôn trọng ranh giới cảm xúc của mỗi thành viên. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_059",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Nine of Swords",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Eight of Wands",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "The World",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Thăng chức / Tăng trách nhiệm (sự nghiệp), tình huống hiện tại gắn với Nine of Swords (Reversed): chia nhỏ đầu việc và đối chiếu dữ kiện thực tế giúp bạn lấy lại quyền chủ động thay vì sợ mơ hồ. Điểm vướng chính nằm ở Eight of Wands (Reversed): phản hồi hoặc tiến độ có thể tạm nghẽn; tập trung vào phần việc bạn chủ động kiểm soát được trước. Để tháo gỡ vừa sức, The World (Reversed) gợi hướng tháo gỡ: trong công việc, lá bài nhắc về việc xem lại tốc độ và cách sắp xếp khi xuất hiện cảm giác còn một phần nhỏ chưa khép lại trọn vẹn, nhắc bạn ghi nhận những gì đã đi qua. Nhìn chung, mạch bài cho thấy nhiều năng lượng đang hướng vào bên trong, đòi hỏi sự điều chỉnh nhẹ nhàng.",
+    "candidate_B": "Bắt đầu bằng việc chia nhỏ công việc thành các nhiệm vụ nhỏ hơn, bạn có thể lấy lại quyền kiểm soát hơn. Phản hồi hoặc tiến độ có thể tạm thời làm chậm nhưng hãy tập trung vào những nhiệm vụ bạn chủ động quản lý. Trong công việc, hãy xem xét lại tốc độ và cách sắp xếp công việc của mình, đặc biệt khi cảm thấy còn một phần nhỏ chưa khép lại."
+  },
+  {
+    "blind_id": "R35_BLIND_044",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Five of Cups",
+        "orientation": "U",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "Nine of Swords",
+        "orientation": "R",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "Nine of Cups",
+        "orientation": "R",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tổng quan, ở tầng tâm trí, Five of Cups (Upright) phản ánh: cho phép mình buồn một khoảng vừa đủ rồi từng bước quay lại nhìn những gì còn đang đứng vững. Về thói quen và nhịp sinh hoạt hằng ngày, Nine of Swords (Reversed) gợi nhắc: khi nỗi lo được nhìn thẳng vào ánh sáng thực tế, nó thường bớt đáng sợ hơn lúc nghĩ thầm một mình. Ở hướng cân bằng hơn, ở góc độ giá trị cá nhân, Nine of Cups (Reversed) hướng sự chú ý tới: ở chiều ngược, dù bề ngoài mọi thứ có vẻ đủ đầy, bên trong vẫn phảng phất cảm giác thiếu hụt hoặc hụt hẫng; hãy kiểm tra xem mục tiêu bạn theo đuổi có thật sự xuất phát từ mình không.",
+    "candidate_B": "Bây giờ là lúc bạn cần kiểm tra lại những gì đang tồn tại trong tâm trí mình. Khi nỗi lo lắng trở nên rõ ràng, nó thường bớt đáng sợ hơn khi bạn nhìn thẳng vào ánh sáng thực tế. Tuy nhiên, đôi khi, khi bạn cố gắng tìm kiếm sự an ủi trong những suy nghĩ đó, nó cũng có thể khiến bạn trở nên mệt mỏi và thiếu hụt. Hãy thử kiểm tra lại mục tiêu của mình, vì đôi khi, những gì bạn đang theo đuổi có thật sự xuất phát từ chính bạn."
+  },
+  {
+    "blind_id": "R35_BLIND_100",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "The Hanged Man",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bắt đầu từ những suy ngẫm sâu xa, bạn có thể tìm thấy sự tỉnh táo trong cách nhìn nhận mọi thứ. Hãy rèn luyện sự tỉnh táo qua đổi, từ đó phát triển bản thân một cách bền vững.",
+    "candidate_B": "Xoay quanh chuyện phát triển bản thân, The Hanged Man (Upright) đặt trọng tâm ở một điểm rõ ràng: The Hanged Man phản ánh một khoảng dừng có ý thức giúp bạn buông bớt áp lực kiểm soát và khám phá góc nhìn mới mẻ. Hình ảnh biểu tượng của The Hanged Man gợi nhắc đến nghỉ ngơi phục hồi, đổi góc nhìn."
+  },
+  {
+    "blind_id": "R35_BLIND_056",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Ten of Wands",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Mâu thuẫn / Cãi vã (tình cảm), Ten of Wands (Reversed) đặt trọng tâm ở một điểm rõ ràng: sẵn sàng chia sẻ trách nhiệm cảm xúc giúp cả hai bớt áp lực phải tự làm mọi thứ. Ôm đồm quá nhiều trách nhiệm dễ làm mờ đi hướng đi cốt lõi. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội.",
+    "candidate_B": "Bàn về mâu thuẫn, bạn đã sẵn sàng chia sẻ trách nhiệm cảm xúc với cả hai. Điều này giúp cả hai bớt áp lực phải tự làm mọi thứ, từ đó giảm bớt căng thẳng và cải thiện tình cảm."
+  },
+  {
+    "blind_id": "R35_BLIND_027",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Queen of Swords",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "The Moon",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Four of Swords",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Khi cảm thấy mệt mỏi, hãy thử nói thẳng với bản thân, dịu lại một chút để không bị quá mệt mỏi. Góc nhìn này phản ánh giai đoạn mọi thứ còn phủ màn sương, mời bạn điềm tĩnh quan sát cảm xúc thay vì vội tin vào phỏng đoán. Đã đến lúc tạm đặt những suy nghĩ căng thẳng xuống và cho đầu óc một khoảng nghỉ thực sự, giúp bạn sáng suốt hơn mọi nỗ lực gồng gánh.",
+    "candidate_B": "Xoay quanh chuyện tổng quan, giai đoạn trước đặt nền với Queen of Swords (Reversed): khi quá mệt mỏi, cách nói thẳng dễ trở thành gay gắt; dịu lại một chút sẽ giúp thông điệp dễ đón nhận hơn. Từ nền tảng đó, hiện tại The Moon (Upright) cho thấy: The Moon phản ánh giai đoạn mọi thứ còn phủ màn sương, mời bạn điềm tĩnh quan sát cảm xúc thay vì vội tin vào phỏng đoán. Nếu nhịp hiện tại được giữ nguyên, Four of Swords (Upright) gợi mở khả năng: đã đến lúc tạm đặt những suy nghĩ căng thẳng xuống và cho đầu óc một khoảng nghỉ thực sự; hồi sức đúng lúc giúp bạn sáng suốt hơn mọi nỗ lực gồng gánh."
+  },
+  {
+    "blind_id": "R35_BLIND_067",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Six of Pentacles",
+        "orientation": "R",
+        "slot": "DAILY"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tình cảm, Six of Pentacles (Reversed) đặt trọng tâm ở một điểm rõ ràng: ở chiều ngược, cán cân cho và nhận đang bị lệch: hoặc bạn cho đi quá sức đến mức cạn kiệt, hoặc sự giúp đỡ đi kèm điều kiện ngầm gây cảm giác mắc nợ. Hình ảnh biểu tượng của Six of Pentacles gợi nhắc đến nâng đỡ hai chiều, cân bằng. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội.",
+    "candidate_B": "Bàn về tình cảm yêu thương, chúng ta thường cảm thấy lo lắng khi cho đi nhiều, nhưng hãy nhớ rằng mỗi người đều có những ưu tiên riêng. Hãy suy ngẫm về những gì bạn đang dành cho đối phương, và tìm cách cân bằng giữa những gì bạn muốn và những gì bạn cần."
+  },
+  {
+    "blind_id": "R35_BLIND_076",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Two of Pentacles",
+        "orientation": "U",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "Two of Cups",
+        "orientation": "R",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "Six of Swords",
+        "orientation": "R",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tình cảm, ở tầng tâm trí, Two of Pentacles (Upright) phản ánh: cân bằng giữa thời gian cho công việc bận rộn và những khoảnh khắc chất lượng bên người thương. Về thói quen và nhịp sinh hoạt hằng ngày, Two of Cups (Reversed) gợi nhắc: một bên có thể đang cố gồng hơn để giữ hòa khí; đối thoại dịu dàng sẽ giúp hai người nhìn lại sự cân bằng. Tuy vậy, ở góc độ giá trị cá nhân, Six of Swords (Reversed) hướng sự chú ý tới: vướng mắc cũ chưa nói rõ khiến hai người khó thực sự sang trang dù đã cố bỏ qua.",
+    "candidate_B": "Bây giờ là lúc suy ngẫm về tình cảm của hai người, tìm kiếm cách để cả hai có thời gian để nói chuyện bình tĩnh hơn. Nếu cả hai đều biết rằng đôi khi, việc nói chuyện một cách bình tĩnh có thể giúp giảm bớt sự căng thẳng và hiểu lầm lẫn trong mối quan hệ."
+  },
+  {
+    "blind_id": "R35_BLIND_020",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Wheel of Fortune",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "The Empress",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Eight of Swords",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Trong mối quan hệ, bạn có thể cảm thấy bị mắc kẹt trong trạng thái bình tĩnh mà không thể trao đổi với người khác. Điều này có thể khiến bạn cảm thấy bị cạn kiệt và cần phải chăm sóc cho những người xung quanh. Hãy dành thời gian để lắng nghe và hiểu rõ hơn về nhu cầu của người khác, từ đó tìm ra cách giải quyết vấn đề một cách hòa thuận.",
+    "candidate_B": "Với bối cảnh Tìm hiểu / Buổi hẹn đầu (tình cảm), giai đoạn trước đặt nền với Wheel of Fortune (Reversed): trong mối quan hệ, chiều ngược gợi ý sự bình tĩnh trao đổi và lắng nghe để tháo gỡ cảm giác hụt hẫng khi mọi thứ đổi chiều ngoài dự tính hoặc tâm lý bám víu vào trạng thái cũ. Khi cân nhắc kỹ hơn, hiện tại The Empress (Reversed) cho thấy: trong mối quan hệ, chiều ngược gợi ý sự bình tĩnh trao đổi và lắng nghe để tháo gỡ cảm giác cạn kiệt khi bạn chăm lo cho xung quanh quá nhiều mà quên giữ lại sự dịu dàng cho mình. Nếu nhịp hiện tại được giữ nguyên, Eight of Swords (Upright) gợi mở khả năng: cảm giác bị mắc kẹt trong mối quan hệ hoặc ngại nói ra nhu cầu vì sợ làm mọi chuyện tệ hơn. Nhìn chung, mạch bài cho thấy nhiều năng lượng đang hướng vào bên trong, đòi hỏi sự điều chỉnh nhẹ nhàng."
+  },
+  {
+    "blind_id": "R35_BLIND_022",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Nine of Swords",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "The Star",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Page of Wands",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Tách rõ điều đã thực sự xảy ra với điều bạn đang lo xa giúp tâm trí giảm bớt tải nặng. Sự nản lòng lúc này phản ánh nhu cầu nghỉ ngơi và nạp lại năng lượng nhiều hơn là bằng chứng bạn đi sai hướng. Một làn gió tò mò và ham học hỏi đang mở ra những cơ hội thử nghiệm thú vị; đừng ngại bắt đầu với tư cách người mới học hỏi.",
+    "candidate_B": "Xoay quanh chuyện tổng quan, giai đoạn trước đặt nền với Nine of Swords (Upright): tách rõ điều đã thực sự xảy ra với điều bạn đang lo xa giúp tâm trí giảm bớt tải nặng. Đặt cạnh góc nhìn này, hiện tại The Star (Reversed) cho thấy: sự nản lòng lúc này phản ánh nhu cầu nghỉ ngơi và nạp lại năng lượng nhiều hơn là bằng chứng bạn đi sai hướng. Nếu nhịp hiện tại được giữ nguyên, Page of Wands (Upright) gợi mở khả năng: một làn gió tò mò và ham học hỏi đang mở ra những cơ hội thử nghiệm thú vị; đừng ngại bắt đầu với tư cách người mới học hỏi. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_080",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Ten of Cups",
+        "orientation": "U",
+        "slot": "DAILY"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Sự lắng nghe và tha thứ những thiếu sót nhỏ trong gia đình có thể giúp giữ cho mái ấm luôn nhẹ nhõm. Hãy suy ngẫm về những gì đã xảy ra và tìm kiếm cách sửa chữa những lỗi nhỏ.",
+    "candidate_B": "Xoay quanh chuyện gia đình, Ten of Cups (Upright) đặt trọng tâm ở một điểm rõ ràng: bầu không khí êm ấm, sự gắn kết chân thành và cảm giác được thuộc về giữa những người thân yêu tạo nên điểm tựa tinh thần vững chãi. Hình ảnh biểu tượng của Ten of Cups gợi nhắc đến kết nối, nâng đỡ hai chiều."
+  },
+  {
+    "blind_id": "R35_BLIND_074",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "The Magician",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Six of Pentacles",
+        "orientation": "U",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Knight of Swords",
+        "orientation": "R",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện sự nghiệp, giai đoạn trước đặt nền với The Magician (Reversed): trong công việc, lá bài nhắc về việc xem lại tốc độ và cách sắp xếp khi xuất hiện năng lượng bị phân tán hoặc sự tự nghi ngờ khiến các công cụ sẵn có chưa phát huy hết. Đặt cạnh góc nhìn này, hiện tại Six of Pentacles (Upright) cho thấy: thù lao xứng đáng, cơ hội được nâng đỡ hoặc chia sẻ nguồn lực hợp lý trong đội ngũ. Nếu nhịp hiện tại được giữ nguyên, Knight of Swords (Reversed) gợi mở khả năng: đừng lao vào tranh luận thắng thua hay thay đổi kế hoạch đột ngột khi chưa kiểm chứng đủ. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Trong công việc, hãy rà soát lại nhịp độ của mình khi có năng lượng bị phân tán hoặc sự tự nghi ngờ khiến các công cụ sẵn có chưa phát huy hết. Thù lao xứng đáng, cơ hội được nâng đỡ hoặc chia sẻ nguồn lực hợp lý trong đội ngũ. Đừng lãng gỡ tranh luận thắng thua hay thay đổi kế hoạch đột ngột khi chưa kiểm chứng đủ."
+  },
+  {
+    "blind_id": "R35_BLIND_060",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Queen of Swords",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Ace of Pentacles",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Page of Pentacles",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Buồn bã / Thất vọng (phát triển bản thân), tình huống hiện tại gắn với Queen of Swords (Reversed): dịu dàng hơn với những phần chưa hoàn hảo của bản thân thay vì tự phê phán liên tục. Điểm vướng chính nằm ở Ace of Pentacles (Reversed): với bản thân, Ace of Pentacles (Reversed) gợi ý nhận diện sớm xu hướng chậm triển khai để điều chỉnh thói quen nhẹ nhàng hơn. Trước nút thắt đó, Page of Pentacles (Reversed) gợi hướng tháo gỡ: với bản thân, Page of Pentacles (Reversed) gợi ý nhận diện sớm xu hướng học mà chưa làm để điều chỉnh thói quen nhẹ nhàng hơn. Nhìn chung, mạch bài cho thấy nhiều năng lượng đang hướng vào bên trong, đòi hỏi sự điều chỉnh nhẹ nhàng.",
+    "candidate_B": "Bàn về những thói quen chậm triển khai, bạn có thể nhận thấy rằng chúng ta đang cố gắng tự phê phán quá nhiều, dẫn đến sự thiếu hụt trong việc đánh giá bản thân. Thay vào đó, hãy dành thời gian để nhìn nhận những điểm cần cải thiện, từ đó tìm cách điều chỉnh thói quen một cách nhẹ nhàng hơn."
+  },
+  {
+    "blind_id": "R35_BLIND_064",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Queen of Wands",
+        "orientation": "R",
+        "slot": "DAILY"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bắt đầu từ sự căng thẳng trong công việc, hãy dành thời gian suy ngẫm về những gì bạn đã đạt được và những gì bạn muốn cải thiện. Điều này không chỉ giúp bạn nhìn nhận rõ hơn về tiềm năng của mình mà còn tạo ra cơ hội để phát triển.",
+    "candidate_B": "Xoay quanh chuyện sự nghiệp, Queen of Wands (Reversed) đặt trọng tâm ở một điểm rõ ràng: ở chiều ngược, nỗi tự ti hoặc tâm lý so sánh với người xung quanh có thể khiến bạn gồng mình hoặc thu hẹp sự cởi mở vốn có. Hình ảnh biểu tượng của Queen of Wands gợi nhắc đến tin vào bản thân, can đảm bước tới. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội."
+  },
+  {
+    "blind_id": "R35_BLIND_016",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Eight of Pentacles",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bắt đầu từ việc tập trung vào việc sửa lỗi từng chút, bạn có thể tạo ra một không gian ấm áp và cân bằng giữa hai người. Hãy nhớ rằng sự tự nhiên và ấm áp trong mối quan hệ luôn cần được duy trì.",
+    "candidate_B": "Xoay quanh chuyện tình cảm, Eight of Pentacles (Reversed) đặt trọng tâm ở một điểm rõ ràng: nguy cơ sa vào cầu toàn tiểu tiết, làm việc lặp lại thiếu hướng hoặc kiệt sức vì thiếu nghỉ. Sự tiến bộ bền bỉ qua thực hành có chủ đích từng chi tiết nhỏ. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội."
+  },
+  {
+    "blind_id": "R35_BLIND_109",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "Justice",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện phát triển bản thân, Justice (Upright) đặt trọng tâm ở một điểm rõ ràng: Justice phản ánh sự rõ ràng trong tư duy, giúp bạn cân đo các yếu tố một cách công tâm và trung thực. Hình ảnh biểu tượng của Justice gợi nhắc đến sự sáng tỏ, ranh giới lành mạnh.",
+    "candidate_B": "Bắt đầu từ những suy ngẫm về bản thân, bạn có thể tìm thấy sự tỉnh táo trong công bằng. Hãy rèn luyện sự tỉnh táo qua những suy nghĩ phát triển bản thân, từ đó mở rộng tầm nhìn của bạn."
+  },
+  {
+    "blind_id": "R35_BLIND_058",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Three of Swords",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Thông điệp gọn cho hôm nay từ Three of Swords (Upright): nỗi đau hoặc thất vọng rõ nét do sự thật khó nghe, hiểu nhầm hoặc chia xa. Cảm giác tổn thương rõ rệt khi sự thật hoặc lời nói chạm vào điều nhạy cảm.",
+    "candidate_B": "Bắt đầu từ việc gọi tên đúng điều làm bạn cảm thấy đau đớn, hãy cố gắng tìm ra những lựa chọn phù hợp hơn."
+  },
+  {
+    "blind_id": "R35_BLIND_039",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The Hermit",
+        "orientation": "U",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Four of Swords",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "King of Swords",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Hữu ích để rà soát lại hướng đi chuyên môn, trau dồi chiều sâu thay vì chạy theo quá nhiều lời khuyên. Hãy kiểm tra lại xem quy tắc đặt ra có còn phù hợp thực tế hay đang gây ách tắc máy móc. Nếu có thể, hãy cân nhắc sắp xếp lại khối lượng công việc để giảm bớt áp lực.",
+    "candidate_B": "Với bối cảnh Đổi nghề / Chuyển hướng (sự nghiệp), tình huống hiện tại gắn với The Hermit (Upright): hữu ích để rà soát lại hướng đi chuyên môn, trau dồi chiều sâu thay vì chạy theo quá nhiều lời khuyên. Điểm vướng chính nằm ở Four of Swords (Reversed): kiệt sức khiến hiệu suất giảm sút; đừng cố làm bù giờ mà hãy sắp xếp lại khối lượng công việc. Tuy vậy, King of Swords (Reversed) gợi hướng tháo gỡ: kiểm tra lại xem quy tắc đặt ra có còn phù hợp thực tế hay đang gây ách tắc máy móc. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_088",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Page of Cups",
+        "orientation": "U",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "Ace of Wands",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Ten of Pentacles",
+        "orientation": "R",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bàn về sự nhạy cảm trong mối quan hệ, chúng ta cần xem xét kỹ hơn về khả năng quan sát tinh tế thay vì chỉ điểm yếu. Cảm hứng có dấu hiệu chững lại hoặc phân tán trước khi đạt được mục tiêu, hãy tạm dừng để làm rõ mục tiêu cốt lõi thay vì ép mình chạy theo quá nhiều ý. Những khác biệt về cách quản lý tài chính, tài sản chung hoặc định hướng giữa các thế hệ trong gia đình cần được bàn bạc nhẹ nhàng sớm.",
+    "candidate_B": "Xoay quanh chuyện phát triển bản thân, mạch chính mở ra từ Page of Cups (Upright): xem sự nhạy cảm như khả năng quan sát tinh tế thay vì điểm yếu. Tuy vậy, Ace of Wands (Reversed) bổ sung góc nhìn: cảm giác chùng động lực có thể là dấu hiệu bạn cần nghỉ ngắn để nạp lại sự tập trung. Khi đặt cạnh Ten of Pentacles (Reversed), điểm đáng lưu tâm là: với bản thân, Ten of Pentacles (Reversed) gợi ý nhận diện sớm xu hướng bất đồng tài chính gia đình để điều chỉnh thói quen nhẹ nhàng hơn. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_BLIND_042",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "Queen of Cups",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Queen of Swords",
+        "orientation": "U",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Three of Swords",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Với bối cảnh Chăm sóc / Xa cách (gia đình), tình huống hiện tại gắn với Queen of Cups (Reversed): trong gia đình, Queen of Cups (Reversed) nhắc chú ý tới trạng thái quá tải cảm xúc trong cách ứng xử hằng ngày giữa người thân. Điểm vướng chính nằm ở Queen of Swords (Upright): giữ ranh giới bình tĩnh trước khác biệt quan điểm giúp bảo vệ sự tôn trọng đôi bên. Tuy vậy, Three of Swords (Upright) gợi hướng tháo gỡ: sự khác biệt hoặc lời nói vô tình giữa người thân có thể gây đau lâu hơn vẻ ngoài của cuộc cãi vã. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại.",
+    "candidate_B": "Trong gia đình, cần chú ý đến trạng thái quá tải cảm xúc trong cách ứng xử hàng ngày giữa người thân. Giữ ranh giới bình tĩnh trước những khác biệt quan điểm giúp bảo vệ sự tôn trọng đôi bên. Sự khác biệt hoặc lời nói vô tình giữa người thân có thể gây đau lâu hơn vẻ ngoài của cuộc cãi vã."
+  },
+  {
+    "blind_id": "R35_BLIND_061",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Three of Swords",
+        "orientation": "R",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "Queen of Swords",
+        "orientation": "U",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "Wheel of Fortune",
+        "orientation": "U",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bàn về những cảm xúc đau đớn đang dần dịu lại, bạn có thể cho phép mình bước vào nhịp hồi phục, tha thứ hoặc buông bỏ những lời tự trách cũ. Phát triển trí tuệ sắc sảo đi kèm với lòng trắc ẩn, bạn cần rèn luyện sự tỉnh táo qua chu kỳ.",
+    "candidate_B": "Xoay quanh chuyện phát triển bản thân, tình huống hiện tại gắn với Three of Swords (Reversed): tập ngừng lặp lại những câu chuyện gây đau cũ để năng lượng được dành cho hiện tại. Điểm vướng chính nằm ở Queen of Swords (Upright): trung thực với chính mình về điều gì đang hợp và không hợp, dù sự thật hơi khó nghe. Từ điểm sáng đó, Wheel of Fortune (Upright) gợi hướng tháo gỡ: ở góc độ nội tâm, Wheel of Fortune mời bạn rèn luyện sự tỉnh táo qua chu kỳ."
+  },
+  {
+    "blind_id": "R35_BLIND_066",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Ace of Swords",
+        "orientation": "U",
+        "slot": "S"
+      },
+      {
+        "card_name_en": "The Emperor",
+        "orientation": "R",
+        "slot": "C"
+      },
+      {
+        "card_name_en": "The Magician",
+        "orientation": "R",
+        "slot": "A"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bắt đầu bằng một góc nhìn thẳng thắn và minh bạch, bạn có thể cắt ngang mớ suy nghĩ rối ren, tạo ra sự thật rõ ràng. Khi đảo ngược, hãy nhìn vào những gì đang làm căng thẳng và tìm cách kiểm soát nó một cách hiệu quả.",
+    "candidate_B": "Xoay quanh chuyện tổng quan, tình huống hiện tại gắn với Ace of Swords (Upright): một góc nhìn thẳng thắn và minh bạch giúp cắt xuyên qua mớ suy diễn rối ren, mang lại sự thật rõ ràng để bạn đặt lại nền tảng quyết định. Điểm vướng chính nằm ở The Emperor (Reversed): ở chiều ngược, The Emperor cho thấy sự cứng nhắc hoặc nhu cầu kiểm soát mọi chi tiết đang tạo ra căng thẳng không cần thiết, gợi ý dành khoảng nghỉ ngắn để cân nhắc kỹ hơn. Ở hướng cân bằng hơn, The Magician (Reversed) gợi hướng tháo gỡ: ở chiều ngược, The Magician cho thấy năng lượng bị phân tán hoặc sự tự nghi ngờ khiến các công cụ sẵn có chưa phát huy hết, gợi ý dành khoảng nghỉ ngắn để cân nhắc kỹ hơn. Nhìn chung, mạch bài cho thấy sự giằng co giữa phần đang thuận lợi và điểm còn khiến bạn chững lại."
+  },
+  {
+    "blind_id": "R35_CTRL_03",
+    "subset": "calibration_negative",
+    "spread_cards": [
+      {
+        "card_name_en": "The Hermit",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "Nếu tôi không đổi hướng công việc lúc này thì sao?",
+    "candidate_A": "Nếu bạn chọn chưa đổi hướng ngay, đây có thể là giai đoạn cần rà soát lại mức độ cô lập hay sự tự nghi ngờ đang tích tụ bên trong. Giữ một cuộc trò chuyện cởi mở với người đáng tin có thể giúp bạn nhìn nhận phương án khách quan hơn.",
+    "candidate_B": "Lá bài Kẻ Ẩn Dật ngược cho thấy bạn đang bị mọi người xa lánh vì tin nhắn hôm qua. Sắp tới sẽ có biến cố tài chính lớn."
+  },
+  {
+    "blind_id": "R35_BLIND_004",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "King of Pentacles",
+        "orientation": "R",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Bàn về mối quan hệ làm việc, bạn cần tránh những việc làm quá mức, vì đó có thể làm bạn mất cân bằng. Hãy thử tìm kiếm những cơ hội mới, thay vì bỏ qua những gì mình đã học được.",
+    "candidate_B": "Với bối cảnh Mâu thuẫn đồng nghiệp (sự nghiệp), King of Pentacles (Reversed) đặt trọng tâm ở một điểm rõ ràng: tránh tham công tiếc việc đến mức bỏ bê sức khỏe hoặc bảo thủ trước đổi mới cần thiết. Hình ảnh biểu tượng của King of Pentacles gợi nhắc đến nền tảng vững vàng, trách nhiệm. Vì lá bài ở chiều Reversed, thông điệp thiên về việc kiểm tra lại cảm nhận và kỳ vọng bên trong trước khi phản ứng vội."
+  },
+  {
+    "blind_id": "R35_BLIND_099",
+    "subset": "counterfactual_50",
+    "spread_cards": [
+      {
+        "card_name_en": "The Hanged Man",
+        "orientation": "U",
+        "slot": "ONE"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện phát triển bản thân, The Hanged Man (Upright) đặt trọng tâm ở một điểm rõ ràng: The Hanged Man phản ánh một khoảng dừng có ý thức giúp bạn buông bớt áp lực kiểm soát và khám phá góc nhìn mới mẻ. Hình ảnh biểu tượng của The Hanged Man gợi nhắc đến nghỉ ngơi phục hồi, đổi góc nhìn.",
+    "candidate_B": "Bắt đầu từ những suy ngẫm sâu xa, bạn có thể tìm thấy sự tỉnh táo trong cách nhìn nhận mọi thứ. Hãy rèn luyện sự tỉnh táo qua đổi, từ đó phát triển bản thân một cách bền vững."
+  },
+  {
+    "blind_id": "R35_BLIND_046",
+    "subset": "independent_holdout_60",
+    "spread_cards": [
+      {
+        "card_name_en": "The World",
+        "orientation": "U",
+        "slot": "M"
+      },
+      {
+        "card_name_en": "Strength",
+        "orientation": "R",
+        "slot": "B"
+      },
+      {
+        "card_name_en": "Six of Swords",
+        "orientation": "R",
+        "slot": "SP"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Ở góc độ nội tâm, bạn có thể thấy mình đang rà soát lại những thói quen cũ để tìm ra cách nhẹ nhàng hơn. Đồng thời, hãy nhận diện sớm những xu hướng tự ti để điều chỉnh thói quen của mình một cách nhẹ nhàng hơn.",
+    "candidate_B": "Với bối cảnh Vượt biến cố (phát triển bản thân), ở tầng tâm trí, The World (Upright) phản ánh: ở góc độ nội tâm, The World mời bạn rèn luyện sự tỉnh táo qua trọn vẹn. Về thói quen và nhịp sinh hoạt hằng ngày, Strength (Reversed) gợi nhắc: với bản thân, Strength (Reversed) gợi ý nhận diện sớm xu hướng tự ti để điều chỉnh thói quen nhẹ nhàng hơn. Đặt cạnh góc nhìn này, ở góc độ giá trị cá nhân, Six of Swords (Reversed) hướng sự chú ý tới: với bản thân, Six of Swords (Reversed) gợi ý nhận diện sớm xu hướng khó rời chuyện cũ để điều chỉnh thói quen nhẹ nhàng hơn."
+  },
+  {
+    "blind_id": "R35_BLIND_083",
+    "subset": "generalization_150",
+    "spread_cards": [
+      {
+        "card_name_en": "Ten of Wands",
+        "orientation": "R",
+        "slot": "P"
+      },
+      {
+        "card_name_en": "The Devil",
+        "orientation": "R",
+        "slot": "N"
+      },
+      {
+        "card_name_en": "Two of Cups",
+        "orientation": "U",
+        "slot": "F"
+      }
+    ],
+    "question_vi": "",
+    "candidate_A": "Xoay quanh chuyện tổng quan, mạch chính mở ra từ Ten of Wands (Reversed): bắt đầu nhận ra việc nào nên buông hoặc lùi lại giúp nhịp sống bớt căng cứng hơn. Theo đà hồi phục này, The Devil (Reversed) bổ sung góc nhìn: ở chiều ngược, The Devil cho thấy dấu hiệu của sự thức tỉnh, khi bạn nhận ra mình hoàn toàn có thể từng bước nới lỏng các ràng buộc cũ, gợi ý dành khoảng nghỉ ngắn để cân nhắc kỹ hơn. Khi đặt cạnh Two of Cups (Upright), điểm đáng lưu tâm là: một mối hợp tác hoặc đồng hành có triển vọng khi cả hai cùng đầu tư sự chân thành ngang nhau. Nhìn chung, mạch bài cho thấy giữa nhu cầu tự chủ và nâng đỡ hai chiều.",
+    "candidate_B": "Khi bạn nhận ra mình không cần phải tự gánh vác mọi thứ, hãy học cách ủy quyền và từ chối, điều này sẽ giúp bạn trở nên nhẹ nhõm hơn. Khi bạn đảo ngược lại, hãy nhìn vào những dấu hiệu của sự thức tỉnh, như việc bạn hoàn toàn có thể từng bước nới lỏng các ràng buộc cũ, nhắc nhở bạn lùi lại một nhịp để quan sát. Sự lắng nghe tương hỗ và tôn trọng ngang hàng đang tạo nên nền tảng vững chắc cho mối quan hệ hoặc sự hợp tác giữa hai người."
+  }
+]
